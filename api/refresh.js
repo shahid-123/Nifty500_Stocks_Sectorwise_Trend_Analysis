@@ -1,5 +1,5 @@
 const API = "https://api.github.com";
-const WORKFLOW = "daily-update.yml";
+const WORKFLOW = "main.yml";
 
 function istParts(date = new Date()) {
   const parts = new Intl.DateTimeFormat("en-GB", {
