@@ -35,6 +35,9 @@ jobs:
       - name: Refresh prices and build dashboard
         run: python fetch_data.py --no-open
 
+      - name: Generate Stock Intelligence reports for current uptrends
+        run: python stock_intelligence.py --all-uptrends
+
       - name: Commit refreshed dashboard
         run: |
           git config user.name "github-actions[bot]"
