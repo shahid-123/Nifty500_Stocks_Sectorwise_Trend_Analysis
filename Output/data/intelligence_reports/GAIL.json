@@ -1,0 +1,171 @@
+{
+  "symbol": "GAIL",
+  "companyName": "GAIL (India) Limited",
+  "sector": "Utilities",
+  "generatedAt": "2026-12-08T22:02:54+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GAIL.NS",
+  "price": 196.41,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 64.9984,
+    "20 EMA": 187.7045,
+    "50 EMA": 181.4751,
+    "200 EMA": 172.8407,
+    "1M %": 5.7161,
+    "3M %": 11.5966,
+    "6M %": 17.6705,
+    "1Y %": 19.4966,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.5408,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1321590980608.0,
+    "Trailing P/E": 10.4688,
+    "Forward P/E": 11.3032,
+    "Price / book": 1.3659,
+    "Return on equity (%)": 13.600000000000001,
+    "Profit margin (%)": 7.9399999999999995,
+    "Operating margin (%)": 9.9,
+    "Debt / equity": 24.939,
+    "Dividend yield (%)": 280.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 353106800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 351733700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 355765500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 411976100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 471391300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 26760200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17350800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9798300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 61113300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 59788500000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 23692000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17561700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14847200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 46653600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 47196600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 215953800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 248314900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 241917400000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 13171800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9592300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10741800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 33.5,
+  "netIncomeYoYGrowthPct": 99.21,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 65.0, above the neutral 50 level.",
+    "1-month price return is +5.72% based on the dashboard data.",
+    "3-month price return is +11.60% based on the dashboard data.",
+    "6-month price return is +17.67% based on the dashboard data.",
+    "1-year price return is +19.50% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.5% year-on-year.",
+    "Latest available quarterly net income is +99.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GAIL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GAIL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GAIL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GAIL financials on Screener",
+      "url": "https://www.screener.in/company/GAIL/"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "symbol": "PNBHOUSING",
+  "companyName": "PNB Housing Finance Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:08+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PNBHOUSING.NS",
+  "price": 1148.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.8484,
+    "20 EMA": 1148.9291,
+    "50 EMA": 1137.0319,
+    "200 EMA": 1062.3332,
+    "1M %": 4.4265,
+    "3M %": -2.8086,
+    "6M %": 16.0535,
+    "1Y %": 28.1038,
+    "From 52W High %": -6.1969,
+    "20EMA Slope %": 0.365,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 298162651136.0,
+    "Trailing P/E": 12.7001,
+    "Forward P/E": 10.8763,
+    "Price / book": 1.4709,
+    "Return on equity (%)": 12.3,
+    "Profit margin (%)": 60.99,
+    "Operating margin (%)": 75.91,
+    "Debt / equity": 306.581,
+    "Dividend yield (%)": 70.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 8440600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8644800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9217300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9234400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10049000000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 5335000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5203500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6558000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5573400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6165500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 448137500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 533136500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 618928000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 36214600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 30022800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33453400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 23215200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.06,
+  "netIncomeYoYGrowthPct": 15.57,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.8, above the neutral 50 level.",
+    "1-month price return is +4.43% based on the dashboard data.",
+    "6-month price return is +16.05% based on the dashboard data.",
+    "1-year price return is +28.10% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.1% year-on-year.",
+    "Latest available quarterly net income is +15.6% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -2.81% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PNBHOUSING company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PNBHOUSING concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PNBHOUSING+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PNBHOUSING financials on Screener",
+      "url": "https://www.screener.in/company/PNBHOUSING/"
+    }
+  ]
+}

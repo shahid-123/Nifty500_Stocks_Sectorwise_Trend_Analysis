@@ -1,0 +1,178 @@
+{
+  "symbol": "JYOTICNC",
+  "companyName": "Jyoti CNC Automation Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:01:31+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "JYOTICNC.NS",
+  "price": 1183.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 68.1952,
+    "20 EMA": 1077.349,
+    "50 EMA": 1030.1674,
+    "200 EMA": 927.3541,
+    "1M %": 16.0408,
+    "3M %": 15.9555,
+    "6M %": 86.5836,
+    "1Y %": 24.5134,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.8487,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 269155237888.0,
+    "Trailing P/E": 87.2144,
+    "Forward P/E": 47.6305,
+    "Price / book": 12.5938,
+    "Return on equity (%)": 15.559999999999999,
+    "Profit margin (%)": 13.51,
+    "Operating margin (%)": 21.16,
+    "Debt / equity": 44.234,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5079000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5759000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5991600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5084700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6020100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1141100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1413400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1331400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 937700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1153600000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 855000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 885100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 905700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 571400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 725800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4968800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7242500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8527500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9457900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 133800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 834300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 528700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 266900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.53,
+  "netIncomeYoYGrowthPct": -15.11,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 68.2, above the neutral 50 level.",
+    "1-month price return is +16.04% based on the dashboard data.",
+    "3-month price return is +15.96% based on the dashboard data.",
+    "6-month price return is +86.58% based on the dashboard data.",
+    "1-year price return is +24.51% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.5% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -15.1% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "JYOTICNC company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "JYOTICNC concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=JYOTICNC+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "JYOTICNC financials on Screener",
+      "url": "https://www.screener.in/company/JYOTICNC/"
+    }
+  ]
+}

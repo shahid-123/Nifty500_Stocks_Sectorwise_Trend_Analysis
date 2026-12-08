@@ -1,0 +1,170 @@
+{
+  "symbol": "PRIVISCL",
+  "companyName": "Privi Speciality Chemicals Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:02:26+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PRIVISCL.NS",
+  "price": 3894.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 94.7688,
+    "20 EMA": 3606.049,
+    "50 EMA": 3513.972,
+    "200 EMA": 3311.9917,
+    "1M %": 15.7286,
+    "3M %": 15.3096,
+    "6M %": 21.07,
+    "1Y %": 22.1857,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.7556,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 151340630016.0,
+    "Trailing P/E": 40.6665,
+    "Forward P/E": 27.6078,
+    "Price / book": 9.6076,
+    "Return on equity (%)": 25.929999999999996,
+    "Profit margin (%)": 13.55,
+    "Operating margin (%)": 19.52,
+    "Debt / equity": 61.888,
+    "Dividend yield (%)": 39.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 5588124000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6046410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7215178000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6662202000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7604517000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 958559000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1158348000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1437529000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1149075000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1627376000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 619307000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 779932000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 936997000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 842055000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1170267000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 11428313000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10212673000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9917250000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 497640000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 440945000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 739511000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 36.08,
+  "netIncomeYoYGrowthPct": 88.96,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +15.73% based on the dashboard data.",
+    "3-month price return is +15.31% based on the dashboard data.",
+    "6-month price return is +21.07% based on the dashboard data.",
+    "1-year price return is +22.19% based on the dashboard data.",
+    "Latest available quarterly revenue is +36.1% year-on-year.",
+    "Latest available quarterly net income is +89.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 94.8, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PRIVISCL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PRIVISCL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PRIVISCL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PRIVISCL financials on Screener",
+      "url": "https://www.screener.in/company/PRIVISCL/"
+    }
+  ]
+}

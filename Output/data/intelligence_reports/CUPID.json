@@ -1,196 +1,170 @@
 {
   "symbol": "CUPID",
-  "yahooTicker": "CUPID.NS",
   "companyName": "Cupid Limited",
-  "generatedAt": "2026-10-27T00:35:39+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Fast Moving Consumer Goods",
-  "currency": "INR",
-  "price": 306.45,
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:01:00+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CUPID.NS",
+  "price": 453.75,
   "technical": {
-    "Sector": "Fast Moving Consumer Goods",
-    "Price": 306.450012207,
     "Trend": "Uptrend",
-    "Strength Score": 191.3982273664,
-    "RSI 14": 47.7143988973,
-    "20 EMA": 324.4406098594,
-    "50 EMA": 295.5720143377,
-    "200 EMA": 195.9072140555,
-    "1M %": 11.9043291499,
-    "3M %": 46.9643228122,
-    "6M %": 170.8830722594,
-    "1Y %": 535.8411852441,
-    "From 52W High %": -16.2933605305,
-    "20EMA Slope %": 0.9668520578,
-    "Early Reversal": false,
-    "price_above_20ema": false,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 91.9215,
+    "20 EMA": 393.1666,
+    "50 EMA": 353.5975,
+    "200 EMA": 239.9234,
+    "1M %": 33.8891,
+    "3M %": 61.5056,
+    "6M %": 230.9628,
+    "1Y %": 521.4051,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 8.0362,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 596357021696.0,
+    "Trailing P/E": 335.9848,
+    "Forward P/E": null,
+    "Price / book": 105.9484,
+    "Return on equity (%)": 35.9,
+    "Profit margin (%)": 30.48,
+    "Operating margin (%)": 32.690000000000005,
+    "Debt / equity": 20.193,
+    "Dividend yield (%)": 0.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 1547150000.0
+        "period": "2025-06",
+        "value": 598049000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 1199617000.0
+        "period": "2025-09",
+        "value": 844468000.0
       },
       {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 934954000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 844468000.0
+        "period": "2026-03",
+        "value": 1199617000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1547150000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-06-30",
-        "value": 587680000.0
+        "period": "2025-06",
+        "value": 152315000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 362421000.0
+        "period": "2025-09",
+        "value": 271081000.0
       },
       {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 329988000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 271081000.0
+        "period": "2026-03",
+        "value": 362421000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 587680000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 441488000.0
+        "period": "2025-06",
+        "value": 150074000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 362625000.0
+        "period": "2025-09",
+        "value": 241298000.0
       },
       {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 328339000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 241298000.0
+        "period": "2026-03",
+        "value": 362625000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 441488000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 0.32
-      },
-      {
-        "period": "2026-03-31",
-        "value": 0.26
-      },
-      {
-        "period": "2025-12-31",
-        "value": 0.244
-      },
-      {
-        "period": "2025-09-30",
-        "value": 0.178
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
-        "value": 563785000.0
+        "period": "2025-03",
+        "value": 189904000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 267551000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 189904000.0
+        "period": "2026-03",
+        "value": 563785000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 1856795000.0
+        "period": "2025-03",
+        "value": 591516000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 2047094000.0
+        "period": "2025-09",
+        "value": 1774155000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 1345888000.0
+        "period": "2026-03",
+        "value": 1686674000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 314.05,
-    "Forward P/E": null,
-    "Price-to-book": 93.5508,
-    "Debt-to-equity": 0.12506,
-    "Return on equity (%)": null,
-    "Profit margin (%)": 30.351,
-    "Operating margin (%)": 37.985,
-    "Market cap": 422290685952.0,
-    "52-week high": 368.95,
-    "52-week low": 46.0
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": "2026-06-30",
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 83.21,
-  "netIncomeYoYGrowthPct": 82.96,
+  "revenueYoYGrowthPct": 158.7,
+  "netIncomeYoYGrowthPct": 194.18,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 200 EMA but is not above all of the 20/50/200 EMA levels.",
-    "Latest available quarterly revenue is +83.2% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +83.0% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +33.89% based on the dashboard data.",
+    "3-month price return is +61.51% based on the dashboard data.",
+    "6-month price return is +230.96% based on the dashboard data.",
+    "1-year price return is +521.41% based on the dashboard data.",
+    "Latest available quarterly revenue is +158.7% year-on-year.",
+    "Latest available quarterly net income is +194.2% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "RSI(14) is 91.9, indicating an extended/overbought momentum reading."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Cupid+Limited+CUPID+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "CUPID company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22CUPID%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "CUPID concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CUPID+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Cupid+Limited+CUPID+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "CUPID financials on Screener",
+      "url": "https://www.screener.in/company/CUPID/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

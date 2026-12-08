@@ -1,0 +1,213 @@
+{
+  "symbol": "PWL",
+  "companyName": "Physicswallah Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:03:03+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PWL.NS",
+  "price": 138.29,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 62.0501,
+    "20 EMA": 135.0032,
+    "50 EMA": 132.3145,
+    "200 EMA": 127.1745,
+    "1M %": 6.3769,
+    "3M %": 6.6476,
+    "6M %": 34.615,
+    "1Y %": 1.7586,
+    "From 52W High %": -8.6471,
+    "20EMA Slope %": 1.5661,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 401366974464.0,
+    "Trailing P/E": 475.5862,
+    "Forward P/E": 69.8078,
+    "Price / book": 8.7385,
+    "Return on equity (%)": 2.87,
+    "Profit margin (%)": 2.18,
+    "Operating margin (%)": 1.58,
+    "Debt / equity": 21.246,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 10512400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10824190000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9188000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10539100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12422600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 770700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1303960000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -962900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -1232900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1533100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 723300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1005160000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -748900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -775700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1455700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-06",
+        "value": 9667050000.0
+      },
+      {
+        "period": "2025-09",
+        "value": -391550000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-06",
+        "value": -542700000.0
+      },
+      {
+        "period": "2025-09",
+        "value": -533900000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-06",
+        "value": 9124350000.0
+      },
+      {
+        "period": "2025-09",
+        "value": -925450000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 9966600000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 10000210000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 9702440000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10521100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10004500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 537100000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 359110000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 598710000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3595000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1725900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.17,
+  "netIncomeYoYGrowthPct": 101.26,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 62.1, above the neutral 50 level.",
+    "1-month price return is +6.38% based on the dashboard data.",
+    "3-month price return is +6.65% based on the dashboard data.",
+    "6-month price return is +34.62% based on the dashboard data.",
+    "1-year price return is +1.76% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.2% year-on-year.",
+    "Latest available quarterly net income is +101.3% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PWL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PWL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PWL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PWL financials on Screener",
+      "url": "https://www.screener.in/company/PWL/"
+    }
+  ]
+}

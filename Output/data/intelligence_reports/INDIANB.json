@@ -1,0 +1,157 @@
+{
+  "symbol": "INDIANB",
+  "companyName": "Indian Bank",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:16+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "INDIANB.NS",
+  "price": 927.3,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 48.1384,
+    "20 EMA": 918.7324,
+    "50 EMA": 893.2432,
+    "200 EMA": 848.8224,
+    "1M %": 2.8049,
+    "3M %": 6.6598,
+    "6M %": 12.47,
+    "1Y %": 17.072,
+    "From 52W High %": -4.4875,
+    "20EMA Slope %": 0.0065,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1244594700288.0,
+    "Trailing P/E": 9.4161,
+    "Forward P/E": 8.0563,
+    "Price / book": 1.4327,
+    "Return on equity (%)": 16.14,
+    "Profit margin (%)": 36.38,
+    "Operating margin (%)": 48.15,
+    "Debt / equity": null,
+    "Dividend yield (%)": 197.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 89815100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 96918800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 98892700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 103405200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 119473400000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 22763700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 31468800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 31730500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 33566300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 35407100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 333743000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 489640000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 368065700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 772990700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 549614000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 595590000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 656996900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 808958700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 33.02,
+  "netIncomeYoYGrowthPct": 55.54,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +2.80% based on the dashboard data.",
+    "3-month price return is +6.66% based on the dashboard data.",
+    "6-month price return is +12.47% based on the dashboard data.",
+    "1-year price return is +17.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.0% year-on-year.",
+    "Latest available quarterly net income is +55.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 48.1, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "INDIANB company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "INDIANB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=INDIANB+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "INDIANB financials on Screener",
+      "url": "https://www.screener.in/company/INDIANB/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "ANTHEM",
+  "companyName": "Anthem Biosciences Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:28+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ANTHEM.NS",
+  "price": 1101.6,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 84.3113,
+    "20 EMA": 979.9302,
+    "50 EMA": 927.5006,
+    "200 EMA": 832.7566,
+    "1M %": 20.3211,
+    "3M %": 18.0075,
+    "6M %": 45.039,
+    "1Y %": 68.7634,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.6362,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 573727899648.0,
+    "Trailing P/E": 94.0943,
+    "Forward P/E": 63.6694,
+    "Price / book": 17.4979,
+    "Return on equity (%)": 20.349999999999998,
+    "Profit margin (%)": 29.95,
+    "Operating margin (%)": 35.08,
+    "Debt / equity": 1.255,
+    "Dividend yield (%)": 18.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5500270000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4231530000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6109430000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4182180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5940320000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1844040000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1226670000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2276240000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1205800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2407850000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1734280000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 928170000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1897580000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1199410000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2114630000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1133170000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1100170000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 539240000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 411690000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1714450000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5038310000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2729090000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 199840000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 8.0,
+  "netIncomeYoYGrowthPct": 21.93,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +20.32% based on the dashboard data.",
+    "3-month price return is +18.01% based on the dashboard data.",
+    "6-month price return is +45.04% based on the dashboard data.",
+    "1-year price return is +68.76% based on the dashboard data.",
+    "Latest available quarterly revenue is +8.0% year-on-year.",
+    "Latest available quarterly net income is +21.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 84.3, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ANTHEM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ANTHEM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ANTHEM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ANTHEM financials on Screener",
+      "url": "https://www.screener.in/company/ANTHEM/"
+    }
+  ]
+}

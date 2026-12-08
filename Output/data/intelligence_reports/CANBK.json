@@ -1,0 +1,165 @@
+{
+  "symbol": "CANBK",
+  "companyName": "Canara Bank",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:45+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CANBK.NS",
+  "price": 134.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.6991,
+    "20 EMA": 130.5941,
+    "50 EMA": 127.5,
+    "200 EMA": 127.0966,
+    "1M %": 9.0051,
+    "3M %": 8.0645,
+    "6M %": 1.9221,
+    "1Y %": -6.8754,
+    "From 52W High %": -12.9048,
+    "20EMA Slope %": 0.4241,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1206033842176.0,
+    "Trailing P/E": 5.9172,
+    "Forward P/E": 5.5583,
+    "Price / book": 0.9425,
+    "Return on equity (%)": 15.120000000000001,
+    "Profit margin (%)": 46.550000000000004,
+    "Operating margin (%)": 41.120000000000005,
+    "Debt / equity": null,
+    "Dividend yield (%)": 313.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 194493500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 103805700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 145142600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 169583100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 167882000000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 31949500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 52536700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 45742300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 51807100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 53815900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 1196689200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1479023700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1205076626000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1536989100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1679120000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 2058981600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2025143800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2063304304000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1968510700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2085447500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -13.68,
+  "netIncomeYoYGrowthPct": 68.44,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.7, above the neutral 50 level.",
+    "1-month price return is +9.01% based on the dashboard data.",
+    "3-month price return is +8.06% based on the dashboard data.",
+    "6-month price return is +1.92% based on the dashboard data.",
+    "Latest available quarterly net income is +68.4% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -6.88% based on the dashboard data.",
+    "Latest available quarterly revenue is -13.7% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CANBK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CANBK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CANBK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CANBK financials on Screener",
+      "url": "https://www.screener.in/company/CANBK/"
+    }
+  ]
+}

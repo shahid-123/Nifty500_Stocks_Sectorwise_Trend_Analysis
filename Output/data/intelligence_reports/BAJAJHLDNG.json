@@ -1,179 +1,158 @@
 {
   "symbol": "BAJAJHLDNG",
-  "yahooTicker": "BAJAJHLDNG.NS",
   "companyName": "Bajaj Holdings & Investment Limited",
-  "generatedAt": "2026-10-27T00:36:11+05:30",
-  "dataAsOf": "2026-10-23",
   "sector": "Financial Services",
-  "currency": "INR",
-  "price": 11175.0,
+  "generatedAt": "2026-12-08T22:03:20+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BAJAJHLDNG.NS",
+  "price": 11603.0,
   "technical": {
-    "Sector": "Financial Services",
-    "Price": 11175.0,
     "Trend": "Uptrend",
-    "Strength Score": -0.1190873046,
-    "RSI 14": 62.8860759494,
-    "20 EMA": 10998.2671837907,
-    "50 EMA": 10968.0791749756,
-    "200 EMA": 10864.573720644,
-    "1M %": -2.3932221155,
-    "3M %": 5.676540135,
-    "6M %": 9.6653095866,
-    "1Y %": -13.4249768246,
-    "From 52W High %": -13.4249768246,
-    "20EMA Slope %": 1.0911917102,
-    "Early Reversal": true,
-    "price_above_20ema": true,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 53.9466,
+    "20 EMA": 11665.9839,
+    "50 EMA": 11313.7179,
+    "200 EMA": 10981.9214,
+    "1M %": 5.0616,
+    "3M %": 6.5191,
+    "6M %": 15.8471,
+    "1Y %": 5.6726,
+    "From 52W High %": -8.2694,
+    "20EMA Slope %": 2.3474,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1280654442496.0,
+    "Trailing P/E": 13.7827,
+    "Forward P/E": null,
+    "Price / book": 1.7355,
+    "Return on equity (%)": 11.58,
+    "Profit margin (%)": 948.61,
+    "Operating margin (%)": 80.07,
+    "Debt / equity": null,
+    "Dividend yield (%)": 112.00000000000001
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 27780100000.0
+        "period": "2025-09",
+        "value": 20270700000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 23381100000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 21330300000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 20270700000.0
+        "period": "2026-03",
+        "value": 23381100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27780100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 24504900000.0
       }
     ],
     "Operating income": [],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 27064500000.0
+        "period": "2025-09",
+        "value": 15590200000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 25750000000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 20162200000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 15590200000.0
+        "period": "2026-03",
+        "value": 25750000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27064500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19933700000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 243.18
-      },
-      {
-        "period": "2026-03-31",
-        "value": 231.4
-      },
-      {
-        "period": "2025-12-31",
-        "value": 181.2
-      },
-      {
-        "period": "2025-09-30",
-        "value": 140.1
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
-        "value": 96200000.0
+        "period": "2025-03",
+        "value": 309900000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 146000000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 309900000.0
+        "period": "2026-03",
+        "value": 96200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 0.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 118200000.0
+        "period": "2025-03",
+        "value": 829300000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 128100000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 829300000.0
+        "period": "2026-03",
+        "value": 118200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 39200000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 13.884,
-    "Forward P/E": null,
-    "Price-to-book": 1.6812,
-    "Debt-to-equity": 0.00012,
-    "Return on equity (%)": 11.598,
-    "Profit margin (%)": 734.641,
-    "Operating margin (%)": 84.845,
-    "Market cap": 1229793263616.0,
-    "52-week high": 13250.0,
-    "52-week low": 8588.0
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": null,
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 37.05,
-  "netIncomeYoYGrowthPct": 73.6,
+  "revenueYoYGrowthPct": 20.89,
+  "netIncomeYoYGrowthPct": 27.86,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 20, 50 and 200 EMA values stored in the dashboard.",
-    "Latest available quarterly revenue is +37.0% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +73.6% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.9, above the neutral 50 level.",
+    "1-month price return is +5.06% based on the dashboard data.",
+    "3-month price return is +6.52% based on the dashboard data.",
+    "6-month price return is +15.85% based on the dashboard data.",
+    "1-year price return is +5.67% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.9% year-on-year.",
+    "Latest available quarterly net income is +27.9% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Bajaj+Holdings+%26+Investment+Limited+BAJAJHLDNG+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "BAJAJHLDNG company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22BAJAJHLDNG%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "BAJAJHLDNG concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BAJAJHLDNG+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Bajaj+Holdings+%26+Investment+Limited+BAJAJHLDNG+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "BAJAJHLDNG financials on Screener",
+      "url": "https://www.screener.in/company/BAJAJHLDNG/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

@@ -1,0 +1,165 @@
+{
+  "symbol": "J&KBANK",
+  "companyName": "Jammu and Kashmir Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:50+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "J&KBANK.NS",
+  "price": 145.84,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.9021,
+    "20 EMA": 145.689,
+    "50 EMA": 142.2835,
+    "200 EMA": 138.0534,
+    "1M %": 18.4632,
+    "3M %": -1.3795,
+    "6M %": -1.1388,
+    "1Y %": 41.3863,
+    "From 52W High %": -24.2979,
+    "20EMA Slope %": 1.0817,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 156257779712.0,
+    "Trailing P/E": 6.6216,
+    "Forward P/E": 5.888,
+    "Price / book": 0.8905,
+    "Return on equity (%)": 14.540000000000001,
+    "Profit margin (%)": 34.32,
+    "Operating margin (%)": 43.72,
+    "Debt / equity": null,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 15915000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17725100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17517900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 17162600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18224800000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 4845300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5814900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7985600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4288000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5527000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 23828400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23817900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33810000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 43810000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 53810000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 98880000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 62372900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 207695952000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 80894000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 77932400000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 14.51,
+  "netIncomeYoYGrowthPct": 14.07,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.9, above the neutral 50 level.",
+    "1-month price return is +18.46% based on the dashboard data.",
+    "1-year price return is +41.39% based on the dashboard data.",
+    "Latest available quarterly revenue is +14.5% year-on-year.",
+    "Latest available quarterly net income is +14.1% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -1.38% based on the dashboard data.",
+    "6-month price return is -1.14% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "J&KBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "J&KBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=J&KBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "J&KBANK financials on Screener",
+      "url": "https://www.screener.in/company/J&KBANK/"
+    }
+  ]
+}

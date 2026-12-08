@@ -1,0 +1,171 @@
+{
+  "symbol": "APOLLOHOSP",
+  "companyName": "Apollo Hospitals Enterprise Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:46+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "APOLLOHOSP.NS",
+  "price": 9348.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 69.4669,
+    "20 EMA": 8977.1034,
+    "50 EMA": 8702.2504,
+    "200 EMA": 8312.9219,
+    "1M %": 10.6796,
+    "3M %": 6.7123,
+    "6M %": 12.6965,
+    "1Y %": 30.3471,
+    "From 52W High %": -0.3836,
+    "20EMA Slope %": 2.0809,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1344386498560.0,
+    "Trailing P/E": 59.6948,
+    "Forward P/E": 42.6198,
+    "Price / book": 12.6756,
+    "Return on equity (%)": 22.53,
+    "Profit margin (%)": 8.05,
+    "Operating margin (%)": 12.09,
+    "Debt / equity": 73.041,
+    "Dividend yield (%)": 21.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 61888000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 64774000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 66055000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 70435000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 76149000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 7191000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7461000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7866000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8570000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9606000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 4328000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5023000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5293000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5807000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6299000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 54192000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 84929000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 81493000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5781000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8113000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5874000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.04,
+  "netIncomeYoYGrowthPct": 45.54,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 69.5, above the neutral 50 level.",
+    "1-month price return is +10.68% based on the dashboard data.",
+    "3-month price return is +6.71% based on the dashboard data.",
+    "6-month price return is +12.70% based on the dashboard data.",
+    "1-year price return is +30.35% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.0% year-on-year.",
+    "Latest available quarterly net income is +45.5% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "APOLLOHOSP company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "APOLLOHOSP concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=APOLLOHOSP+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "APOLLOHOSP financials on Screener",
+      "url": "https://www.screener.in/company/APOLLOHOSP/"
+    }
+  ]
+}

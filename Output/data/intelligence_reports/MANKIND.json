@@ -1,0 +1,170 @@
+{
+  "symbol": "MANKIND",
+  "companyName": "Mankind Pharma Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:33+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MANKIND.NS",
+  "price": 2750.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.0325,
+    "20 EMA": 2660.9729,
+    "50 EMA": 2560.5044,
+    "200 EMA": 2428.3684,
+    "1M %": 8.2677,
+    "3M %": 18.6368,
+    "6M %": 17.7176,
+    "1Y %": 24.6883,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.0182,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1145811107840.0,
+    "Trailing P/E": 51.1394,
+    "Forward P/E": 38.6496,
+    "Price / book": 6.5145,
+    "Return on equity (%)": 13.56,
+    "Profit margin (%)": 14.580000000000002,
+    "Operating margin (%)": 21.18,
+    "Debt / equity": 30.365,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 35703500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 35672000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 34429300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 40305900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 43378600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 6280900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6968300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7068000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8304900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9355200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 4383200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4087500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5543500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5680600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7114800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 85114500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 63115400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 54216800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4073600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3916900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11138200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 21.5,
+  "netIncomeYoYGrowthPct": 62.32,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +8.27% based on the dashboard data.",
+    "3-month price return is +18.64% based on the dashboard data.",
+    "6-month price return is +17.72% based on the dashboard data.",
+    "1-year price return is +24.69% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.5% year-on-year.",
+    "Latest available quarterly net income is +62.3% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.0, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MANKIND company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MANKIND concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MANKIND+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MANKIND financials on Screener",
+      "url": "https://www.screener.in/company/MANKIND/"
+    }
+  ]
+}

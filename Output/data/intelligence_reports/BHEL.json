@@ -1,0 +1,171 @@
+{
+  "symbol": "BHEL",
+  "companyName": "Bharat Heavy Electricals Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:02:23+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BHEL.NS",
+  "price": 433.95,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.1425,
+    "20 EMA": 430.1505,
+    "50 EMA": 424.6449,
+    "200 EMA": 383.2479,
+    "1M %": 3.6175,
+    "3M %": 2.966,
+    "6M %": 12.508,
+    "1Y %": 56.7416,
+    "From 52W High %": -6.4763,
+    "20EMA Slope %": 1.717,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1520965255168.0,
+    "Trailing P/E": 52.8174,
+    "Forward P/E": 27.0683,
+    "Price / book": 5.6796,
+    "Return on equity (%)": 11.25,
+    "Profit margin (%)": 7.6,
+    "Operating margin (%)": 8.41,
+    "Debt / equity": 22.496,
+    "Dividend yield (%)": 32.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 54869100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 84731000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 123103700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 76977200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 93003500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": -6116600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4673100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16652000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4219800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9427200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": -4555000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3904000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12904700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3767100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8209400000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 90146000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 81869500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 60181800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3903200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10832000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2393900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 69.5,
+  "netIncomeYoYGrowthPct": 80.23,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.1, above the neutral 50 level.",
+    "1-month price return is +3.62% based on the dashboard data.",
+    "3-month price return is +2.97% based on the dashboard data.",
+    "6-month price return is +12.51% based on the dashboard data.",
+    "1-year price return is +56.74% based on the dashboard data.",
+    "Latest available quarterly revenue is +69.5% year-on-year.",
+    "Latest available quarterly net income is +80.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BHEL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BHEL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BHEL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BHEL financials on Screener",
+      "url": "https://www.screener.in/company/BHEL/"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "symbol": "PIDILITIND",
+  "companyName": "Pidilite Industries Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:03:48+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PIDILITIND.NS",
+  "price": 1552.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.3047,
+    "20 EMA": 1566.7074,
+    "50 EMA": 1551.5708,
+    "200 EMA": 1525.9503,
+    "1M %": -1.6529,
+    "3M %": -1.4032,
+    "6M %": 5.9245,
+    "1Y %": 6.0323,
+    "From 52W High %": -8.7335,
+    "20EMA Slope %": 0.3624,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1600663977984.0,
+    "Trailing P/E": 59.6848,
+    "Forward P/E": 49.7412,
+    "Price / book": 14.2606,
+    "Return on equity (%)": 25.66,
+    "Profit margin (%)": 16.63,
+    "Operating margin (%)": 21.21,
+    "Debt / equity": 3.069,
+    "Dividend yield (%)": 74.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 37531000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 37099100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 35833800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 45515500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 42975900000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 8443000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7934500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7357600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10966000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7774200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 6724100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6180100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5792700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8724100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6145300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4541400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4172100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3507300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3239400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2324900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1933800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 14.51,
+  "netIncomeYoYGrowthPct": -8.61,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.3, above the neutral 50 level.",
+    "6-month price return is +5.92% based on the dashboard data.",
+    "1-year price return is +6.03% based on the dashboard data.",
+    "Latest available quarterly revenue is +14.5% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -1.65% based on the dashboard data.",
+    "3-month price return is -1.40% based on the dashboard data.",
+    "Latest available quarterly net income is -8.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PIDILITIND company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PIDILITIND concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PIDILITIND+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PIDILITIND financials on Screener",
+      "url": "https://www.screener.in/company/PIDILITIND/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "CRAFTSMAN",
+  "companyName": "Craftsman Automation Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:32+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CRAFTSMAN.NS",
+  "price": 12397.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 74.9901,
+    "20 EMA": 11720.8546,
+    "50 EMA": 11223.231,
+    "200 EMA": 9725.6314,
+    "1M %": 18.4615,
+    "3M %": 9.7371,
+    "6M %": 36.9236,
+    "1Y %": 74.7572,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.021,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 328473509888.0,
+    "Trailing P/E": 58.5938,
+    "Forward P/E": 36.9872,
+    "Price / book": 5.9603,
+    "Return on equity (%)": 12.35,
+    "Profit margin (%)": 5.46,
+    "Operating margin (%)": 10.040000000000001,
+    "Debt / equity": 70.635,
+    "Dividend yield (%)": 9.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 20015900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 20572800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 22264000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 24315800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 29452000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1928900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1973400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2404400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2634800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2654600000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 908600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1071100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1164200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1505500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1531800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 23581800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 33108200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 36234800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 38925500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 974200000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1421100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1448300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4954600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 47.14,
+  "netIncomeYoYGrowthPct": 68.59,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +18.46% based on the dashboard data.",
+    "3-month price return is +9.74% based on the dashboard data.",
+    "6-month price return is +36.92% based on the dashboard data.",
+    "1-year price return is +74.76% based on the dashboard data.",
+    "Latest available quarterly revenue is +47.1% year-on-year.",
+    "Latest available quarterly net income is +68.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 75.0, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CRAFTSMAN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CRAFTSMAN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CRAFTSMAN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CRAFTSMAN financials on Screener",
+      "url": "https://www.screener.in/company/CRAFTSMAN/"
+    }
+  ]
+}

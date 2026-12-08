@@ -1,0 +1,166 @@
+{
+  "symbol": "AXISBANK",
+  "companyName": "Axis Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:59+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "AXISBANK.NS",
+  "price": 1454.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 67.1061,
+    "20 EMA": 1379.0936,
+    "50 EMA": 1323.6669,
+    "200 EMA": 1278.5613,
+    "1M %": 9.91,
+    "3M %": 14.8499,
+    "6M %": 14.3694,
+    "1Y %": 13.4598,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.3188,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 4445961715712.0,
+    "Trailing P/E": 14.891,
+    "Forward P/E": 11.6967,
+    "Price / book": 1.9208,
+    "Return on equity (%)": 13.889999999999999,
+    "Profit margin (%)": 37.019999999999996,
+    "Operating margin (%)": 45.93,
+    "Debt / equity": null,
+    "Dividend yield (%)": 7.000000000000001
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 221623100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 221132900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 220629800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 229981200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 237414400000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 62437200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 70106500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 76026300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 76323100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 77046700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 2199916400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2614195000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2805106200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2852579800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3244878800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 1024480500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1041659400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1180410900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1355972500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1337224200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 7.13,
+  "netIncomeYoYGrowthPct": 23.4,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 67.1, above the neutral 50 level.",
+    "1-month price return is +9.91% based on the dashboard data.",
+    "3-month price return is +14.85% based on the dashboard data.",
+    "6-month price return is +14.37% based on the dashboard data.",
+    "1-year price return is +13.46% based on the dashboard data.",
+    "Latest available quarterly revenue is +7.1% year-on-year.",
+    "Latest available quarterly net income is +23.4% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AXISBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AXISBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AXISBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AXISBANK financials on Screener",
+      "url": "https://www.screener.in/company/AXISBANK/"
+    }
+  ]
+}

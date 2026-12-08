@@ -1,0 +1,171 @@
+{
+  "symbol": "LTTS",
+  "companyName": "L&T Technology Services Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:02:18+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "LTTS.NS",
+  "price": 4503.8999,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 64.6556,
+    "20 EMA": 4247.6992,
+    "50 EMA": 4000.0994,
+    "200 EMA": 3727.4021,
+    "1M %": 5.7328,
+    "3M %": 32.5737,
+    "6M %": 40.8887,
+    "1Y %": 0.6812,
+    "From 52W High %": -2.5303,
+    "20EMA Slope %": 2.3251,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 486900695040.0,
+    "Trailing P/E": 35.9973,
+    "Forward P/E": 27.8009,
+    "Price / book": 6.8763,
+    "Return on equity (%)": 20.21,
+    "Profit margin (%)": 13.239999999999998,
+    "Operating margin (%)": 15.5,
+    "Debt / equity": 7.863,
+    "Dividend yield (%)": 133.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 27133000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 29235000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28579000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 29401000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 30404000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3824000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4271000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4349000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4613000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4965000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 3157000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3026000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3321000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3566000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5482000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 5776000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5785000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5584000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 13831000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16497000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14394000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.06,
+  "netIncomeYoYGrowthPct": 73.65,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 64.7, above the neutral 50 level.",
+    "1-month price return is +5.73% based on the dashboard data.",
+    "3-month price return is +32.57% based on the dashboard data.",
+    "6-month price return is +40.89% based on the dashboard data.",
+    "1-year price return is +0.68% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.1% year-on-year.",
+    "Latest available quarterly net income is +73.7% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LTTS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LTTS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LTTS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LTTS financials on Screener",
+      "url": "https://www.screener.in/company/LTTS/"
+    }
+  ]
+}

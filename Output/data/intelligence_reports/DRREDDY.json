@@ -1,0 +1,248 @@
+{
+  "symbol": "DRREDDY",
+  "companyName": "Dr. Reddy's Laboratories Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:52+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "DRREDDY.NS",
+  "price": 1437.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 62.8088,
+    "20 EMA": 1377.719,
+    "50 EMA": 1326.0145,
+    "200 EMA": 1265.4803,
+    "1M %": 4.6613,
+    "3M %": 25.5899,
+    "6M %": 13.1367,
+    "1Y %": 13.4028,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 0.9031,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1206155476992.0,
+    "Trailing P/E": 43.0723,
+    "Forward P/E": 24.4389,
+    "Price / book": 3.1211,
+    "Return on equity (%)": 7.340000000000001,
+    "Profit margin (%)": 8.48,
+    "Operating margin (%)": 9.11,
+    "Debt / equity": 18.565,
+    "Dividend yield (%)": 56.00000000000001
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 88051000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 87268000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 75162000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 80705000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 86708000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 18175000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14330000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 829000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3033000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12806000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 14372000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12098000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2209000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4435000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9250000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-09",
+        "value": 15573000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10908000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15645000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -927000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5284000000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-09",
+        "value": -10135000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -7320000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -10823000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -3702000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -4325000000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-09",
+        "value": 5438000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3588000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4822000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -4629000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 959000000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-09",
+        "value": 58539000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 67732000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 77341000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 71952000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 72287000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-09",
+        "value": 9906000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 18657000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15368000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11204000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13294000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -1.53,
+  "netIncomeYoYGrowthPct": -35.64,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 62.8, above the neutral 50 level.",
+    "1-month price return is +4.66% based on the dashboard data.",
+    "3-month price return is +25.59% based on the dashboard data.",
+    "6-month price return is +13.14% based on the dashboard data.",
+    "1-year price return is +13.40% based on the dashboard data."
+  ],
+  "risks": [
+    "Latest available quarterly revenue is -1.5% year-on-year.",
+    "Latest available quarterly net income is -35.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DRREDDY company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DRREDDY concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DRREDDY+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DRREDDY financials on Screener",
+      "url": "https://www.screener.in/company/DRREDDY/"
+    }
+  ]
+}

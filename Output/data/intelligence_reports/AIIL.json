@@ -1,0 +1,178 @@
+{
+  "symbol": "AIIL",
+  "companyName": "Authum Investment & Infrastructure Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:18+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "AIIL.NS",
+  "price": 564.1,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.2477,
+    "20 EMA": 553.4483,
+    "50 EMA": 547.5953,
+    "200 EMA": 531.0225,
+    "1M %": -1.0438,
+    "3M %": 9.5446,
+    "6M %": 21.9148,
+    "1Y %": 6.7845,
+    "From 52W High %": -15.5413,
+    "20EMA Slope %": 0.1264,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 474801930240.0,
+    "Trailing P/E": 27.0358,
+    "Forward P/E": null,
+    "Price / book": 2.5326,
+    "Return on equity (%)": 9.969999999999999,
+    "Profit margin (%)": 80.36999999999999,
+    "Operating margin (%)": 92.44,
+    "Debt / equity": 18.222,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 6049100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4780400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3107100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14695400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6808600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 5352800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2787400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1239100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12328800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4956000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 7668700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1610000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 597500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11105200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4172900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 10542000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 32792800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 35979700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12302900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1084900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 6757300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 503900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4764200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.56,
+  "netIncomeYoYGrowthPct": -45.59,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +9.54% based on the dashboard data.",
+    "6-month price return is +21.91% based on the dashboard data.",
+    "1-year price return is +6.78% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.2, below the neutral 50 level.",
+    "1-month price return is -1.04% based on the dashboard data.",
+    "Latest available quarterly net income is -45.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AIIL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AIIL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AIIL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AIIL financials on Screener",
+      "url": "https://www.screener.in/company/AIIL/"
+    }
+  ]
+}

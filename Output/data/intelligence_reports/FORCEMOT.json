@@ -1,0 +1,178 @@
+{
+  "symbol": "FORCEMOT",
+  "companyName": "Force Motors Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:57+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "FORCEMOT.NS",
+  "price": 22720.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 84.0106,
+    "20 EMA": 20760.695,
+    "50 EMA": 19339.5835,
+    "200 EMA": 18514.8493,
+    "1M %": 19.7807,
+    "3M %": 27.7954,
+    "6M %": 24.8952,
+    "1Y %": 32.7235,
+    "From 52W High %": -11.6052,
+    "20EMA Slope %": 6.2041,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 318733778944.0,
+    "Trailing P/E": 26.6709,
+    "Forward P/E": 23.4971,
+    "Price / book": 6.8727,
+    "Return on equity (%)": 29.330000000000002,
+    "Profit margin (%)": 11.899999999999999,
+    "Operating margin (%)": 12.55,
+    "Debt / equity": null,
+    "Dividend yield (%)": 22.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 20814000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 21285600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 25498400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 24400100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 29246600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2918200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3012900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3423100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2503900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3518900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 3506700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4061100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2785200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2165600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2938800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 174300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 0.0
+      },
+      {
+        "period": "2026-03",
+        "value": 0.0
+      },
+      {
+        "period": "2026-09",
+        "value": 0.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5065500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4034000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8304200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7337300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 40.51,
+  "netIncomeYoYGrowthPct": -16.19,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +19.78% based on the dashboard data.",
+    "3-month price return is +27.80% based on the dashboard data.",
+    "6-month price return is +24.90% based on the dashboard data.",
+    "1-year price return is +32.72% based on the dashboard data.",
+    "Latest available quarterly revenue is +40.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 84.0, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly net income is -16.2% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "FORCEMOT company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "FORCEMOT concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=FORCEMOT+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "FORCEMOT financials on Screener",
+      "url": "https://www.screener.in/company/FORCEMOT/"
+    }
+  ]
+}

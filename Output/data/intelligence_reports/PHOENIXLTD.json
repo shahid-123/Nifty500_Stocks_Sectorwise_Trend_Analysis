@@ -1,0 +1,170 @@
+{
+  "symbol": "PHOENIXLTD",
+  "companyName": "The Phoenix Mills Limited",
+  "sector": "Real Estate",
+  "generatedAt": "2026-12-08T22:02:30+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PHOENIXLTD.NS",
+  "price": 2200.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.7968,
+    "20 EMA": 2208.3333,
+    "50 EMA": 2102.9911,
+    "200 EMA": 1919.8756,
+    "1M %": 2.0929,
+    "3M %": 15.6385,
+    "6M %": 25.8017,
+    "1Y %": 27.6978,
+    "From 52W High %": -5.6442,
+    "20EMA Slope %": 0.8514,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 813056393216.0,
+    "Trailing P/E": 61.5989,
+    "Forward P/E": 44.7333,
+    "Price / book": 8.9312,
+    "Return on equity (%)": 12.94,
+    "Profit margin (%)": 28.410000000000004,
+    "Operating margin (%)": 52.61,
+    "Debt / equity": 54.31,
+    "Dividend yield (%)": 11.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 9529853000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11211933000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12331985000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10749440000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11528065000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4708376000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5700071000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6602517000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5460259000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6165150000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2406864000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2757906000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4033455000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2968633000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3257120000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 46872181000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 53230125000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 61161662000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2226683000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1814118000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1367426000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 20.97,
+  "netIncomeYoYGrowthPct": 35.33,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +2.09% based on the dashboard data.",
+    "3-month price return is +15.64% based on the dashboard data.",
+    "6-month price return is +25.80% based on the dashboard data.",
+    "1-year price return is +27.70% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.0% year-on-year.",
+    "Latest available quarterly net income is +35.3% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.8, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PHOENIXLTD company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PHOENIXLTD concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PHOENIXLTD+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PHOENIXLTD financials on Screener",
+      "url": "https://www.screener.in/company/PHOENIXLTD/"
+    }
+  ]
+}

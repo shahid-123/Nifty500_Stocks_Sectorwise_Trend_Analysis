@@ -1,0 +1,150 @@
+{
+  "symbol": "LICHSGFIN",
+  "companyName": "LIC Housing Finance Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:55+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "LICHSGFIN.NS",
+  "price": 612.55,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.2414,
+    "20 EMA": 588.7675,
+    "50 EMA": 564.5329,
+    "200 EMA": 542.1094,
+    "1M %": 14.2817,
+    "3M %": 10.9692,
+    "6M %": 13.6606,
+    "1Y %": 15.3283,
+    "From 52W High %": -1.5984,
+    "20EMA Slope %": 1.8047,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 332100534272.0,
+    "Trailing P/E": 5.6325,
+    "Forward P/E": 5.4203,
+    "Price / book": 0.7568,
+    "Return on equity (%)": 14.31,
+    "Profit margin (%)": 65.83,
+    "Operating margin (%)": 82.91,
+    "Debt / equity": 626.752,
+    "Dividend yield (%)": 163.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 20565000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 22499300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 23621800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 20642900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21274200000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 13638900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 13980200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14925400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14988500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15064500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2625382800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2662193700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2750408800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 14751700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9323000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3828300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 3.45,
+  "netIncomeYoYGrowthPct": 10.45,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.2, above the neutral 50 level.",
+    "1-month price return is +14.28% based on the dashboard data.",
+    "3-month price return is +10.97% based on the dashboard data.",
+    "6-month price return is +13.66% based on the dashboard data.",
+    "1-year price return is +15.33% based on the dashboard data.",
+    "Latest available quarterly revenue is +3.5% year-on-year.",
+    "Latest available quarterly net income is +10.4% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LICHSGFIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LICHSGFIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LICHSGFIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LICHSGFIN financials on Screener",
+      "url": "https://www.screener.in/company/LICHSGFIN/"
+    }
+  ]
+}

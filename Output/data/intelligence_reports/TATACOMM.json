@@ -1,0 +1,170 @@
+{
+  "symbol": "TATACOMM",
+  "companyName": "Tata Communications Limited",
+  "sector": "Communication Services",
+  "generatedAt": "2026-12-08T22:03:53+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "TATACOMM.NS",
+  "price": 1760.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 33.731,
+    "20 EMA": 1737.8874,
+    "50 EMA": 1730.5732,
+    "200 EMA": 1722.8165,
+    "1M %": 3.2672,
+    "3M %": 1.2655,
+    "6M %": -9.9453,
+    "1Y %": -3.3403,
+    "From 52W High %": -14.6093,
+    "20EMA Slope %": 0.2261,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 500808974336.0,
+    "Trailing P/E": 45.4294,
+    "Forward P/E": 22.5229,
+    "Price / book": 14.7242,
+    "Return on equity (%)": 33.76,
+    "Profit margin (%)": 4.24,
+    "Operating margin (%)": 8.459999999999999,
+    "Debt / equity": 371.497,
+    "Dividend yield (%)": 99.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 59598500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 61889700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 65541500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 65828200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 66878900000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4711200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4768200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5529400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4907000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6809400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1899800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3652800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2632500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1342300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3410300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 123573200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 122489000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 133693300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5339000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6419600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4380100000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.22,
+  "netIncomeYoYGrowthPct": 79.51,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +3.27% based on the dashboard data.",
+    "3-month price return is +1.27% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.2% year-on-year.",
+    "Latest available quarterly net income is +79.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 33.7, below the neutral 50 level.",
+    "6-month price return is -9.95% based on the dashboard data.",
+    "1-year price return is -3.34% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TATACOMM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TATACOMM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TATACOMM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TATACOMM financials on Screener",
+      "url": "https://www.screener.in/company/TATACOMM/"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "symbol": "SANSERA",
+  "companyName": "Sansera Engineering Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:01+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SANSERA.NS",
+  "price": 5132.6001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 64.1945,
+    "20 EMA": 4778.7992,
+    "50 EMA": 4485.8403,
+    "200 EMA": 3493.5274,
+    "1M %": 18.736,
+    "3M %": 31.8629,
+    "6M %": 74.4516,
+    "1Y %": 210.0462,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.0405,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 323963748352.0,
+    "Trailing P/E": 84.2859,
+    "Forward P/E": 57.4461,
+    "Price / book": 10.4565,
+    "Return on equity (%)": 12.559999999999999,
+    "Profit margin (%)": 9.569999999999999,
+    "Operating margin (%)": 13.320000000000002,
+    "Debt / equity": 24.078,
+    "Dividend yield (%)": 8.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 8252010000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 9076690000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9987420000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10212620000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10914530000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 927470000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1115790000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1374180000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1341680000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1510460000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 717400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 687100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1214090000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 865650000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1080160000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4070380000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4393170000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5911530000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7928570000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 515100000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 545470000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1036650000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1036500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 32.27,
+  "netIncomeYoYGrowthPct": 50.57,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 64.2, above the neutral 50 level.",
+    "1-month price return is +18.74% based on the dashboard data.",
+    "3-month price return is +31.86% based on the dashboard data.",
+    "6-month price return is +74.45% based on the dashboard data.",
+    "1-year price return is +210.05% based on the dashboard data.",
+    "Latest available quarterly revenue is +32.3% year-on-year.",
+    "Latest available quarterly net income is +50.6% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SANSERA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SANSERA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SANSERA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SANSERA financials on Screener",
+      "url": "https://www.screener.in/company/SANSERA/"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "symbol": "GRAPHITE",
+  "companyName": "Graphite India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:02:04+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GRAPHITE.NS",
+  "price": 818.95,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.2288,
+    "20 EMA": 797.1948,
+    "50 EMA": 778.2311,
+    "200 EMA": 710.1996,
+    "1M %": 12.7099,
+    "3M %": 14.203,
+    "6M %": 17.3801,
+    "1Y %": 54.0354,
+    "From 52W High %": -3.7888,
+    "20EMA Slope %": 2.1418,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 161360707584.0,
+    "Trailing P/E": 69.4034,
+    "Forward P/E": 15.7966,
+    "Price / book": 2.705,
+    "Return on equity (%)": 3.83,
+    "Profit margin (%)": 7.430000000000001,
+    "Operating margin (%)": 7.9,
+    "Debt / equity": 4.576,
+    "Dividend yield (%)": 85.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 7290000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6420000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8160000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8420000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8260000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 190000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 180000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -1620000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1210000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 590000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 770000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 680000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -1040000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1720000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 960000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1726800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2690000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3675700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2740000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1087000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 460000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 222800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 730000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 13.31,
+  "netIncomeYoYGrowthPct": 24.68,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 58.2, above the neutral 50 level.",
+    "1-month price return is +12.71% based on the dashboard data.",
+    "3-month price return is +14.20% based on the dashboard data.",
+    "6-month price return is +17.38% based on the dashboard data.",
+    "1-year price return is +54.04% based on the dashboard data.",
+    "Latest available quarterly revenue is +13.3% year-on-year.",
+    "Latest available quarterly net income is +24.7% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GRAPHITE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GRAPHITE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GRAPHITE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GRAPHITE financials on Screener",
+      "url": "https://www.screener.in/company/GRAPHITE/"
+    }
+  ]
+}

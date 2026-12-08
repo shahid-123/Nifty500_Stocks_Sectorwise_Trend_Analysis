@@ -1,0 +1,166 @@
+{
+  "symbol": "ICICIBANK",
+  "companyName": "ICICI Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:29+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ICICIBANK.NS",
+  "price": 1652.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.7683,
+    "20 EMA": 1598.7307,
+    "50 EMA": 1514.8687,
+    "200 EMA": 1408.2809,
+    "1M %": 5.1553,
+    "3M %": 15.7408,
+    "6M %": 32.0124,
+    "1Y %": 19.6502,
+    "From 52W High %": -1.9524,
+    "20EMA Slope %": 2.1838,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 11975704707072.0,
+    "Trailing P/E": 20.4654,
+    "Forward P/E": 16.9522,
+    "Price / book": 3.0624,
+    "Return on equity (%)": 16.49,
+    "Profit margin (%)": 27.839999999999996,
+    "Operating margin (%)": 29.95,
+    "Debt / equity": null,
+    "Dividend yield (%)": 73.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 346048700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 352926000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 357423400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 383657400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 401531700000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 133570600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 125379800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 147550600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 154400600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 163331800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-09",
+        "value": 2152396700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2154355500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2076173410000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2263177200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2955614200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-09",
+        "value": 1675683500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1793773400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2902489464000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1964932800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2752620400000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 16.03,
+  "netIncomeYoYGrowthPct": 22.28,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 58.8, above the neutral 50 level.",
+    "1-month price return is +5.16% based on the dashboard data.",
+    "3-month price return is +15.74% based on the dashboard data.",
+    "6-month price return is +32.01% based on the dashboard data.",
+    "1-year price return is +19.65% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.0% year-on-year.",
+    "Latest available quarterly net income is +22.3% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ICICIBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ICICIBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ICICIBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ICICIBANK financials on Screener",
+      "url": "https://www.screener.in/company/ICICIBANK/"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "symbol": "IGIL",
+  "companyName": "International Gemological Institute Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:01:23+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "IGIL.NS",
+  "price": 486.15,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 66.8271,
+    "20 EMA": 448.9934,
+    "50 EMA": 407.1038,
+    "200 EMA": 363.6324,
+    "1M %": 19.3299,
+    "3M %": 52.8774,
+    "6M %": 32.958,
+    "1Y %": 56.2258,
+    "From 52W High %": -2.7992,
+    "20EMA Slope %": 6.4497,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 205816053760.0,
+    "Trailing P/E": 31.9846,
+    "Forward P/E": 25.4452,
+    "Price / book": 11.7552,
+    "Return on equity (%)": null,
+    "Profit margin (%)": 45.69,
+    "Operating margin (%)": 57.879999999999995,
+    "Debt / equity": 8.552,
+    "Dividend yield (%)": 105.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 3037370000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3047430000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3685620000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3707760000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3980240000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1651680000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1856600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2229400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2098450000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2289170000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1297930000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1407260000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1795960000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1657360000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1858440000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-12",
+        "value": 1426030000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1497410000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-12",
+        "value": 983790000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1302930000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 31.04,
+  "netIncomeYoYGrowthPct": 43.18,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 66.8, above the neutral 50 level.",
+    "1-month price return is +19.33% based on the dashboard data.",
+    "3-month price return is +52.88% based on the dashboard data.",
+    "6-month price return is +32.96% based on the dashboard data.",
+    "1-year price return is +56.23% based on the dashboard data.",
+    "Latest available quarterly revenue is +31.0% year-on-year.",
+    "Latest available quarterly net income is +43.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "IGIL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "IGIL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=IGIL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "IGIL financials on Screener",
+      "url": "https://www.screener.in/company/IGIL/"
+    }
+  ]
+}

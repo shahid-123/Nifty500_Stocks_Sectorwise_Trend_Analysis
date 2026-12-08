@@ -1,0 +1,178 @@
+{
+  "symbol": "BALRAMCHIN",
+  "companyName": "Balrampur Chini Mills Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:02:13+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BALRAMCHIN.NS",
+  "price": 690.55,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 60.3461,
+    "20 EMA": 663.3447,
+    "50 EMA": 658.147,
+    "200 EMA": 601.2872,
+    "1M %": 3.6507,
+    "3M %": -2.3581,
+    "6M %": 30.6452,
+    "1Y %": 56.4271,
+    "From 52W High %": -9.4289,
+    "20EMA Slope %": 2.3289,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 143641280512.0,
+    "Trailing P/E": 33.2859,
+    "Forward P/E": 17.1714,
+    "Price / book": 3.0241,
+    "Return on equity (%)": 9.68,
+    "Profit margin (%)": 6.38,
+    "Operating margin (%)": 9.030000000000001,
+    "Debt / equity": 32.522,
+    "Dividend yield (%)": 57.99999999999999
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 16707634000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14541180000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16039906000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 16367930000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18762811000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 760851000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1573892000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2400884000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 696172000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1264696000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 538917000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1134304000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1595683000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 441464000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1022921000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 26269842000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7743996000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 31700360000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15444092000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3566000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 72538000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4412000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4358687000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.3,
+  "netIncomeYoYGrowthPct": 89.81,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 60.3, above the neutral 50 level.",
+    "1-month price return is +3.65% based on the dashboard data.",
+    "6-month price return is +30.65% based on the dashboard data.",
+    "1-year price return is +56.43% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.3% year-on-year.",
+    "Latest available quarterly net income is +89.8% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -2.36% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BALRAMCHIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BALRAMCHIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BALRAMCHIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BALRAMCHIN financials on Screener",
+      "url": "https://www.screener.in/company/BALRAMCHIN/"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "symbol": "ANGELONE",
+  "companyName": "Angel One Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:01:54+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ANGELONE.NS",
+  "price": 384.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 66.3078,
+    "20 EMA": 359.0255,
+    "50 EMA": 332.7238,
+    "200 EMA": 302.7198,
+    "1M %": 16.1631,
+    "3M %": 27.1708,
+    "6M %": 16.5182,
+    "1Y %": 49.0717,
+    "From 52W High %": -2.2872,
+    "20EMA Slope %": 5.3167,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 355478110208.0,
+    "Trailing P/E": 31.4199,
+    "Forward P/E": 22.1551,
+    "Price / book": 5.3162,
+    "Return on equity (%)": 18.42,
+    "Profit margin (%)": 22.400000000000002,
+    "Operating margin (%)": 30.869999999999997,
+    "Debt / equity": 113.707,
+    "Dividend yield (%)": 168.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 11343500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 13304460000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14549650000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14243880000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14195660000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2380780000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4950970000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5639160000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4450770000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5937920000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1144680000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2686640000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3202370000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2313980000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3349720000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 34137370000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 79514090000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 76324780000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 7592190000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1623600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 873770000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.14,
+  "netIncomeYoYGrowthPct": 192.63,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 66.3, above the neutral 50 level.",
+    "1-month price return is +16.16% based on the dashboard data.",
+    "3-month price return is +27.17% based on the dashboard data.",
+    "6-month price return is +16.52% based on the dashboard data.",
+    "1-year price return is +49.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.1% year-on-year.",
+    "Latest available quarterly net income is +192.6% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ANGELONE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ANGELONE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ANGELONE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ANGELONE financials on Screener",
+      "url": "https://www.screener.in/company/ANGELONE/"
+    }
+  ]
+}

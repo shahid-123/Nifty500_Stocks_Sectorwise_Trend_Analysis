@@ -1,0 +1,149 @@
+{
+  "symbol": "INDUSINDBK",
+  "companyName": "IndusInd Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:49+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "INDUSINDBK.NS",
+  "price": 932.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.2733,
+    "20 EMA": 930.4485,
+    "50 EMA": 922.7699,
+    "200 EMA": 921.6856,
+    "1M %": 2.3895,
+    "3M %": -6.6132,
+    "6M %": 3.173,
+    "1Y %": 7.2876,
+    "From 52W High %": -12.8402,
+    "20EMA Slope %": 0.1987,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 730448134144.0,
+    "Trailing P/E": 24.3823,
+    "Forward P/E": 11.2035,
+    "Price / book": 1.0753,
+    "Return on equity (%)": 4.51,
+    "Profit margin (%)": 15.68,
+    "Operating margin (%)": 19.37,
+    "Debt / equity": null,
+    "Dividend yield (%)": 16.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 67967400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 62688500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 60851400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 64712500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 68173800000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 6040700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1279800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5941700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10370500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12417900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 537035526000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 427891852000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 537809100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 649801649000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 639091293000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 629355600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 0.3,
+  "netIncomeYoYGrowthPct": 105.57,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.3, above the neutral 50 level.",
+    "1-month price return is +2.39% based on the dashboard data.",
+    "6-month price return is +3.17% based on the dashboard data.",
+    "1-year price return is +7.29% based on the dashboard data.",
+    "Latest available quarterly revenue is +0.3% year-on-year.",
+    "Latest available quarterly net income is +105.6% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -6.61% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "INDUSINDBK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "INDUSINDBK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=INDUSINDBK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "INDUSINDBK financials on Screener",
+      "url": "https://www.screener.in/company/INDUSINDBK/"
+    }
+  ]
+}

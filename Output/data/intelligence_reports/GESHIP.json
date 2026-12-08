@@ -1,196 +1,178 @@
 {
   "symbol": "GESHIP",
-  "yahooTicker": "GESHIP.NS",
   "companyName": "The Great Eastern Shipping Company Limited",
-  "generatedAt": "2026-10-27T00:35:56+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Services",
-  "currency": "INR",
-  "price": 1496.6,
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:01:39+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GESHIP.NS",
+  "price": 1722.7,
   "technical": {
-    "Sector": "Services",
-    "Price": 1496.5999755859,
     "Trend": "Uptrend",
-    "Strength Score": 16.2335284115,
-    "RSI 14": 44.3484097598,
-    "20 EMA": 1505.7384066057,
-    "50 EMA": 1461.1093395952,
-    "200 EMA": 1355.4355371649,
-    "1M %": 0.8626449883,
-    "3M %": 4.9102454836,
-    "6M %": 7.6842601842,
-    "1Y %": 51.47696299,
-    "From 52W High %": -12.0318154005,
-    "20EMA Slope %": 0.1474788518,
-    "Early Reversal": false,
-    "price_above_20ema": false,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 78.1937,
+    "20 EMA": 1582.682,
+    "50 EMA": 1525.6276,
+    "200 EMA": 1394.3642,
+    "1M %": 21.788,
+    "3M %": 26.3882,
+    "6M %": 20.1301,
+    "1Y %": 63.5069,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.843,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 221786226688.0,
+    "Trailing P/E": 5.3391,
+    "Forward P/E": 7.0168,
+    "Price / book": 1.246,
+    "Return on equity (%)": 25.97,
+    "Profit margin (%)": 65.25999999999999,
+    "Operating margin (%)": 44.93,
+    "Debt / equity": 4.399,
+    "Dividend yield (%)": 334.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 20053600000.0
+        "period": "2025-09",
+        "value": 12417800000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 15114000000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 14544400000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 12417800000.0
+        "period": "2026-03",
+        "value": 15114000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 20053600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18244200000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-06-30",
-        "value": 10915400000.0
+        "period": "2025-09",
+        "value": 4313200000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 5609100000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 5553100000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 4313200000.0
+        "period": "2026-03",
+        "value": 5609100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10915400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8457700000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 13088400000.0
+        "period": "2025-09",
+        "value": 5814100000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 10440900000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 8125200000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 5814100000.0
+        "period": "2026-03",
+        "value": 10440900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13088400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12692300000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 91.49
-      },
-      {
-        "period": "2026-03-31",
-        "value": 72.98
-      },
-      {
-        "period": "2025-12-31",
-        "value": 56.8
-      },
-      {
-        "period": "2025-09-30",
-        "value": 40.64
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
-        "value": 10871500000.0
+        "period": "2025-03",
+        "value": 21630100000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 12538800000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 21630100000.0
+        "period": "2026-03",
+        "value": 10871500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8328500000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 79394300000.0
+        "period": "2025-03",
+        "value": 41119600000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 84084100000.0
+        "period": "2025-09",
+        "value": 38529200000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 79397200000.0
+        "period": "2026-03",
+        "value": 43369000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 48420800000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 5.8509,
-    "Forward P/E": 7.4067,
-    "Price-to-book": 1.2898,
-    "Debt-to-equity": 0.06409,
-    "Return on equity (%)": null,
-    "Profit margin (%)": 60.307,
-    "Operating margin (%)": 54.431,
-    "Market cap": 210899091456.0,
-    "52-week high": 1798.0,
-    "52-week low": 1021.0
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": "2026-06-30",
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 61.49,
-  "netIncomeYoYGrowthPct": 125.11,
+  "revenueYoYGrowthPct": 46.92,
+  "netIncomeYoYGrowthPct": 118.3,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 200 EMA but is not above all of the 20/50/200 EMA levels.",
-    "Latest available quarterly revenue is +61.5% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +125.1% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +21.79% based on the dashboard data.",
+    "3-month price return is +26.39% based on the dashboard data.",
+    "6-month price return is +20.13% based on the dashboard data.",
+    "1-year price return is +63.51% based on the dashboard data.",
+    "Latest available quarterly revenue is +46.9% year-on-year.",
+    "Latest available quarterly net income is +118.3% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "RSI(14) is 78.2, indicating an extended/overbought momentum reading."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=The+Great+Eastern+Shipping+Company+Limited+GESHIP+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "GESHIP company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22GESHIP%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "GESHIP concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GESHIP+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=The+Great+Eastern+Shipping+Company+Limited+GESHIP+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "GESHIP financials on Screener",
+      "url": "https://www.screener.in/company/GESHIP/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

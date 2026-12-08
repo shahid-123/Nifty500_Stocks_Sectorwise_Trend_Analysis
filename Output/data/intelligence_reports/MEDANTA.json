@@ -1,0 +1,179 @@
+{
+  "symbol": "MEDANTA",
+  "companyName": "Global Health Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:39+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MEDANTA.NS",
+  "price": 1507.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 63.0219,
+    "20 EMA": 1446.4221,
+    "50 EMA": 1407.3492,
+    "200 EMA": 1325.2446,
+    "1M %": 8.6192,
+    "3M %": 5.9469,
+    "6M %": 21.5915,
+    "1Y %": 29.5861,
+    "From 52W High %": -1.3935,
+    "20EMA Slope %": 1.0048,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 403473498112.0,
+    "Trailing P/E": 65.3003,
+    "Forward P/E": 42.8096,
+    "Price / book": 9.3292,
+    "Return on equity (%)": 15.229999999999999,
+    "Profit margin (%)": 12.24,
+    "Operating margin (%)": 16.93,
+    "Debt / equity": 31.147,
+    "Dividend yield (%)": 3.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 10992800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11210470000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11590470000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13040510000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14690430000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1812730000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1561080000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1772450000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2177750000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2992970000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1584410000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 950220000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1439880000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1587270000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2206720000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 7177320000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 9448930000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11900460000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13527340000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2302000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7591840000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1273330000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2962410000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 33.64,
+  "netIncomeYoYGrowthPct": 39.28,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 63.0, above the neutral 50 level.",
+    "1-month price return is +8.62% based on the dashboard data.",
+    "3-month price return is +5.95% based on the dashboard data.",
+    "6-month price return is +21.59% based on the dashboard data.",
+    "1-year price return is +29.59% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.6% year-on-year.",
+    "Latest available quarterly net income is +39.3% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MEDANTA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MEDANTA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MEDANTA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MEDANTA financials on Screener",
+      "url": "https://www.screener.in/company/MEDANTA/"
+    }
+  ]
+}

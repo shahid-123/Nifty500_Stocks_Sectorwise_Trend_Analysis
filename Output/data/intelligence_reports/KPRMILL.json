@@ -1,0 +1,171 @@
+{
+  "symbol": "KPRMILL",
+  "companyName": "K.P.R. Mill Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:09+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "KPRMILL.NS",
+  "price": 1212.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 50.3352,
+    "20 EMA": 1187.4127,
+    "50 EMA": 1152.3501,
+    "200 EMA": 1076.7223,
+    "1M %": 4.1051,
+    "3M %": 4.9796,
+    "6M %": 11.8092,
+    "1Y %": 24.1092,
+    "From 52W High %": -0.419,
+    "20EMA Slope %": 1.2236,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 423015350272.0,
+    "Trailing P/E": 40.6116,
+    "Forward P/E": 33.7585,
+    "Price / book": 6.7937,
+    "Return on equity (%)": 17.98,
+    "Profit margin (%)": 14.580000000000002,
+    "Operating margin (%)": 18.47,
+    "Debt / equity": 5.474,
+    "Dividend yield (%)": 41.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 16864000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14064500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17159300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 18542900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18711700000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2570200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2403000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2939500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3183500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4420300000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2127000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2086000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2271700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2585400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3450000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4659600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5961400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3402500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1145400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 638600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 575300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 10.96,
+  "netIncomeYoYGrowthPct": 62.2,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 50.3, above the neutral 50 level.",
+    "1-month price return is +4.11% based on the dashboard data.",
+    "3-month price return is +4.98% based on the dashboard data.",
+    "6-month price return is +11.81% based on the dashboard data.",
+    "1-year price return is +24.11% based on the dashboard data.",
+    "Latest available quarterly revenue is +11.0% year-on-year.",
+    "Latest available quarterly net income is +62.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "KPRMILL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "KPRMILL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=KPRMILL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "KPRMILL financials on Screener",
+      "url": "https://www.screener.in/company/KPRMILL/"
+    }
+  ]
+}

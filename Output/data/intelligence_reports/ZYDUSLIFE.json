@@ -1,0 +1,170 @@
+{
+  "symbol": "ZYDUSLIFE",
+  "companyName": "Zydus Lifesciences Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:03:11+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ZYDUSLIFE.NS",
+  "price": 1205.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.9817,
+    "20 EMA": 1194.2013,
+    "50 EMA": 1179.0354,
+    "200 EMA": 1096.6606,
+    "1M %": 0.5927,
+    "3M %": 4.1577,
+    "6M %": 10.7514,
+    "1Y %": 29.4844,
+    "From 52W High %": -3.2517,
+    "20EMA Slope %": 0.2511,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1201992105984.0,
+    "Trailing P/E": 28.7384,
+    "Forward P/E": 24.4019,
+    "Price / book": 4.3202,
+    "Return on equity (%)": 14.719999999999999,
+    "Profit margin (%)": 13.819999999999999,
+    "Operating margin (%)": 17.2,
+    "Debt / equity": 46.059,
+    "Dividend yield (%)": 8.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 64670000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 67804000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 74344000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 78020000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 77544000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 13014000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12924000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14011000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13178000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11534000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 12609000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10421000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12725000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9398000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9255000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 32132000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 124960000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 139664000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 8268000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8552000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6692000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.91,
+  "netIncomeYoYGrowthPct": -26.6,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.0, above the neutral 50 level.",
+    "1-month price return is +0.59% based on the dashboard data.",
+    "3-month price return is +4.16% based on the dashboard data.",
+    "6-month price return is +10.75% based on the dashboard data.",
+    "1-year price return is +29.48% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.9% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -26.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ZYDUSLIFE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ZYDUSLIFE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ZYDUSLIFE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ZYDUSLIFE financials on Screener",
+      "url": "https://www.screener.in/company/ZYDUSLIFE/"
+    }
+  ]
+}

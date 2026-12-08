@@ -1,0 +1,166 @@
+{
+  "symbol": "UNIONBANK",
+  "companyName": "Union Bank of India",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:00+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "UNIONBANK.NS",
+  "price": 212.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.4277,
+    "20 EMA": 206.1162,
+    "50 EMA": 195.4383,
+    "200 EMA": 176.9345,
+    "1M %": 13.4759,
+    "3M %": 14.0615,
+    "6M %": 30.8174,
+    "1Y %": 42.5082,
+    "From 52W High %": -3.0386,
+    "20EMA Slope %": 1.6068,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1619851083776.0,
+    "Trailing P/E": 7.3629,
+    "Forward P/E": 7.3764,
+    "Price / book": 1.1353,
+    "Return on equity (%)": 16.29,
+    "Profit margin (%)": 41.46,
+    "Operating margin (%)": 42.54,
+    "Debt / equity": null,
+    "Dividend yield (%)": 236.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 141128400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 146319900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 156691200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 154545600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 158588800000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 44279400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 50726900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 55036100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 56415200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 57810000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 678036800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 790969600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 737978657000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 732925700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1019568300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 1398413800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 799692600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 960433572000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 526358800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 543622200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.37,
+  "netIncomeYoYGrowthPct": 30.56,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.4, above the neutral 50 level.",
+    "1-month price return is +13.48% based on the dashboard data.",
+    "3-month price return is +14.06% based on the dashboard data.",
+    "6-month price return is +30.82% based on the dashboard data.",
+    "1-year price return is +42.51% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.4% year-on-year.",
+    "Latest available quarterly net income is +30.6% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "UNIONBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "UNIONBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=UNIONBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "UNIONBANK financials on Screener",
+      "url": "https://www.screener.in/company/UNIONBANK/"
+    }
+  ]
+}

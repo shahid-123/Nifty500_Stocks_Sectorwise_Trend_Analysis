@@ -1,0 +1,165 @@
+{
+  "symbol": "IDFCFIRSTB",
+  "companyName": "IDFC First Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:28+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "IDFCFIRSTB.NS",
+  "price": 83.98,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.0036,
+    "20 EMA": 84.1454,
+    "50 EMA": 82.079,
+    "200 EMA": 78.9754,
+    "1M %": 8.5995,
+    "3M %": -2.8459,
+    "6M %": 16.4156,
+    "1Y %": 4.1507,
+    "From 52W High %": -5.6086,
+    "20EMA Slope %": 1.5335,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 722134040576.0,
+    "Trailing P/E": 24.258,
+    "Forward P/E": 12.1487,
+    "Price / book": 1.4518,
+    "Return on equity (%)": 6.25,
+    "Profit margin (%)": 11.07,
+    "Operating margin (%)": 13.65,
+    "Debt / equity": null,
+    "Dividend yield (%)": 30.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 71600200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 76175400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 73074700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 82837200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 84939500000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 4534700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4786500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3306400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11478200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10491700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 331237900000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 428153800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 366326400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 413967600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 539678600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 150990800000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 155213900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 127665000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 133585600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 150508000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.63,
+  "netIncomeYoYGrowthPct": 131.36,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.0, above the neutral 50 level.",
+    "1-month price return is +8.60% based on the dashboard data.",
+    "6-month price return is +16.42% based on the dashboard data.",
+    "1-year price return is +4.15% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.6% year-on-year.",
+    "Latest available quarterly net income is +131.4% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -2.85% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "IDFCFIRSTB company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "IDFCFIRSTB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=IDFCFIRSTB+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "IDFCFIRSTB financials on Screener",
+      "url": "https://www.screener.in/company/IDFCFIRSTB/"
+    }
+  ]
+}

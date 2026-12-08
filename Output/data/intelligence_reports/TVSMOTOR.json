@@ -1,0 +1,170 @@
+{
+  "symbol": "TVSMOTOR",
+  "companyName": "TVS Motor Company Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:02+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "TVSMOTOR.NS",
+  "price": 4365.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 45.7578,
+    "20 EMA": 4427.0626,
+    "50 EMA": 4314.5829,
+    "200 EMA": 3948.0577,
+    "1M %": -2.8208,
+    "3M %": 5.6389,
+    "6M %": 28.9932,
+    "1Y %": 19.5028,
+    "From 52W High %": -5.3946,
+    "20EMA Slope %": -0.6147,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 2080350404608.0,
+    "Trailing P/E": 54.8503,
+    "Forward P/E": 30.5573,
+    "Price / book": 18.3294,
+    "Return on equity (%)": 37.230000000000004,
+    "Profit margin (%)": 5.82,
+    "Operating margin (%)": 12.76,
+    "Debt / equity": 320.877,
+    "Dividend yield (%)": 27.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 122100500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 147555200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 150527300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 162955200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 194744400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 14990100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 19473700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 18723700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 20034700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 23672700000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 6100400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8412900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7715200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10194300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11945100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 286087100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 327910100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 394532200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 41150000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 39264500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 49683600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 59.5,
+  "netIncomeYoYGrowthPct": 95.81,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +5.64% based on the dashboard data.",
+    "6-month price return is +28.99% based on the dashboard data.",
+    "1-year price return is +19.50% based on the dashboard data.",
+    "Latest available quarterly revenue is +59.5% year-on-year.",
+    "Latest available quarterly net income is +95.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 45.8, below the neutral 50 level.",
+    "1-month price return is -2.82% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TVSMOTOR company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TVSMOTOR concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TVSMOTOR+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TVSMOTOR financials on Screener",
+      "url": "https://www.screener.in/company/TVSMOTOR/"
+    }
+  ]
+}

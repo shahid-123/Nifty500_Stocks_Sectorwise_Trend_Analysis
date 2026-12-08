@@ -1,0 +1,178 @@
+{
+  "symbol": "GLENMARK",
+  "companyName": "Glenmark Pharmaceuticals Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:43+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GLENMARK.NS",
+  "price": 2977.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 76.5632,
+    "20 EMA": 2749.2071,
+    "50 EMA": 2571.8285,
+    "200 EMA": 2316.2644,
+    "1M %": 14.9421,
+    "3M %": 21.416,
+    "6M %": 37.5664,
+    "1Y %": 51.4055,
+    "From 52W High %": -1.28,
+    "20EMA Slope %": 5.1073,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 842412392448.0,
+    "Trailing P/E": 58.0607,
+    "Forward P/E": 30.9596,
+    "Price / book": 7.5132,
+    "Return on equity (%)": 13.96,
+    "Profit margin (%)": 9.07,
+    "Operating margin (%)": 16.91,
+    "Debt / equity": 12.553,
+    "Dividend yield (%)": 8.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 60037940000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 38879990000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 37602770000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 39317300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 41570910000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 22183510000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7153030000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6146880000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6316220000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6833890000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 6103530000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4032130000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3014140000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4829240000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2637830000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 24726670000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 12241770000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5935270000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14074700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 16757070000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 26468430000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11747090000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12899290000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -30.76,
+  "netIncomeYoYGrowthPct": -56.78,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +14.94% based on the dashboard data.",
+    "3-month price return is +21.42% based on the dashboard data.",
+    "6-month price return is +37.57% based on the dashboard data.",
+    "1-year price return is +51.41% based on the dashboard data."
+  ],
+  "risks": [
+    "RSI(14) is 76.6, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly revenue is -30.8% year-on-year.",
+    "Latest available quarterly net income is -56.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GLENMARK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GLENMARK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GLENMARK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GLENMARK financials on Screener",
+      "url": "https://www.screener.in/company/GLENMARK/"
+    }
+  ]
+}

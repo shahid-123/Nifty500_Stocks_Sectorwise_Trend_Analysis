@@ -1,0 +1,178 @@
+{
+  "symbol": "TORNTPHARM",
+  "companyName": "Torrent Pharmaceuticals Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:57+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "TORNTPHARM.NS",
+  "price": 5001.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 68.6143,
+    "20 EMA": 4894.0965,
+    "50 EMA": 4814.3539,
+    "200 EMA": 4566.6519,
+    "1M %": 5.2947,
+    "3M %": 1.7806,
+    "6M %": 13.1331,
+    "1Y %": 33.2788,
+    "From 52W High %": -3.3825,
+    "20EMA Slope %": 1.9539,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1873311825920.0,
+    "Trailing P/E": 83.1926,
+    "Forward P/E": 54.1831,
+    "Price / book": 10.1881,
+    "Return on equity (%)": 15.65,
+    "Profit margin (%)": 12.21,
+    "Operating margin (%)": 22.17,
+    "Debt / equity": 76.781,
+    "Dividend yield (%)": 76.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 32460000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 32510000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 41280000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 48350000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 48960000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 8790000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8820000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8480000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10710000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10570000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 5910000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6350000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3890000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5660000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5340000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 32023200000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 28220000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 150255000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 141070000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5734800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 6210000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11172000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8910000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 50.83,
+  "netIncomeYoYGrowthPct": -9.64,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 68.6, above the neutral 50 level.",
+    "1-month price return is +5.29% based on the dashboard data.",
+    "3-month price return is +1.78% based on the dashboard data.",
+    "6-month price return is +13.13% based on the dashboard data.",
+    "1-year price return is +33.28% based on the dashboard data.",
+    "Latest available quarterly revenue is +50.8% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -9.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TORNTPHARM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TORNTPHARM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TORNTPHARM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TORNTPHARM financials on Screener",
+      "url": "https://www.screener.in/company/TORNTPHARM/"
+    }
+  ]
+}

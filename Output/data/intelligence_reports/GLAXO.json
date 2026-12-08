@@ -1,0 +1,170 @@
+{
+  "symbol": "GLAXO",
+  "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:19+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GLAXO.NS",
+  "price": 2985.1001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 76.1531,
+    "20 EMA": 2780.917,
+    "50 EMA": 2710.4744,
+    "200 EMA": 2602.686,
+    "1M %": 18.2311,
+    "3M %": 0.923,
+    "6M %": 37.9372,
+    "1Y %": 20.2501,
+    "From 52W High %": -3.9048,
+    "20EMA Slope %": 3.6349,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 501103034368.0,
+    "Trailing P/E": 43.7057,
+    "Forward P/E": 37.3721,
+    "Price / book": 26.6354,
+    "Return on equity (%)": 63.9,
+    "Profit margin (%)": 27.57,
+    "Operating margin (%)": 32.71,
+    "Debt / equity": 2.087,
+    "Dividend yield (%)": 191.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 8051700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10412600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9953000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9384400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11835700000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2356800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3510200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3377600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2796600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3870500000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2050100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2956200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2778600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2371800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3358800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 99512000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 332722000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 392500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5388477000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11020506000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6507500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 47.0,
+  "netIncomeYoYGrowthPct": 63.84,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +18.23% based on the dashboard data.",
+    "3-month price return is +0.92% based on the dashboard data.",
+    "6-month price return is +37.94% based on the dashboard data.",
+    "1-year price return is +20.25% based on the dashboard data.",
+    "Latest available quarterly revenue is +47.0% year-on-year.",
+    "Latest available quarterly net income is +63.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 76.2, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GLAXO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GLAXO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GLAXO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GLAXO financials on Screener",
+      "url": "https://www.screener.in/company/GLAXO/"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "symbol": "RBLBANK",
+  "companyName": "RBL Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:38+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "RBLBANK.NS",
+  "price": 416.8,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 75.4373,
+    "20 EMA": 391.8456,
+    "50 EMA": 387.3012,
+    "200 EMA": 360.5793,
+    "1M %": 9.9736,
+    "3M %": 0.4337,
+    "6M %": 18.9353,
+    "1Y %": 36.6511,
+    "From 52W High %": -2.6168,
+    "20EMA Slope %": 1.7428,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 638384668672.0,
+    "Trailing P/E": 29.6751,
+    "Forward P/E": 20.3242,
+    "Price / book": 1.4639,
+    "Return on equity (%)": 4.04,
+    "Profit margin (%)": 14.08,
+    "Operating margin (%)": 18.029999999999998,
+    "Debt / equity": null,
+    "Dividend yield (%)": 24.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 25521400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 27093400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 27425600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 25772900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 32109300000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2142200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2279500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2444200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2342300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4983600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 145151870000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 177509316000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 133717800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 125663830000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 230658590000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 257949000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.81,
+  "netIncomeYoYGrowthPct": 132.64,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +9.97% based on the dashboard data.",
+    "3-month price return is +0.43% based on the dashboard data.",
+    "6-month price return is +18.94% based on the dashboard data.",
+    "1-year price return is +36.65% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.8% year-on-year.",
+    "Latest available quarterly net income is +132.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 75.4, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "RBLBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "RBLBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=RBLBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "RBLBANK financials on Screener",
+      "url": "https://www.screener.in/company/RBLBANK/"
+    }
+  ]
+}

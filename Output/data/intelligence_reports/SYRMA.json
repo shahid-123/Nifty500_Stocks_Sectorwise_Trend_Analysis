@@ -1,0 +1,178 @@
+{
+  "symbol": "SYRMA",
+  "companyName": "Syrma SGS Technology Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:01:21+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SYRMA.NS",
+  "price": 1660.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 72.4191,
+    "20 EMA": 1555.1543,
+    "50 EMA": 1548.0529,
+    "200 EMA": 1322.3071,
+    "1M %": 13.7532,
+    "3M %": 1.5415,
+    "6M %": 35.4498,
+    "1Y %": 123.5719,
+    "From 52W High %": -6.8933,
+    "20EMA Slope %": 2.6945,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 321105821696.0,
+    "Trailing P/E": 76.1883,
+    "Forward P/E": 50.4637,
+    "Price / book": 10.5738,
+    "Return on equity (%)": 14.87,
+    "Profit margin (%)": 6.68,
+    "Operating margin (%)": 10.14,
+    "Debt / equity": 24.492,
+    "Dividend yield (%)": 9.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 11458870000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12641800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14650120000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15886180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19836800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 933910000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1391170000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1527520000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1390930000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1705980000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 640600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1027860000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1011940000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1000740000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1172600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 6646010000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3315540000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3998920000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8065140000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 808570000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3113490000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1922810000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1450140000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 73.11,
+  "netIncomeYoYGrowthPct": 83.05,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +13.75% based on the dashboard data.",
+    "3-month price return is +1.54% based on the dashboard data.",
+    "6-month price return is +35.45% based on the dashboard data.",
+    "1-year price return is +123.57% based on the dashboard data.",
+    "Latest available quarterly revenue is +73.1% year-on-year.",
+    "Latest available quarterly net income is +83.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 72.4, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SYRMA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SYRMA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SYRMA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SYRMA financials on Screener",
+      "url": "https://www.screener.in/company/SYRMA/"
+    }
+  ]
+}

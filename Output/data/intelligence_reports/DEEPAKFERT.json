@@ -1,0 +1,170 @@
+{
+  "symbol": "DEEPAKFERT",
+  "companyName": "Deepak Fertilisers And Petrochemicals Corporation Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:02:35+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "DEEPAKFERT.NS",
+  "price": 1512.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.6004,
+    "20 EMA": 1420.5189,
+    "50 EMA": 1367.6548,
+    "200 EMA": 1349.148,
+    "1M %": 30.8751,
+    "3M %": 12.4833,
+    "6M %": 6.769,
+    "1Y %": 17.7714,
+    "From 52W High %": -8.5313,
+    "20EMA Slope %": 4.6518,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 190761091072.0,
+    "Trailing P/E": 16.3625,
+    "Forward P/E": 12.1611,
+    "Price / book": 2.5137,
+    "Return on equity (%)": 15.17,
+    "Profit margin (%)": 9.370000000000001,
+    "Operating margin (%)": 15.299999999999999,
+    "Debt / equity": 66.775,
+    "Dividend yield (%)": 66.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 26587500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 28300700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 30113800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 32562600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 33339600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4095500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2447500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2484400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7402100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6459500000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2431700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1414900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1393900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4900400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3937600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 41523700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 56702800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 54763000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3540300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3974700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2427200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.4,
+  "netIncomeYoYGrowthPct": 61.93,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +30.88% based on the dashboard data.",
+    "3-month price return is +12.48% based on the dashboard data.",
+    "6-month price return is +6.77% based on the dashboard data.",
+    "1-year price return is +17.77% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.4% year-on-year.",
+    "Latest available quarterly net income is +61.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.6, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DEEPAKFERT company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DEEPAKFERT concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DEEPAKFERT+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DEEPAKFERT financials on Screener",
+      "url": "https://www.screener.in/company/DEEPAKFERT/"
+    }
+  ]
+}

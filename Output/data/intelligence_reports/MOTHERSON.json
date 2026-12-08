@@ -1,0 +1,179 @@
+{
+  "symbol": "MOTHERSON",
+  "companyName": "Samvardhana Motherson International Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:02:34+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MOTHERSON.NS",
+  "price": 167.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.9289,
+    "20 EMA": 164.7812,
+    "50 EMA": 162.3768,
+    "200 EMA": 147.2362,
+    "1M %": 5.3295,
+    "3M %": 3.0864,
+    "6M %": 16.5299,
+    "1Y %": 43.3656,
+    "From 52W High %": -3.4291,
+    "20EMA Slope %": 0.5612,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1754055835648.0,
+    "Trailing P/E": 36.8304,
+    "Forward P/E": 23.2201,
+    "Price / book": 3.85,
+    "Return on equity (%)": 11.200000000000001,
+    "Profit margin (%)": 3.4099999999999997,
+    "Operating margin (%)": 5.76,
+    "Debt / equity": 47.731,
+    "Dividend yield (%)": 30.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 298760100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 311852900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 340187500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 349124000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 378799700000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 13928600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17222400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 24253500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 17380100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19580700000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 8270000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10237000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14971400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10320500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11753200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 172217000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 197774700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 191697000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 230864900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 56365000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 64808900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 74282000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 97958000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 26.79,
+  "netIncomeYoYGrowthPct": 42.12,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.9, above the neutral 50 level.",
+    "1-month price return is +5.33% based on the dashboard data.",
+    "3-month price return is +3.09% based on the dashboard data.",
+    "6-month price return is +16.53% based on the dashboard data.",
+    "1-year price return is +43.37% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.8% year-on-year.",
+    "Latest available quarterly net income is +42.1% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MOTHERSON company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MOTHERSON concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MOTHERSON+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MOTHERSON financials on Screener",
+      "url": "https://www.screener.in/company/MOTHERSON/"
+    }
+  ]
+}

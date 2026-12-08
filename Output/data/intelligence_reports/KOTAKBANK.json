@@ -1,171 +1,150 @@
 {
   "symbol": "KOTAKBANK",
-  "yahooTicker": "KOTAKBANK.NS",
   "companyName": "Kotak Mahindra Bank Limited",
-  "generatedAt": "2026-10-27T00:36:04+05:30",
-  "dataAsOf": "2026-10-23",
   "sector": "Financial Services",
-  "currency": "INR",
-  "price": 430.5,
+  "generatedAt": "2026-12-08T22:02:10+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "KOTAKBANK.NS",
+  "price": 522.4,
   "technical": {
-    "Sector": "Financial Services",
-    "Price": 430.5,
     "Trend": "Uptrend",
-    "Strength Score": 7.4456296944,
-    "RSI 14": 58.3850840107,
-    "20 EMA": 431.7713062484,
-    "50 EMA": 419.8847019538,
-    "200 EMA": 404.8048831532,
-    "1M %": 4.1742286751,
-    "3M %": 12.2994634527,
-    "6M %": 16.4263591285,
-    "1Y %": -3.1175324785,
-    "From 52W High %": -3.895526673,
-    "20EMA Slope %": 0.9796296698,
-    "Early Reversal": false,
-    "price_above_20ema": false,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 64.3002,
+    "20 EMA": 502.1709,
+    "50 EMA": 472.5623,
+    "200 EMA": 426.4046,
+    "1M %": 8.8333,
+    "3M %": 23.7621,
+    "6M %": 38.6414,
+    "1Y %": 21.4214,
+    "From 52W High %": -1.4247,
+    "20EMA Slope %": 2.6411,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 5161492152320.0,
+    "Trailing P/E": 24.0408,
+    "Forward P/E": 21.1455,
+    "Price / book": 2.6464,
+    "Return on equity (%)": 11.83,
+    "Profit margin (%)": 28.74,
+    "Operating margin (%)": 29.630000000000003,
+    "Debt / equity": null,
+    "Dividend yield (%)": 12.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 223660600000.0
+        "period": "2025-09",
+        "value": 137366900000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 207553300000.0
+        "period": "2025-12",
+        "value": 147316000000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 204589600000.0
+        "period": "2026-03",
+        "value": 153860100000.0
       },
       {
-        "period": "2025-06-30",
-        "value": 191768300000.0
+        "period": "2026-06",
+        "value": 155029800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 159225300000.0
       }
     ],
     "Operating income": [],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 54804600000.0
+        "period": "2025-06",
+        "value": 44721800000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 54231500000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 49242900000.0
       },
       {
-        "period": "2025-06-30",
-        "value": 44721800000.0
+        "period": "2026-03",
+        "value": 54231500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 54804600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 56453800000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 5.51
-      },
-      {
-        "period": "2026-03-31",
-        "value": 5.45
-      },
-      {
-        "period": "2025-12-31",
-        "value": 4.95
-      },
-      {
-        "period": "2025-09-30",
-        "value": 4.494
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
+        "period": "2025-03",
+        "value": 867510344000.0
+      },
+      {
+        "period": "2026-03",
         "value": 953935315000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 867510344000.0
+        "period": "2026-09",
+        "value": 1231195100000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
+        "period": "2025-03",
+        "value": 811127235000.0
+      },
+      {
+        "period": "2026-03",
         "value": 1034828436000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 811127235000.0
+        "period": "2026-09",
+        "value": 1010000100000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 21.6054,
-    "Forward P/E": 17.9643,
-    "Price-to-book": 2.2483,
-    "Debt-to-equity": null,
-    "Return on equity (%)": 11.835,
-    "Profit margin (%)": 28.743,
-    "Operating margin (%)": 37.792,
-    "Market cap": 4384528793600.0,
-    "52-week high": 453.1,
-    "52-week low": 345.5
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": null,
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 16.63,
-  "netIncomeYoYGrowthPct": 22.55,
+  "revenueYoYGrowthPct": 15.91,
+  "netIncomeYoYGrowthPct": 26.23,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 200 EMA but is not above all of the 20/50/200 EMA levels.",
-    "Latest available quarterly revenue is +16.6% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +22.6% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 64.3, above the neutral 50 level.",
+    "1-month price return is +8.83% based on the dashboard data.",
+    "3-month price return is +23.76% based on the dashboard data.",
+    "6-month price return is +38.64% based on the dashboard data.",
+    "1-year price return is +21.42% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.9% year-on-year.",
+    "Latest available quarterly net income is +26.2% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Kotak+Mahindra+Bank+Limited+KOTAKBANK+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "KOTAKBANK company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22KOTAKBANK%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "KOTAKBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=KOTAKBANK+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Kotak+Mahindra+Bank+Limited+KOTAKBANK+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "KOTAKBANK financials on Screener",
+      "url": "https://www.screener.in/company/KOTAKBANK/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

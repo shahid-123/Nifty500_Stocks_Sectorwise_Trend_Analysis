@@ -1,0 +1,170 @@
+{
+  "symbol": "ABB",
+  "companyName": "ABB India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:02:45+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ABB.NS",
+  "price": 7435.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 76.393,
+    "20 EMA": 7120.0024,
+    "50 EMA": 7013.2334,
+    "200 EMA": 6751.8094,
+    "1M %": 9.7579,
+    "3M %": 0.0135,
+    "6M %": 4.9533,
+    "1Y %": 45.9997,
+    "From 52W High %": -3.5668,
+    "20EMA Slope %": 2.8598,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1591325884416.0,
+    "Trailing P/E": 100.3139,
+    "Forward P/E": 60.7375,
+    "Price / book": 17.0457,
+    "Return on equity (%)": null,
+    "Profit margin (%)": 20.69,
+    "Operating margin (%)": 12.76,
+    "Debt / equity": 1.547,
+    "Dividend yield (%)": 40.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 31047300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 34957900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 31624100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 35210300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 37019300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4492600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5066100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3660400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4078100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5077100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 3517400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4328500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17836500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3623000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4425200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 732200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 848200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1445200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 10969400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 15525700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13405600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.24,
+  "netIncomeYoYGrowthPct": 25.81,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +9.76% based on the dashboard data.",
+    "3-month price return is +0.01% based on the dashboard data.",
+    "6-month price return is +4.95% based on the dashboard data.",
+    "1-year price return is +46.00% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.2% year-on-year.",
+    "Latest available quarterly net income is +25.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 76.4, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ABB company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ABB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ABB+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ABB financials on Screener",
+      "url": "https://www.screener.in/company/ABB/"
+    }
+  ]
+}

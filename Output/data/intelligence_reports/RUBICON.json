@@ -1,0 +1,192 @@
+{
+  "symbol": "RUBICON",
+  "companyName": "Rubicon Research Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:04+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "RUBICON.NS",
+  "price": 1970.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 76.5251,
+    "20 EMA": 1814.4143,
+    "50 EMA": 1717.3594,
+    "200 EMA": 1395.8018,
+    "1M %": 18.7248,
+    "3M %": 12.6744,
+    "6M %": 63.9858,
+    "1Y %": 210.1493,
+    "From 52W High %": -0.5151,
+    "20EMA Slope %": 5.5079,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 322933686272.0,
+    "Trailing P/E": 99.0757,
+    "Forward P/E": 65.2442,
+    "Price / book": 22.7825,
+    "Return on equity (%)": 31.25,
+    "Profit margin (%)": 15.47,
+    "Operating margin (%)": 21.09,
+    "Debt / equity": 35.027,
+    "Dividend yield (%)": 8.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 4120180000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4755290000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5139150000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5343380000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5763830000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 824260000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 965730000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1064400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1139770000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1260410000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 538520000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 727970000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 767850000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 847810000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 904780000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-09",
+        "value": 605380000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-09",
+        "value": -217080000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-09",
+        "value": 388300000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4347170000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5675290000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3110080000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5012590000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1049770000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1372410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1856540000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2090120000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 39.89,
+  "netIncomeYoYGrowthPct": 68.01,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +18.72% based on the dashboard data.",
+    "3-month price return is +12.67% based on the dashboard data.",
+    "6-month price return is +63.99% based on the dashboard data.",
+    "1-year price return is +210.15% based on the dashboard data.",
+    "Latest available quarterly revenue is +39.9% year-on-year.",
+    "Latest available quarterly net income is +68.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 76.5, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "RUBICON company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "RUBICON concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=RUBICON+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "RUBICON financials on Screener",
+      "url": "https://www.screener.in/company/RUBICON/"
+    }
+  ]
+}

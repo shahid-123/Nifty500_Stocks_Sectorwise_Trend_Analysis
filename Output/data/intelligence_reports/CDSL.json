@@ -1,0 +1,170 @@
+{
+  "symbol": "CDSL",
+  "companyName": "Central Depository Services (India) Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:39+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CDSL.NS",
+  "price": 1416.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 46.2786,
+    "20 EMA": 1410.1193,
+    "50 EMA": 1368.0564,
+    "200 EMA": 1345.604,
+    "1M %": 6.3542,
+    "3M %": 0.0777,
+    "6M %": 17.3648,
+    "1Y %": -7.8475,
+    "From 52W High %": -11.6426,
+    "20EMA Slope %": 1.015,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 293895798784.0,
+    "Trailing P/E": 58.2036,
+    "Forward P/E": 46.5264,
+    "Price / book": 14.8136,
+    "Return on equity (%)": 26.43,
+    "Profit margin (%)": 37.22,
+    "Operating margin (%)": 49.5,
+    "Debt / equity": 0.083,
+    "Dividend yield (%)": 90.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 3188800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3043550000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2628480000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2927600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3944800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1615200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1439439000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 989371000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1187200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2079900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1402100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1333274000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 802196000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1175100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1738500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 29787000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 21998000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 226102000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 377764000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 329000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.71,
+  "netIncomeYoYGrowthPct": 23.99,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +6.35% based on the dashboard data.",
+    "3-month price return is +0.08% based on the dashboard data.",
+    "6-month price return is +17.36% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.7% year-on-year.",
+    "Latest available quarterly net income is +24.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 46.3, below the neutral 50 level.",
+    "1-year price return is -7.85% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CDSL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CDSL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CDSL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CDSL financials on Screener",
+      "url": "https://www.screener.in/company/CDSL/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "KALYANKJIL",
+  "companyName": "Kalyan Jewellers India Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:25+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "KALYANKJIL.NS",
+  "price": 689.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 46.0393,
+    "20 EMA": 654.4842,
+    "50 EMA": 614.2022,
+    "200 EMA": 534.4403,
+    "1M %": 16.6314,
+    "3M %": 17.0578,
+    "6M %": 86.0458,
+    "1Y %": 40.4693,
+    "From 52W High %": -3.0874,
+    "20EMA Slope %": 3.9775,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 729054642176.0,
+    "Trailing P/E": 45.5713,
+    "Forward P/E": 34.8025,
+    "Price / book": 10.9704,
+    "Return on equity (%)": 26.740000000000002,
+    "Profit margin (%)": 3.8600000000000003,
+    "Operating margin (%)": 5.6000000000000005,
+    "Debt / equity": 92.305,
+    "Dividend yield (%)": 36.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 78560260000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 103434170000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 102749420000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 105889270000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 103226160000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3937870000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6415980000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6226360000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5174800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5172640000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 2605100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4162900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4095030000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3486650000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4270950000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 49593560000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 53349560000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 61173380000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 61273320000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3703300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3678760000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3065950000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3842790000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 31.4,
+  "netIncomeYoYGrowthPct": 63.95,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +16.63% based on the dashboard data.",
+    "3-month price return is +17.06% based on the dashboard data.",
+    "6-month price return is +86.05% based on the dashboard data.",
+    "1-year price return is +40.47% based on the dashboard data.",
+    "Latest available quarterly revenue is +31.4% year-on-year.",
+    "Latest available quarterly net income is +64.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 46.0, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "KALYANKJIL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "KALYANKJIL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=KALYANKJIL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "KALYANKJIL financials on Screener",
+      "url": "https://www.screener.in/company/KALYANKJIL/"
+    }
+  ]
+}

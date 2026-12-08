@@ -1,0 +1,170 @@
+{
+  "symbol": "BALKRISIND",
+  "companyName": "Balkrishna Industries Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:50+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BALKRISIND.NS",
+  "price": 2321.6001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.3494,
+    "20 EMA": 2316.3748,
+    "50 EMA": 2257.4755,
+    "200 EMA": 2255.0193,
+    "1M %": -3.5033,
+    "3M %": 1.682,
+    "6M %": 8.9477,
+    "1Y %": -1.9003,
+    "From 52W High %": -14.0868,
+    "20EMA Slope %": 0.7807,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 452439506944.0,
+    "Trailing P/E": 31.7515,
+    "Forward P/E": 23.5396,
+    "Price / book": 3.8806,
+    "Return on equity (%)": 12.889999999999999,
+    "Profit margin (%)": 11.31,
+    "Operating margin (%)": 16.91,
+    "Debt / equity": 51.884,
+    "Dividend yield (%)": 69.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 27600200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 27367900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 29328200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 34552700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 34717400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 3180300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4477000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4411000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5381500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4133200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2883000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3821500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2994600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4507700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2926200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 32674500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 41108200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 60518300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 802400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 609200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1029600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.79,
+  "netIncomeYoYGrowthPct": 1.5,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.3, above the neutral 50 level.",
+    "3-month price return is +1.68% based on the dashboard data.",
+    "6-month price return is +8.95% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.8% year-on-year.",
+    "Latest available quarterly net income is +1.5% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -3.50% based on the dashboard data.",
+    "1-year price return is -1.90% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BALKRISIND company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BALKRISIND concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BALKRISIND+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BALKRISIND financials on Screener",
+      "url": "https://www.screener.in/company/BALKRISIND/"
+    }
+  ]
+}

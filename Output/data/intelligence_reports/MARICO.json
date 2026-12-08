@@ -1,0 +1,179 @@
+{
+  "symbol": "MARICO",
+  "companyName": "Marico Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:02:37+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MARICO.NS",
+  "price": 941.75,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.3185,
+    "20 EMA": 911.3974,
+    "50 EMA": 873.089,
+    "200 EMA": 819.8336,
+    "1M %": 4.9011,
+    "3M %": 16.8424,
+    "6M %": 16.7035,
+    "1Y %": 28.4269,
+    "From 52W High %": -0.1008,
+    "20EMA Slope %": 1.769,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1224065286144.0,
+    "Trailing P/E": 60.6041,
+    "Forward P/E": 47.7605,
+    "Price / book": 25.8335,
+    "Return on equity (%)": 44.85,
+    "Profit margin (%)": 13.639999999999999,
+    "Operating margin (%)": 16.33,
+    "Debt / equity": 24.466,
+    "Dividend yield (%)": 42.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 34500000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 35370000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33330000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 39570000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 38970000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 5130000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5420000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4610000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7630000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6450000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 4200000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4470000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3910000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6300000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5500000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 5540000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5750000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5570000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12380000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3200000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4190000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4040000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3360000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.96,
+  "netIncomeYoYGrowthPct": 30.95,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 58.3, above the neutral 50 level.",
+    "1-month price return is +4.90% based on the dashboard data.",
+    "3-month price return is +16.84% based on the dashboard data.",
+    "6-month price return is +16.70% based on the dashboard data.",
+    "1-year price return is +28.43% based on the dashboard data.",
+    "Latest available quarterly revenue is +13.0% year-on-year.",
+    "Latest available quarterly net income is +30.9% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MARICO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MARICO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MARICO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MARICO financials on Screener",
+      "url": "https://www.screener.in/company/MARICO/"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "symbol": "INOXINDIA",
+  "companyName": "INOX India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:01:19+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "INOXINDIA.NS",
+  "price": 2319.1001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 81.1321,
+    "20 EMA": 2143.4967,
+    "50 EMA": 2067.0892,
+    "200 EMA": 1803.2626,
+    "1M %": 24.0028,
+    "3M %": 3.9303,
+    "6M %": 47.0667,
+    "1Y %": 104.0683,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.3036,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 213352382464.0,
+    "Trailing P/E": 81.9211,
+    "Forward P/E": 51.0239,
+    "Price / book": 17.3709,
+    "Return on equity (%)": 23.599999999999998,
+    "Profit margin (%)": 15.18,
+    "Operating margin (%)": 17.849999999999998,
+    "Debt / equity": 2.134,
+    "Dividend yield (%)": 9.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 3396245000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4285612000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4606535000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3707903000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4564837000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 685681000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 846856000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 856362000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 663720100.0
+      },
+      {
+        "period": "2026-09",
+        "value": 789910000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 611179000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 606955000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 752371000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 580720000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 665632000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 432492000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 810404000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 261949000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 35146000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 160269000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 162149000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 34.41,
+  "netIncomeYoYGrowthPct": 8.91,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +24.00% based on the dashboard data.",
+    "3-month price return is +3.93% based on the dashboard data.",
+    "6-month price return is +47.07% based on the dashboard data.",
+    "1-year price return is +104.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +34.4% year-on-year.",
+    "Latest available quarterly net income is +8.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 81.1, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "INOXINDIA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "INOXINDIA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=INOXINDIA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "INOXINDIA financials on Screener",
+      "url": "https://www.screener.in/company/INOXINDIA/"
+    }
+  ]
+}

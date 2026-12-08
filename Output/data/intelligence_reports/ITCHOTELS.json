@@ -1,0 +1,170 @@
+{
+  "symbol": "ITCHOTELS",
+  "companyName": "ITC Hotels Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:02:43+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ITCHOTELS.NS",
+  "price": 196.99,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 78.9207,
+    "20 EMA": 186.6837,
+    "50 EMA": 176.2537,
+    "200 EMA": 172.2144,
+    "1M %": 12.9465,
+    "3M %": 24.859,
+    "6M %": 28.6003,
+    "1Y %": -3.7047,
+    "From 52W High %": -5.0739,
+    "20EMA Slope %": 4.237,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 413702946816.0,
+    "Trailing P/E": 44.3259,
+    "Forward P/E": 33.1179,
+    "Price / book": 3.5057,
+    "Return on equity (%)": 8.21,
+    "Profit margin (%)": 20.830000000000002,
+    "Operating margin (%)": 25.590000000000003,
+    "Debt / equity": 0.711,
+    "Dividend yield (%)": 51.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 8320400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12242700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12438800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9288000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10477200000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1422300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3628500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3605200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1880200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2250000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1331000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2351300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3158900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1802500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2010200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 733000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 741900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 838100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 787100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 352100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 353800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.92,
+  "netIncomeYoYGrowthPct": 51.03,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +12.95% based on the dashboard data.",
+    "3-month price return is +24.86% based on the dashboard data.",
+    "6-month price return is +28.60% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.9% year-on-year.",
+    "Latest available quarterly net income is +51.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 78.9, indicating an extended/overbought momentum reading.",
+    "1-year price return is -3.70% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ITCHOTELS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ITCHOTELS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ITCHOTELS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ITCHOTELS financials on Screener",
+      "url": "https://www.screener.in/company/ITCHOTELS/"
+    }
+  ]
+}

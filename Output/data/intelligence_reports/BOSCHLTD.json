@@ -1,0 +1,178 @@
+{
+  "symbol": "BOSCHLTD",
+  "companyName": "Bosch Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:37+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BOSCHLTD.NS",
+  "price": 56300.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 87.1719,
+    "20 EMA": 51251.0709,
+    "50 EMA": 49011.4952,
+    "200 EMA": 43352.824,
+    "1M %": 11.0454,
+    "3M %": 17.2306,
+    "6M %": 52.1764,
+    "1Y %": 53.4954,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.1187,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1665792212992.0,
+    "Trailing P/E": 60.423,
+    "Forward P/E": 49.8739,
+    "Price / book": 21.7252,
+    "Return on equity (%)": 23.29,
+    "Profit margin (%)": 11.09,
+    "Operating margin (%)": 11.700000000000001,
+    "Debt / equity": 2.68,
+    "Dividend yield (%)": 48.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 59694000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 48856000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 55657000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 58419000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 76551000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 7179000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5137000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6658000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7222000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9027000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 7084000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5326000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5700000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7061000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8405000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1183000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1091000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1188000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2055000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3529000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1085000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3964000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2887000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 28.24,
+  "netIncomeYoYGrowthPct": 18.65,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +11.05% based on the dashboard data.",
+    "3-month price return is +17.23% based on the dashboard data.",
+    "6-month price return is +52.18% based on the dashboard data.",
+    "1-year price return is +53.50% based on the dashboard data.",
+    "Latest available quarterly revenue is +28.2% year-on-year.",
+    "Latest available quarterly net income is +18.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 87.2, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BOSCHLTD company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BOSCHLTD concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BOSCHLTD+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BOSCHLTD financials on Screener",
+      "url": "https://www.screener.in/company/BOSCHLTD/"
+    }
+  ]
+}

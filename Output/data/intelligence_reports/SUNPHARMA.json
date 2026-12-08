@@ -1,0 +1,170 @@
+{
+  "symbol": "SUNPHARMA",
+  "companyName": "Sun Pharmaceutical Industries Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:03:36+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SUNPHARMA.NS",
+  "price": 1915.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.5194,
+    "20 EMA": 1882.398,
+    "50 EMA": 1857.9119,
+    "200 EMA": 1825.083,
+    "1M %": 2.957,
+    "3M %": 1.0554,
+    "6M %": 7.7331,
+    "1Y %": 7.0454,
+    "From 52W High %": -4.3026,
+    "20EMA Slope %": 0.5779,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 4606723096576.0,
+    "Trailing P/E": 42.0131,
+    "Forward P/E": 30.7366,
+    "Price / book": 5.1523,
+    "Return on equity (%)": 13.100000000000001,
+    "Profit margin (%)": 17.79,
+    "Operating margin (%)": 23.26,
+    "Debt / equity": 3.619,
+    "Dividend yield (%)": 84.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 137860700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 154690700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 145597500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 151835500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 161000100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 33720700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 40622400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 27519800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 35569600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 39070900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 22786300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 33688100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 27140300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 28947900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19885300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 23621900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 46273200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 32412900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 102687700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 97705100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 184009500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 16.78,
+  "netIncomeYoYGrowthPct": -12.73,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.5, above the neutral 50 level.",
+    "1-month price return is +2.96% based on the dashboard data.",
+    "3-month price return is +1.06% based on the dashboard data.",
+    "6-month price return is +7.73% based on the dashboard data.",
+    "1-year price return is +7.05% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.8% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -12.7% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SUNPHARMA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SUNPHARMA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SUNPHARMA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SUNPHARMA financials on Screener",
+      "url": "https://www.screener.in/company/SUNPHARMA/"
+    }
+  ]
+}

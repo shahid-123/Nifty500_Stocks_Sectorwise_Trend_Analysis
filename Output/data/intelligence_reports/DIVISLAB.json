@@ -1,0 +1,170 @@
+{
+  "symbol": "DIVISLAB",
+  "companyName": "Divi's Laboratories Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:07+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "DIVISLAB.NS",
+  "price": 12875.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 88.0458,
+    "20 EMA": 11658.7667,
+    "50 EMA": 10631.1273,
+    "200 EMA": 8525.9539,
+    "1M %": 24.7517,
+    "3M %": 38.2179,
+    "6M %": 95.2,
+    "1Y %": 99.7079,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.7373,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 3372778258432.0,
+    "Trailing P/E": 100.2525,
+    "Forward P/E": 71.9354,
+    "Price / book": 18.7246,
+    "Return on equity (%)": 20.13,
+    "Profit margin (%)": 27.589999999999996,
+    "Operating margin (%)": 33.95,
+    "Debt / equity": 0.033,
+    "Dividend yield (%)": 23.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 24100000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 26040000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28310000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 30800000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 36760000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 6170000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7720000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8140000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11220000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14240000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 5450000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5830000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7510000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9020000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11270000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 40000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 70000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 60000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4150000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1280000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3030000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 52.53,
+  "netIncomeYoYGrowthPct": 106.79,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +24.75% based on the dashboard data.",
+    "3-month price return is +38.22% based on the dashboard data.",
+    "6-month price return is +95.20% based on the dashboard data.",
+    "1-year price return is +99.71% based on the dashboard data.",
+    "Latest available quarterly revenue is +52.5% year-on-year.",
+    "Latest available quarterly net income is +106.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 88.0, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DIVISLAB company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DIVISLAB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DIVISLAB+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DIVISLAB financials on Screener",
+      "url": "https://www.screener.in/company/DIVISLAB/"
+    }
+  ]
+}

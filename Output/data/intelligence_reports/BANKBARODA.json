@@ -1,0 +1,166 @@
+{
+  "symbol": "BANKBARODA",
+  "companyName": "Bank of Baroda Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:56+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BANKBARODA.NS",
+  "price": 292.35,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 67.6888,
+    "20 EMA": 274.0083,
+    "50 EMA": 260.1377,
+    "200 EMA": 255.0956,
+    "1M %": 16.7952,
+    "3M %": 23.3544,
+    "6M %": 10.8646,
+    "1Y %": 3.1462,
+    "From 52W High %": -6.9793,
+    "20EMA Slope %": 2.3164,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1512364965888.0,
+    "Trailing P/E": 7.6498,
+    "Forward P/E": 6.6005,
+    "Price / book": 0.8652,
+    "Return on equity (%)": 11.88,
+    "Profit margin (%)": 28.410000000000004,
+    "Operating margin (%)": 43.46,
+    "Debt / equity": null,
+    "Dividend yield (%)": 291.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 180976200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 194131800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 192119600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 200155800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 231232300000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 34691600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 54429200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 58007800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 17832900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 67372800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 1332382500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1431133600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1552965929000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1732858100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1834713600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 1381431800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1448744300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1608231198000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1541249300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1337913500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 27.77,
+  "netIncomeYoYGrowthPct": 94.2,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 67.7, above the neutral 50 level.",
+    "1-month price return is +16.80% based on the dashboard data.",
+    "3-month price return is +23.35% based on the dashboard data.",
+    "6-month price return is +10.86% based on the dashboard data.",
+    "1-year price return is +3.15% based on the dashboard data.",
+    "Latest available quarterly revenue is +27.8% year-on-year.",
+    "Latest available quarterly net income is +94.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BANKBARODA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BANKBARODA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BANKBARODA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BANKBARODA financials on Screener",
+      "url": "https://www.screener.in/company/BANKBARODA/"
+    }
+  ]
+}

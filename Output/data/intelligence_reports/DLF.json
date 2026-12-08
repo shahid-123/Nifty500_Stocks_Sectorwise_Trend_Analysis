@@ -1,0 +1,170 @@
+{
+  "symbol": "DLF",
+  "companyName": "DLF Limited",
+  "sector": "Real Estate",
+  "generatedAt": "2026-12-08T22:02:32+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "DLF.NS",
+  "price": 786.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 65.6956,
+    "20 EMA": 775.6651,
+    "50 EMA": 733.6954,
+    "200 EMA": 676.681,
+    "1M %": 4.3963,
+    "3M %": 16.8426,
+    "6M %": 37.765,
+    "1Y %": 10.5756,
+    "From 52W High %": -2.963,
+    "20EMA Slope %": 1.7746,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1989036605440.0,
+    "Trailing P/E": 43.5765,
+    "Forward P/E": 31.8784,
+    "Price / book": 4.3692,
+    "Return on equity (%)": 10.31,
+    "Profit margin (%)": 71.64,
+    "Operating margin (%)": 13.07,
+    "Debt / equity": 0.69,
+    "Dividend yield (%)": 102.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 27167000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 20202200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 18140600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12803400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12605800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 3296900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3597200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3625200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1151600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -151800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 7626700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12033600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12685600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7939000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13013500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 41027332000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3058932000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3143900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3138063000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2991145000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9920300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -53.6,
+  "netIncomeYoYGrowthPct": 70.63,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 65.7, above the neutral 50 level.",
+    "1-month price return is +4.40% based on the dashboard data.",
+    "3-month price return is +16.84% based on the dashboard data.",
+    "6-month price return is +37.77% based on the dashboard data.",
+    "1-year price return is +10.58% based on the dashboard data.",
+    "Latest available quarterly net income is +70.6% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly revenue is -53.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DLF company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DLF concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DLF+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DLF financials on Screener",
+      "url": "https://www.screener.in/company/DLF/"
+    }
+  ]
+}

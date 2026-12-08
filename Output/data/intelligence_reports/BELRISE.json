@@ -1,0 +1,193 @@
+{
+  "symbol": "BELRISE",
+  "companyName": "Belrise Industries Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:02:20+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BELRISE.NS",
+  "price": 239.58,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.9836,
+    "20 EMA": 235.692,
+    "50 EMA": 231.5186,
+    "200 EMA": 216.1428,
+    "1M %": 12.1472,
+    "3M %": 4.2856,
+    "6M %": 11.1952,
+    "1Y %": 49.1951,
+    "From 52W High %": -8.1082,
+    "20EMA Slope %": 1.7833,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 230230523904.0,
+    "Trailing P/E": 38.9607,
+    "Forward P/E": 26.3708,
+    "Price / book": 3.2303,
+    "Return on equity (%)": 8.93,
+    "Profit margin (%)": 5.3,
+    "Operating margin (%)": 8.0,
+    "Debt / equity": 20.305,
+    "Dividend yield (%)": 23.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 23535410000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23405240000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 25528300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 25464680000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 27463820000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2096500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1940420000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1986150000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1944720000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2278760000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1329810000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1219730000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1302250000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1216670000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1665470000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-03",
+        "value": 3887410000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-03",
+        "value": -4566730000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-03",
+        "value": -679320000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 29636980000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 14181970000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15208430000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14471440000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 773300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2897210000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8060080000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10306150000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 16.69,
+  "netIncomeYoYGrowthPct": 25.24,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.0, above the neutral 50 level.",
+    "1-month price return is +12.15% based on the dashboard data.",
+    "3-month price return is +4.29% based on the dashboard data.",
+    "6-month price return is +11.20% based on the dashboard data.",
+    "1-year price return is +49.20% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.7% year-on-year.",
+    "Latest available quarterly net income is +25.2% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BELRISE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BELRISE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BELRISE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BELRISE financials on Screener",
+      "url": "https://www.screener.in/company/BELRISE/"
+    }
+  ]
+}

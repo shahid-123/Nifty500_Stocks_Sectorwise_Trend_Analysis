@@ -1,196 +1,179 @@
 {
   "symbol": "SHYAMMETL",
-  "yahooTicker": "SHYAMMETL.NS",
   "companyName": "Shyam Metalics and Energy Limited",
-  "generatedAt": "2026-10-27T00:35:55+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Capital Goods",
-  "currency": "INR",
-  "price": 1131.3,
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:01:35+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SHYAMMETL.NS",
+  "price": 1353.9,
   "technical": {
-    "Sector": "Capital Goods",
-    "Price": 1131.3000488281,
     "Trend": "Uptrend",
-    "Strength Score": 18.5241881245,
-    "RSI 14": 61.8439675297,
-    "20 EMA": 1124.7669351944,
-    "50 EMA": 1081.7088312497,
-    "200 EMA": 974.4383185746,
-    "1M %": 2.3060226871,
-    "3M %": 9.2842582184,
-    "6M %": 37.4064974154,
-    "1Y %": 25.0999741771,
-    "From 52W High %": -7.769438175,
-    "20EMA Slope %": 3.729144458,
-    "Early Reversal": false,
-    "price_above_20ema": true,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 57.0788,
+    "20 EMA": 1308.856,
+    "50 EMA": 1230.2966,
+    "200 EMA": 1052.3552,
+    "1M %": 4.0981,
+    "3M %": 25.0947,
+    "6M %": 35.8098,
+    "1Y %": 69.369,
+    "From 52W High %": -2.6111,
+    "20EMA Slope %": 2.6522,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 381749886976.0,
+    "Trailing P/E": 28.1581,
+    "Forward P/E": 16.4909,
+    "Price / book": 2.984,
+    "Return on equity (%)": 10.94,
+    "Profit margin (%)": 6.43,
+    "Operating margin (%)": 10.25,
+    "Debt / equity": 10.28,
+    "Dividend yield (%)": 33.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 54550900000.0
+        "period": "2025-09",
+        "value": 44674000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 52403600000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 44214600000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 44570200000.0
+        "period": "2026-03",
+        "value": 52403600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 54550900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 59601900000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-06-30",
-        "value": 5059800000.0
+        "period": "2025-09",
+        "value": 3272000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 4800400000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 2712900000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 3272000000.0
+        "period": "2026-03",
+        "value": 4800400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5059800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7161800000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 3450700000.0
+        "period": "2025-09",
+        "value": 2617600000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 3190900000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 1972400000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 2617600000.0
+        "period": "2026-03",
+        "value": 3190900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3450700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4933500000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 12.56
-      },
-      {
-        "period": "2026-03-31",
-        "value": 11.16
-      },
-      {
-        "period": "2025-12-31",
-        "value": 7.0891
-      },
-      {
-        "period": "2025-09-30",
-        "value": 9.4081
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
-        "value": 10050700000.0
+        "period": "2025-03",
+        "value": 7894300000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 11174700000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 7894300000.0
+        "period": "2026-03",
+        "value": 10050700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13579900000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 5231200000.0
+        "period": "2025-03",
+        "value": 631300000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 9561400000.0
+        "period": "2025-09",
+        "value": 506900000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 8875700000.0
+        "period": "2026-03",
+        "value": 971200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 220900000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 28.0988,
-    "Forward P/E": 16.5181,
-    "Price-to-book": 2.7845,
-    "Debt-to-equity": 0.08132999999999999,
-    "Return on equity (%)": null,
-    "Profit margin (%)": 5.735,
-    "Operating margin (%)": 9.275,
-    "Market cap": 313514196992.0,
-    "52-week high": 1240.5,
-    "52-week low": 746.0
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": "2026-06-30",
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 22.39,
-  "netIncomeYoYGrowthPct": 31.83,
+  "revenueYoYGrowthPct": 33.42,
+  "netIncomeYoYGrowthPct": 88.47,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 20, 50 and 200 EMA values stored in the dashboard.",
-    "Latest available quarterly revenue is +22.4% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +31.8% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 57.1, above the neutral 50 level.",
+    "1-month price return is +4.10% based on the dashboard data.",
+    "3-month price return is +25.09% based on the dashboard data.",
+    "6-month price return is +35.81% based on the dashboard data.",
+    "1-year price return is +69.37% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.4% year-on-year.",
+    "Latest available quarterly net income is +88.5% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Shyam+Metalics+and+Energy+Limited+SHYAMMETL+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "SHYAMMETL company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22SHYAMMETL%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "SHYAMMETL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SHYAMMETL+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Shyam+Metalics+and+Energy+Limited+SHYAMMETL+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "SHYAMMETL financials on Screener",
+      "url": "https://www.screener.in/company/SHYAMMETL/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

@@ -1,0 +1,192 @@
+{
+  "symbol": "ATHERENERG",
+  "companyName": "Ather Energy Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:05+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ATHERENERG.NS",
+  "price": 1936.7,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.7168,
+    "20 EMA": 1893.6265,
+    "50 EMA": 1751.9512,
+    "200 EMA": 1318.8975,
+    "1M %": 6.3128,
+    "3M %": 21.0967,
+    "6M %": 87.3742,
+    "1Y %": 186.8335,
+    "From 52W High %": -3.3004,
+    "20EMA Slope %": 2.06,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 807643447296.0,
+    "Trailing P/E": null,
+    "Forward P/E": 855.9579,
+    "Price / book": 19.9222,
+    "Return on equity (%)": -6.7,
+    "Profit margin (%)": -4.88,
+    "Operating margin (%)": -7.04,
+    "Debt / equity": 22.455,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 8988800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 9536000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11746600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12169200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14642400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": -1750700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -1024000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -1213800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -722400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -354100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": -1540700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -846000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -1002300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -510900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-03",
+        "value": -36000000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-03",
+        "value": -755000000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-03",
+        "value": -791000000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 6192200000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4303000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6642200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9623600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 698000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3082000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1119400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3648000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 62.9,
+  "netIncomeYoYGrowthPct": -99.18,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +6.31% based on the dashboard data.",
+    "3-month price return is +21.10% based on the dashboard data.",
+    "6-month price return is +87.37% based on the dashboard data.",
+    "1-year price return is +186.83% based on the dashboard data.",
+    "Latest available quarterly revenue is +62.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.7, below the neutral 50 level.",
+    "Latest available quarterly net income is -99.2% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ATHERENERG company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ATHERENERG concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ATHERENERG+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ATHERENERG financials on Screener",
+      "url": "https://www.screener.in/company/ATHERENERG/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "DATAPATTNS",
+  "companyName": "Data Patterns (India) Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:02:24+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "DATAPATTNS.NS",
+  "price": 4390.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 61.8596,
+    "20 EMA": 4250.6515,
+    "50 EMA": 4219.9443,
+    "200 EMA": 3979.8352,
+    "1M %": 16.5167,
+    "3M %": -4.374,
+    "6M %": 4.4383,
+    "1Y %": 59.0417,
+    "From 52W High %": -10.9949,
+    "20EMA Slope %": 2.3761,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 269394853888.0,
+    "Trailing P/E": 108.9181,
+    "Forward P/E": 58.469,
+    "Price / book": 15.7826,
+    "Return on equity (%)": 14.75,
+    "Profit margin (%)": 31.35,
+    "Operating margin (%)": 40.58,
+    "Debt / equity": 0.435,
+    "Dividend yield (%)": 23.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 3074600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1731300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3448500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1160300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1332500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 628300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 746700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1869500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 254500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 242900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 491900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 583000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1383800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 220600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 218200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 61700000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 58100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 52700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 75000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 376400000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 239700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 568500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 692700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -56.66,
+  "netIncomeYoYGrowthPct": -55.64,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 61.9, above the neutral 50 level.",
+    "1-month price return is +16.52% based on the dashboard data.",
+    "6-month price return is +4.44% based on the dashboard data.",
+    "1-year price return is +59.04% based on the dashboard data."
+  ],
+  "risks": [
+    "3-month price return is -4.37% based on the dashboard data.",
+    "Latest available quarterly revenue is -56.7% year-on-year.",
+    "Latest available quarterly net income is -55.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DATAPATTNS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DATAPATTNS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DATAPATTNS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DATAPATTNS financials on Screener",
+      "url": "https://www.screener.in/company/DATAPATTNS/"
+    }
+  ]
+}

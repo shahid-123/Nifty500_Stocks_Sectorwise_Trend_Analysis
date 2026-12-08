@@ -1,0 +1,177 @@
+{
+  "symbol": "MEESHO",
+  "companyName": "Meesho Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:33+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MEESHO.NS",
+  "price": 268.65,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 69.574,
+    "20 EMA": 254.6019,
+    "50 EMA": 239.8644,
+    "200 EMA": 205.9576,
+    "1M %": 15.0634,
+    "3M %": 27.7461,
+    "6M %": 61.8861,
+    "1Y %": null,
+    "From 52W High %": -0.0186,
+    "20EMA Slope %": 2.8046,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1272567562240.0,
+    "Trailing P/E": null,
+    "Forward P/E": 204.4073,
+    "Price / book": 30.8986,
+    "Return on equity (%)": -36.480000000000004,
+    "Profit margin (%)": -6.1899999999999995,
+    "Operating margin (%)": -8.83,
+    "Debt / equity": 1.161,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 30736720000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 35175980000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 35312120000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 37128110000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 41315820000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": -4655200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -5498070000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -2734770000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -2443010000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -2493070000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": -4113600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -4906750000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -1663450000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -1328350000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -1324460000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 582660000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 733830000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 626290000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 488290000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1470580000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2555470000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6203720000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1287780000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 34.42,
+  "netIncomeYoYGrowthPct": -132.2,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 69.6, above the neutral 50 level.",
+    "1-month price return is +15.06% based on the dashboard data.",
+    "3-month price return is +27.75% based on the dashboard data.",
+    "6-month price return is +61.89% based on the dashboard data.",
+    "Latest available quarterly revenue is +34.4% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -132.2% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MEESHO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MEESHO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MEESHO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MEESHO financials on Screener",
+      "url": "https://www.screener.in/company/MEESHO/"
+    }
+  ]
+}

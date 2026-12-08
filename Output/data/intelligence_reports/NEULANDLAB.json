@@ -1,0 +1,178 @@
+{
+  "symbol": "NEULANDLAB",
+  "companyName": "Neuland Laboratories Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:02:27+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "NEULANDLAB.NS",
+  "price": 22220.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 59.3248,
+    "20 EMA": 21169.249,
+    "50 EMA": 20933.8863,
+    "200 EMA": 19004.4806,
+    "1M %": 12.7919,
+    "3M %": -2.8422,
+    "6M %": 32.4196,
+    "1Y %": 31.8237,
+    "From 52W High %": -7.3974,
+    "20EMA Slope %": 1.8477,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 279178379264.0,
+    "Trailing P/E": 61.692,
+    "Forward P/E": 46.0387,
+    "Price / book": 13.7539,
+    "Return on equity (%)": 24.8,
+    "Profit margin (%)": 19.61,
+    "Operating margin (%)": 26.26,
+    "Debt / equity": 16.865,
+    "Dividend yield (%)": 15.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5142731000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4397093000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7762503000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6415771000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4496569000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1330039000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 532133000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2822417000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1963272000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 687902000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 968539000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 405719000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2126726000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1476731000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 516250000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1571376000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2645276000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3012722000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3423122000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1319304000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 413418000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 766704000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 536554000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -12.56,
+  "netIncomeYoYGrowthPct": -46.7,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.3, above the neutral 50 level.",
+    "1-month price return is +12.79% based on the dashboard data.",
+    "6-month price return is +32.42% based on the dashboard data.",
+    "1-year price return is +31.82% based on the dashboard data."
+  ],
+  "risks": [
+    "3-month price return is -2.84% based on the dashboard data.",
+    "Latest available quarterly revenue is -12.6% year-on-year.",
+    "Latest available quarterly net income is -46.7% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "NEULANDLAB company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "NEULANDLAB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=NEULANDLAB+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "NEULANDLAB financials on Screener",
+      "url": "https://www.screener.in/company/NEULANDLAB/"
+    }
+  ]
+}

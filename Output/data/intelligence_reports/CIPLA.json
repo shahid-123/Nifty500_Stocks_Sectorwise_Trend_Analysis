@@ -1,0 +1,162 @@
+{
+  "symbol": "CIPLA",
+  "companyName": "Cipla Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:03:37+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CIPLA.NS",
+  "price": 1488.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 72.4006,
+    "20 EMA": 1431.2607,
+    "50 EMA": 1405.0802,
+    "200 EMA": 1396.5539,
+    "1M %": 5.4571,
+    "3M %": 6.6667,
+    "6M %": 6.1871,
+    "1Y %": -1.2388,
+    "From 52W High %": -1.916,
+    "20EMA Slope %": 1.5191,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1210949304320.0,
+    "Trailing P/E": 41.822,
+    "Forward P/E": 24.1407,
+    "Price / book": 3.4211,
+    "Return on equity (%)": 8.33,
+    "Profit margin (%)": 10.35,
+    "Operating margin (%)": 13.04,
+    "Debt / equity": 1.969,
+    "Dividend yield (%)": 87.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2026-03",
+        "value": 64642600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 70770200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 73681500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 15254200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 9767100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6140500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8880600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10429200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 12976200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6758000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5546400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7890500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8775400000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4381900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6137700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6994700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5886900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10182200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16591700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": null,
+  "netIncomeYoYGrowthPct": -32.37,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +5.46% based on the dashboard data.",
+    "3-month price return is +6.67% based on the dashboard data.",
+    "6-month price return is +6.19% based on the dashboard data."
+  ],
+  "risks": [
+    "RSI(14) is 72.4, indicating an extended/overbought momentum reading.",
+    "1-year price return is -1.24% based on the dashboard data.",
+    "Latest available quarterly net income is -32.4% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Revenue YoY could not be calculated because fewer than five quarterly observations were available.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CIPLA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CIPLA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CIPLA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CIPLA financials on Screener",
+      "url": "https://www.screener.in/company/CIPLA/"
+    }
+  ]
+}

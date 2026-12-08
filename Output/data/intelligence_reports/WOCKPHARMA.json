@@ -1,0 +1,170 @@
+{
+  "symbol": "WOCKPHARMA",
+  "companyName": "Wockhardt Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:27+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "WOCKPHARMA.NS",
+  "price": 2502.1001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 79.4997,
+    "20 EMA": 2225.6937,
+    "50 EMA": 2108.5493,
+    "200 EMA": 1862.94,
+    "1M %": 28.5105,
+    "3M %": 13.3198,
+    "6M %": 30.2567,
+    "1Y %": 83.9779,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 6.219,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 389736693760.0,
+    "Trailing P/E": 95.0912,
+    "Forward P/E": null,
+    "Price / book": 7.5734,
+    "Return on equity (%)": 7.8100000000000005,
+    "Profit margin (%)": 10.68,
+    "Operating margin (%)": 15.160000000000002,
+    "Debt / equity": 40.691,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 7380000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8880000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9650000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9290000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9690000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 450000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1080000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1430000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1330000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1090000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": -900000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 590000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1660000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1060000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 790000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 20210000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 22330000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22380000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1120000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2170000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3300000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 31.3,
+  "netIncomeYoYGrowthPct": -12.22,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +28.51% based on the dashboard data.",
+    "3-month price return is +13.32% based on the dashboard data.",
+    "6-month price return is +30.26% based on the dashboard data.",
+    "1-year price return is +83.98% based on the dashboard data.",
+    "Latest available quarterly revenue is +31.3% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 79.5, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly net income is -12.2% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "WOCKPHARMA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "WOCKPHARMA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=WOCKPHARMA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "WOCKPHARMA financials on Screener",
+      "url": "https://www.screener.in/company/WOCKPHARMA/"
+    }
+  ]
+}

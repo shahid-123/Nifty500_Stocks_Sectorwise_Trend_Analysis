@@ -1,0 +1,174 @@
+{
+  "symbol": "ENGINERSIN",
+  "companyName": "Engineers India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:02:07+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ENGINERSIN.NS",
+  "price": 302.1,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 43.5179,
+    "20 EMA": 299.0931,
+    "50 EMA": 288.792,
+    "200 EMA": 252.8112,
+    "1M %": 3.2115,
+    "3M %": 10.4902,
+    "6M %": 28.7379,
+    "1Y %": 52.1317,
+    "From 52W High %": -3.8131,
+    "20EMA Slope %": 1.2695,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 170214539264.0,
+    "Trailing P/E": 18.9756,
+    "Forward P/E": 20.7431,
+    "Price / book": 5.0937,
+    "Return on equity (%)": 29.68,
+    "Profit margin (%)": 23.73,
+    "Operating margin (%)": 20.8,
+    "Debt / equity": 0.468,
+    "Dividend yield (%)": 182.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 9212891000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12102413000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9262906000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8198422000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8241978000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-03",
+        "value": 2900733000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1410125000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1166527000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1624464000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 834866000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3471679000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1955340000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1579358000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1966711000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 221364000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 197738000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 168019000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 156389000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1386412000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 742322000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 877946000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1187604000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -10.54,
+  "netIncomeYoYGrowthPct": 135.57,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +3.21% based on the dashboard data.",
+    "3-month price return is +10.49% based on the dashboard data.",
+    "6-month price return is +28.74% based on the dashboard data.",
+    "1-year price return is +52.13% based on the dashboard data.",
+    "Latest available quarterly net income is +135.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 43.5, below the neutral 50 level.",
+    "Latest available quarterly revenue is -10.5% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ENGINERSIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ENGINERSIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ENGINERSIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ENGINERSIN financials on Screener",
+      "url": "https://www.screener.in/company/ENGINERSIN/"
+    }
+  ]
+}

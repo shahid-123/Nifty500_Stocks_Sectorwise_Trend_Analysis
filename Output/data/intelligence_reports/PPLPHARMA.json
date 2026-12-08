@@ -1,0 +1,170 @@
+{
+  "symbol": "PPLPHARMA",
+  "companyName": "Piramal Pharma Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:49+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PPLPHARMA.NS",
+  "price": 255.08,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.9744,
+    "20 EMA": 240.5877,
+    "50 EMA": 227.7643,
+    "200 EMA": 200.52,
+    "1M %": 6.5853,
+    "3M %": 16.1249,
+    "6M %": 52.9532,
+    "1Y %": 41.8293,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.8822,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 336520478720.0,
+    "Trailing P/E": null,
+    "Forward P/E": 61.7547,
+    "Price / book": 4.3478,
+    "Return on equity (%)": -2.58,
+    "Profit margin (%)": -2.1399999999999997,
+    "Operating margin (%)": 3.25,
+    "Debt / equity": 71.93,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 19337100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 21398700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 27517700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 22699200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 26170600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": -905800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -170100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2421300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -283500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1155900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": -817000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -1361900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -88200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -693900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 55800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 48564700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 56745800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 58728500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3689800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11998800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5450200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 35.34,
+  "netIncomeYoYGrowthPct": -93.17,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.0, above the neutral 50 level.",
+    "1-month price return is +6.59% based on the dashboard data.",
+    "3-month price return is +16.12% based on the dashboard data.",
+    "6-month price return is +52.95% based on the dashboard data.",
+    "1-year price return is +41.83% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.3% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -93.2% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PPLPHARMA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PPLPHARMA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PPLPHARMA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PPLPHARMA financials on Screener",
+      "url": "https://www.screener.in/company/PPLPHARMA/"
+    }
+  ]
+}

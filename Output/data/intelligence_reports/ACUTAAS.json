@@ -1,0 +1,170 @@
+{
+  "symbol": "ACUTAAS",
+  "companyName": "Acutaas Chemicals Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:01:08+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ACUTAAS.NS",
+  "price": 4337.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 76.186,
+    "20 EMA": 4012.5406,
+    "50 EMA": 3753.1308,
+    "200 EMA": 3096.5205,
+    "1M %": 14.5355,
+    "3M %": 36.417,
+    "6M %": 30.4042,
+    "1Y %": 154.1722,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.1519,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 351652839424.0,
+    "Trailing P/E": 80.4043,
+    "Forward P/E": 53.3132,
+    "Price / book": 18.9303,
+    "Return on equity (%)": 26.11,
+    "Profit margin (%)": 27.58,
+    "Operating margin (%)": 36.53,
+    "Debt / equity": 0.789,
+    "Dividend yield (%)": 6.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 2072372000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3931833000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4223519000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3296748000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4369164000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 427765000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1408305000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1744334000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1032498000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1632789000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 722406000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1079605000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1317608000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 742601000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1251692000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 129387000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 355959000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 151489000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1852243000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2155511000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2887674000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 110.83,
+  "netIncomeYoYGrowthPct": 73.27,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +14.54% based on the dashboard data.",
+    "3-month price return is +36.42% based on the dashboard data.",
+    "6-month price return is +30.40% based on the dashboard data.",
+    "1-year price return is +154.17% based on the dashboard data.",
+    "Latest available quarterly revenue is +110.8% year-on-year.",
+    "Latest available quarterly net income is +73.3% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 76.2, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ACUTAAS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ACUTAAS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ACUTAAS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ACUTAAS financials on Screener",
+      "url": "https://www.screener.in/company/ACUTAAS/"
+    }
+  ]
+}

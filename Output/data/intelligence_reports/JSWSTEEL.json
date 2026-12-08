@@ -1,0 +1,170 @@
+{
+  "symbol": "JSWSTEEL",
+  "companyName": "JSW Steel Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:03:30+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "JSWSTEEL.NS",
+  "price": 1346.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.4493,
+    "20 EMA": 1318.143,
+    "50 EMA": 1297.599,
+    "200 EMA": 1248.8532,
+    "1M %": -0.7516,
+    "3M %": 3.4485,
+    "6M %": 5.5013,
+    "1Y %": 16.558,
+    "From 52W High %": -0.7516,
+    "20EMA Slope %": 0.3489,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 3304598011904.0,
+    "Trailing P/E": 11.6363,
+    "Forward P/E": 17.8752,
+    "Price / book": 2.915,
+    "Return on equity (%)": 31.929999999999996,
+    "Profit margin (%)": 14.29,
+    "Operating margin (%)": 14.530000000000001,
+    "Debt / equity": 61.529,
+    "Dividend yield (%)": 53.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 424600000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 452190000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 497980000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 466620000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 536970000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 50390000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 41340000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 64860000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 72460000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 79200000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 21840000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 21390000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 163700000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 46510000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 52790000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1192220000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1190790000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 903570000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 110450000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 392450000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 66580000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 26.46,
+  "netIncomeYoYGrowthPct": 141.71,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.4, above the neutral 50 level.",
+    "3-month price return is +3.45% based on the dashboard data.",
+    "6-month price return is +5.50% based on the dashboard data.",
+    "1-year price return is +16.56% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.5% year-on-year.",
+    "Latest available quarterly net income is +141.7% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -0.75% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "JSWSTEEL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "JSWSTEEL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=JSWSTEEL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "JSWSTEEL financials on Screener",
+      "url": "https://www.screener.in/company/JSWSTEEL/"
+    }
+  ]
+}

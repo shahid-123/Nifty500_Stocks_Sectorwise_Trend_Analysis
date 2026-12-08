@@ -1,0 +1,179 @@
+{
+  "symbol": "EICHERMOT",
+  "companyName": "Eicher Motors Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:14+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "EICHERMOT.NS",
+  "price": 8110.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 66.2119,
+    "20 EMA": 7931.5285,
+    "50 EMA": 7700.3136,
+    "200 EMA": 7371.0498,
+    "1M %": 5.7435,
+    "3M %": 5.7091,
+    "6M %": 15.9113,
+    "1Y %": 13.6921,
+    "From 52W High %": -2.7111,
+    "20EMA Slope %": 1.4982,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 2263919624192.0,
+    "Trailing P/E": 37.9214,
+    "Forward P/E": 29.8896,
+    "Price / book": 8.7268,
+    "Return on equity (%)": 24.89,
+    "Profit margin (%)": 22.88,
+    "Operating margin (%)": 20.419999999999998,
+    "Debt / equity": 1.984,
+    "Dividend yield (%)": 101.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 60711900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 59998300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 59609300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 64887400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 72621300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 13123400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 13456200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12820200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13130700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14967100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 13694500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14206100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15199500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14625100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15733700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4581300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4457800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5139500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5146500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2189600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2491800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2342900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2799500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.62,
+  "netIncomeYoYGrowthPct": 14.89,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 66.2, above the neutral 50 level.",
+    "1-month price return is +5.74% based on the dashboard data.",
+    "3-month price return is +5.71% based on the dashboard data.",
+    "6-month price return is +15.91% based on the dashboard data.",
+    "1-year price return is +13.69% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.6% year-on-year.",
+    "Latest available quarterly net income is +14.9% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "EICHERMOT company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "EICHERMOT concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=EICHERMOT+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "EICHERMOT financials on Screener",
+      "url": "https://www.screener.in/company/EICHERMOT/"
+    }
+  ]
+}

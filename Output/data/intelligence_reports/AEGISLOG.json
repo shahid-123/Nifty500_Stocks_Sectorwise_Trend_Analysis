@@ -1,0 +1,178 @@
+{
+  "symbol": "AEGISLOG",
+  "companyName": "Aegis Logistics Limited",
+  "sector": "Energy",
+  "generatedAt": "2026-12-08T22:01:13+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "AEGISLOG.NS",
+  "price": 1408.6,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 73.4233,
+    "20 EMA": 1281.5484,
+    "50 EMA": 1273.7074,
+    "200 EMA": 1114.4144,
+    "1M %": 23.4423,
+    "3M %": 12.3554,
+    "6M %": 83.8143,
+    "1Y %": 91.1203,
+    "From 52W High %": -5.4059,
+    "20EMA Slope %": 4.5407,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 533643526144.0,
+    "Trailing P/E": 35.3982,
+    "Forward P/E": 34.7186,
+    "Price / book": 7.4098,
+    "Return on equity (%)": 17.27,
+    "Profit margin (%)": 14.99,
+    "Operating margin (%)": 21.25,
+    "Debt / equity": 51.01,
+    "Dividend yield (%)": 95.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 22940100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17254000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 25943900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 23568600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22133400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2385000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2443500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5714800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6606700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3790300000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1796300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1768300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4103700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4844400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2605900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 46060387000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 24387800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 41499368000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 47969100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 14107939000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7832500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 25116028000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 29993500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -3.52,
+  "netIncomeYoYGrowthPct": 45.07,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +23.44% based on the dashboard data.",
+    "3-month price return is +12.36% based on the dashboard data.",
+    "6-month price return is +83.81% based on the dashboard data.",
+    "1-year price return is +91.12% based on the dashboard data.",
+    "Latest available quarterly net income is +45.1% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 73.4, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly revenue is -3.5% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AEGISLOG company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AEGISLOG concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AEGISLOG+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AEGISLOG financials on Screener",
+      "url": "https://www.screener.in/company/AEGISLOG/"
+    }
+  ]
+}

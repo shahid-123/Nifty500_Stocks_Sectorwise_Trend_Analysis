@@ -1,0 +1,171 @@
+{
+  "symbol": "360ONE",
+  "companyName": "360 One Wam Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:15+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "360ONE.NS",
+  "price": 1228.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 59.7571,
+    "20 EMA": 1186.7385,
+    "50 EMA": 1140.3035,
+    "200 EMA": 1103.5261,
+    "1M %": 7.2489,
+    "3M %": 8.7923,
+    "6M %": 15.1746,
+    "1Y %": 8.4887,
+    "From 52W High %": -1.76,
+    "20EMA Slope %": 1.7618,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 541987176448.0,
+    "Trailing P/E": 42.1959,
+    "Forward P/E": 30.798,
+    "Price / book": 4.909,
+    "Return on equity (%)": 12.65,
+    "Profit margin (%)": 25.35,
+    "Operating margin (%)": 59.38,
+    "Debt / equity": 167.375,
+    "Dividend yield (%)": 110.00000000000001
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 6627800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8071300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8106800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8983200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9441800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2841200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3126400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3151000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4027700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4390800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2846700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3272800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2887400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3305300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3001100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 110255300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 157996300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 172028000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 7401900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5692400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3365800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 42.46,
+  "netIncomeYoYGrowthPct": 5.42,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.8, above the neutral 50 level.",
+    "1-month price return is +7.25% based on the dashboard data.",
+    "3-month price return is +8.79% based on the dashboard data.",
+    "6-month price return is +15.17% based on the dashboard data.",
+    "1-year price return is +8.49% based on the dashboard data.",
+    "Latest available quarterly revenue is +42.5% year-on-year.",
+    "Latest available quarterly net income is +5.4% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "360ONE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "360ONE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=360ONE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "360ONE financials on Screener",
+      "url": "https://www.screener.in/company/360ONE/"
+    }
+  ]
+}

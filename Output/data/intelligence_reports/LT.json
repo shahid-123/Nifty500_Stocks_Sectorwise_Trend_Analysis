@@ -1,0 +1,171 @@
+{
+  "symbol": "LT",
+  "companyName": "Larsen & Toubro Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:03:42+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "LT.NS",
+  "price": 4150.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 50.9161,
+    "20 EMA": 4099.4163,
+    "50 EMA": 4005.0909,
+    "200 EMA": 3924.5579,
+    "1M %": 0.7844,
+    "3M %": 3.7759,
+    "6M %": 4.9782,
+    "1Y %": 3.7723,
+    "From 52W High %": -5.1508,
+    "20EMA Slope %": 0.4456,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 5723690893312.0,
+    "Trailing P/E": 32.0444,
+    "Forward P/E": 23.0756,
+    "Price / book": 5.0638,
+    "Return on equity (%)": 17.87,
+    "Profit margin (%)": 5.79,
+    "Operating margin (%)": 10.5,
+    "Debt / equity": 105.287,
+    "Dividend yield (%)": 92.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 636789200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 714497000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 827621600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 679417400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 787499400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 52843600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 63450700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 74423100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 50842000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 58077400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 36171900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 32151100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 53256000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 41228500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 52021000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1324089200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1254970400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1403004300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 121870000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 153912400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 146203900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.67,
+  "netIncomeYoYGrowthPct": 43.82,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 50.9, above the neutral 50 level.",
+    "1-month price return is +0.78% based on the dashboard data.",
+    "3-month price return is +3.78% based on the dashboard data.",
+    "6-month price return is +4.98% based on the dashboard data.",
+    "1-year price return is +3.77% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.7% year-on-year.",
+    "Latest available quarterly net income is +43.8% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LT company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LT concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LT+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LT financials on Screener",
+      "url": "https://www.screener.in/company/LT/"
+    }
+  ]
+}

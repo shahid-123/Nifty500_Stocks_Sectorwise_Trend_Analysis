@@ -1,0 +1,170 @@
+{
+  "symbol": "INDIGO",
+  "companyName": "InterGlobe Aviation Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:03:13+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "INDIGO.NS",
+  "price": 5580.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.7886,
+    "20 EMA": 5482.0295,
+    "50 EMA": 5275.9389,
+    "200 EMA": 5059.3562,
+    "1M %": 1.8992,
+    "3M %": 11.5777,
+    "6M %": 24.5174,
+    "1Y %": 3.9009,
+    "From 52W High %": -5.4478,
+    "20EMA Slope %": 0.824,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 2194338480128.0,
+    "Trailing P/E": null,
+    "Forward P/E": 26.2293,
+    "Price / book": 43.932,
+    "Return on equity (%)": -60.12,
+    "Profit margin (%)": -4.37,
+    "Operating margin (%)": 7.57,
+    "Debt / equity": 1738.69,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 204963000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 234719000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 224384000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 245841000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 233638000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 28078000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 36986000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28134000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3794000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1664000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 21763000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5498000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -25363000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -2376000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -18786000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 668098000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 777492000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 873031000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 10731000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13239000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 23562000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 13.99,
+  "netIncomeYoYGrowthPct": -186.32,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.8, above the neutral 50 level.",
+    "1-month price return is +1.90% based on the dashboard data.",
+    "3-month price return is +11.58% based on the dashboard data.",
+    "6-month price return is +24.52% based on the dashboard data.",
+    "1-year price return is +3.90% based on the dashboard data.",
+    "Latest available quarterly revenue is +14.0% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -186.3% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "INDIGO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "INDIGO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=INDIGO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "INDIGO financials on Screener",
+      "url": "https://www.screener.in/company/INDIGO/"
+    }
+  ]
+}

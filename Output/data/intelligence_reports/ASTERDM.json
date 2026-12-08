@@ -1,0 +1,170 @@
+{
+  "symbol": "ASTERDM",
+  "companyName": "Aster DM Quality Care Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:03:27+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ASTERDM.NS",
+  "price": 767.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 54.5724,
+    "20 EMA": 747.9595,
+    "50 EMA": 735.9772,
+    "200 EMA": 720.4563,
+    "1M %": 7.551,
+    "3M %": -3.6008,
+    "6M %": 1.7241,
+    "1Y %": 21.2974,
+    "From 52W High %": -11.8087,
+    "20EMA Slope %": 1.0477,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 673683668992.0,
+    "Trailing P/E": 98.4415,
+    "Forward P/E": 44.0068,
+    "Price / book": 8.158,
+    "Return on equity (%)": 8.05,
+    "Profit margin (%)": 7.23,
+    "Operating margin (%)": 15.72,
+    "Debt / equity": 64.363,
+    "Dividend yield (%)": 39.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 10778700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11857600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11823800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13106800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 28292000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1441400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1435800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1653400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1950300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5137500000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 855200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 524500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1401700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 160600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2620200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 20177700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 22196600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 59403900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1645900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2280700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7761500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 162.48,
+  "netIncomeYoYGrowthPct": 206.38,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 54.6, above the neutral 50 level.",
+    "1-month price return is +7.55% based on the dashboard data.",
+    "6-month price return is +1.72% based on the dashboard data.",
+    "1-year price return is +21.30% based on the dashboard data.",
+    "Latest available quarterly revenue is +162.5% year-on-year.",
+    "Latest available quarterly net income is +206.4% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -3.60% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ASTERDM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ASTERDM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ASTERDM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ASTERDM financials on Screener",
+      "url": "https://www.screener.in/company/ASTERDM/"
+    }
+  ]
+}

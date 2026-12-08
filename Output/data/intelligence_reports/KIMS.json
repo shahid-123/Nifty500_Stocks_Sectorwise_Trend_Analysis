@@ -1,0 +1,178 @@
+{
+  "symbol": "KIMS",
+  "companyName": "Krishna Institute of Medical Sciences Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:03:47+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "KIMS.NS",
+  "price": 762.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.8031,
+    "20 EMA": 763.6788,
+    "50 EMA": 751.5182,
+    "200 EMA": 738.3265,
+    "1M %": 5.5187,
+    "3M %": -0.2158,
+    "6M %": -3.3019,
+    "1Y %": 8.3665,
+    "From 52W High %": -10.3156,
+    "20EMA Slope %": 0.8449,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 323404988416.0,
+    "Trailing P/E": 147.5096,
+    "Forward P/E": 50.7403,
+    "Price / book": 8.2055,
+    "Return on equity (%)": 5.7700000000000005,
+    "Profit margin (%)": 4.62,
+    "Operating margin (%)": 11.01,
+    "Debt / equity": 83.211,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 9607000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 9977000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10746000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11795000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13444000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1379000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1202000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1215000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1226000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1396000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 669000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 534000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 425000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 415000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 750000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 25616000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 31870000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 42529000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 35383000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 560000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 807000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 554000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 528000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 39.94,
+  "netIncomeYoYGrowthPct": 12.11,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +5.52% based on the dashboard data.",
+    "1-year price return is +8.37% based on the dashboard data.",
+    "Latest available quarterly revenue is +39.9% year-on-year.",
+    "Latest available quarterly net income is +12.1% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.8, below the neutral 50 level.",
+    "3-month price return is -0.22% based on the dashboard data.",
+    "6-month price return is -3.30% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "KIMS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "KIMS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=KIMS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "KIMS financials on Screener",
+      "url": "https://www.screener.in/company/KIMS/"
+    }
+  ]
+}

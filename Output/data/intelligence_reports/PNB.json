@@ -1,188 +1,165 @@
 {
   "symbol": "PNB",
-  "yahooTicker": "PNB.NS",
   "companyName": "Punjab National Bank",
-  "generatedAt": "2026-10-27T00:36:05+05:30",
-  "dataAsOf": "2026-10-23",
   "sector": "Financial Services",
-  "currency": "INR",
-  "price": 120.37,
+  "generatedAt": "2026-12-08T22:01:41+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PNB.NS",
+  "price": 151.8,
   "technical": {
-    "Sector": "Financial Services",
-    "Price": 120.3700027466,
     "Trend": "Uptrend",
-    "Strength Score": 6.4272617655,
-    "RSI 14": 71.7917747857,
-    "20 EMA": 117.5119672335,
-    "50 EMA": 115.6552488932,
-    "200 EMA": 112.0225160596,
-    "1M %": 1.7497883698,
-    "3M %": 9.2782579021,
-    "6M %": 9.9016508231,
-    "1Y %": 4.7793499672,
-    "From 52W High %": -6.4142156147,
-    "20EMA Slope %": 1.8921784892,
-    "Early Reversal": false,
-    "price_above_20ema": true,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 60.4161,
+    "20 EMA": 144.46,
+    "50 EMA": 133.946,
+    "200 EMA": 119.0039,
+    "1M %": 19.9526,
+    "3M %": 31.3149,
+    "6M %": 46.1994,
+    "1Y %": 28.3494,
+    "From 52W High %": -2.2726,
+    "20EMA Slope %": 2.2614,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1725090758656.0,
+    "Trailing P/E": 7.5617,
+    "Forward P/E": 8.1173,
+    "Price / book": 1.0721,
+    "Return on equity (%)": 15.06,
+    "Profit margin (%)": 38.78,
+    "Operating margin (%)": 47.79,
+    "Debt / equity": null,
+    "Dividend yield (%)": 198.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-09-30",
-        "value": 153270500000.0
+        "period": "2025-06",
+        "value": 161705100000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 153704500000.0
+        "period": "2025-12",
+        "value": 157382300000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 146592400000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 157382300000.0
+        "period": "2026-06",
+        "value": 153704500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 153270500000.0
       }
     ],
     "Operating income": [],
     "Net income": [
       {
-        "period": "2026-09-30",
-        "value": 58983700000.0
+        "period": "2025-06",
+        "value": 21198800000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 58147200000.0
+        "period": "2025-12",
+        "value": 55558900000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 55916400000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 55558900000.0
+        "period": "2026-06",
+        "value": 58147200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 58983700000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-09-30",
-        "value": 5.13
-      },
-      {
-        "period": "2026-06-30",
-        "value": 5.06
-      },
-      {
-        "period": "2026-03-31",
-        "value": 4.83
-      },
-      {
-        "period": "2025-12-31",
-        "value": 4.83
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-09-30",
-        "value": 1378357200000.0
+        "period": "2025-06",
+        "value": 934717800000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 1044828100000.0
+        "period": "2025-12",
+        "value": 1147583600000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 862682300000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 1147583600000.0
+        "period": "2026-06",
+        "value": 1044828100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1378357200000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-09-30",
-        "value": 1532160100000.0
+        "period": "2025-06",
+        "value": 1407397000000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 1632054200000.0
+        "period": "2025-12",
+        "value": 1510053200000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 1641219800000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 1510053200000.0
+        "period": "2026-06",
+        "value": 1632054200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1532160100000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 6.0902,
-    "Forward P/E": 6.5278,
-    "Price-to-book": 0.8634,
-    "Debt-to-equity": null,
-    "Return on equity (%)": 15.059,
-    "Profit margin (%)": 38.777,
-    "Operating margin (%)": 49.098,
-    "Market cap": 1389381812224.0,
-    "52-week high": 135.15,
-    "52-week low": 98.5
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-09-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-09-30",
-    "Operating income": null,
-    "Net income": "2026-09-30",
-    "Diluted EPS": "2026-09-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-09-30",
-    "Cash and equivalents": "2026-09-30",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": -2.61,
-  "netIncomeYoYGrowthPct": 6.16,
+  "revenueYoYGrowthPct": -5.22,
+  "netIncomeYoYGrowthPct": 178.24,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 20, 50 and 200 EMA values stored in the dashboard.",
-    "Latest available quarterly revenue is -2.6% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +6.2% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 60.4, above the neutral 50 level.",
+    "1-month price return is +19.95% based on the dashboard data.",
+    "3-month price return is +31.31% based on the dashboard data.",
+    "6-month price return is +46.20% based on the dashboard data.",
+    "1-year price return is +28.35% based on the dashboard data.",
+    "Latest available quarterly net income is +178.2% year-on-year."
   ],
   "risks": [
-    "RSI is at/above 70, which can indicate an extended move; confirm with price structure and volume.",
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "Latest available quarterly revenue is -5.2% year-on-year."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Punjab+National+Bank+PNB+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "PNB company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22PNB%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "PNB concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PNB+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Punjab+National+Bank+PNB+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "PNB financials on Screener",
+      "url": "https://www.screener.in/company/PNB/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

@@ -1,197 +1,171 @@
 {
   "symbol": "TECHM",
-  "yahooTicker": "TECHM.NS",
   "companyName": "Tech Mahindra Limited",
-  "generatedAt": "2026-10-27T00:35:52+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Information Technology",
-  "currency": "INR",
-  "price": 1790.0,
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:02:12+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "TECHM.NS",
+  "price": 963.05,
   "technical": {
-    "Sector": "Information Technology",
-    "Price": 1790.0,
     "Trend": "Uptrend",
-    "Strength Score": 22.1795446981,
-    "RSI 14": 75.6803693324,
-    "20 EMA": 1635.457667789,
-    "50 EMA": 1582.8142096205,
-    "200 EMA": 1506.2849407398,
-    "1M %": 15.9152668101,
-    "3M %": 16.0046750968,
-    "6M %": 30.2639733013,
-    "1Y %": 26.5342635841,
-    "From 52W High %": -1.6296533228,
-    "20EMA Slope %": 6.7274219256,
-    "Early Reversal": false,
-    "price_above_20ema": true,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 63.4598,
+    "20 EMA": 904.1454,
+    "50 EMA": 868.24,
+    "200 EMA": 790.3051,
+    "1M %": 5.1939,
+    "3M %": 24.1705,
+    "6M %": 34.3103,
+    "1Y %": 26.8458,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.3455,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1789498097664.0,
+    "Trailing P/E": 15.4042,
+    "Forward P/E": 10.7537,
+    "Price / book": 2.8618,
+    "Return on equity (%)": 19.189999999999998,
+    "Profit margin (%)": 9.01,
+    "Operating margin (%)": 14.09,
+    "Debt / equity": 7.249,
+    "Dividend yield (%)": 265.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-09-30",
-        "value": 161802000000.0
+        "period": "2025-06",
+        "value": 133512000000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 157119000000.0
+        "period": "2025-12",
+        "value": 143932000000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 150761000000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 143932000000.0
+        "period": "2026-06",
+        "value": 157119000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 161802000000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-09-30",
-        "value": 23871000000.0
+        "period": "2025-06",
+        "value": 14771000000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 22639000000.0
+        "period": "2025-12",
+        "value": 18919000000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 20842000000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 18919000000.0
+        "period": "2026-06",
+        "value": 22639000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 23871000000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-09-30",
-        "value": 15856000000.0
+        "period": "2025-06",
+        "value": 11406000000.0
       },
       {
-        "period": "2026-06-30",
-        "value": 14651000000.0
+        "period": "2025-12",
+        "value": 11220000000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 13538000000.0
       },
       {
-        "period": "2025-12-31",
-        "value": 11220000000.0
+        "period": "2026-06",
+        "value": 14651000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15856000000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-09-30",
-        "value": 17.84
-      },
-      {
-        "period": "2026-06-30",
-        "value": 16.5
-      },
-      {
-        "period": "2026-03-31",
-        "value": 15.24
-      },
-      {
-        "period": "2025-12-31",
-        "value": 12.64
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-09-30",
-        "value": 21835000000.0
+        "period": "2025-03",
+        "value": 20252000000.0
       },
       {
-        "period": "2026-03-31",
+        "period": "2026-03",
         "value": 21862000000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 20252000000.0
+        "period": "2026-09",
+        "value": 21835000000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-09-30",
-        "value": 78637000000.0
+        "period": "2025-03",
+        "value": 43185000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 84255000000.0
+        "period": "2026-03",
+        "value": 50461000000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 74070000000.0
+        "period": "2026-09",
+        "value": 47198000000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 28.8492,
-    "Forward P/E": 20.1016,
-    "Price-to-book": 5.3597,
-    "Debt-to-equity": 0.07249,
-    "Return on equity (%)": 19.186,
-    "Profit margin (%)": 9.006,
-    "Operating margin (%)": 14.753,
-    "Market cap": 1759468060672.0,
-    "52-week high": 1854.0,
-    "52-week low": 1304.1
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-09-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-09-30",
-    "Operating income": "2026-09-30",
-    "Net income": "2026-09-30",
-    "Diluted EPS": "2026-09-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-09-30",
-    "Cash and equivalents": "2026-09-30",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 12.42,
-  "netIncomeYoYGrowthPct": 41.32,
+  "revenueYoYGrowthPct": 21.19,
+  "netIncomeYoYGrowthPct": 39.01,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 20, 50 and 200 EMA values stored in the dashboard.",
-    "Latest available quarterly revenue is +12.4% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +41.3% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 63.5, above the neutral 50 level.",
+    "1-month price return is +5.19% based on the dashboard data.",
+    "3-month price return is +24.17% based on the dashboard data.",
+    "6-month price return is +34.31% based on the dashboard data.",
+    "1-year price return is +26.85% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.2% year-on-year.",
+    "Latest available quarterly net income is +39.0% year-on-year."
   ],
   "risks": [
-    "RSI is at/above 70, which can indicate an extended move; confirm with price structure and volume.",
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Tech+Mahindra+Limited+TECHM+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "TECHM company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22TECHM%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "TECHM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TECHM+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Tech+Mahindra+Limited+TECHM+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "TECHM financials on Screener",
+      "url": "https://www.screener.in/company/TECHM/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

@@ -1,0 +1,171 @@
+{
+  "symbol": "GLAND",
+  "companyName": "Gland Pharma Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:20+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "GLAND.NS",
+  "price": 3452.3,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 55.0456,
+    "20 EMA": 3343.7631,
+    "50 EMA": 3174.5999,
+    "200 EMA": 2617.9094,
+    "1M %": 8.9294,
+    "3M %": 16.071,
+    "6M %": 53.0304,
+    "1Y %": 98.5831,
+    "From 52W High %": -1.5541,
+    "20EMA Slope %": 2.3158,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 564993458176.0,
+    "Trailing P/E": 45.6825,
+    "Forward P/E": 34.7527,
+    "Price / book": 5.2874,
+    "Return on equity (%)": 12.21,
+    "Profit margin (%)": 17.47,
+    "Operating margin (%)": 20.69,
+    "Debt / equity": 2.351,
+    "Dividend yield (%)": 57.99999999999999
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 15056220000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 16953630000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17427900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 18002710000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18335880000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2667100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3272310000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4043600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3781090000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3690320000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2154820000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2614750000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3666750000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3169590000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2907560000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 3137330000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2835900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2511810000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 25561940000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33590800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 34411640000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 21.78,
+  "netIncomeYoYGrowthPct": 34.93,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 55.0, above the neutral 50 level.",
+    "1-month price return is +8.93% based on the dashboard data.",
+    "3-month price return is +16.07% based on the dashboard data.",
+    "6-month price return is +53.03% based on the dashboard data.",
+    "1-year price return is +98.58% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.8% year-on-year.",
+    "Latest available quarterly net income is +34.9% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GLAND company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GLAND concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GLAND+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GLAND financials on Screener",
+      "url": "https://www.screener.in/company/GLAND/"
+    }
+  ]
+}

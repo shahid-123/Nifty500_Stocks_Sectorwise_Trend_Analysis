@@ -1,0 +1,165 @@
+{
+  "symbol": "BANKINDIA",
+  "companyName": "Bank of India",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:02+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BANKINDIA.NS",
+  "price": 175.29,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 74.9664,
+    "20 EMA": 158.7765,
+    "50 EMA": 149.4965,
+    "200 EMA": 141.9366,
+    "1M %": 26.4992,
+    "3M %": 23.4263,
+    "6M %": 23.9149,
+    "1Y %": 26.4873,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.6939,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 801588248576.0,
+    "Trailing P/E": 6.4072,
+    "Forward P/E": 6.7415,
+    "Price / book": 0.8521,
+    "Return on equity (%)": 14.069999999999999,
+    "Profit margin (%)": 35.74,
+    "Operating margin (%)": 46.39,
+    "Debt / equity": null,
+    "Dividend yield (%)": 265.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 83567900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 88749700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 100683000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 95564400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 98745500000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 18295600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 28122900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 30877600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 33025800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 33088200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 1276950900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1061082400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1066258884000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1153757500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1219659800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 1047724100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 795113600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 995893806000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1022475000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1119819900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.16,
+  "netIncomeYoYGrowthPct": 80.85,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +26.50% based on the dashboard data.",
+    "3-month price return is +23.43% based on the dashboard data.",
+    "6-month price return is +23.91% based on the dashboard data.",
+    "1-year price return is +26.49% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.2% year-on-year.",
+    "Latest available quarterly net income is +80.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 75.0, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BANKINDIA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BANKINDIA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BANKINDIA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BANKINDIA financials on Screener",
+      "url": "https://www.screener.in/company/BANKINDIA/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "HEROMOTOCO",
+  "companyName": "Hero MotoCorp Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:51+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "HEROMOTOCO.NS",
+  "price": 5415.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.2262,
+    "20 EMA": 5452.0311,
+    "50 EMA": 5372.2695,
+    "200 EMA": 5234.7133,
+    "1M %": -1.7776,
+    "3M %": 2.7514,
+    "6M %": 13.6432,
+    "1Y %": -11.7904,
+    "From 52W High %": -11.7904,
+    "20EMA Slope %": -0.6388,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1115902181376.0,
+    "Trailing P/E": 18.605,
+    "Forward P/E": 17.31,
+    "Price / book": 4.767,
+    "Return on equity (%)": 26.93,
+    "Profit margin (%)": 11.200000000000001,
+    "Operating margin (%)": 12.389999999999999,
+    "Debt / equity": 6.007,
+    "Dividend yield (%)": 342.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 122183900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 124868200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 129782800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 131263500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 149705000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 16537700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 16276100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17014700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15262800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17652400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 13088900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12675500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14600000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14123600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18613300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 6999300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7180700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7786100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14188000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3835500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2971800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6867100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10209300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 22.52,
+  "netIncomeYoYGrowthPct": 42.21,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.2, above the neutral 50 level.",
+    "3-month price return is +2.75% based on the dashboard data.",
+    "6-month price return is +13.64% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.5% year-on-year.",
+    "Latest available quarterly net income is +42.2% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -1.78% based on the dashboard data.",
+    "1-year price return is -11.79% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "HEROMOTOCO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "HEROMOTOCO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=HEROMOTOCO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "HEROMOTOCO financials on Screener",
+      "url": "https://www.screener.in/company/HEROMOTOCO/"
+    }
+  ]
+}

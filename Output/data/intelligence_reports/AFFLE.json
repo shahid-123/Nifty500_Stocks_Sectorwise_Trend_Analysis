@@ -1,0 +1,170 @@
+{
+  "symbol": "AFFLE",
+  "companyName": "Affle 3i Limited",
+  "sector": "Communication Services",
+  "generatedAt": "2026-12-08T22:03:41+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "AFFLE.NS",
+  "price": 1628.7,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 69.368,
+    "20 EMA": 1598.7876,
+    "50 EMA": 1560.9673,
+    "200 EMA": 1558.9253,
+    "1M %": 3.0823,
+    "3M %": 0.3388,
+    "6M %": 10.3381,
+    "1Y %": -0.2511,
+    "From 52W High %": -10.6043,
+    "20EMA Slope %": 1.0313,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 230305579008.0,
+    "Trailing P/E": 45.7347,
+    "Forward P/E": 32.5894,
+    "Price / book": 5.3296,
+    "Return on equity (%)": 13.28,
+    "Profit margin (%)": 16.72,
+    "Operating margin (%)": 17.95,
+    "Debt / equity": 0.124,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 6207400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7174740000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7243770000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7471640000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7835930000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1138530000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1298520000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1277490000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1334180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1402310000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1055000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1193240000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1195140000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1284390000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1297990000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 820950000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 148090000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 52570000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 10474810000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12074350000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17544310000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 26.24,
+  "netIncomeYoYGrowthPct": 23.03,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 69.4, above the neutral 50 level.",
+    "1-month price return is +3.08% based on the dashboard data.",
+    "3-month price return is +0.34% based on the dashboard data.",
+    "6-month price return is +10.34% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.2% year-on-year.",
+    "Latest available quarterly net income is +23.0% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -0.25% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AFFLE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AFFLE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AFFLE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AFFLE financials on Screener",
+      "url": "https://www.screener.in/company/AFFLE/"
+    }
+  ]
+}

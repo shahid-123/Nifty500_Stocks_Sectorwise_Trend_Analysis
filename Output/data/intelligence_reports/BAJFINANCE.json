@@ -1,0 +1,157 @@
+{
+  "symbol": "BAJFINANCE",
+  "companyName": "Bajaj Finance Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:23+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BAJFINANCE.NS",
+  "price": 1087.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 46.0051,
+    "20 EMA": 1075.5973,
+    "50 EMA": 1046.3148,
+    "200 EMA": 1001.6778,
+    "1M %": 0.0138,
+    "3M %": 2.6321,
+    "6M %": 23.0703,
+    "1Y %": 4.4454,
+    "From 52W High %": -6.1184,
+    "20EMA Slope %": 0.3682,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 6848262963200.0,
+    "Trailing P/E": 31.0667,
+    "Forward P/E": 21.3951,
+    "Price / book": 5.4583,
+    "Return on equity (%)": 19.03,
+    "Profit margin (%)": 43.75,
+    "Operating margin (%)": 60.07,
+    "Debt / equity": 342.416,
+    "Dividend yield (%)": 50.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 121460600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 128665400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 131626600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 141708900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 149647600000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 48753600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 39778500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 54645700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 59857500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 62662000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2753601500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3276351200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3528467100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4322281600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 65414800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 120007200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 40161800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 155780000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.21,
+  "netIncomeYoYGrowthPct": 28.53,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +0.01% based on the dashboard data.",
+    "3-month price return is +2.63% based on the dashboard data.",
+    "6-month price return is +23.07% based on the dashboard data.",
+    "1-year price return is +4.45% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.2% year-on-year.",
+    "Latest available quarterly net income is +28.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 46.0, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BAJFINANCE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BAJFINANCE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BAJFINANCE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BAJFINANCE financials on Screener",
+      "url": "https://www.screener.in/company/BAJFINANCE/"
+    }
+  ]
+}

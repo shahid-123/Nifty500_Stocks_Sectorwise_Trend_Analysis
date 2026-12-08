@@ -1,0 +1,170 @@
+{
+  "symbol": "BEML",
+  "companyName": "BEML Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:01:42+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BEML.NS",
+  "price": 2435.3999,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 80.4005,
+    "20 EMA": 2206.6339,
+    "50 EMA": 2089.8245,
+    "200 EMA": 1924.6648,
+    "1M %": 24.6877,
+    "3M %": 16.81,
+    "6M %": 40.5634,
+    "1Y %": 43.6307,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.6515,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 205515603968.0,
+    "Trailing P/E": 35.422,
+    "Forward P/E": 34.3185,
+    "Price / book": 7.1558,
+    "Return on equity (%)": 5.7700000000000005,
+    "Profit margin (%)": 3.35,
+    "Operating margin (%)": 5.45,
+    "Debt / equity": 21.949,
+    "Dividend yield (%)": 70.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 6339900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10832700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17941700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8196200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11916100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": -690500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -176500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2490400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -214300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 560900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 482600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -223800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1798200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -270100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 333300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 3171561000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6966436000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6304900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 43789000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 67719000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 60900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 87.95,
+  "netIncomeYoYGrowthPct": -30.94,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +24.69% based on the dashboard data.",
+    "3-month price return is +16.81% based on the dashboard data.",
+    "6-month price return is +40.56% based on the dashboard data.",
+    "1-year price return is +43.63% based on the dashboard data.",
+    "Latest available quarterly revenue is +88.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 80.4, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly net income is -30.9% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BEML company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BEML concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BEML+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BEML financials on Screener",
+      "url": "https://www.screener.in/company/BEML/"
+    }
+  ]
+}

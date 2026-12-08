@@ -1,0 +1,166 @@
+{
+  "symbol": "SBIN",
+  "companyName": "State Bank of India",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:51+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SBIN.NS",
+  "price": 1129.8,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.5546,
+    "20 EMA": 1104.9185,
+    "50 EMA": 1058.5474,
+    "200 EMA": 1015.2031,
+    "1M %": 10.9278,
+    "3M %": 12.3173,
+    "6M %": 15.5569,
+    "1Y %": 18.3906,
+    "From 52W High %": -6.3231,
+    "20EMA Slope %": 1.3784,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 10365983260672.0,
+    "Trailing P/E": 11.4627,
+    "Forward P/E": 10.5583,
+    "Price / book": 1.5435,
+    "Return on equity (%)": 14.67,
+    "Profit margin (%)": 23.04,
+    "Operating margin (%)": 30.25,
+    "Debt / equity": null,
+    "Dividend yield (%)": 154.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 674941400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 714499700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 679578600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 718551100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 705974800000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 212014700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 213171100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 196428700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 241130000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 253611600000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 5861700400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6853876200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7268922204000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8203340400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7412907700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 3901819100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3133929800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6671134748000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3495064800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3541458300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 4.6,
+  "netIncomeYoYGrowthPct": 19.62,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 58.6, above the neutral 50 level.",
+    "1-month price return is +10.93% based on the dashboard data.",
+    "3-month price return is +12.32% based on the dashboard data.",
+    "6-month price return is +15.56% based on the dashboard data.",
+    "1-year price return is +18.39% based on the dashboard data.",
+    "Latest available quarterly revenue is +4.6% year-on-year.",
+    "Latest available quarterly net income is +19.6% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SBIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SBIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SBIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SBIN financials on Screener",
+      "url": "https://www.screener.in/company/SBIN/"
+    }
+  ]
+}

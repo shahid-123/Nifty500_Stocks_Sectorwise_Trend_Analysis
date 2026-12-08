@@ -1,0 +1,171 @@
+{
+  "symbol": "MCX",
+  "companyName": "Multi Commodity Exchange of India Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:01:18+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MCX.NS",
+  "price": 4072.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 63.8198,
+    "20 EMA": 3787.1109,
+    "50 EMA": 3536.794,
+    "200 EMA": 3000.719,
+    "1M %": 15.4195,
+    "3M %": 22.2749,
+    "6M %": 46.0457,
+    "1Y %": 97.3304,
+    "From 52W High %": -0.98,
+    "20EMA Slope %": 4.5648,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1047580049408.0,
+    "Trailing P/E": 71.0145,
+    "Forward P/E": 47.68,
+    "Price / book": 21.054,
+    "Return on equity (%)": 44.39,
+    "Profit margin (%)": 55.93,
+    "Operating margin (%)": 73.1,
+    "Debt / equity": 0.182,
+    "Dividend yield (%)": 20.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 3732100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6656200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8889400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7020000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7996600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2243600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4732500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6470500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4732800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5887100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2031900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4011200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5297700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4134400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4545700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 10100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 47600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 90800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3386100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8197600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4504300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 114.27,
+  "netIncomeYoYGrowthPct": 123.72,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 63.8, above the neutral 50 level.",
+    "1-month price return is +15.42% based on the dashboard data.",
+    "3-month price return is +22.27% based on the dashboard data.",
+    "6-month price return is +46.05% based on the dashboard data.",
+    "1-year price return is +97.33% based on the dashboard data.",
+    "Latest available quarterly revenue is +114.3% year-on-year.",
+    "Latest available quarterly net income is +123.7% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MCX company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MCX concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MCX+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MCX financials on Screener",
+      "url": "https://www.screener.in/company/MCX/"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "symbol": "ETERNAL",
+  "companyName": "Eternal Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:02:03+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ETERNAL.NS",
+  "price": 379.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 55.0447,
+    "20 EMA": 366.1103,
+    "50 EMA": 349.6097,
+    "200 EMA": 309.7068,
+    "1M %": 4.3646,
+    "3M %": 18.1421,
+    "6M %": 47.7583,
+    "1Y %": 29.617,
+    "From 52W High %": -0.7334,
+    "20EMA Slope %": 1.584,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 3495326646272.0,
+    "Trailing P/E": 715.8491,
+    "Forward P/E": 121.5589,
+    "Price / book": 10.8313,
+    "Return on equity (%)": 1.59,
+    "Profit margin (%)": 0.63,
+    "Operating margin (%)": 0.16,
+    "Debt / equity": 18.412,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 71670000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 163150000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 172920000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 202110000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 241380000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": -1990000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -710000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 180000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 480000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1270000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 250000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1020000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1740000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 920000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1250000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 20450000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 45920000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 57570000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 6660000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9930000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4670000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 236.79,
+  "netIncomeYoYGrowthPct": 400.0,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 55.0, above the neutral 50 level.",
+    "1-month price return is +4.36% based on the dashboard data.",
+    "3-month price return is +18.14% based on the dashboard data.",
+    "6-month price return is +47.76% based on the dashboard data.",
+    "1-year price return is +29.62% based on the dashboard data.",
+    "Latest available quarterly revenue is +236.8% year-on-year.",
+    "Latest available quarterly net income is +400.0% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ETERNAL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ETERNAL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ETERNAL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ETERNAL financials on Screener",
+      "url": "https://www.screener.in/company/ETERNAL/"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "symbol": "RADICO",
+  "companyName": "Radico Khaitan Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:02:14+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "RADICO.NS",
+  "price": 4652.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 48.9348,
+    "20 EMA": 4594.6123,
+    "50 EMA": 4506.5441,
+    "200 EMA": 3992.655,
+    "1M %": 3.0298,
+    "3M %": 4.6805,
+    "6M %": 33.5641,
+    "1Y %": 45.6111,
+    "From 52W High %": -3.2567,
+    "20EMA Slope %": 0.1811,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 632160387072.0,
+    "Trailing P/E": 79.3608,
+    "Forward P/E": 56.8434,
+    "Price / book": 17.2262,
+    "Return on equity (%)": 23.96,
+    "Profit margin (%)": 12.29,
+    "Operating margin (%)": 16.61,
+    "Debt / equity": 10.744,
+    "Dividend yield (%)": 19.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 15060406000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 15467455000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15037127000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 16836905000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17451037000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1959113000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2299918000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2423029000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3076985000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3140862000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1305214000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1549330000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1794643000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2296014000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2323469000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 11025691000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7988163000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6523854000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 401693000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 702582000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 538499000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 15.87,
+  "netIncomeYoYGrowthPct": 78.01,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +3.03% based on the dashboard data.",
+    "3-month price return is +4.68% based on the dashboard data.",
+    "6-month price return is +33.56% based on the dashboard data.",
+    "1-year price return is +45.61% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.9% year-on-year.",
+    "Latest available quarterly net income is +78.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 48.9, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "RADICO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "RADICO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=RADICO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "RADICO financials on Screener",
+      "url": "https://www.screener.in/company/RADICO/"
+    }
+  ]
+}

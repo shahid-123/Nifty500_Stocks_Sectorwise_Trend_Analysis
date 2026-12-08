@@ -1,0 +1,192 @@
+{
+  "symbol": "LENSKART",
+  "companyName": "Lenskart Solutions Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:47+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "LENSKART.NS",
+  "price": 719.6,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 43.155,
+    "20 EMA": 716.8496,
+    "50 EMA": 694.322,
+    "200 EMA": 598.4953,
+    "1M %": -0.7106,
+    "3M %": 4.593,
+    "6M %": 42.0871,
+    "1Y %": 72.4832,
+    "From 52W High %": -3.325,
+    "20EMA Slope %": 0.2699,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1249642545152.0,
+    "Trailing P/E": 159.9335,
+    "Forward P/E": 95.5282,
+    "Price / book": 13.412,
+    "Return on equity (%)": 10.02,
+    "Profit margin (%)": 7.51,
+    "Operating margin (%)": 10.54,
+    "Debt / equity": 36.58,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 20961400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23077310000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 25157090000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27141800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 28450300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1609700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1937980000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2509150000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2838500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3013800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1022200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1310290000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2002850000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2218400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2270800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-09",
+        "value": 3775140000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-09",
+        "value": -1491160000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-09",
+        "value": 2283980000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 25727730000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 28577930000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 30965960000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 34554000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 6542190000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 8921410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9732980000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12614700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 35.73,
+  "netIncomeYoYGrowthPct": 122.15,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +4.59% based on the dashboard data.",
+    "6-month price return is +42.09% based on the dashboard data.",
+    "1-year price return is +72.48% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.7% year-on-year.",
+    "Latest available quarterly net income is +122.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 43.2, below the neutral 50 level.",
+    "1-month price return is -0.71% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LENSKART company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LENSKART concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LENSKART+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LENSKART financials on Screener",
+      "url": "https://www.screener.in/company/LENSKART/"
+    }
+  ]
+}

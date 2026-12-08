@@ -1,0 +1,170 @@
+{
+  "symbol": "SONACOMS",
+  "companyName": "Sona BLW Precision Forgings Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:01:15+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SONACOMS.NS",
+  "price": 979.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 72.818,
+    "20 EMA": 915.245,
+    "50 EMA": 871.4554,
+    "200 EMA": 729.0597,
+    "1M %": 8.7778,
+    "3M %": 24.2386,
+    "6M %": 63.016,
+    "1Y %": 99.8652,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.2402,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 611906093056.0,
+    "Trailing P/E": 81.475,
+    "Forward P/E": 55.7311,
+    "Price / book": 9.5013,
+    "Return on equity (%)": 11.88,
+    "Profit margin (%)": 14.099999999999998,
+    "Operating margin (%)": 17.49,
+    "Debt / equity": 10.085,
+    "Dividend yield (%)": 37.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 8539070000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11997620000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12574970000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 13012010000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15358400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1385650000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2210690000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2215810000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2165540000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2667510000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1247130000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1507750000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1919150000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1804680000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2234040000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2022360000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4422870000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6624180000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 10467140000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1505520000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1080360000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 79.86,
+  "netIncomeYoYGrowthPct": 79.13,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +8.78% based on the dashboard data.",
+    "3-month price return is +24.24% based on the dashboard data.",
+    "6-month price return is +63.02% based on the dashboard data.",
+    "1-year price return is +99.87% based on the dashboard data.",
+    "Latest available quarterly revenue is +79.9% year-on-year.",
+    "Latest available quarterly net income is +79.1% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 72.8, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SONACOMS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SONACOMS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SONACOMS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SONACOMS financials on Screener",
+      "url": "https://www.screener.in/company/SONACOMS/"
+    }
+  ]
+}

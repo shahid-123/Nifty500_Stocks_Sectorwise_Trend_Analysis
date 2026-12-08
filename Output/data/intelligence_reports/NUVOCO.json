@@ -1,0 +1,170 @@
+{
+  "symbol": "NUVOCO",
+  "companyName": "Nuvoco Vistas Corporation Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:03:46+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "NUVOCO.NS",
+  "price": 348.95,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.3649,
+    "20 EMA": 352.4702,
+    "50 EMA": 344.0911,
+    "200 EMA": 337.8109,
+    "1M %": 1.7347,
+    "3M %": 1.1156,
+    "6M %": 9.3373,
+    "1Y %": -0.6265,
+    "From 52W High %": -7.5017,
+    "20EMA Slope %": 0.6794,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 125540392960.0,
+    "Trailing P/E": 30.3017,
+    "Forward P/E": 20.493,
+    "Price / book": 1.3254,
+    "Return on equity (%)": 4.22,
+    "Profit margin (%)": 3.4799999999999995,
+    "Operating margin (%)": 8.74,
+    "Debt / equity": 53.279,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 28727000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 27012700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33067500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 31287100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 27899700000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 3039300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1604300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3596600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3426900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1770500000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1331600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 490500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1408100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1597600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 652800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 40737900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 49161000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 55680800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1766600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 881100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1764300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -2.88,
+  "netIncomeYoYGrowthPct": -50.98,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.4, above the neutral 50 level.",
+    "1-month price return is +1.73% based on the dashboard data.",
+    "3-month price return is +1.12% based on the dashboard data.",
+    "6-month price return is +9.34% based on the dashboard data."
+  ],
+  "risks": [
+    "1-year price return is -0.63% based on the dashboard data.",
+    "Latest available quarterly revenue is -2.9% year-on-year.",
+    "Latest available quarterly net income is -51.0% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "NUVOCO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "NUVOCO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=NUVOCO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "NUVOCO financials on Screener",
+      "url": "https://www.screener.in/company/NUVOCO/"
+    }
+  ]
+}

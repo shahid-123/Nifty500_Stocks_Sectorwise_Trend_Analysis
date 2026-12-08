@@ -1,0 +1,179 @@
+{
+  "symbol": "HONASA",
+  "companyName": "Honasa Consumer Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-08T22:01:22+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "HONASA.NS",
+  "price": 542.4,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 64.2535,
+    "20 EMA": 519.9592,
+    "50 EMA": 493.9928,
+    "200 EMA": 427.2916,
+    "1M %": 16.295,
+    "3M %": 15.675,
+    "6M %": 31.1649,
+    "1Y %": 98.5005,
+    "From 52W High %": -2.2174,
+    "20EMA Slope %": 2.91,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 176174989312.0,
+    "Trailing P/E": 63.3744,
+    "Forward P/E": 48.2625,
+    "Price / book": 11.8574,
+    "Return on equity (%)": 20.560000000000002,
+    "Profit margin (%)": 10.299999999999999,
+    "Operating margin (%)": 11.020000000000001,
+    "Debt / equity": 8.662,
+    "Dividend yield (%)": 55.00000000000001
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5380630000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6015410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6570840000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7559460000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7311870000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 359020000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 544590000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 664070000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 996980000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 819400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 392270000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 502000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 691930000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 902490000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 730980000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1364000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1421340000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1353460000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1287130000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 329670000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 260970000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1192240000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1188600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 35.89,
+  "netIncomeYoYGrowthPct": 86.35,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 64.3, above the neutral 50 level.",
+    "1-month price return is +16.30% based on the dashboard data.",
+    "3-month price return is +15.68% based on the dashboard data.",
+    "6-month price return is +31.16% based on the dashboard data.",
+    "1-year price return is +98.50% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.9% year-on-year.",
+    "Latest available quarterly net income is +86.3% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "HONASA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "HONASA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=HONASA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "HONASA financials on Screener",
+      "url": "https://www.screener.in/company/HONASA/"
+    }
+  ]
+}

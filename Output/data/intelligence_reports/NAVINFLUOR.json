@@ -1,0 +1,170 @@
+{
+  "symbol": "NAVINFLUOR",
+  "companyName": "Navin Fluorine International Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:01:14+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "NAVINFLUOR.NS",
+  "price": 11049.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 71.7775,
+    "20 EMA": 10145.0214,
+    "50 EMA": 9382.0308,
+    "200 EMA": 7883.7678,
+    "1M %": 22.6304,
+    "3M %": 28.5415,
+    "6M %": 57.4458,
+    "1Y %": 91.8291,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.5431,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 585693724672.0,
+    "Trailing P/E": 64.3324,
+    "Forward P/E": 52.254,
+    "Price / book": 13.1175,
+    "Return on equity (%)": 22.58,
+    "Profit margin (%)": 22.400000000000002,
+    "Operating margin (%)": 30.570000000000004,
+    "Debt / equity": 27.964,
+    "Dividend yield (%)": 14.000000000000002
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 7254000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8923700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9377100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10450800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11907400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1715500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2714100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2799300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3153900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3646800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1171600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1854000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2126200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2433100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2692300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 14667400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12721000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12478600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 196800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 225500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 485000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 64.15,
+  "netIncomeYoYGrowthPct": 129.8,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +22.63% based on the dashboard data.",
+    "3-month price return is +28.54% based on the dashboard data.",
+    "6-month price return is +57.45% based on the dashboard data.",
+    "1-year price return is +91.83% based on the dashboard data.",
+    "Latest available quarterly revenue is +64.2% year-on-year.",
+    "Latest available quarterly net income is +129.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 71.8, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "NAVINFLUOR company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "NAVINFLUOR concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=NAVINFLUOR+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "NAVINFLUOR financials on Screener",
+      "url": "https://www.screener.in/company/NAVINFLUOR/"
+    }
+  ]
+}

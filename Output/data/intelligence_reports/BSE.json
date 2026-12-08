@@ -1,0 +1,179 @@
+{
+  "symbol": "BSE",
+  "companyName": "BSE Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:22+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BSE.NS",
+  "price": 4078.8999,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 60.6543,
+    "20 EMA": 3895.2891,
+    "50 EMA": 3694.5901,
+    "200 EMA": 3407.8814,
+    "1M %": 7.3395,
+    "3M %": 18.3594,
+    "6M %": 5.4032,
+    "1Y %": 45.2341,
+    "From 52W High %": -7.1232,
+    "20EMA Slope %": 2.9791,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1644010536960.0,
+    "Trailing P/E": 54.1032,
+    "Forward P/E": 42.3545,
+    "Price / book": 18.0576,
+    "Return on equity (%)": 38.67,
+    "Profit margin (%)": 49.75,
+    "Operating margin (%)": 78.53,
+    "Debt / equity": 0.0,
+    "Dividend yield (%)": 25.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 10683900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12441000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15635100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15660200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14326600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 6478000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6873100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10065700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10034200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9269900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 5584300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6018100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7973300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8740200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8091500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 32600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 264200000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 8624100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1130400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8849600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 34.1,
+  "netIncomeYoYGrowthPct": 44.9,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 60.7, above the neutral 50 level.",
+    "1-month price return is +7.34% based on the dashboard data.",
+    "3-month price return is +18.36% based on the dashboard data.",
+    "6-month price return is +5.40% based on the dashboard data.",
+    "1-year price return is +45.23% based on the dashboard data.",
+    "Latest available quarterly revenue is +34.1% year-on-year.",
+    "Latest available quarterly net income is +44.9% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BSE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BSE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BSE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BSE financials on Screener",
+      "url": "https://www.screener.in/company/BSE/"
+    }
+  ]
+}

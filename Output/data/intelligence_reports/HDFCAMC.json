@@ -1,0 +1,157 @@
+{
+  "symbol": "HDFCAMC",
+  "companyName": "HDFC Asset Management Company Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:38+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "HDFCAMC.NS",
+  "price": 2630.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 47.9,
+    "20 EMA": 2613.7601,
+    "50 EMA": 2543.069,
+    "200 EMA": 2527.6727,
+    "1M %": -0.7472,
+    "3M %": 8.1414,
+    "6M %": 5.3728,
+    "1Y %": 4.2686,
+    "From 52W High %": -6.1488,
+    "20EMA Slope %": 0.178,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1120958021632.0,
+    "Trailing P/E": 37.7152,
+    "Forward P/E": 30.2937,
+    "Price / book": 12.9944,
+    "Return on equity (%)": 36.41,
+    "Profit margin (%)": 60.760000000000005,
+    "Operating margin (%)": 80.14,
+    "Debt / equity": null,
+    "Dividend yield (%)": 204.99999999999997
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 9681500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10751000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10515100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 10997200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11702200000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 7557400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8580000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9040100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8299000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9091200000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 7475500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 7694200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6226600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8371300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7487300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 121300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 115800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 34300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 20.87,
+  "netIncomeYoYGrowthPct": 0.16,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +8.14% based on the dashboard data.",
+    "6-month price return is +5.37% based on the dashboard data.",
+    "1-year price return is +4.27% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.9% year-on-year.",
+    "Latest available quarterly net income is +0.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 47.9, below the neutral 50 level.",
+    "1-month price return is -0.75% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "HDFCAMC company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "HDFCAMC concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=HDFCAMC+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "HDFCAMC financials on Screener",
+      "url": "https://www.screener.in/company/HDFCAMC/"
+    }
+  ]
+}

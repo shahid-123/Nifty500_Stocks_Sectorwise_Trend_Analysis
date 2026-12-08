@@ -1,0 +1,179 @@
+{
+  "symbol": "RKFORGE",
+  "companyName": "Ramkrishna Forgings Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:01:34+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "RKFORGE.NS",
+  "price": 820.25,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 57.0752,
+    "20 EMA": 771.7556,
+    "50 EMA": 734.2638,
+    "200 EMA": 658.6866,
+    "1M %": 18.2172,
+    "3M %": 16.463,
+    "6M %": 48.3087,
+    "1Y %": 55.0474,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.4242,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 151564304384.0,
+    "Trailing P/E": 80.468,
+    "Forward P/E": 36.1394,
+    "Price / book": 4.1337,
+    "Return on equity (%)": 5.609999999999999,
+    "Profit margin (%)": 3.7900000000000005,
+    "Operating margin (%)": 10.209999999999999,
+    "Debt / equity": 63.959,
+    "Dividend yield (%)": 49.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 9075300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10985160000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12167754000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12166700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14054200000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 421700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 789691000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1197421000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1190300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1535000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": -95000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 135589000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 559387000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 468800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 705900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 21264963000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 27218508000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 24487676000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22991200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 160297000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 371158000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1622290000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 996900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 54.86,
+  "netIncomeYoYGrowthPct": 643.05,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 57.1, above the neutral 50 level.",
+    "1-month price return is +18.22% based on the dashboard data.",
+    "3-month price return is +16.46% based on the dashboard data.",
+    "6-month price return is +48.31% based on the dashboard data.",
+    "1-year price return is +55.05% based on the dashboard data.",
+    "Latest available quarterly revenue is +54.9% year-on-year.",
+    "Latest available quarterly net income is +643.0% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "RKFORGE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "RKFORGE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=RKFORGE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "RKFORGE financials on Screener",
+      "url": "https://www.screener.in/company/RKFORGE/"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "symbol": "ADANIPORTS",
+  "companyName": "Adani Ports and Special Economic Zone Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-08T22:03:06+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ADANIPORTS.NS",
+  "price": 1922.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.9281,
+    "20 EMA": 1893.15,
+    "50 EMA": 1847.7347,
+    "200 EMA": 1716.3569,
+    "1M %": -0.7281,
+    "3M %": 13.4687,
+    "6M %": 5.8328,
+    "1Y %": 27.9053,
+    "From 52W High %": -1.0398,
+    "20EMA Slope %": 0.5454,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 4393880256512.0,
+    "Trailing P/E": 31.8274,
+    "Forward P/E": 23.9061,
+    "Price / book": 4.2978,
+    "Return on equity (%)": 15.629999999999999,
+    "Profit margin (%)": 31.979999999999997,
+    "Operating margin (%)": 44.0,
+    "Debt / equity": 62.663,
+    "Dividend yield (%)": 39.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 91261400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 97045900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 107375800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 108208000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 113404000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 42404200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 44017200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 44051400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 48293300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 50936900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 33145900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 30536100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33289600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 36204000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 36219400000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 513048200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 632361600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 659982200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 34063200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 51615500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 50744500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 24.26,
+  "netIncomeYoYGrowthPct": 9.27,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.9, above the neutral 50 level.",
+    "3-month price return is +13.47% based on the dashboard data.",
+    "6-month price return is +5.83% based on the dashboard data.",
+    "1-year price return is +27.91% based on the dashboard data.",
+    "Latest available quarterly revenue is +24.3% year-on-year.",
+    "Latest available quarterly net income is +9.3% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -0.73% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ADANIPORTS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ADANIPORTS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ADANIPORTS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ADANIPORTS financials on Screener",
+      "url": "https://www.screener.in/company/ADANIPORTS/"
+    }
+  ]
+}

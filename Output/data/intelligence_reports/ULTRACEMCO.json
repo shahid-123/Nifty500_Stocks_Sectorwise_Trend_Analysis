@@ -1,0 +1,170 @@
+{
+  "symbol": "ULTRACEMCO",
+  "companyName": "UltraTech Cement Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:03:31+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "ULTRACEMCO.NS",
+  "price": 12070.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 46.3208,
+    "20 EMA": 12252.1708,
+    "50 EMA": 11865.9099,
+    "200 EMA": 11554.2993,
+    "1M %": -3.0522,
+    "3M %": 8.0089,
+    "6M %": 12.8699,
+    "1Y %": 6.2031,
+    "From 52W High %": -6.7161,
+    "20EMA Slope %": -0.2636,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 3619053109248.0,
+    "Trailing P/E": 41.6171,
+    "Forward P/E": 30.0069,
+    "Price / book": 4.9197,
+    "Return on equity (%)": 11.5,
+    "Profit margin (%)": 9.21,
+    "Operating margin (%)": 14.069999999999999,
+    "Debt / equity": 37.694,
+    "Dividend yield (%)": 199.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 212754500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 218296800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 257994700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 246482000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 232950700000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 33035600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 27333400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 43922100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 38149400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 25079400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 22259000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17254000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 29827600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 25992800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14937700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 241021800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 237550900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 292893100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4672100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3544800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1438000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 9.49,
+  "netIncomeYoYGrowthPct": -32.89,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +8.01% based on the dashboard data.",
+    "6-month price return is +12.87% based on the dashboard data.",
+    "1-year price return is +6.20% based on the dashboard data.",
+    "Latest available quarterly revenue is +9.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 46.3, below the neutral 50 level.",
+    "1-month price return is -3.05% based on the dashboard data.",
+    "Latest available quarterly net income is -32.9% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ULTRACEMCO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ULTRACEMCO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ULTRACEMCO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ULTRACEMCO financials on Screener",
+      "url": "https://www.screener.in/company/ULTRACEMCO/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "PETRONET",
+  "companyName": "Petronet LNG Limited",
+  "sector": "Energy",
+  "generatedAt": "2026-12-08T22:02:17+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PETRONET.NS",
+  "price": 336.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 59.3482,
+    "20 EMA": 325.8643,
+    "50 EMA": 309.7655,
+    "200 EMA": 286.4905,
+    "1M %": 6.2776,
+    "3M %": 18.4078,
+    "6M %": 29.3308,
+    "1Y %": 26.8129,
+    "From 52W High %": -2.3478,
+    "20EMA Slope %": 2.131,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 509400055808.0,
+    "Trailing P/E": 10.9903,
+    "Forward P/E": 11.6932,
+    "Price / book": 2.1015,
+    "Return on equity (%)": 20.45,
+    "Profit margin (%)": 13.889999999999999,
+    "Operating margin (%)": 16.76,
+    "Debt / equity": 8.733,
+    "Dividend yield (%)": 297.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 110091300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 111638300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 94420900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 55578400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 72022200000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 10630500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11418900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11599300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14348200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16095900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 8303000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8696100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13707400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 11371400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12564300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 26565800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 25046600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 23414600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21159700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 7811200000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 12559600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 18592900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22391500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -34.58,
+  "netIncomeYoYGrowthPct": 51.32,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.3, above the neutral 50 level.",
+    "1-month price return is +6.28% based on the dashboard data.",
+    "3-month price return is +18.41% based on the dashboard data.",
+    "6-month price return is +29.33% based on the dashboard data.",
+    "1-year price return is +26.81% based on the dashboard data.",
+    "Latest available quarterly net income is +51.3% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly revenue is -34.6% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PETRONET company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PETRONET concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PETRONET+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PETRONET financials on Screener",
+      "url": "https://www.screener.in/company/PETRONET/"
+    }
+  ]
+}

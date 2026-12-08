@@ -1,0 +1,179 @@
+{
+  "symbol": "NYKAA",
+  "companyName": "FSN E-Commerce Ventures Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:02:09+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "NYKAA.NS",
+  "price": 363.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.4459,
+    "20 EMA": 356.7144,
+    "50 EMA": 348.5537,
+    "200 EMA": 311.8038,
+    "1M %": 2.8329,
+    "3M %": 9.1073,
+    "6M %": 38.3912,
+    "1Y %": 42.4647,
+    "From 52W High %": -0.6024,
+    "20EMA Slope %": 0.7017,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1061324849152.0,
+    "Trailing P/E": 330.7143,
+    "Forward P/E": 125.5823,
+    "Price / book": 64.4622,
+    "Return on equity (%)": 20.77,
+    "Profit margin (%)": 2.85,
+    "Operating margin (%)": 5.34,
+    "Debt / equity": 89.469,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 23459800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 28732600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 26481700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27820000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 30060400000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 798600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1488800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1387000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1465900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1695100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 344300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 633100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 783800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 800400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1008100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 13205900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 14070200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12378100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15187500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1249400000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1125700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1772000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1797000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 28.14,
+  "netIncomeYoYGrowthPct": 192.8,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.4, above the neutral 50 level.",
+    "1-month price return is +2.83% based on the dashboard data.",
+    "3-month price return is +9.11% based on the dashboard data.",
+    "6-month price return is +38.39% based on the dashboard data.",
+    "1-year price return is +42.46% based on the dashboard data.",
+    "Latest available quarterly revenue is +28.1% year-on-year.",
+    "Latest available quarterly net income is +192.8% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "NYKAA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "NYKAA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=NYKAA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "NYKAA financials on Screener",
+      "url": "https://www.screener.in/company/NYKAA/"
+    }
+  ]
+}

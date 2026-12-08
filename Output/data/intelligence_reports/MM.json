@@ -1,0 +1,170 @@
+{
+  "symbol": "M&M",
+  "companyName": "Mahindra & Mahindra Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-08T22:03:44+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "M&M.NS",
+  "price": 3370.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.5105,
+    "20 EMA": 3356.2261,
+    "50 EMA": 3228.1248,
+    "200 EMA": 3191.9541,
+    "1M %": 2.5189,
+    "3M %": 6.6456,
+    "6M %": 12.001,
+    "1Y %": -8.3858,
+    "From 52W High %": -10.441,
+    "20EMA Slope %": 0.7814,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 4086434103296.0,
+    "Trailing P/E": 19.7116,
+    "Forward P/E": 22.1481,
+    "Price / book": 3.8854,
+    "Return on equity (%)": 20.07,
+    "Profit margin (%)": 8.559999999999999,
+    "Operating margin (%)": 16.81,
+    "Debt / equity": 133.325,
+    "Dividend yield (%)": 98.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 454358800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 515799500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 548915500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 575334400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 575149800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 67715900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 74776900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 80935900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 84125400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 84065800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 40833200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 46746400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 46675700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 54545400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 45878800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1249493100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1339631500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1540941000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 49238900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 42922400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 81657400000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 26.58,
+  "netIncomeYoYGrowthPct": 12.36,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.5, above the neutral 50 level.",
+    "1-month price return is +2.52% based on the dashboard data.",
+    "3-month price return is +6.65% based on the dashboard data.",
+    "6-month price return is +12.00% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.6% year-on-year.",
+    "Latest available quarterly net income is +12.4% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -8.39% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "M&M company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "M&M concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=M&M+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "M&M financials on Screener",
+      "url": "https://www.screener.in/company/M&M/"
+    }
+  ]
+}

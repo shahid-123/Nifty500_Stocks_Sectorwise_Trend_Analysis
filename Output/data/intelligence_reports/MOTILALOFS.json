@@ -1,0 +1,170 @@
+{
+  "symbol": "MOTILALOFS",
+  "companyName": "Motilal Oswal Financial Services Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:01:52+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MOTILALOFS.NS",
+  "price": 1223.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.8967,
+    "20 EMA": 1192.0799,
+    "50 EMA": 1117.0949,
+    "200 EMA": 974.0813,
+    "1M %": 11.0617,
+    "3M %": 16.0095,
+    "6M %": 43.0876,
+    "1Y %": 39.3943,
+    "From 52W High %": -1.9311,
+    "20EMA Slope %": 2.2002,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 738586787840.0,
+    "Trailing P/E": 27.8323,
+    "Forward P/E": 20.0968,
+    "Price / book": 4.7482,
+    "Return on equity (%)": 18.93,
+    "Profit margin (%)": 27.96,
+    "Operating margin (%)": 35.11,
+    "Debt / equity": 172.269,
+    "Dividend yield (%)": 49.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 18295400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 18944000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 33659400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 23107600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21955000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 16933300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10763000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1772100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 19416100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 18059800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 11620600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5659700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -2212800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12731100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10807400000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 147316100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 212551200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 268424200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 66002300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 51612100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 64475000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 20.0,
+  "netIncomeYoYGrowthPct": -7.0,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.9, above the neutral 50 level.",
+    "1-month price return is +11.06% based on the dashboard data.",
+    "3-month price return is +16.01% based on the dashboard data.",
+    "6-month price return is +43.09% based on the dashboard data.",
+    "1-year price return is +39.39% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.0% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -7.0% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MOTILALOFS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MOTILALOFS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MOTILALOFS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MOTILALOFS financials on Screener",
+      "url": "https://www.screener.in/company/MOTILALOFS/"
+    }
+  ]
+}

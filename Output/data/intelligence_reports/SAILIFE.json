@@ -1,0 +1,170 @@
+{
+  "symbol": "SAILIFE",
+  "companyName": "Sai Life Sciences Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:10+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SAILIFE.NS",
+  "price": 1982.3,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 75.583,
+    "20 EMA": 1804.31,
+    "50 EMA": 1682.1321,
+    "200 EMA": 1370.4578,
+    "1M %": 11.047,
+    "3M %": 25.4938,
+    "6M %": 67.0853,
+    "1Y %": 126.3158,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.2387,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 426581458944.0,
+    "Trailing P/E": 114.2036,
+    "Forward P/E": 75.8539,
+    "Price / book": 15.8602,
+    "Return on equity (%)": 15.18,
+    "Profit margin (%)": 15.86,
+    "Operating margin (%)": 21.77,
+    "Debt / equity": 23.049,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 4964190000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5564640000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6021390000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5542850000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6585850000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 832080000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1437780000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1312410000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1020670000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1382520000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 604550000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1003750000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1042360000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 732850000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 983170000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 3523810000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2884520000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6195700000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 911190000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 819140000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 309200000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 32.67,
+  "netIncomeYoYGrowthPct": 62.63,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +11.05% based on the dashboard data.",
+    "3-month price return is +25.49% based on the dashboard data.",
+    "6-month price return is +67.09% based on the dashboard data.",
+    "1-year price return is +126.32% based on the dashboard data.",
+    "Latest available quarterly revenue is +32.7% year-on-year.",
+    "Latest available quarterly net income is +62.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 75.6, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SAILIFE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SAILIFE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SAILIFE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SAILIFE financials on Screener",
+      "url": "https://www.screener.in/company/SAILIFE/"
+    }
+  ]
+}

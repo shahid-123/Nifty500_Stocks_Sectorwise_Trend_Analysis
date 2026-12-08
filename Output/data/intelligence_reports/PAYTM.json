@@ -1,0 +1,170 @@
+{
+  "symbol": "PAYTM",
+  "companyName": "One97 Communications Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:02:08+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PAYTM.NS",
+  "price": 1735.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 35.3736,
+    "20 EMA": 1767.5754,
+    "50 EMA": 1727.8515,
+    "200 EMA": 1474.8601,
+    "1M %": -3.3103,
+    "3M %": 4.2668,
+    "6M %": 62.8802,
+    "1Y %": 29.0347,
+    "From 52W High %": -10.5624,
+    "20EMA Slope %": -0.3574,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1132206227456.0,
+    "Trailing P/E": 133.6874,
+    "Forward P/E": 43.3707,
+    "Price / book": 6.8133,
+    "Return on equity (%)": 5.34,
+    "Profit margin (%)": 8.95,
+    "Operating margin (%)": 3.34,
+    "Debt / equity": 1.589,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 19180000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 21940000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 22640000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 24480000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 26480000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": -940000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 230000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 0.0
+      },
+      {
+        "period": "2026-06",
+        "value": 720000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1240000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1230000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2250000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1840000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2200000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2260000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1600000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1720000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2640000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 20770000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 32850000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 24950000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 38.06,
+  "netIncomeYoYGrowthPct": 83.74,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +4.27% based on the dashboard data.",
+    "6-month price return is +62.88% based on the dashboard data.",
+    "1-year price return is +29.03% based on the dashboard data.",
+    "Latest available quarterly revenue is +38.1% year-on-year.",
+    "Latest available quarterly net income is +83.7% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 35.4, below the neutral 50 level.",
+    "1-month price return is -3.31% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PAYTM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PAYTM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PAYTM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PAYTM financials on Screener",
+      "url": "https://www.screener.in/company/PAYTM/"
+    }
+  ]
+}

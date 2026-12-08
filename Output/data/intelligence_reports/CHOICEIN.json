@@ -1,0 +1,170 @@
+{
+  "symbol": "CHOICEIN",
+  "companyName": "Choice International Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:03:35+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "CHOICEIN.NS",
+  "price": 770.65,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 77.1547,
+    "20 EMA": 753.7248,
+    "50 EMA": 747.8257,
+    "200 EMA": 742.4238,
+    "1M %": 3.0005,
+    "3M %": 1.985,
+    "6M %": 16.123,
+    "1Y %": 0.6071,
+    "From 52W High %": -9.3673,
+    "20EMA Slope %": 1.4854,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 171314495488.0,
+    "Trailing P/E": 64.529,
+    "Forward P/E": 51.0479,
+    "Price / book": 9.1296,
+    "Return on equity (%)": 15.8,
+    "Profit margin (%)": 19.7,
+    "Operating margin (%)": 29.270000000000003,
+    "Debt / equity": 61.692,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 2744430000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3033644000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3067106000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3097860000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3728670000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 853610000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1086401000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1054429000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 983610000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1183010000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 552060000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 656226000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 603072000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 552960000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 670200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 6794757000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9076512000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12125270000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1387935000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1944477000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3204920000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 35.86,
+  "netIncomeYoYGrowthPct": 21.4,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +3.00% based on the dashboard data.",
+    "3-month price return is +1.99% based on the dashboard data.",
+    "6-month price return is +16.12% based on the dashboard data.",
+    "1-year price return is +0.61% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.9% year-on-year.",
+    "Latest available quarterly net income is +21.4% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 77.2, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CHOICEIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CHOICEIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CHOICEIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CHOICEIN financials on Screener",
+      "url": "https://www.screener.in/company/CHOICEIN/"
+    }
+  ]
+}

@@ -1,189 +1,171 @@
 {
   "symbol": "PVRINOX",
-  "yahooTicker": "PVRINOX.NS",
   "companyName": "PVR INOX Limited",
-  "generatedAt": "2026-10-27T00:35:48+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Media Entertainment & Publication",
-  "currency": "INR",
-  "price": 1395.7,
+  "sector": "Communication Services",
+  "generatedAt": "2026-12-08T22:01:17+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "PVRINOX.NS",
+  "price": 1695.6,
   "technical": {
-    "Sector": "Media Entertainment & Publication",
-    "Price": 1395.6999511719,
     "Trend": "Uptrend",
-    "Strength Score": 26.0097372572,
-    "RSI 14": 76.1448948816,
-    "20 EMA": 1345.8939051558,
-    "50 EMA": 1270.0895660995,
-    "200 EMA": 1130.4281906117,
-    "1M %": 5.9354801648,
-    "3M %": 38.544760507,
-    "6M %": 38.875617032,
-    "1Y %": 20.6830913248,
-    "From 52W High %": -1.7043505054,
-    "20EMA Slope %": 3.058394539,
-    "Early Reversal": false,
-    "price_above_20ema": true,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 57.0355,
+    "20 EMA": 1637.6305,
+    "50 EMA": 1517.9875,
+    "200 EMA": 1252.2986,
+    "1M %": 8.3035,
+    "3M %": 46.6148,
+    "6M %": 74.2204,
+    "1Y %": 55.417,
+    "From 52W High %": -1.0966,
+    "20EMA Slope %": 1.4885,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 160642138112.0,
+    "Trailing P/E": 38.1953,
+    "Forward P/E": 24.1835,
+    "Price / book": 2.2167,
+    "Return on equity (%)": 6.0,
+    "Profit margin (%)": 8.450000000000001,
+    "Operating margin (%)": 15.9,
+    "Debt / equity": 85.371,
+    "Dividend yield (%)": 0.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 16222000000.0
+        "period": "2025-09",
+        "value": 17996000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 15473000000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 18798000000.0
       },
       {
-        "period": "2025-06-30",
-        "value": 14496000000.0
+        "period": "2026-03",
+        "value": 15473000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 16222000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21051000000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-06-30",
-        "value": 2140000000.0
+        "period": "2025-09",
+        "value": 2986000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 1213000000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 3051000000.0
       },
       {
-        "period": "2025-06-30",
-        "value": 960000000.0
+        "period": "2026-03",
+        "value": 1213000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2140000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4734000000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 565000000.0
+        "period": "2025-06",
+        "value": -540000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 1867000000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 957000000.0
       },
       {
-        "period": "2025-06-30",
-        "value": -540000000.0
+        "period": "2026-03",
+        "value": 1867000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 565000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2631000000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 5.73
-      },
-      {
-        "period": "2026-03-31",
-        "value": 18.95
-      },
-      {
-        "period": "2025-12-31",
-        "value": 9.7
-      },
-      {
-        "period": "2025-06-30",
-        "value": -5.51
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
+        "period": "2025-03",
+        "value": 77746000000.0
+      },
+      {
+        "period": "2026-03",
         "value": 67791000000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 77746000000.0
+        "period": "2026-09",
+        "value": 63088000000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 5915000000.0
+        "period": "2025-03",
+        "value": 5225000000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 5288000000.0
+        "period": "2026-03",
+        "value": 5883000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5833000000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 50.6929,
-    "Forward P/E": 23.7745,
-    "Price-to-book": 1.8716,
-    "Debt-to-equity": 0.91874,
-    "Return on equity (%)": null,
-    "Profit margin (%)": 6.52,
-    "Operating margin (%)": 13.192,
-    "Market cap": 135035207680.0,
-    "52-week high": 1458.0,
-    "52-week low": 907.4
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": "2026-06-30",
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 11.91,
-  "netIncomeYoYGrowthPct": -204.63,
+  "revenueYoYGrowthPct": 16.98,
+  "netIncomeYoYGrowthPct": 387.22,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 20, 50 and 200 EMA values stored in the dashboard.",
-    "Latest available quarterly revenue is +11.9% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is -204.6% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 57.0, above the neutral 50 level.",
+    "1-month price return is +8.30% based on the dashboard data.",
+    "3-month price return is +46.61% based on the dashboard data.",
+    "6-month price return is +74.22% based on the dashboard data.",
+    "1-year price return is +55.42% based on the dashboard data.",
+    "Latest available quarterly revenue is +17.0% year-on-year.",
+    "Latest available quarterly net income is +387.2% year-on-year."
   ],
   "risks": [
-    "RSI is at/above 70, which can indicate an extended move; confirm with price structure and volume.",
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=PVR+INOX+Limited+PVRINOX+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "PVRINOX company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22PVRINOX%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "PVRINOX concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PVRINOX+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=PVR+INOX+Limited+PVRINOX+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "PVRINOX financials on Screener",
+      "url": "https://www.screener.in/company/PVRINOX/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

@@ -1,0 +1,192 @@
+{
+  "symbol": "AETHER",
+  "companyName": "Aether Industries Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:01:11+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "AETHER.NS",
+  "price": 1878.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.473,
+    "20 EMA": 1747.4239,
+    "50 EMA": 1672.2568,
+    "200 EMA": 1422.692,
+    "1M %": 20.3035,
+    "3M %": 16.0173,
+    "6M %": 65.0764,
+    "1Y %": 121.6991,
+    "From 52W High %": -2.8791,
+    "20EMA Slope %": 5.5062,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 262163546112.0,
+    "Trailing P/E": 103.7677,
+    "Forward P/E": 68.8084,
+    "Price / book": 10.1051,
+    "Return on equity (%)": 10.13,
+    "Profit margin (%)": 19.13,
+    "Operating margin (%)": 25.28,
+    "Debt / equity": 26.031,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 2801000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3171210000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3051220000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3265570000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3472190000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 714840000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 933250000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 642610000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 813460000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 887530000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 539560000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 644790000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 540070000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 627490000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 679960000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-03",
+        "value": 9600000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-03",
+        "value": -1619770000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-03",
+        "value": -1610170000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1998700000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2151810000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4579370000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6751790000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 173710000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 33400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 56630000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 56970000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.96,
+  "netIncomeYoYGrowthPct": 26.02,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +20.30% based on the dashboard data.",
+    "3-month price return is +16.02% based on the dashboard data.",
+    "6-month price return is +65.08% based on the dashboard data.",
+    "1-year price return is +121.70% based on the dashboard data.",
+    "Latest available quarterly revenue is +24.0% year-on-year.",
+    "Latest available quarterly net income is +26.0% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.5, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AETHER company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AETHER concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AETHER+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AETHER financials on Screener",
+      "url": "https://www.screener.in/company/AETHER/"
+    }
+  ]
+}

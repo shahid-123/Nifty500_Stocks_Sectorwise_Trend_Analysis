@@ -1,0 +1,170 @@
+{
+  "symbol": "MPHASIS",
+  "companyName": "Mphasis Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:03:52+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MPHASIS.NS",
+  "price": 2480.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 53.8702,
+    "20 EMA": 2443.5788,
+    "50 EMA": 2431.1901,
+    "200 EMA": 2402.5782,
+    "1M %": -1.5873,
+    "3M %": 4.6811,
+    "6M %": 9.2913,
+    "1Y %": -13.7836,
+    "From 52W High %": -13.7836,
+    "20EMA Slope %": -0.5229,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 469650407424.0,
+    "Trailing P/E": 23.4689,
+    "Forward P/E": 19.0867,
+    "Price / book": 4.3478,
+    "Return on equity (%)": 19.61,
+    "Profit margin (%)": 11.63,
+    "Operating margin (%)": 15.03,
+    "Debt / equity": 29.582,
+    "Dividend yield (%)": 250.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 37324890000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 40025790000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 42426680000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 43840540000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 45809300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 5709460000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6088300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6524620000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6481140000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6773960000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 4417030000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4421850000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5096400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4895060000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5611260000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 18882230000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 26196760000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 31942080000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 9863450000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11229220000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6805650000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 22.73,
+  "netIncomeYoYGrowthPct": 27.04,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 53.9, above the neutral 50 level.",
+    "3-month price return is +4.68% based on the dashboard data.",
+    "6-month price return is +9.29% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.7% year-on-year.",
+    "Latest available quarterly net income is +27.0% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -1.59% based on the dashboard data.",
+    "1-year price return is -13.78% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MPHASIS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MPHASIS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MPHASIS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MPHASIS financials on Screener",
+      "url": "https://www.screener.in/company/MPHASIS/"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "symbol": "EMCURE",
+  "companyName": "Emcure Pharmaceuticals Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-08T22:01:59+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "EMCURE.NS",
+  "price": 2231.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 31.7997,
+    "20 EMA": 2235.5487,
+    "50 EMA": 2116.2363,
+    "200 EMA": 1850.0529,
+    "1M %": 0.8315,
+    "3M %": 15.7982,
+    "6M %": 27.2506,
+    "1Y %": 60.116,
+    "From 52W High %": -5.5257,
+    "20EMA Slope %": 0.2506,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 420564140032.0,
+    "Trailing P/E": 38.4609,
+    "Forward P/E": 26.8432,
+    "Price / book": 7.869,
+    "Return on equity (%)": 21.37,
+    "Profit margin (%)": 10.69,
+    "Operating margin (%)": 15.620000000000001,
+    "Debt / equity": 32.875,
+    "Dividend yield (%)": 16.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 22698220000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23634780000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 24697030000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 25804470000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 28204710000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3344820000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3554380000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3792070000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3984920000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4650920000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 2434640000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2305410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2434030000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2939800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3255650000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 10227490000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 16592180000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15212410000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17568290000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1218240000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4722510000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1032040000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1365890000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 24.26,
+  "netIncomeYoYGrowthPct": 33.72,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +0.83% based on the dashboard data.",
+    "3-month price return is +15.80% based on the dashboard data.",
+    "6-month price return is +27.25% based on the dashboard data.",
+    "1-year price return is +60.12% based on the dashboard data.",
+    "Latest available quarterly revenue is +24.3% year-on-year.",
+    "Latest available quarterly net income is +33.7% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 31.8, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "EMCURE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "EMCURE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=EMCURE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "EMCURE financials on Screener",
+      "url": "https://www.screener.in/company/EMCURE/"
+    }
+  ]
+}

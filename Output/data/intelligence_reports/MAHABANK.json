@@ -1,0 +1,158 @@
+{
+  "symbol": "MAHABANK",
+  "companyName": "Bank of Maharashtra",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:01:38+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "MAHABANK.NS",
+  "price": 98.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 63.2794,
+    "20 EMA": 94.9751,
+    "50 EMA": 89.4804,
+    "200 EMA": 79.6842,
+    "1M %": 13.7959,
+    "3M %": 16.3529,
+    "6M %": 24.8895,
+    "1Y %": 78.8955,
+    "From 52W High %": -1.0901,
+    "20EMA Slope %": 2.9409,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 770078474240.0,
+    "Trailing P/E": 9.6269,
+    "Forward P/E": 7.4163,
+    "Price / book": 2.0601,
+    "Return on equity (%)": 23.29,
+    "Profit margin (%)": 52.65,
+    "Operating margin (%)": 55.85,
+    "Debt / equity": null,
+    "Dividend yield (%)": 222.00000000000003
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 41172700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 43556400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 46411800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 47992400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 50839400000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 15043700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17989900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 20448800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 20233200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21364800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 238525150000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 303581300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 352335755000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 478895500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 428036874000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 108208100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 277455995000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 345070300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 23.48,
+  "netIncomeYoYGrowthPct": 42.02,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 63.3, above the neutral 50 level.",
+    "1-month price return is +13.80% based on the dashboard data.",
+    "3-month price return is +16.35% based on the dashboard data.",
+    "6-month price return is +24.89% based on the dashboard data.",
+    "1-year price return is +78.90% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.5% year-on-year.",
+    "Latest available quarterly net income is +42.0% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MAHABANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MAHABANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MAHABANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MAHABANK financials on Screener",
+      "url": "https://www.screener.in/company/MAHABANK/"
+    }
+  ]
+}

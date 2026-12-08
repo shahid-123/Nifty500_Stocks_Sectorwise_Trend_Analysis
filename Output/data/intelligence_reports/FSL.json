@@ -1,0 +1,170 @@
+{
+  "symbol": "FSL",
+  "companyName": "Firstsource Solutions Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:03:40+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "FSL.NS",
+  "price": 297.15,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 56.6306,
+    "20 EMA": 285.6976,
+    "50 EMA": 282.2253,
+    "200 EMA": 276.4821,
+    "1M %": 1.1919,
+    "3M %": 14.4646,
+    "6M %": 10.8769,
+    "1Y %": -12.497,
+    "From 52W High %": -14.769,
+    "20EMA Slope %": 0.217,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 203344887808.0,
+    "Trailing P/E": 28.5895,
+    "Forward P/E": 17.706,
+    "Price / book": 4.1629,
+    "Return on equity (%)": 15.659999999999998,
+    "Profit margin (%)": 6.8500000000000005,
+    "Operating margin (%)": 12.24,
+    "Debt / equity": 59.879,
+    "Dividend yield (%)": 185.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 22209340000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 24674470000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 26130440000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27517510000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 28306370000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2498390000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2914520000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3143300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3366710000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3521370000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1693320000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1203340000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2052440000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1659180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2328230000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 25692620000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 29218950000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 29205960000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 126990000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 345420000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3518260000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 27.45,
+  "netIncomeYoYGrowthPct": 37.49,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 56.6, above the neutral 50 level.",
+    "1-month price return is +1.19% based on the dashboard data.",
+    "3-month price return is +14.46% based on the dashboard data.",
+    "6-month price return is +10.88% based on the dashboard data.",
+    "Latest available quarterly revenue is +27.4% year-on-year.",
+    "Latest available quarterly net income is +37.5% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -12.50% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "FSL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "FSL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=FSL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "FSL financials on Screener",
+      "url": "https://www.screener.in/company/FSL/"
+    }
+  ]
+}

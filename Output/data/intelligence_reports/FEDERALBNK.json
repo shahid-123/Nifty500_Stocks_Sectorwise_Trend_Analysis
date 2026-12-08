@@ -1,0 +1,149 @@
+{
+  "symbol": "FEDERALBNK",
+  "companyName": "The Federal Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-08T22:02:36+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "FEDERALBNK.NS",
+  "price": 358.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 48.2359,
+    "20 EMA": 356.7197,
+    "50 EMA": 349.5618,
+    "200 EMA": 319.6463,
+    "1M %": 5.4102,
+    "3M %": 4.8246,
+    "6M %": 18.2722,
+    "1Y %": 38.7827,
+    "From 52W High %": -5.0583,
+    "20EMA Slope %": -0.0381,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 887053615104.0,
+    "Trailing P/E": 17.5293,
+    "Forward P/E": 14.5205,
+    "Price / book": 2.0731,
+    "Return on equity (%)": 13.270000000000001,
+    "Profit margin (%)": 31.419999999999998,
+    "Operating margin (%)": 42.89,
+    "Debt / equity": null,
+    "Dividend yield (%)": 33.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 37757100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 41023500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 47308100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 44055300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 51200200000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 9183200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10940700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13409700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12560900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14986500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 303458319000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 307932571000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 379957400000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 408405325000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 346021829000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 262001000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 35.6,
+  "netIncomeYoYGrowthPct": 63.19,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +5.41% based on the dashboard data.",
+    "3-month price return is +4.82% based on the dashboard data.",
+    "6-month price return is +18.27% based on the dashboard data.",
+    "1-year price return is +38.78% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.6% year-on-year.",
+    "Latest available quarterly net income is +63.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 48.2, below the neutral 50 level."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "FEDERALBNK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "FEDERALBNK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=FEDERALBNK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "FEDERALBNK financials on Screener",
+      "url": "https://www.screener.in/company/FEDERALBNK/"
+    }
+  ]
+}

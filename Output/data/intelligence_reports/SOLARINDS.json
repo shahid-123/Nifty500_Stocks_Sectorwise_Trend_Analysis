@@ -1,0 +1,178 @@
+{
+  "symbol": "SOLARINDS",
+  "companyName": "Solar Industries India Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-08T22:02:47+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "SOLARINDS.NS",
+  "price": 19865.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 61.5113,
+    "20 EMA": 19461.4066,
+    "50 EMA": 19383.3754,
+    "200 EMA": 17892.2285,
+    "1M %": 6.7552,
+    "3M %": -9.4989,
+    "6M %": 7.7856,
+    "1Y %": 55.0568,
+    "From 52W High %": -11.5342,
+    "20EMA Slope %": 2.4628,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1832423653376.0,
+    "Trailing P/E": 80.1631,
+    "Forward P/E": 55.6,
+    "Price / book": 23.8791,
+    "Return on equity (%)": 35.13,
+    "Profit margin (%)": 17.7,
+    "Operating margin (%)": 25.6,
+    "Debt / equity": 22.384,
+    "Dividend yield (%)": 6.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 20822200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 25483200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 30527500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 36682000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 35189200000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4921700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6453500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 7545500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 9354300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9178300000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 3449700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4462500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5476300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6525500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6170200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 13695600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 11695600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 18092500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 21736500000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5904300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1939300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4694400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5093700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 69.0,
+  "netIncomeYoYGrowthPct": 78.86,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 61.5, above the neutral 50 level.",
+    "1-month price return is +6.76% based on the dashboard data.",
+    "6-month price return is +7.79% based on the dashboard data.",
+    "1-year price return is +55.06% based on the dashboard data.",
+    "Latest available quarterly revenue is +69.0% year-on-year.",
+    "Latest available quarterly net income is +78.9% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -9.50% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SOLARINDS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SOLARINDS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SOLARINDS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SOLARINDS financials on Screener",
+      "url": "https://www.screener.in/company/SOLARINDS/"
+    }
+  ]
+}

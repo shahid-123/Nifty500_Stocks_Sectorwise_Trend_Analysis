@@ -1,0 +1,178 @@
+{
+  "symbol": "BBOX",
+  "companyName": "Black Box Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:01:24+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "BBOX.NS",
+  "price": 1046.65,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 68.1631,
+    "20 EMA": 899.3429,
+    "50 EMA": 864.5971,
+    "200 EMA": 775.0255,
+    "1M %": 29.0647,
+    "3M %": 35.1824,
+    "6M %": -2.3144,
+    "1Y %": 98.31,
+    "From 52W High %": -2.7946,
+    "20EMA Slope %": 4.2466,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 190706024448.0,
+    "Trailing P/E": 77.3631,
+    "Forward P/E": 36.277,
+    "Price / book": 13.462,
+    "Return on equity (%)": 20.94,
+    "Profit margin (%)": 3.47,
+    "Operating margin (%)": 7.28,
+    "Debt / equity": 109.552,
+    "Dividend yield (%)": 10.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 15845900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 16595800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16909400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 17185000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19363000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1143000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1215400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1263100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1133400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1485400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 556500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 496800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 647600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 559200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 726800000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 9420900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 10383600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11530000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15510200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2137600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2748700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5276100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5958700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 22.2,
+  "netIncomeYoYGrowthPct": 30.6,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 68.2, above the neutral 50 level.",
+    "1-month price return is +29.06% based on the dashboard data.",
+    "3-month price return is +35.18% based on the dashboard data.",
+    "1-year price return is +98.31% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.2% year-on-year.",
+    "Latest available quarterly net income is +30.6% year-on-year."
+  ],
+  "risks": [
+    "6-month price return is -2.31% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BBOX company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BBOX concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BBOX+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BBOX financials on Screener",
+      "url": "https://www.screener.in/company/BBOX/"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "symbol": "LGEINDIA",
+  "companyName": "LG Electronics India Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-08T22:03:25+00:00",
+  "dataAsOf": "2026-12-07",
+  "yahooTicker": "LGEINDIA.NS",
+  "price": 1733.2,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.4811,
+    "20 EMA": 1743.2047,
+    "50 EMA": 1718.248,
+    "200 EMA": 1641.2658,
+    "1M %": -1.1915,
+    "3M %": 5.1827,
+    "6M %": 15.5852,
+    "1Y %": 8.4131,
+    "From 52W High %": -4.6854,
+    "20EMA Slope %": 0.1686,
+    "Latest local close date": "2026-12-07"
+  },
+  "valuation": {
+    "Market cap": 1182421483520.0,
+    "Trailing P/E": 61.4245,
+    "Forward P/E": 43.625,
+    "Price / book": 13.4215,
+    "Return on equity (%)": 24.55,
+    "Profit margin (%)": 7.19,
+    "Operating margin (%)": 9.24,
+    "Debt / equity": 5.472,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 61740280000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 41143940000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 80535520000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 72333500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 73800450000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4540690000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 853510000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8437210000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 7924730000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5781460000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 3894340000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 896730000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6927310000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6528630000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4893480000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-09",
+        "value": 849690000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-09",
+        "value": -4280010000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-09",
+        "value": -3430320000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4278280000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4725890000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4591560000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4820650000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 36937930000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 42837100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 44110520000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 50510000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.53,
+  "netIncomeYoYGrowthPct": 25.66,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.5, above the neutral 50 level.",
+    "3-month price return is +5.18% based on the dashboard data.",
+    "6-month price return is +15.59% based on the dashboard data.",
+    "1-year price return is +8.41% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.5% year-on-year.",
+    "Latest available quarterly net income is +25.7% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -1.19% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LGEINDIA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LGEINDIA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LGEINDIA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LGEINDIA financials on Screener",
+      "url": "https://www.screener.in/company/LGEINDIA/"
+    }
+  ]
+}
