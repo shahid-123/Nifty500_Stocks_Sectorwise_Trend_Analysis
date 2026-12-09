@@ -1,0 +1,133 @@
+{
+  "symbol": "HDFCBANK",
+  "companyName": "HDFC Bank Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-09T16:30:54+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "HDFCBANK.NS",
+  "price": 866.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 67.6444,
+    "20 EMA": 836.747,
+    "50 EMA": 791.4599,
+    "200 EMA": 788.5185,
+    "1M %": 8.5635,
+    "3M %": 26.1097,
+    "6M %": 19.2973,
+    "1Y %": -11.6607,
+    "From 52W High %": -12.2066,
+    "20EMA Slope %": 2.3589,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 13374341513216.0,
+    "Trailing P/E": 18.8986,
+    "Forward P/E": 14.127,
+    "Price / book": 2.1946,
+    "Return on equity (%)": 11.0,
+    "Profit margin (%)": 26.529999999999998,
+    "Operating margin (%)": 36.6,
+    "Debt / equity": null,
+    "Dividend yield (%)": 150.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-03",
+        "value": 953058900000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 853464600000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-03",
+        "value": 153934600000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 162579100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 7326106100000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 5996128100000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 6062418600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6643640400000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3222323100000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 2146127800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1594748700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3650673900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": null,
+  "netIncomeYoYGrowthPct": null,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 67.6, above the neutral 50 level.",
+    "1-month price return is +8.56% based on the dashboard data.",
+    "3-month price return is +26.11% based on the dashboard data.",
+    "6-month price return is +19.30% based on the dashboard data."
+  ],
+  "risks": [
+    "1-year price return is -11.66% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Revenue YoY could not be calculated because fewer than five quarterly observations were available.",
+    "Net-income YoY could not be calculated because fewer than five quarterly observations were available.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "HDFCBANK company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "HDFCBANK concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=HDFCBANK+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "HDFCBANK financials on Screener",
+      "url": "https://www.screener.in/company/HDFCBANK/"
+    }
+  ]
+}

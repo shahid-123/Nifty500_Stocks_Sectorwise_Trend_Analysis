@@ -1,0 +1,170 @@
+{
+  "symbol": "HINDPETRO",
+  "companyName": "Hindustan Petroleum Corporation Limited",
+  "sector": "Energy",
+  "generatedAt": "2026-12-09T16:31:37+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "HINDPETRO.NS",
+  "price": 389.85,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.5836,
+    "20 EMA": 380.9233,
+    "50 EMA": 371.6748,
+    "200 EMA": 371.3561,
+    "1M %": 1.0629,
+    "3M %": 11.7369,
+    "6M %": 7.3127,
+    "1Y %": -8.6497,
+    "From 52W High %": -17.857,
+    "20EMA Slope %": 0.4218,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 829531619328.0,
+    "Trailing P/E": 57.7556,
+    "Forward P/E": 6.6024,
+    "Price / book": 1.5742,
+    "Return on equity (%)": 2.62,
+    "Profit margin (%)": 0.29,
+    "Operating margin (%)": 0.72,
+    "Debt / equity": 140.204,
+    "Dividend yield (%)": 636.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 1102676900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1146234500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1144078500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1399775100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1338519300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 106905800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 53235400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 67539900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -132009900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 71447000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 41109300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 40114000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 60652600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -122646700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 36252200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 705582200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 559644300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 738715100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1662200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1242900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1036800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 21.39,
+  "netIncomeYoYGrowthPct": -11.82,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.6, above the neutral 50 level.",
+    "1-month price return is +1.06% based on the dashboard data.",
+    "3-month price return is +11.74% based on the dashboard data.",
+    "6-month price return is +7.31% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.4% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -8.65% based on the dashboard data.",
+    "Latest available quarterly net income is -11.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "HINDPETRO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "HINDPETRO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=HINDPETRO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "HINDPETRO financials on Screener",
+      "url": "https://www.screener.in/company/HINDPETRO/"
+    }
+  ]
+}

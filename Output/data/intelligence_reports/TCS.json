@@ -1,0 +1,248 @@
+{
+  "symbol": "TCS",
+  "companyName": "Tata Consultancy Services Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-09T16:30:51+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "TCS.NS",
+  "price": 2693.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.2808,
+    "20 EMA": 2541.9054,
+    "50 EMA": 2443.2575,
+    "200 EMA": 2443.1352,
+    "1M %": 8.7905,
+    "3M %": 22.614,
+    "6M %": 26.5532,
+    "1Y %": -12.4388,
+    "From 52W High %": -15.5094,
+    "20EMA Slope %": 2.1447,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": null,
+    "Trailing P/E": 18.8599,
+    "Forward P/E": 16.7695,
+    "Price / book": 8.1888,
+    "Return on equity (%)": 45.57,
+    "Profit margin (%)": 18.22,
+    "Operating margin (%)": 24.59,
+    "Debt / equity": 9.83,
+    "Dividend yield (%)": 180.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 634370000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 670870000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 706980000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 722750000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 731880000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 155390000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 169260000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 178700000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 174010000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 175530000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 127600000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 106570000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 137180000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 133490000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 138840000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-06",
+        "value": 119190000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 132620000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 138880000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 121710000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 136300000000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-06",
+        "value": -8580000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -9300000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -11550000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -7750000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -14720000000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-06",
+        "value": 110610000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 123320000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 127330000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 113960000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 121580000000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-06",
+        "value": 96100000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 108210000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 112830000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 113090000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 118080000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-06",
+        "value": 64320000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 74980000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 64050000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 55470000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 51060000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 15.37,
+  "netIncomeYoYGrowthPct": 8.81,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +8.79% based on the dashboard data.",
+    "3-month price return is +22.61% based on the dashboard data.",
+    "6-month price return is +26.55% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.4% year-on-year.",
+    "Latest available quarterly net income is +8.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.3, indicating an extended/overbought momentum reading.",
+    "1-year price return is -12.44% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TCS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TCS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TCS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TCS financials on Screener",
+      "url": "https://www.screener.in/company/TCS/"
+    }
+  ]
+}

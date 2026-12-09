@@ -1,0 +1,171 @@
+{
+  "symbol": "TATACONSUM",
+  "companyName": "Tata Consumer Products Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-09T16:31:18+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "TATACONSUM.NS",
+  "price": 1145.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.5614,
+    "20 EMA": 1119.8779,
+    "50 EMA": 1080.3029,
+    "200 EMA": 1078.5106,
+    "1M %": 5.6832,
+    "3M %": 14.4356,
+    "6M %": 3.5246,
+    "1Y %": 0.7406,
+    "From 52W High %": -9.1115,
+    "20EMA Slope %": 1.0488,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 1133715914752.0,
+    "Trailing P/E": 66.7152,
+    "Forward P/E": 48.2992,
+    "Price / book": 5.1205,
+    "Return on equity (%)": 7.59,
+    "Profit margin (%)": 7.89,
+    "Operating margin (%)": 10.879999999999999,
+    "Debt / equity": 10.772,
+    "Dividend yield (%)": 88.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 47789100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 51120000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 54336200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 53488800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 56611300000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4580100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5613800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6272300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5593600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6194100000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 3341500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3846100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4190800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4269800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4693000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 23926800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28195100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 25041200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 27259300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 30465700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 20668900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.46,
+  "netIncomeYoYGrowthPct": 40.45,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.6, above the neutral 50 level.",
+    "1-month price return is +5.68% based on the dashboard data.",
+    "3-month price return is +14.44% based on the dashboard data.",
+    "6-month price return is +3.52% based on the dashboard data.",
+    "1-year price return is +0.74% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.5% year-on-year.",
+    "Latest available quarterly net income is +40.5% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TATACONSUM company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TATACONSUM concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TATACONSUM+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TATACONSUM financials on Screener",
+      "url": "https://www.screener.in/company/TATACONSUM/"
+    }
+  ]
+}

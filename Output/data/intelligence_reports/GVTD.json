@@ -1,0 +1,170 @@
+{
+  "symbol": "GVT&D",
+  "companyName": "GE Vernova T&D India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-09T16:31:02+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "GVT&D.NS",
+  "price": 4339.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 50.7264,
+    "20 EMA": 4261.8455,
+    "50 EMA": 4234.1752,
+    "200 EMA": 4082.0847,
+    "1M %": 5.6746,
+    "3M %": -7.1474,
+    "6M %": -11.7879,
+    "1Y %": 49.3473,
+    "From 52W High %": -21.3926,
+    "20EMA Slope %": 0.3224,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 1110985932800.0,
+    "Trailing P/E": 74.643,
+    "Forward P/E": 53.3009,
+    "Price / book": 33.7366,
+    "Return on equity (%)": 53.410000000000004,
+    "Profit margin (%)": 19.96,
+    "Operating margin (%)": 27.08,
+    "Debt / equity": 0.835,
+    "Dividend yield (%)": 24.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 13301300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17006400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16370800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 18361400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 20269800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 3764600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4430700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4328200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4487100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5375000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2912000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2908000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3517700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3629900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4313900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 345600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 240000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 275100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4711900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15252600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 23855700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 52.39,
+  "netIncomeYoYGrowthPct": 48.14,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 50.7, above the neutral 50 level.",
+    "1-month price return is +5.67% based on the dashboard data.",
+    "1-year price return is +49.35% based on the dashboard data.",
+    "Latest available quarterly revenue is +52.4% year-on-year.",
+    "Latest available quarterly net income is +48.1% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -7.15% based on the dashboard data.",
+    "6-month price return is -11.79% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GVT&D company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GVT&D concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GVT&D+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GVT&D financials on Screener",
+      "url": "https://www.screener.in/company/GVT&D/"
+    }
+  ]
+}

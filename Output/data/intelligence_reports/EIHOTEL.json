@@ -1,0 +1,178 @@
+{
+  "symbol": "EIHOTEL",
+  "companyName": "EIH Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-09T16:30:48+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "EIHOTEL.NS",
+  "price": 349.45,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.1794,
+    "20 EMA": 337.004,
+    "50 EMA": 320.7138,
+    "200 EMA": 319.6616,
+    "1M %": 13.2556,
+    "3M %": 20.7707,
+    "6M %": 20.5687,
+    "1Y %": -7.925,
+    "From 52W High %": -7.925,
+    "20EMA Slope %": 2.8981,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 218533511168.0,
+    "Trailing P/E": 28.3645,
+    "Forward P/E": 22.0612,
+    "Price / book": 4.0249,
+    "Return on equity (%)": 14.719999999999999,
+    "Profit margin (%)": 23.150000000000002,
+    "Operating margin (%)": 31.06,
+    "Debt / equity": 5.276,
+    "Dividend yield (%)": 42.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5979400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8728900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8952200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6569600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6941900000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1191500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3396100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2960100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1295300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1508900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1137700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2430300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2376200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1171400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1364300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2650620000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2500800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2524230000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2941200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3778540000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1764000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1727230000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3503900000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 16.1,
+  "netIncomeYoYGrowthPct": 19.92,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +13.26% based on the dashboard data.",
+    "3-month price return is +20.77% based on the dashboard data.",
+    "6-month price return is +20.57% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.1% year-on-year.",
+    "Latest available quarterly net income is +19.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.2, indicating an extended/overbought momentum reading.",
+    "1-year price return is -7.92% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "EIHOTEL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "EIHOTEL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=EIHOTEL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "EIHOTEL financials on Screener",
+      "url": "https://www.screener.in/company/EIHOTEL/"
+    }
+  ]
+}

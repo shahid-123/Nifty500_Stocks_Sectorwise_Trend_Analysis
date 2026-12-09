@@ -1,0 +1,178 @@
+{
+  "symbol": "NAUKRI",
+  "companyName": "Info Edge (India) Limited",
+  "sector": "Communication Services",
+  "generatedAt": "2026-12-09T16:30:55+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "NAUKRI.NS",
+  "price": 1300.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 74.4767,
+    "20 EMA": 1211.5619,
+    "50 EMA": 1211.5592,
+    "200 EMA": 1196.3391,
+    "1M %": 8.3153,
+    "3M %": 2.858,
+    "6M %": 33.0382,
+    "1Y %": -4.8095,
+    "From 52W High %": -6.1663,
+    "20EMA Slope %": 1.1678,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 842408984576.0,
+    "Trailing P/E": 48.4171,
+    "Forward P/E": 55.1095,
+    "Price / book": 1.8249,
+    "Return on equity (%)": 4.45,
+    "Profit margin (%)": 50.760000000000005,
+    "Operating margin (%)": 34.4,
+    "Debt / equity": 0.495,
+    "Dividend yield (%)": 73.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 8054510000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 8194140000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8690050000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8807480000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9038760000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2488950000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2638640000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3032880000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3065670000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3210470000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 3163950000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2717050000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5657970000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4457290000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4797170000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2673460000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2756250000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2585300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2420200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2629770000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2800440000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3654170000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1992520000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 12.22,
+  "netIncomeYoYGrowthPct": 51.62,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +8.32% based on the dashboard data.",
+    "3-month price return is +2.86% based on the dashboard data.",
+    "6-month price return is +33.04% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.2% year-on-year.",
+    "Latest available quarterly net income is +51.6% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 74.5, indicating an extended/overbought momentum reading.",
+    "1-year price return is -4.81% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "NAUKRI company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "NAUKRI concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=NAUKRI+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "NAUKRI financials on Screener",
+      "url": "https://www.screener.in/company/NAUKRI/"
+    }
+  ]
+}

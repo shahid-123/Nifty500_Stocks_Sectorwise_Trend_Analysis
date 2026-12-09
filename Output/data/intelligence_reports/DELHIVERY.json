@@ -1,0 +1,170 @@
+{
+  "symbol": "DELHIVERY",
+  "companyName": "Delhivery Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-09T16:31:11+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "DELHIVERY.NS",
+  "price": 467.1,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 70.9026,
+    "20 EMA": 452.8808,
+    "50 EMA": 440.3627,
+    "200 EMA": 439.8748,
+    "1M %": 7.8379,
+    "3M %": 3.5239,
+    "6M %": 6.3041,
+    "1Y %": 12.4729,
+    "From 52W High %": -10.2249,
+    "20EMA Slope %": 1.5737,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 350336024576.0,
+    "Trailing P/E": 193.0165,
+    "Forward P/E": 44.9085,
+    "Price / book": 3.5811,
+    "Return on equity (%)": 1.91,
+    "Profit margin (%)": 1.58,
+    "Operating margin (%)": 0.13999999999999999,
+    "Debt / equity": 14.921,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 22940010000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 28049860000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 28499990000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 29307300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 30663810000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 13620000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 221900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 309480000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -470800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 73870000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 910460000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 395890000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 723970000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 319060000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 406390000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 14216010000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14625710000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 14646960000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3359660000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2419370000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3082370000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 33.67,
+  "netIncomeYoYGrowthPct": -55.36,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +7.84% based on the dashboard data.",
+    "3-month price return is +3.52% based on the dashboard data.",
+    "6-month price return is +6.30% based on the dashboard data.",
+    "1-year price return is +12.47% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.7% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 70.9, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly net income is -55.4% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "DELHIVERY company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "DELHIVERY concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=DELHIVERY+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "DELHIVERY financials on Screener",
+      "url": "https://www.screener.in/company/DELHIVERY/"
+    }
+  ]
+}

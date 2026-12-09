@@ -1,0 +1,178 @@
+{
+  "symbol": "GRANULES",
+  "companyName": "Granules India Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-09T16:30:25+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "GRANULES.NS",
+  "price": 839.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 65.5768,
+    "20 EMA": 827.0642,
+    "50 EMA": 826.3869,
+    "200 EMA": 770.5827,
+    "1M %": 5.0926,
+    "3M %": -5.0746,
+    "6M %": 10.0124,
+    "1Y %": 50.1739,
+    "From 52W High %": -7.6322,
+    "20EMA Slope %": 0.7382,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 229107793920.0,
+    "Trailing P/E": 29.0925,
+    "Forward P/E": 21.8968,
+    "Price / book": 3.2213,
+    "Return on equity (%)": 13.530000000000001,
+    "Profit margin (%)": 12.1,
+    "Operating margin (%)": 17.32,
+    "Debt / equity": 16.761,
+    "Dividend yield (%)": 21.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 12946740000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 13780200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14574310000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14649730000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15382280000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2062070000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2345690000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2703580000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2592590000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2537120000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1306060000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1502110000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2015680000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1799630000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1818370000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 14547570000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 18069410000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15120410000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11006090000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4661140000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 6086050000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8802380000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9448700000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 18.81,
+  "netIncomeYoYGrowthPct": 39.23,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +5.09% based on the dashboard data.",
+    "6-month price return is +10.01% based on the dashboard data.",
+    "1-year price return is +50.17% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.8% year-on-year.",
+    "Latest available quarterly net income is +39.2% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -5.07% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "GRANULES company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "GRANULES concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GRANULES+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "GRANULES financials on Screener",
+      "url": "https://www.screener.in/company/GRANULES/"
+    }
+  ]
+}

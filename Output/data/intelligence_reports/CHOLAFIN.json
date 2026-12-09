@@ -1,0 +1,149 @@
+{
+  "symbol": "CHOLAFIN",
+  "companyName": "Cholamandalam Investment and Finance Company Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-09T16:31:29+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "CHOLAFIN.NS",
+  "price": 1767.7,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 31.3261,
+    "20 EMA": 1773.8839,
+    "50 EMA": 1745.0553,
+    "200 EMA": 1699.6258,
+    "1M %": -1.2899,
+    "3M %": -3.3516,
+    "6M %": 18.2556,
+    "1Y %": 2.2249,
+    "From 52W High %": -8.8814,
+    "20EMA Slope %": -0.8402,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 1516266323968.0,
+    "Trailing P/E": 24.2217,
+    "Forward P/E": 18.1691,
+    "Price / book": 4.3719,
+    "Return on equity (%)": 20.580000000000002,
+    "Profit margin (%)": 41.02,
+    "Operating margin (%)": 54.50000000000001,
+    "Debt / equity": 671.801,
+    "Dividend yield (%)": 12.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 38850300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 43629400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 48105200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 49493100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 50600800000.0
+      }
+    ],
+    "Operating income": [],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 11378300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12899700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16452000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 16562200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16303400000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1755947200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2116857500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2319107600000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 65213400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 108897400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 136974500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 30.25,
+  "netIncomeYoYGrowthPct": 43.29,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "6-month price return is +18.26% based on the dashboard data.",
+    "1-year price return is +2.22% based on the dashboard data.",
+    "Latest available quarterly revenue is +30.2% year-on-year.",
+    "Latest available quarterly net income is +43.3% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 31.3, below the neutral 50 level.",
+    "1-month price return is -1.29% based on the dashboard data.",
+    "3-month price return is -3.35% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CHOLAFIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CHOLAFIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CHOLAFIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CHOLAFIN financials on Screener",
+      "url": "https://www.screener.in/company/CHOLAFIN/"
+    }
+  ]
+}

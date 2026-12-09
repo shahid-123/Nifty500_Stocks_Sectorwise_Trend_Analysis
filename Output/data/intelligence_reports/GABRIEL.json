@@ -1,196 +1,178 @@
 {
   "symbol": "GABRIEL",
-  "yahooTicker": "GABRIEL.NS",
   "companyName": "Gabriel India Limited",
-  "generatedAt": "2026-10-27T00:35:58+05:30",
-  "dataAsOf": "2026-10-23",
-  "sector": "Automobile and Auto Components",
-  "currency": "INR",
-  "price": 1370.7,
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-09T16:29:43+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "GABRIEL.NS",
+  "price": 1490.6,
   "technical": {
-    "Sector": "Automobile and Auto Components",
-    "Price": 1370.6999511719,
     "Trend": "Uptrend",
-    "Strength Score": 10.8998776707,
-    "RSI 14": 57.4286430623,
-    "20 EMA": 1387.6606987675,
-    "50 EMA": 1370.2902624465,
-    "200 EMA": 1209.6113711935,
-    "1M %": -4.019328156,
-    "3M %": -0.302242379,
-    "6M %": 37.6633405836,
-    "1Y %": 10.2577406341,
-    "From 52W High %": -13.4889464477,
-    "20EMA Slope %": 1.0634947371,
-    "Early Reversal": false,
-    "price_above_20ema": false,
-    "price_above_50ema": true,
-    "price_above_200ema": true
+    "RSI 14": 49.9346,
+    "20 EMA": 1482.0652,
+    "50 EMA": 1448.9622,
+    "200 EMA": 1279.3814,
+    "1M %": 4.9571,
+    "3M %": 9.7063,
+    "6M %": 41.8924,
+    "1Y %": 53.2444,
+    "From 52W High %": -9.1762,
+    "20EMA Slope %": -0.5488,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 285649960960.0,
+    "Trailing P/E": 70.047,
+    "Forward P/E": 37.895,
+    "Price / book": 11.9458,
+    "Return on equity (%)": 15.18,
+    "Profit margin (%)": 5.25,
+    "Operating margin (%)": 6.99,
+    "Debt / equity": 59.067,
+    "Dividend yield (%)": 36.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2026-06-30",
-        "value": 14256830000.0
+        "period": "2025-09",
+        "value": 13083240000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 12095930000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 11786560000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 11803030000.0
+        "period": "2026-03",
+        "value": 12095930000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14256830000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16079960000.0
       }
     ],
     "Operating income": [
       {
-        "period": "2026-06-30",
-        "value": 918640000.0
+        "period": "2025-09",
+        "value": 949000000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 883680000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 813990000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 877780000.0
+        "period": "2026-03",
+        "value": 883680000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 918640000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1079900000.0
       }
     ],
     "Net income": [
       {
-        "period": "2026-06-30",
-        "value": 1073510000.0
+        "period": "2025-09",
+        "value": 1067130000.0
       },
       {
-        "period": "2026-03-31",
-        "value": 666100000.0
-      },
-      {
-        "period": "2025-12-31",
+        "period": "2025-12",
         "value": 546660000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 690280000.0
+        "period": "2026-03",
+        "value": 666100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1073510000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1231120000.0
       }
     ],
-    "Diluted EPS": [
-      {
-        "period": "2026-06-30",
-        "value": 6.06
-      },
-      {
-        "period": "2026-03-31",
-        "value": 4.63
-      },
-      {
-        "period": "2025-12-31",
-        "value": 3.81
-      },
-      {
-        "period": "2025-09-30",
-        "value": 4.81
-      }
-    ],
+    "Diluted EPS": [],
     "Operating cash flow": [],
     "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2026-03-31",
-        "value": 1481180000.0
+        "period": "2025-03",
+        "value": 690860000.0
       },
       {
-        "period": "2025-09-30",
+        "period": "2025-09",
         "value": 1037610000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 690860000.0
+        "period": "2026-03",
+        "value": 1481180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13603590000.0
       }
     ],
     "Cash and equivalents": [
       {
-        "period": "2026-03-31",
-        "value": 3301710000.0
+        "period": "2025-03",
+        "value": 378410000.0
       },
       {
-        "period": "2025-09-30",
-        "value": 2633330000.0
+        "period": "2025-09",
+        "value": 1088900000.0
       },
       {
-        "period": "2025-03-31",
-        "value": 2450940000.0
+        "period": "2026-03",
+        "value": 1135530000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1419520000.0
       }
-    ],
-    "Free cash flow (calculated)": []
+    ]
   },
-  "valuation": {
-    "Trailing P/E": 72.2061,
-    "Forward P/E": 34.258,
-    "Price-to-book": 14.6552,
-    "Debt-to-equity": 0.10642,
-    "Return on equity (%)": null,
-    "Profit margin (%)": 5.236,
-    "Operating margin (%)": 6.444,
-    "Market cap": 267195613184.0,
-    "52-week high": 1600.0,
-    "52-week low": 795.7
-  },
-  "quarterlyDataSource": "Yahoo Finance (yfinance)",
-  "latestQuarterAvailable": "2026-06-30",
-  "latestQuarterByMetric": {
-    "Revenue": "2026-06-30",
-    "Operating income": "2026-06-30",
-    "Net income": "2026-06-30",
-    "Diluted EPS": "2026-06-30",
-    "Operating cash flow": null,
-    "Capital expenditure": null,
-    "Total debt": "2026-03-31",
-    "Cash and equivalents": "2026-03-31",
-    "Free cash flow (calculated)": null
-  },
-  "revenueYoYGrowthPct": 20.79,
-  "netIncomeYoYGrowthPct": 55.52,
+  "revenueYoYGrowthPct": 22.91,
+  "netIncomeYoYGrowthPct": 15.37,
   "findings": [
-    "The existing dashboard classifies the stock as an Uptrend.",
-    "Price is above the 200 EMA but is not above all of the 20/50/200 EMA levels.",
-    "Latest available quarterly revenue is +20.8% versus the quarter four periods earlier (provider-reported series).",
-    "Latest available quarterly net income is +55.5% versus the quarter four periods earlier (provider-reported series)."
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +4.96% based on the dashboard data.",
+    "3-month price return is +9.71% based on the dashboard data.",
+    "6-month price return is +41.89% based on the dashboard data.",
+    "1-year price return is +53.24% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.9% year-on-year.",
+    "Latest available quarterly net income is +15.4% year-on-year."
   ],
   "risks": [
-    "Quarterly operating cash-flow data was not returned; do not infer cash conversion quality without a verified source."
+    "RSI(14) is 49.9, below the neutral 50 level."
   ],
-  "futureProspects": "Research view only: assess future prospects after verifying the latest company guidance, demand outlook, execution capacity, margins, cash conversion and valuation. This automated report does not claim management guidance or an order book unless a dated source document is reviewed.",
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
   "concallAndDisclosureSources": [
     {
-      "label": "Screener financials and concalls search",
-      "url": "https://www.google.com/search?q=Gabriel+India+Limited+GABRIEL+quarterly+results+investor+presentation+concall+site%3Ascreener.in"
-    },
-    {
-      "label": "NSE corporate announcements",
+      "label": "GABRIEL company announcements on NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
     },
     {
-      "label": "Concall transcripts and order-book search",
-      "url": "https://www.google.com/search?q=%22GABRIEL%22+earnings+call+transcript+investor+presentation+order+book"
+      "label": "GABRIEL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=GABRIEL+concall+transcript+investor+presentation"
     },
     {
-      "label": "Company investor-relations search",
-      "url": "https://www.google.com/search?q=Gabriel+India+Limited+GABRIEL+quarterly+results+investor+presentation+concall+investor+relations"
+      "label": "GABRIEL financials on Screener",
+      "url": "https://www.screener.in/company/GABRIEL/"
     }
-  ],
-  "dataNotes": [
-    "Market and financial data retrieved through yfinance/Yahoo Finance; availability and accounting labels can vary by company. Yahoo Finance debtToEquity is converted from percentage units to a ratio (divide by 100) for comparison with Screener-style ratios.",
-    "Quarterly periods are sorted by quarter-end date, and the report exposes the newest quarter actually returned by Yahoo Finance. Yahoo Finance may lag Screener.in or official exchange filings; compare the displayed quarter-end date with the latest company result before relying on it.",
-    "Concall summaries, management guidance and order-book figures are not automatically extracted in this version; use the source links and verify the original dated disclosure.",
-    "This report is informational research, not investment advice or a buy/sell signal."
   ]
 }

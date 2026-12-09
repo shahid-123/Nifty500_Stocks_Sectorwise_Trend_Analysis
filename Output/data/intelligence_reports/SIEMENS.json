@@ -1,0 +1,170 @@
+{
+  "symbol": "SIEMENS",
+  "companyName": "Siemens Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-09T16:31:34+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "SIEMENS.NS",
+  "price": 3680.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 65.7542,
+    "20 EMA": 3642.8732,
+    "50 EMA": 3642.0844,
+    "200 EMA": 3590.5073,
+    "1M %": 0.684,
+    "3M %": -6.8142,
+    "6M %": 2.1626,
+    "1Y %": 17.6684,
+    "From 52W High %": -10.5493,
+    "20EMA Slope %": 0.9022,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 1310523523072.0,
+    "Trailing P/E": 89.0394,
+    "Forward P/E": 55.1008,
+    "Price / book": 8.2833,
+    "Return on equity (%)": null,
+    "Profit margin (%)": 18.25,
+    "Operating margin (%)": 8.68,
+    "Debt / equity": 2.436,
+    "Dividend yield (%)": 49.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 51712000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 38307000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 46175000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 47137000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 57340000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 5455000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3505000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3701000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3530000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5366000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 4849000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2773000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3701000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 21430000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5036000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1350000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1453000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3849000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 18009000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 21504000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10208000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 10.88,
+  "netIncomeYoYGrowthPct": 3.86,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 65.8, above the neutral 50 level.",
+    "1-month price return is +0.68% based on the dashboard data.",
+    "6-month price return is +2.16% based on the dashboard data.",
+    "1-year price return is +17.67% based on the dashboard data.",
+    "Latest available quarterly revenue is +10.9% year-on-year.",
+    "Latest available quarterly net income is +3.9% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -6.81% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SIEMENS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SIEMENS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SIEMENS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SIEMENS financials on Screener",
+      "url": "https://www.screener.in/company/SIEMENS/"
+    }
+  ]
+}

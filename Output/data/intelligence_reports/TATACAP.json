@@ -1,0 +1,196 @@
+{
+  "symbol": "TATACAP",
+  "companyName": "Tata Capital Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-09T16:31:41+00:00",
+  "dataAsOf": "2026-12-09",
+  "yahooTicker": "TATACAP.NS",
+  "price": 340.45,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 50.2646,
+    "20 EMA": 340.5056,
+    "50 EMA": 339.5282,
+    "200 EMA": 339.1887,
+    "1M %": -3.5689,
+    "3M %": -6.2121,
+    "6M %": 5.6275,
+    "1Y %": 4.4147,
+    "From 52W High %": -11.04,
+    "20EMA Slope %": -0.3772,
+    "Latest local close date": "2026-12-09"
+  },
+  "valuation": {
+    "Market cap": 1435573157888.0,
+    "Trailing P/E": 24.0431,
+    "Forward P/E": 16.0193,
+    "Price / book": 2.9507,
+    "Return on equity (%)": 14.06,
+    "Profit margin (%)": 40.739999999999995,
+    "Operating margin (%)": 56.18,
+    "Debt / equity": 518.106,
+    "Dividend yield (%)": 17.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 74198500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 77044500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 79480400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 84038800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 88399500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 13781600000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23729100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 24347900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 20115600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 20266700000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 10973200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12568700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 15020200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15473800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16598700000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-09",
+        "value": -55489600000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-09",
+        "value": -1747200000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-09",
+        "value": -57236800000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1991981900000.0
+      },
+      {
+        "period": "2025-06",
+        "value": 2026581100000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2041627500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2277671000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2534517300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 94748600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 33386200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 36405600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22304100000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 19.14,
+  "netIncomeYoYGrowthPct": 51.27,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 50.3, above the neutral 50 level.",
+    "6-month price return is +5.63% based on the dashboard data.",
+    "1-year price return is +4.41% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.1% year-on-year.",
+    "Latest available quarterly net income is +51.3% year-on-year."
+  ],
+  "risks": [
+    "1-month price return is -3.57% based on the dashboard data.",
+    "3-month price return is -6.21% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "TATACAP company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "TATACAP concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=TATACAP+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "TATACAP financials on Screener",
+      "url": "https://www.screener.in/company/TATACAP/"
+    }
+  ]
+}
