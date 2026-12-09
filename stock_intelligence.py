@@ -247,6 +247,155 @@ def build_report(stock: dict, data_as_of: str):
         ],
     }
 
+
+def build_focus_rankings(stocks: list[dict], data_as_of: str):
+    """Build a transparent technical + available-fundamentals focus ranking."""
+    candidates = [s for s in stocks if s.get("Trend") == "Uptrend"]
+    ordered = sorted(candidates, key=lambda s: float(s.get("Strength Score") or 0), reverse=True)
+    strength_rank = {str(s.get("Symbol")): i for i, s in enumerate(ordered)}
+    results = []
+
+    def number(value):
+        try:
+            value = float(value)
+            return value if math.isfinite(value) else None
+        except (TypeError, ValueError):
+            return None
+
+    for stock in candidates:
+        symbol = str(stock.get("Symbol") or "").upper()
+        report_path = REPORT_DIR / (re.sub(r"[^A-Z0-9._-]", "", symbol) + ".json")
+        report = {}
+        if report_path.exists():
+            try:
+                candidate_report = json.loads(report_path.read_text(encoding="utf-8"))
+                if candidate_report.get("dataAsOf") == data_as_of:
+                    report = candidate_report
+            except Exception:
+                pass
+
+        strength = number(stock.get("Strength Score"))
+        rank_index = strength_rank.get(symbol, len(ordered))
+        strength_points = 20.0 if len(ordered) <= 1 else 20.0 * (1 - rank_index / (len(ordered) - 1))
+        price, ema20 = number(stock.get("Price")), number(stock.get("20 EMA"))
+        ema50, ema200 = number(stock.get("50 EMA")), number(stock.get("200 EMA"))
+        slope, rsi = number(stock.get("20EMA Slope %")), number(stock.get("RSI 14"))
+
+        ema_points = 0.0
+        if all(v is not None for v in (price, ema20, ema50, ema200)):
+            if price > ema20 > ema50 > ema200: ema_points = 15.0
+            elif price > ema50 > ema200: ema_points = 11.0
+            elif price > ema200: ema_points = 6.0
+        slope_points = 5.0 if slope is not None and slope > 0 else 0.0
+        if rsi is None: rsi_points = 0.0
+        elif 55 <= rsi <= 70: rsi_points = 10.0
+        elif 50 <= rsi < 55: rsi_points = 8.0
+        elif 70 < rsi <= 80: rsi_points = 7.0
+        elif rsi > 80: rsi_points = 3.0
+        elif 40 <= rsi < 50: rsi_points = 4.0
+        else: rsi_points = 0.0
+
+        return_points = 0.0
+        positive_returns = []
+        for key, weight in {"1M %": 3.0, "3M %": 4.0, "6M %": 4.0, "1Y %": 4.0}.items():
+            value = number(stock.get(key))
+            if value is not None and value > 0:
+                return_points += weight
+                positive_returns.append(key.replace(" %", ""))
+        technical_score = round(strength_points + ema_points + slope_points + rsi_points + return_points, 2)
+
+        valuation = report.get("valuation") or {}
+        revenue_yoy = number(report.get("revenueYoYGrowthPct"))
+        profit_yoy = number(report.get("netIncomeYoYGrowthPct"))
+        roe = number(valuation.get("Return on equity (%)"))
+        margin = number(valuation.get("Profit margin (%)"))
+        debt_equity = number(valuation.get("Debt / equity"))
+        fundamental_earned = fundamental_available = 0.0
+        fundamental_reasons = []
+
+        if roe is not None:
+            fundamental_available += 10
+            points = 10 if roe >= 20 else 7 if roe >= 15 else 4 if roe >= 10 else 0
+            fundamental_earned += points
+            if points: fundamental_reasons.append(f"ROE {roe:.1f}%")
+        if revenue_yoy is not None:
+            fundamental_available += 8
+            points = 8 if revenue_yoy >= 20 else 6 if revenue_yoy > 0 else 0
+            fundamental_earned += points
+            if points: fundamental_reasons.append(f"Revenue YoY {revenue_yoy:+.1f}%")
+        if profit_yoy is not None:
+            fundamental_available += 8
+            points = 8 if profit_yoy >= 20 else 6 if profit_yoy > 0 else 0
+            fundamental_earned += points
+            if points: fundamental_reasons.append(f"Net income YoY {profit_yoy:+.1f}%")
+        if margin is not None:
+            fundamental_available += 4
+            points = 4 if margin >= 10 else 2 if margin > 0 else 0
+            fundamental_earned += points
+            if points: fundamental_reasons.append(f"Profit margin {margin:.1f}%")
+        if debt_equity is not None:
+            fundamental_available += 5
+            points = 5 if debt_equity <= 50 else 3 if debt_equity <= 100 else 0
+            fundamental_earned += points
+            if points: fundamental_reasons.append(f"Debt/equity {debt_equity:.1f}")
+
+        coverage = round(fundamental_available / 35 * 100, 1)
+        if fundamental_available and coverage >= 50:
+            quality_score = round(technical_score + fundamental_earned / fundamental_available * 35, 2)
+            score_type = "Technical + fundamentals"
+        else:
+            quality_score = round(technical_score, 2)
+            score_type = "Technical only · limited fundamentals"
+
+        risks = []
+        if rsi is not None and rsi > 80: risks.append("RSI overbought")
+        elif rsi is not None and rsi > 70: risks.append("RSI elevated")
+        if price is not None and ema20 and ema20 > 0 and price / ema20 - 1 > 0.20: risks.append("Price >20% above 20 EMA")
+        if price is not None and ema20 is not None and price < ema20: risks.append("Below 20 EMA")
+        pe = number(valuation.get("Trailing P/E"))
+        if pe is not None and pe > 60: risks.append(f"High P/E ({pe:.1f})")
+        if revenue_yoy is not None and revenue_yoy < 0: risks.append("Revenue declining YoY")
+        if profit_yoy is not None and profit_yoy < 0: risks.append("Net income declining YoY")
+        if debt_equity is not None and debt_equity > 100: risks.append("High debt/equity")
+        if coverage < 50: risks.append("Limited fundamental data")
+
+        reasons = []
+        if strength is not None: reasons.append(f"Strength score {strength:.2f} (rank #{rank_index + 1} of {len(ordered)}).")
+        if ema_points >= 11: reasons.append("Price and key EMAs show a positive alignment.")
+        elif ema_points > 0: reasons.append("Price is above the 200 EMA.")
+        if slope_points: reasons.append(f"20 EMA slope is positive ({slope:.2f}%).")
+        if rsi is not None: reasons.append(f"RSI(14) is {rsi:.1f}.")
+        if positive_returns: reasons.append("Positive returns: " + ", ".join(positive_returns) + ".")
+        reasons.extend(fundamental_reasons[:3])
+        if not reasons: reasons.append("Insufficient data for strong positive observations.")
+
+        results.append({
+            "symbol": symbol, "sector": stock.get("Sector"), "price": price,
+            "strength": strength, "strengthRank": rank_index + 1,
+            "qualityScore": quality_score, "technicalScore": technical_score,
+            "fundamentalCoveragePct": coverage, "scoreType": score_type,
+            "dataAsOf": data_as_of, "rsi": rsi, "trailingPE": pe,
+            "revenueYoYGrowthPct": revenue_yoy, "netIncomeYoYGrowthPct": profit_yoy,
+            "roePct": roe, "debtEquity": debt_equity,
+            "reasons": reasons[:6], "risks": risks,
+        })
+
+    results.sort(key=lambda x: (x["qualityScore"], x["fundamentalCoveragePct"], x["strength"] or 0), reverse=True)
+    for index, item in enumerate(results, 1): item["focusRank"] = index
+    return {
+        "dataAsOf": data_as_of,
+        "generatedAt": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
+        "methodology": {
+            "technicalMax": 65,
+            "technicalWeights": {"strength percentile": 20, "EMA alignment": 15, "positive 20 EMA slope": 5, "RSI momentum": 10, "positive 1M/3M/6M/1Y returns": 15},
+            "fundamentalMax": 35,
+            "fundamentalWeights": {"ROE": 10, "revenue YoY": 8, "net income YoY": 8, "profit margin": 4, "debt/equity": 5},
+            "missingData": "Fundamental points are normalized only when at least 50% of fundamental weight is available; otherwise the displayed score is technical-only and capped at 65.",
+            "disclaimer": "Research prioritization only; not a buy/sell signal. Valuation, event risk, liquidity and original company disclosures still require review."
+        },
+        "candidateCount": len(results), "stocks": results,
+    }
+
 def main():
     parser = argparse.ArgumentParser(description="Generate Stock Intelligence JSON reports.")
     group = parser.add_mutually_exclusive_group(required=True)
@@ -286,6 +435,11 @@ def main():
         if index < len(selected) and args.all_uptrends:
             time.sleep(max(0, args.delay))
     print(f"Completed: {ok} reports saved, {failed} failed, {len(selected)} candidates.")
+    if args.all_uptrends:
+        focus = build_focus_rankings(stocks, as_of)
+        focus_path = DATA_DIR / "focus_stocks.json"
+        focus_path.write_text(json.dumps(focus, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+        print(f"Saved {focus_path.relative_to(BASE)} with {focus['candidateCount']} ranked candidates.")
     return 0 if ok else 1
 
 if __name__ == "__main__":
