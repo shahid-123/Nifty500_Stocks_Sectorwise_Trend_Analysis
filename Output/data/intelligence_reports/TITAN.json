@@ -2,23 +2,23 @@
   "symbol": "TITAN",
   "companyName": "Titan Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:59:35+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:30+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "TITAN.NS",
-  "price": 4765.7998,
+  "price": 4828.7002,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.1952,
-    "20 EMA": 4694.7812,
-    "50 EMA": 4687.5183,
-    "200 EMA": 4501.9903,
-    "1M %": -4.7792,
-    "3M %": -4.7792,
-    "6M %": 16.4812,
-    "1Y %": 24.2255,
-    "From 52W High %": -7.8039,
-    "20EMA Slope %": 0.0893,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 46.0932,
+    "20 EMA": 4687.3055,
+    "50 EMA": 4684.3231,
+    "200 EMA": 4499.339,
+    "1M %": -3.426,
+    "3M %": -3.1742,
+    "6M %": 15.5554,
+    "1Y %": 28.6049,
+    "From 52W High %": -6.5871,
+    "20EMA Slope %": -0.2712,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 4228752867328.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 119.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.2, above the neutral 50 level.",
-    "6-month price return is +16.48% based on the dashboard data.",
-    "1-year price return is +24.23% based on the dashboard data.",
+    "6-month price return is +15.56% based on the dashboard data.",
+    "1-year price return is +28.60% based on the dashboard data.",
     "Latest available quarterly revenue is +37.3% year-on-year.",
     "Latest available quarterly net income is +119.3% year-on-year."
   ],
   "risks": [
-    "1-month price return is -4.78% based on the dashboard data.",
-    "3-month price return is -4.78% based on the dashboard data."
+    "RSI(14) is 46.1, below the neutral 50 level.",
+    "1-month price return is -3.43% based on the dashboard data.",
+    "3-month price return is -3.17% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

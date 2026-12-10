@@ -2,23 +2,23 @@
   "symbol": "FORCEMOT",
   "companyName": "Force Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:57:27+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:38+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "FORCEMOT.NS",
-  "price": 24070.0,
+  "price": 24190.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 84.3988,
-    "20 EMA": 21371.3626,
-    "50 EMA": 19707.8431,
-    "200 EMA": 18626.0317,
-    "1M %": 27.7804,
-    "3M %": 38.692,
-    "6M %": 36.8162,
-    "1Y %": 41.0617,
-    "From 52W High %": -6.3529,
-    "20EMA Slope %": 6.711,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 86.5256,
+    "20 EMA": 21087.2955,
+    "50 EMA": 19529.7959,
+    "200 EMA": 18571.3184,
+    "1M %": 27.5306,
+    "3M %": 37.6387,
+    "6M %": 40.338,
+    "1Y %": 40.9987,
+    "From 52W High %": -5.886,
+    "20EMA Slope %": 6.807,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 317152624640.0,
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -16.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +27.78% based on the dashboard data.",
-    "3-month price return is +38.69% based on the dashboard data.",
-    "6-month price return is +36.82% based on the dashboard data.",
-    "1-year price return is +41.06% based on the dashboard data.",
+    "1-month price return is +27.53% based on the dashboard data.",
+    "3-month price return is +37.64% based on the dashboard data.",
+    "6-month price return is +40.34% based on the dashboard data.",
+    "1-year price return is +41.00% based on the dashboard data.",
     "Latest available quarterly revenue is +40.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 84.4, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 86.5, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -16.2% year-on-year."
   ],
   "dataNotes": [

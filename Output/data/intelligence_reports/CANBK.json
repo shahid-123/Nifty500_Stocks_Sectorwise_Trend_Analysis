@@ -2,23 +2,23 @@
   "symbol": "CANBK",
   "companyName": "Canara Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T17:00:05+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:02+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CANBK.NS",
-  "price": 136.0,
+  "price": 132.96,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.1244,
-    "20 EMA": 131.3128,
-    "50 EMA": 128.039,
-    "200 EMA": 127.243,
-    "1M %": 6.1671,
-    "3M %": 9.6067,
-    "6M %": 2.1644,
-    "1Y %": -3.9015,
-    "From 52W High %": -11.6049,
-    "20EMA Slope %": 0.7871,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 48.2118,
+    "20 EMA": 130.8195,
+    "50 EMA": 127.7141,
+    "200 EMA": 127.155,
+    "1M %": 8.1591,
+    "3M %": 6.641,
+    "6M %": 4.121,
+    "1Y %": -3.8462,
+    "From 52W High %": -13.5808,
+    "20EMA Slope %": 0.4541,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1233608638464.0,
@@ -130,14 +130,14 @@
   "netIncomeYoYGrowthPct": 68.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.1, above the neutral 50 level.",
-    "1-month price return is +6.17% based on the dashboard data.",
-    "3-month price return is +9.61% based on the dashboard data.",
-    "6-month price return is +2.16% based on the dashboard data.",
+    "1-month price return is +8.16% based on the dashboard data.",
+    "3-month price return is +6.64% based on the dashboard data.",
+    "6-month price return is +4.12% based on the dashboard data.",
     "Latest available quarterly net income is +68.4% year-on-year."
   ],
   "risks": [
-    "1-year price return is -3.90% based on the dashboard data.",
+    "RSI(14) is 48.2, below the neutral 50 level.",
+    "1-year price return is -3.85% based on the dashboard data.",
     "Latest available quarterly revenue is -13.7% year-on-year."
   ],
   "dataNotes": [

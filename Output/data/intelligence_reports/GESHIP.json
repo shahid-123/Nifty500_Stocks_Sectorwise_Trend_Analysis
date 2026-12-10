@@ -2,23 +2,23 @@
   "symbol": "GESHIP",
   "companyName": "The Great Eastern Shipping Company Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:40+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:00+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GESHIP.NS",
-  "price": 1725.9,
+  "price": 1656.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.2285,
-    "20 EMA": 1602.6567,
-    "50 EMA": 1538.4011,
-    "200 EMA": 1400.2425,
-    "1M %": 22.2453,
-    "3M %": 25.1053,
-    "6M %": 22.1725,
-    "1Y %": 65.9709,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.6544,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 63.8968,
+    "20 EMA": 1589.6837,
+    "50 EMA": 1530.7481,
+    "200 EMA": 1396.9695,
+    "1M %": 17.0868,
+    "3M %": 20.8859,
+    "6M %": 18.0325,
+    "1Y %": 60.0709,
+    "From 52W High %": -3.8602,
+    "20EMA Slope %": 3.6341,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 231119945728.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 118.3,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +22.25% based on the dashboard data.",
-    "3-month price return is +25.11% based on the dashboard data.",
-    "6-month price return is +22.17% based on the dashboard data.",
-    "1-year price return is +65.97% based on the dashboard data.",
+    "RSI(14) is 63.9, above the neutral 50 level.",
+    "1-month price return is +17.09% based on the dashboard data.",
+    "3-month price return is +20.89% based on the dashboard data.",
+    "6-month price return is +18.03% based on the dashboard data.",
+    "1-year price return is +60.07% based on the dashboard data.",
     "Latest available quarterly revenue is +46.9% year-on-year.",
     "Latest available quarterly net income is +118.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.2, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

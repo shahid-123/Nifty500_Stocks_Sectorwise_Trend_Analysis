@@ -2,23 +2,23 @@
   "symbol": "JSWSTEEL",
   "companyName": "JSW Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T16:59:27+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:35+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "JSWSTEEL.NS",
-  "price": 1358.6,
+  "price": 1353.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 62.4635,
-    "20 EMA": 1325.0255,
-    "50 EMA": 1302.0898,
-    "200 EMA": 1250.9742,
-    "1M %": 0.8612,
-    "3M %": 3.7099,
-    "6M %": 8.2986,
-    "1Y %": 23.3439,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 0.6766,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 55.8484,
+    "20 EMA": 1321.4913,
+    "50 EMA": 1299.7833,
+    "200 EMA": 1249.8925,
+    "1M %": -0.28,
+    "3M %": 4.3167,
+    "6M %": 7.9617,
+    "1Y %": 21.6221,
+    "From 52W High %": -0.28,
+    "20EMA Slope %": 0.4593,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 3317540061184.0,
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 141.71,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 62.5, above the neutral 50 level.",
-    "1-month price return is +0.86% based on the dashboard data.",
-    "3-month price return is +3.71% based on the dashboard data.",
-    "6-month price return is +8.30% based on the dashboard data.",
-    "1-year price return is +23.34% based on the dashboard data.",
+    "RSI(14) is 55.8, above the neutral 50 level.",
+    "3-month price return is +4.32% based on the dashboard data.",
+    "6-month price return is +7.96% based on the dashboard data.",
+    "1-year price return is +21.62% based on the dashboard data.",
     "Latest available quarterly revenue is +26.5% year-on-year.",
     "Latest available quarterly net income is +141.7% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "1-month price return is -0.28% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

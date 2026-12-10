@@ -2,23 +2,23 @@
   "symbol": "SONACOMS",
   "companyName": "Sona BLW Precision Forgings Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:57:10+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:19+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "SONACOMS.NS",
-  "price": 983.8,
+  "price": 977.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.6708,
-    "20 EMA": 927.1557,
-    "50 EMA": 879.8641,
-    "200 EMA": 734.0439,
-    "1M %": 6.4719,
-    "3M %": 23.0519,
-    "6M %": 63.9378,
-    "1Y %": 106.5877,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.4361,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 72.1717,
+    "20 EMA": 921.1931,
+    "50 EMA": 875.6218,
+    "200 EMA": 731.5338,
+    "1M %": 8.6333,
+    "3M %": 21.6045,
+    "6M %": 66.6879,
+    "1Y %": 102.2674,
+    "From 52W High %": -0.1328,
+    "20EMA Slope %": 3.29,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 615723892736.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 79.13,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.47% based on the dashboard data.",
-    "3-month price return is +23.05% based on the dashboard data.",
-    "6-month price return is +63.94% based on the dashboard data.",
-    "1-year price return is +106.59% based on the dashboard data.",
+    "1-month price return is +8.63% based on the dashboard data.",
+    "3-month price return is +21.60% based on the dashboard data.",
+    "6-month price return is +66.69% based on the dashboard data.",
+    "1-year price return is +102.27% based on the dashboard data.",
     "Latest available quarterly revenue is +79.9% year-on-year.",
     "Latest available quarterly net income is +79.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.7, indicating an extended/overbought momentum reading."
+    "RSI(14) is 72.2, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

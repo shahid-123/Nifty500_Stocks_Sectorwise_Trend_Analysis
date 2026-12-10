@@ -2,23 +2,23 @@
   "symbol": "HEROMOTOCO",
   "companyName": "Hero MotoCorp Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T17:00:09+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:57+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "HEROMOTOCO.NS",
-  "price": 5435.0,
+  "price": 5575.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.3194,
-    "20 EMA": 5461.005,
-    "50 EMA": 5382.368,
-    "200 EMA": 5240.0584,
-    "1M %": 0.4528,
-    "3M %": 4.1587,
-    "6M %": 13.5837,
-    "1Y %": -6.3083,
-    "From 52W High %": -11.4646,
-    "20EMA Slope %": -0.1831,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 58.939,
+    "20 EMA": 5463.7424,
+    "50 EMA": 5380.2198,
+    "200 EMA": 5238.0992,
+    "1M %": 1.1246,
+    "3M %": 4.528,
+    "6M %": 18.4589,
+    "1Y %": -6.4818,
+    "From 52W High %": -9.184,
+    "20EMA Slope %": -0.3612,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1087879512064.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 42.21,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.3, above the neutral 50 level.",
-    "1-month price return is +0.45% based on the dashboard data.",
-    "3-month price return is +4.16% based on the dashboard data.",
-    "6-month price return is +13.58% based on the dashboard data.",
+    "RSI(14) is 58.9, above the neutral 50 level.",
+    "1-month price return is +1.12% based on the dashboard data.",
+    "3-month price return is +4.53% based on the dashboard data.",
+    "6-month price return is +18.46% based on the dashboard data.",
     "Latest available quarterly revenue is +22.5% year-on-year.",
     "Latest available quarterly net income is +42.2% year-on-year."
   ],
   "risks": [
-    "1-year price return is -6.31% based on the dashboard data."
+    "1-year price return is -6.48% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

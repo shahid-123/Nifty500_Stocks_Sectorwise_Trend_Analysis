@@ -2,23 +2,23 @@
   "symbol": "CIPLA",
   "companyName": "Cipla Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:59:49+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:47+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CIPLA.NS",
-  "price": 1487.0,
+  "price": 1498.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.8571,
-    "20 EMA": 1442.3975,
-    "50 EMA": 1411.8276,
-    "200 EMA": 1398.4621,
-    "1M %": 5.9268,
-    "3M %": 9.0896,
-    "6M %": 8.0276,
-    "1Y %": 0.6944,
-    "From 52W High %": -1.9499,
-    "20EMA Slope %": 1.8634,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 76.0207,
+    "20 EMA": 1437.7025,
+    "50 EMA": 1408.7594,
+    "200 EMA": 1397.5723,
+    "1M %": 6.2296,
+    "3M %": 8.302,
+    "6M %": 7.9977,
+    "1Y %": 1.0258,
+    "From 52W High %": -1.1653,
+    "20EMA Slope %": 1.6618,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1201335304192.0,
@@ -123,13 +123,13 @@
   "netIncomeYoYGrowthPct": -32.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.9, above the neutral 50 level.",
-    "1-month price return is +5.93% based on the dashboard data.",
-    "3-month price return is +9.09% based on the dashboard data.",
-    "6-month price return is +8.03% based on the dashboard data.",
-    "1-year price return is +0.69% based on the dashboard data."
+    "1-month price return is +6.23% based on the dashboard data.",
+    "3-month price return is +8.30% based on the dashboard data.",
+    "6-month price return is +8.00% based on the dashboard data.",
+    "1-year price return is +1.03% based on the dashboard data."
   ],
   "risks": [
+    "RSI(14) is 76.0, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -32.4% year-on-year."
   ],
   "dataNotes": [

@@ -2,23 +2,23 @@
   "symbol": "GABRIEL",
   "companyName": "Gabriel India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:57:58+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:43+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GABRIEL.NS",
-  "price": 1490.6,
+  "price": 1518.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.9346,
-    "20 EMA": 1482.0652,
-    "50 EMA": 1448.9622,
-    "200 EMA": 1279.3814,
-    "1M %": 4.9571,
-    "3M %": 9.7063,
-    "6M %": 41.8924,
-    "1Y %": 53.2444,
-    "From 52W High %": -9.1762,
-    "20EMA Slope %": -0.5488,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 52.1749,
+    "20 EMA": 1481.1668,
+    "50 EMA": 1447.2627,
+    "200 EMA": 1277.2586,
+    "1M %": 10.4161,
+    "3M %": 9.4074,
+    "6M %": 55.2977,
+    "1Y %": 64.0787,
+    "From 52W High %": -7.5067,
+    "20EMA Slope %": -0.8845,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 285649960960.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 15.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.96% based on the dashboard data.",
-    "3-month price return is +9.71% based on the dashboard data.",
-    "6-month price return is +41.89% based on the dashboard data.",
-    "1-year price return is +53.24% based on the dashboard data.",
+    "RSI(14) is 52.2, above the neutral 50 level.",
+    "1-month price return is +10.42% based on the dashboard data.",
+    "3-month price return is +9.41% based on the dashboard data.",
+    "6-month price return is +55.30% based on the dashboard data.",
+    "1-year price return is +64.08% based on the dashboard data.",
     "Latest available quarterly revenue is +22.9% year-on-year.",
     "Latest available quarterly net income is +15.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.9, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "MOTILALOFS",
   "companyName": "Motilal Oswal Financial Services Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:57:38+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:57+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "MOTILALOFS.NS",
-  "price": 1279.5,
+  "price": 1224.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 62.4538,
-    "20 EMA": 1203.2337,
-    "50 EMA": 1127.5256,
-    "200 EMA": 979.5912,
-    "1M %": 11.5227,
-    "3M %": 24.8293,
-    "6M %": 48.0389,
-    "1Y %": 51.798,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.2771,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 45.1926,
+    "20 EMA": 1195.2056,
+    "50 EMA": 1121.3226,
+    "200 EMA": 976.577,
+    "1M %": 11.1525,
+    "3M %": 16.4907,
+    "6M %": 49.1688,
+    "1Y %": 46.1286,
+    "From 52W High %": -1.851,
+    "20EMA Slope %": 1.9812,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 771509321728.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -7.0,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 62.5, above the neutral 50 level.",
-    "1-month price return is +11.52% based on the dashboard data.",
-    "3-month price return is +24.83% based on the dashboard data.",
-    "6-month price return is +48.04% based on the dashboard data.",
-    "1-year price return is +51.80% based on the dashboard data.",
+    "1-month price return is +11.15% based on the dashboard data.",
+    "3-month price return is +16.49% based on the dashboard data.",
+    "6-month price return is +49.17% based on the dashboard data.",
+    "1-year price return is +46.13% based on the dashboard data.",
     "Latest available quarterly revenue is +20.0% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 45.2, below the neutral 50 level.",
     "Latest available quarterly net income is -7.0% year-on-year."
   ],
   "dataNotes": [

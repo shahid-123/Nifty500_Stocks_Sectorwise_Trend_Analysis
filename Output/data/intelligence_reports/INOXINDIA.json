@@ -2,23 +2,23 @@
   "symbol": "INOXINDIA",
   "companyName": "INOX India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:18+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:25+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "INOXINDIA.NS",
-  "price": 2370.0,
+  "price": 2345.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.6406,
-    "20 EMA": 2182.466,
-    "50 EMA": 2089.4542,
-    "200 EMA": 1814.2425,
-    "1M %": 24.7631,
-    "3M %": 8.442,
-    "6M %": 40.5111,
-    "1Y %": 105.5127,
+    "RSI 14": 79.8413,
+    "20 EMA": 2162.7256,
+    "50 EMA": 2078.0033,
+    "200 EMA": 1808.657,
+    "1M %": 25.409,
+    "3M %": 5.8441,
+    "6M %": 41.0258,
+    "1Y %": 108.231,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 4.3593,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 4.1134,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 215590158336.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 8.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +24.76% based on the dashboard data.",
-    "3-month price return is +8.44% based on the dashboard data.",
-    "6-month price return is +40.51% based on the dashboard data.",
-    "1-year price return is +105.51% based on the dashboard data.",
+    "1-month price return is +25.41% based on the dashboard data.",
+    "3-month price return is +5.84% based on the dashboard data.",
+    "6-month price return is +41.03% based on the dashboard data.",
+    "1-year price return is +108.23% based on the dashboard data.",
     "Latest available quarterly revenue is +34.4% year-on-year.",
     "Latest available quarterly net income is +8.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.8, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

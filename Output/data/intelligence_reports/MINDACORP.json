@@ -2,23 +2,23 @@
   "symbol": "MINDACORP",
   "companyName": "Minda Corporation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:59:34+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:42+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "MINDACORP.NS",
-  "price": 709.55,
+  "price": 702.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.4102,
-    "20 EMA": 708.0184,
-    "50 EMA": 693.8455,
-    "200 EMA": 648.3467,
-    "1M %": 0.7025,
-    "3M %": 1.2486,
-    "6M %": 9.7656,
-    "1Y %": 22.3028,
-    "From 52W High %": -5.7953,
-    "20EMA Slope %": -0.1865,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 48.1443,
+    "20 EMA": 707.8571,
+    "50 EMA": 693.2045,
+    "200 EMA": 647.7316,
+    "1M %": -1.4453,
+    "3M %": -0.84,
+    "6M %": 10.9754,
+    "1Y %": 20.9162,
+    "From 52W High %": -6.7512,
+    "20EMA Slope %": 0.0991,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 172428394496.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 118.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.70% based on the dashboard data.",
-    "3-month price return is +1.25% based on the dashboard data.",
-    "6-month price return is +9.77% based on the dashboard data.",
-    "1-year price return is +22.30% based on the dashboard data.",
+    "6-month price return is +10.98% based on the dashboard data.",
+    "1-year price return is +20.92% based on the dashboard data.",
     "Latest available quarterly revenue is +58.0% year-on-year.",
     "Latest available quarterly net income is +118.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.4, below the neutral 50 level."
+    "RSI(14) is 48.1, below the neutral 50 level.",
+    "1-month price return is -1.45% based on the dashboard data.",
+    "3-month price return is -0.84% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

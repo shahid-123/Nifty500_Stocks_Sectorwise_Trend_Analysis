@@ -2,23 +2,23 @@
   "symbol": "AEGISVOPAK",
   "companyName": "Aegis Vopak Terminals Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-09T16:57:53+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:58+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "AEGISVOPAK.NS",
-  "price": 309.65,
+  "price": 306.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 73.5177,
-    "20 EMA": 289.0562,
-    "50 EMA": 279.3464,
-    "200 EMA": 259.9534,
-    "1M %": 21.379,
-    "3M %": 4.0316,
-    "6M %": 61.6711,
-    "1Y %": 29.3031,
-    "From 52W High %": -2.7176,
-    "20EMA Slope %": 3.8309,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 72.2353,
+    "20 EMA": 286.8884,
+    "50 EMA": 278.1095,
+    "200 EMA": 259.454,
+    "1M %": 24.1379,
+    "3M %": 5.2813,
+    "6M %": 66.1903,
+    "1Y %": 26.1212,
+    "From 52W High %": -3.8643,
+    "20EMA Slope %": 4.0261,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 343089577984.0,
@@ -158,14 +158,14 @@
   "netIncomeYoYGrowthPct": -2.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +21.38% based on the dashboard data.",
-    "3-month price return is +4.03% based on the dashboard data.",
-    "6-month price return is +61.67% based on the dashboard data.",
-    "1-year price return is +29.30% based on the dashboard data.",
+    "1-month price return is +24.14% based on the dashboard data.",
+    "3-month price return is +5.28% based on the dashboard data.",
+    "6-month price return is +66.19% based on the dashboard data.",
+    "1-year price return is +26.12% based on the dashboard data.",
     "Latest available quarterly revenue is +16.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.5, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 72.2, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -2.3% year-on-year."
   ],
   "dataNotes": [

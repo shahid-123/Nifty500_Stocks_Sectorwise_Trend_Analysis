@@ -2,23 +2,23 @@
   "symbol": "BALKRISIND",
   "companyName": "Balkrishna Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:59:56+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:04+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BALKRISIND.NS",
-  "price": 2334.6001,
+  "price": 2340.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.4158,
-    "20 EMA": 2320.1807,
-    "50 EMA": 2263.6244,
-    "200 EMA": 2256.6523,
-    "1M %": -0.2137,
-    "3M %": 5.8857,
-    "6M %": 10.2889,
-    "1Y %": 1.1273,
-    "From 52W High %": -13.6057,
-    "20EMA Slope %": 0.3873,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 51.4608,
+    "20 EMA": 2318.6629,
+    "50 EMA": 2260.7275,
+    "200 EMA": 2255.8689,
+    "1M %": -2.7219,
+    "3M %": 3.8265,
+    "6M %": 12.3153,
+    "1Y %": -0.0023,
+    "From 52W High %": -13.3911,
+    "20EMA Slope %": 0.3974,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 451318317056.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 1.5,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.4, above the neutral 50 level.",
-    "3-month price return is +5.89% based on the dashboard data.",
-    "6-month price return is +10.29% based on the dashboard data.",
-    "1-year price return is +1.13% based on the dashboard data.",
+    "RSI(14) is 51.5, above the neutral 50 level.",
+    "3-month price return is +3.83% based on the dashboard data.",
+    "6-month price return is +12.32% based on the dashboard data.",
     "Latest available quarterly revenue is +25.8% year-on-year.",
     "Latest available quarterly net income is +1.5% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.21% based on the dashboard data."
+    "1-month price return is -2.72% based on the dashboard data.",
+    "1-year price return is -0.00% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

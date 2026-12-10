@@ -2,23 +2,23 @@
   "symbol": "NEULANDLAB",
   "companyName": "Neuland Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:58+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:55+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "NEULANDLAB.NS",
-  "price": 21620.0,
+  "price": 21760.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.3538,
-    "20 EMA": 21263.0814,
-    "50 EMA": 20991.9188,
-    "200 EMA": 19057.6509,
-    "1M %": 6.3872,
-    "3M %": -6.7903,
-    "6M %": 26.0179,
-    "1Y %": 29.9026,
-    "From 52W High %": -9.8979,
-    "20EMA Slope %": 1.752,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 54.6667,
+    "20 EMA": 21225.511,
+    "50 EMA": 20966.2829,
+    "200 EMA": 19031.8987,
+    "1M %": 10.4569,
+    "3M %": -9.3144,
+    "6M %": 28.5087,
+    "1Y %": 35.5903,
+    "From 52W High %": -9.3144,
+    "20EMA Slope %": 1.892,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 277382201344.0,
@@ -143,13 +143,13 @@
   "netIncomeYoYGrowthPct": -46.7,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.4, above the neutral 50 level.",
-    "1-month price return is +6.39% based on the dashboard data.",
-    "6-month price return is +26.02% based on the dashboard data.",
-    "1-year price return is +29.90% based on the dashboard data."
+    "RSI(14) is 54.7, above the neutral 50 level.",
+    "1-month price return is +10.46% based on the dashboard data.",
+    "6-month price return is +28.51% based on the dashboard data.",
+    "1-year price return is +35.59% based on the dashboard data."
   ],
   "risks": [
-    "3-month price return is -6.79% based on the dashboard data.",
+    "3-month price return is -9.31% based on the dashboard data.",
     "Latest available quarterly revenue is -12.6% year-on-year.",
     "Latest available quarterly net income is -46.7% year-on-year."
   ],

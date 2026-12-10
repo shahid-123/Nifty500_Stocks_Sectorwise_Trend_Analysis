@@ -2,23 +2,23 @@
   "symbol": "RBLBANK",
   "companyName": "RBL Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:58:40+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:58+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "RBLBANK.NS",
-  "price": 416.0,
+  "price": 411.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.7726,
-    "20 EMA": 395.7965,
-    "50 EMA": 389.3195,
-    "200 EMA": 361.6275,
-    "1M %": 9.7625,
-    "3M %": 0.0,
-    "6M %": 15.5338,
-    "1Y %": 37.1513,
-    "From 52W High %": -2.8037,
-    "20EMA Slope %": 2.3135,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 65.7855,
+    "20 EMA": 393.6698,
+    "50 EMA": 388.2306,
+    "200 EMA": 361.081,
+    "1M %": 8.4433,
+    "3M %": -1.7921,
+    "6M %": 19.4562,
+    "1Y %": 37.3547,
+    "From 52W High %": -3.972,
+    "20EMA Slope %": 1.9928,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 646150881280.0,
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 132.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.76% based on the dashboard data.",
-    "3-month price return is +0.00% based on the dashboard data.",
-    "6-month price return is +15.53% based on the dashboard data.",
-    "1-year price return is +37.15% based on the dashboard data.",
+    "RSI(14) is 65.8, above the neutral 50 level.",
+    "1-month price return is +8.44% based on the dashboard data.",
+    "6-month price return is +19.46% based on the dashboard data.",
+    "1-year price return is +37.35% based on the dashboard data.",
     "Latest available quarterly revenue is +25.8% year-on-year.",
     "Latest available quarterly net income is +132.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.8, indicating an extended/overbought momentum reading."
+    "3-month price return is -1.79% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

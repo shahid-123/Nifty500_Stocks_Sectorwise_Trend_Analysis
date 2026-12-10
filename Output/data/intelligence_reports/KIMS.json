@@ -2,23 +2,23 @@
   "symbol": "KIMS",
   "companyName": "Krishna Institute of Medical Sciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T17:00:02+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:58+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "KIMS.NS",
-  "price": 760.8,
+  "price": 770.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.7739,
-    "20 EMA": 763.9493,
-    "50 EMA": 752.5786,
-    "200 EMA": 738.8622,
-    "1M %": 5.4251,
-    "3M %": -0.0985,
-    "6M %": -2.6612,
-    "1Y %": 12.3449,
-    "From 52W High %": -10.5625,
-    "20EMA Slope %": 0.3666,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 50.7302,
+    "20 EMA": 764.2808,
+    "50 EMA": 752.243,
+    "200 EMA": 738.6417,
+    "1M %": 6.5007,
+    "3M %": 0.7194,
+    "6M %": -3.8942,
+    "1Y %": 13.7959,
+    "From 52W High %": -9.481,
+    "20EMA Slope %": 0.5908,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 319540953088.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 12.11,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.8, above the neutral 50 level.",
-    "1-month price return is +5.43% based on the dashboard data.",
-    "1-year price return is +12.34% based on the dashboard data.",
+    "RSI(14) is 50.7, above the neutral 50 level.",
+    "1-month price return is +6.50% based on the dashboard data.",
+    "3-month price return is +0.72% based on the dashboard data.",
+    "1-year price return is +13.80% based on the dashboard data.",
     "Latest available quarterly revenue is +39.9% year-on-year.",
     "Latest available quarterly net income is +12.1% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.10% based on the dashboard data.",
-    "6-month price return is -2.66% based on the dashboard data."
+    "6-month price return is -3.89% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

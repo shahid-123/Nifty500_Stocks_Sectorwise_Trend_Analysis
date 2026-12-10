@@ -2,23 +2,23 @@
   "symbol": "SYRMA",
   "companyName": "Syrma SGS Technology Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-09T16:57:21+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:24+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "SYRMA.NS",
-  "price": 1660.6,
+  "price": 1667.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.7228,
-    "20 EMA": 1574.8343,
-    "50 EMA": 1556.9482,
-    "200 EMA": 1329.0688,
-    "1M %": 13.5841,
-    "3M %": 2.3545,
-    "6M %": 32.2644,
-    "1Y %": 119.5033,
-    "From 52W High %": -6.8596,
-    "20EMA Slope %": 2.8836,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 76.3033,
+    "20 EMA": 1565.8063,
+    "50 EMA": 1552.7175,
+    "200 EMA": 1325.7369,
+    "1M %": 14.2328,
+    "3M %": 1.696,
+    "6M %": 38.9198,
+    "1Y %": 128.9347,
+    "From 52W High %": -6.5006,
+    "20EMA Slope %": 2.7411,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 319873024000.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 83.05,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.58% based on the dashboard data.",
-    "3-month price return is +2.35% based on the dashboard data.",
-    "6-month price return is +32.26% based on the dashboard data.",
-    "1-year price return is +119.50% based on the dashboard data.",
+    "1-month price return is +14.23% based on the dashboard data.",
+    "3-month price return is +1.70% based on the dashboard data.",
+    "6-month price return is +38.92% based on the dashboard data.",
+    "1-year price return is +128.93% based on the dashboard data.",
     "Latest available quarterly revenue is +73.1% year-on-year.",
     "Latest available quarterly net income is +83.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.7, indicating an extended/overbought momentum reading."
+    "RSI(14) is 76.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

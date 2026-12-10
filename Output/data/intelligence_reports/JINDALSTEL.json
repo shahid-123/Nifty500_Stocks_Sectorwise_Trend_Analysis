@@ -2,23 +2,23 @@
   "symbol": "JINDALSTEL",
   "companyName": "Jindal Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T17:00:01+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:00+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "JINDALSTEL.NS",
-  "price": 1148.5,
+  "price": 1151.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.3693,
-    "20 EMA": 1126.0744,
-    "50 EMA": 1114.9031,
-    "200 EMA": 1108.3219,
-    "1M %": 0.2182,
-    "3M %": 0.1744,
-    "6M %": 0.0571,
-    "1Y %": 14.7344,
-    "From 52W High %": -10.7265,
-    "20EMA Slope %": 0.146,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 53.1142,
+    "20 EMA": 1123.7138,
+    "50 EMA": 1113.5318,
+    "200 EMA": 1107.9181,
+    "1M %": -1.1245,
+    "3M %": 1.3729,
+    "6M %": -0.2021,
+    "1Y %": 15.6855,
+    "From 52W High %": -10.4622,
+    "20EMA Slope %": 0.0285,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1169141268480.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -48.16,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.4, above the neutral 50 level.",
-    "1-month price return is +0.22% based on the dashboard data.",
-    "3-month price return is +0.17% based on the dashboard data.",
-    "6-month price return is +0.06% based on the dashboard data.",
-    "1-year price return is +14.73% based on the dashboard data.",
+    "RSI(14) is 53.1, above the neutral 50 level.",
+    "3-month price return is +1.37% based on the dashboard data.",
+    "1-year price return is +15.69% based on the dashboard data.",
     "Latest available quarterly revenue is +35.6% year-on-year."
   ],
   "risks": [
+    "1-month price return is -1.12% based on the dashboard data.",
+    "6-month price return is -0.20% based on the dashboard data.",
     "Latest available quarterly net income is -48.2% year-on-year."
   ],
   "dataNotes": [

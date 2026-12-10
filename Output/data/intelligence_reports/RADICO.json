@@ -2,23 +2,23 @@
   "symbol": "RADICO",
   "companyName": "Radico Khaitan Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-09T16:58:20+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:17+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "RADICO.NS",
-  "price": 4624.3999,
+  "price": 4718.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.3485,
-    "20 EMA": 4608.0813,
-    "50 EMA": 4519.1331,
-    "200 EMA": 4006.0866,
-    "1M %": 1.3945,
-    "3M %": 4.7666,
-    "6M %": 32.3924,
-    "1Y %": 44.4179,
-    "From 52W High %": -3.8306,
-    "20EMA Slope %": 0.445,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 54.0869,
+    "20 EMA": 4606.3635,
+    "50 EMA": 4514.8365,
+    "200 EMA": 3999.8724,
+    "1M %": 4.4915,
+    "3M %": 5.1951,
+    "6M %": 35.6845,
+    "1Y %": 50.2007,
+    "From 52W High %": -1.8841,
+    "20EMA Slope %": 0.413,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 619619024896.0,
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 78.01,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.39% based on the dashboard data.",
-    "3-month price return is +4.77% based on the dashboard data.",
-    "6-month price return is +32.39% based on the dashboard data.",
-    "1-year price return is +44.42% based on the dashboard data.",
+    "RSI(14) is 54.1, above the neutral 50 level.",
+    "1-month price return is +4.49% based on the dashboard data.",
+    "3-month price return is +5.20% based on the dashboard data.",
+    "6-month price return is +35.68% based on the dashboard data.",
+    "1-year price return is +50.20% based on the dashboard data.",
     "Latest available quarterly revenue is +15.9% year-on-year.",
     "Latest available quarterly net income is +78.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.3, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

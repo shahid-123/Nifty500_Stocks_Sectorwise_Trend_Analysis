@@ -2,23 +2,23 @@
   "symbol": "GRAPHITE",
   "companyName": "Graphite India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:58:18+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:06+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GRAPHITE.NS",
-  "price": 826.85,
+  "price": 825.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.4715,
-    "20 EMA": 802.4926,
-    "50 EMA": 781.9338,
-    "200 EMA": 712.5001,
-    "1M %": 8.3541,
-    "3M %": -2.1074,
-    "6M %": 25.3076,
-    "1Y %": 54.5723,
-    "From 52W High %": -2.8607,
-    "20EMA Slope %": 1.9555,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 63.0089,
+    "20 EMA": 799.9287,
+    "50 EMA": 780.1005,
+    "200 EMA": 711.3509,
+    "1M %": 13.6664,
+    "3M %": 12.4821,
+    "6M %": 24.2232,
+    "1Y %": 58.6936,
+    "From 52W High %": -2.9723,
+    "20EMA Slope %": 2.0789,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 161546305536.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 24.68,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.5, above the neutral 50 level.",
-    "1-month price return is +8.35% based on the dashboard data.",
-    "6-month price return is +25.31% based on the dashboard data.",
-    "1-year price return is +54.57% based on the dashboard data.",
+    "RSI(14) is 63.0, above the neutral 50 level.",
+    "1-month price return is +13.67% based on the dashboard data.",
+    "3-month price return is +12.48% based on the dashboard data.",
+    "6-month price return is +24.22% based on the dashboard data.",
+    "1-year price return is +58.69% based on the dashboard data.",
     "Latest available quarterly revenue is +13.3% year-on-year.",
     "Latest available quarterly net income is +24.7% year-on-year."
   ],
   "risks": [
-    "3-month price return is -2.11% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "PIDILITIND",
   "companyName": "Pidilite Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T17:00:12+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:01+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "PIDILITIND.NS",
-  "price": 1560.0,
+  "price": 1571.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.1989,
-    "20 EMA": 1566.4816,
-    "50 EMA": 1552.6523,
-    "200 EMA": 1526.7378,
-    "1M %": -1.7323,
-    "3M %": -0.7634,
-    "6M %": 6.0354,
-    "1Y %": 7.6334,
-    "From 52W High %": -8.3162,
-    "20EMA Slope %": -0.0531,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 56.6011,
+    "20 EMA": 1567.1639,
+    "50 EMA": 1552.3523,
+    "200 EMA": 1526.4036,
+    "1M %": -0.475,
+    "3M %": -1.3497,
+    "6M %": 8.4269,
+    "1Y %": 8.7024,
+    "From 52W High %": -7.6403,
+    "20EMA Slope %": 0.1531,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1588950466560.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -8.61,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.2, above the neutral 50 level.",
-    "6-month price return is +6.04% based on the dashboard data.",
-    "1-year price return is +7.63% based on the dashboard data.",
+    "RSI(14) is 56.6, above the neutral 50 level.",
+    "6-month price return is +8.43% based on the dashboard data.",
+    "1-year price return is +8.70% based on the dashboard data.",
     "Latest available quarterly revenue is +14.5% year-on-year."
   ],
   "risks": [
-    "1-month price return is -1.73% based on the dashboard data.",
-    "3-month price return is -0.76% based on the dashboard data.",
+    "1-month price return is -0.47% based on the dashboard data.",
+    "3-month price return is -1.35% based on the dashboard data.",
     "Latest available quarterly net income is -8.6% year-on-year."
   ],
   "dataNotes": [

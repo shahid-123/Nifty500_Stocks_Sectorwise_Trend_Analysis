@@ -2,23 +2,23 @@
   "symbol": "GLAXO",
   "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:56+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:43+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GLAXO.NS",
-  "price": 2899.1001,
+  "price": 2958.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.4435,
-    "20 EMA": 2807.4314,
-    "50 EMA": 2727.1977,
-    "200 EMA": 2609.1356,
-    "1M %": 6.9779,
-    "3M %": 0.3079,
-    "6M %": 32.0955,
-    "1Y %": 16.1651,
-    "From 52W High %": -6.6733,
-    "20EMA Slope %": 3.2792,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 71.5081,
+    "20 EMA": 2797.782,
+    "50 EMA": 2720.1813,
+    "200 EMA": 2606.2214,
+    "1M %": 17.1578,
+    "3M %": 1.0177,
+    "6M %": 35.452,
+    "1Y %": 19.2193,
+    "From 52W High %": -4.7772,
+    "20EMA Slope %": 3.5902,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 491125047296.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 63.84,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.98% based on the dashboard data.",
-    "3-month price return is +0.31% based on the dashboard data.",
-    "6-month price return is +32.10% based on the dashboard data.",
-    "1-year price return is +16.17% based on the dashboard data.",
+    "1-month price return is +17.16% based on the dashboard data.",
+    "3-month price return is +1.02% based on the dashboard data.",
+    "6-month price return is +35.45% based on the dashboard data.",
+    "1-year price return is +19.22% based on the dashboard data.",
     "Latest available quarterly revenue is +47.0% year-on-year.",
     "Latest available quarterly net income is +63.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 71.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

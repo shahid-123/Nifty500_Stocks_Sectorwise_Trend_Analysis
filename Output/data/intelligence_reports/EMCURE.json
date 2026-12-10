@@ -2,23 +2,23 @@
   "symbol": "EMCURE",
   "companyName": "Emcure Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:06+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:13+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "EMCURE.NS",
-  "price": 2199.0,
+  "price": 2216.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 28.9522,
-    "20 EMA": 2230.4265,
-    "50 EMA": 2123.2597,
-    "200 EMA": 1857.135,
-    "1M %": -0.7761,
-    "3M %": 14.8663,
-    "6M %": 26.2912,
-    "1Y %": 55.6316,
-    "From 52W High %": -6.8891,
-    "20EMA Slope %": -0.4388,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 30.1582,
+    "20 EMA": 2233.7345,
+    "50 EMA": 2120.1683,
+    "200 EMA": 1853.6992,
+    "1M %": 0.1672,
+    "3M %": 15.095,
+    "6M %": 29.1469,
+    "1Y %": 60.5212,
+    "From 52W High %": -6.1481,
+    "20EMA Slope %": -0.3514,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 417243627520.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 33.72,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +14.87% based on the dashboard data.",
-    "6-month price return is +26.29% based on the dashboard data.",
-    "1-year price return is +55.63% based on the dashboard data.",
+    "1-month price return is +0.17% based on the dashboard data.",
+    "3-month price return is +15.10% based on the dashboard data.",
+    "6-month price return is +29.15% based on the dashboard data.",
+    "1-year price return is +60.52% based on the dashboard data.",
     "Latest available quarterly revenue is +24.3% year-on-year.",
     "Latest available quarterly net income is +33.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 29.0, below the neutral 50 level.",
-    "1-month price return is -0.78% based on the dashboard data."
+    "RSI(14) is 30.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

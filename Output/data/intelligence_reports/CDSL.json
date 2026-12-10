@@ -2,23 +2,23 @@
   "symbol": "CDSL",
   "companyName": "Central Depository Services (India) Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:44+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:54+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CDSL.NS",
-  "price": 1433.0,
+  "price": 1406.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 53.3065,
-    "20 EMA": 1411.9607,
-    "50 EMA": 1372.0404,
-    "200 EMA": 1347.0706,
-    "1M %": 5.6785,
-    "3M %": 4.7055,
-    "6M %": 19.2833,
-    "1Y %": -4.6881,
-    "From 52W High %": -9.1721,
-    "20EMA Slope %": 0.534,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 43.126,
+    "20 EMA": 1409.7461,
+    "50 EMA": 1369.5522,
+    "200 EMA": 1346.207,
+    "1M %": 5.6181,
+    "3M %": 0.4429,
+    "6M %": 18.9062,
+    "1Y %": -6.6982,
+    "From 52W High %": -11.5595,
+    "20EMA Slope %": 0.5311,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 299496996864.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 23.99,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 53.3, above the neutral 50 level.",
-    "1-month price return is +5.68% based on the dashboard data.",
-    "3-month price return is +4.71% based on the dashboard data.",
-    "6-month price return is +19.28% based on the dashboard data.",
+    "1-month price return is +5.62% based on the dashboard data.",
+    "3-month price return is +0.44% based on the dashboard data.",
+    "6-month price return is +18.91% based on the dashboard data.",
     "Latest available quarterly revenue is +23.7% year-on-year.",
     "Latest available quarterly net income is +24.0% year-on-year."
   ],
   "risks": [
-    "1-year price return is -4.69% based on the dashboard data."
+    "RSI(14) is 43.1, below the neutral 50 level.",
+    "1-year price return is -6.70% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "ABDL",
   "companyName": "Allied Blenders and Distillers Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-09T16:57:30+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:29+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "ABDL.NS",
-  "price": 840.55,
+  "price": 862.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.1198,
-    "20 EMA": 823.7198,
-    "50 EMA": 764.1203,
-    "200 EMA": 645.8899,
-    "1M %": 16.8892,
-    "3M %": 39.1293,
-    "6M %": 45.4001,
-    "1Y %": 38.1728,
-    "From 52W High %": -6.408,
-    "20EMA Slope %": 3.3446,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 70.1195,
+    "20 EMA": 821.9482,
+    "50 EMA": 761.0007,
+    "200 EMA": 643.9335,
+    "1M %": 21.8008,
+    "3M %": 45.0547,
+    "6M %": 53.2312,
+    "1Y %": 43.1562,
+    "From 52W High %": -3.9806,
+    "20EMA Slope %": 4.2839,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 235110350848.0,
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 26.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.1, above the neutral 50 level.",
-    "1-month price return is +16.89% based on the dashboard data.",
-    "3-month price return is +39.13% based on the dashboard data.",
-    "6-month price return is +45.40% based on the dashboard data.",
-    "1-year price return is +38.17% based on the dashboard data.",
+    "1-month price return is +21.80% based on the dashboard data.",
+    "3-month price return is +45.05% based on the dashboard data.",
+    "6-month price return is +53.23% based on the dashboard data.",
+    "1-year price return is +43.16% based on the dashboard data.",
     "Latest available quarterly revenue is +24.4% year-on-year.",
     "Latest available quarterly net income is +26.4% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 70.1, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

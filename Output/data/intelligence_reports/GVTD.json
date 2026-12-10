@@ -2,23 +2,23 @@
   "symbol": "GVT&D",
   "companyName": "GE Vernova T&D India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:59:28+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:29+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GVT&D.NS",
-  "price": 4339.0,
+  "price": 4275.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.7264,
-    "20 EMA": 4261.8455,
-    "50 EMA": 4234.1752,
-    "200 EMA": 4082.0847,
-    "1M %": 5.6746,
-    "3M %": -7.1474,
-    "6M %": -11.7879,
-    "1Y %": 49.3473,
-    "From 52W High %": -21.3926,
-    "20EMA Slope %": 0.3224,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 48.191,
+    "20 EMA": 4253.7239,
+    "50 EMA": 4229.8966,
+    "200 EMA": 4079.5026,
+    "1M %": 6.3962,
+    "3M %": -10.0,
+    "6M %": -9.6631,
+    "1Y %": 55.4436,
+    "From 52W High %": -22.5521,
+    "20EMA Slope %": 0.3596,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1110985932800.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 48.14,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.7, above the neutral 50 level.",
-    "1-month price return is +5.67% based on the dashboard data.",
-    "1-year price return is +49.35% based on the dashboard data.",
+    "1-month price return is +6.40% based on the dashboard data.",
+    "1-year price return is +55.44% based on the dashboard data.",
     "Latest available quarterly revenue is +52.4% year-on-year.",
     "Latest available quarterly net income is +48.1% year-on-year."
   ],
   "risks": [
-    "3-month price return is -7.15% based on the dashboard data.",
-    "6-month price return is -11.79% based on the dashboard data."
+    "RSI(14) is 48.2, below the neutral 50 level.",
+    "3-month price return is -10.00% based on the dashboard data.",
+    "6-month price return is -9.66% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "JYOTICNC",
   "companyName": "Jyoti CNC Automation Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:26+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:31+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "JYOTICNC.NS",
-  "price": 1196.1,
+  "price": 1183.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.277,
-    "20 EMA": 1097.8054,
-    "50 EMA": 1042.4518,
-    "200 EMA": 932.5515,
-    "1M %": 15.4091,
-    "3M %": 18.5372,
-    "6M %": 88.066,
-    "1Y %": 28.6129,
+    "RSI 14": 75.9438,
+    "20 EMA": 1087.4586,
+    "50 EMA": 1036.1805,
+    "200 EMA": 929.9028,
+    "1M %": 16.0408,
+    "3M %": 14.1053,
+    "6M %": 94.0323,
+    "1Y %": 29.8267,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 4.1476,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 3.9143,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 272020766720.0,
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -15.11,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +15.41% based on the dashboard data.",
-    "3-month price return is +18.54% based on the dashboard data.",
-    "6-month price return is +88.07% based on the dashboard data.",
-    "1-year price return is +28.61% based on the dashboard data.",
+    "1-month price return is +16.04% based on the dashboard data.",
+    "3-month price return is +14.11% based on the dashboard data.",
+    "6-month price return is +94.03% based on the dashboard data.",
+    "1-year price return is +29.83% based on the dashboard data.",
     "Latest available quarterly revenue is +18.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.3, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 75.9, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -15.1% year-on-year."
   ],
   "dataNotes": [

@@ -2,23 +2,23 @@
   "symbol": "HDFCBANK",
   "companyName": "HDFC Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:19+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:28+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "HDFCBANK.NS",
-  "price": 866.5,
+  "price": 870.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.6444,
-    "20 EMA": 836.747,
-    "50 EMA": 791.4599,
-    "200 EMA": 788.5185,
-    "1M %": 8.5635,
-    "3M %": 26.1097,
-    "6M %": 19.2973,
-    "1Y %": -11.6607,
-    "From 52W High %": -12.2066,
-    "20EMA Slope %": 2.3589,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 66.6766,
+    "20 EMA": 833.6151,
+    "50 EMA": 788.397,
+    "200 EMA": 787.7348,
+    "1M %": 10.4853,
+    "3M %": 23.8834,
+    "6M %": 19.8544,
+    "1Y %": -11.7432,
+    "From 52W High %": -11.7608,
+    "20EMA Slope %": 2.5128,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 13374341513216.0,
@@ -98,13 +98,13 @@
   "netIncomeYoYGrowthPct": null,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.6, above the neutral 50 level.",
-    "1-month price return is +8.56% based on the dashboard data.",
-    "3-month price return is +26.11% based on the dashboard data.",
-    "6-month price return is +19.30% based on the dashboard data."
+    "RSI(14) is 66.7, above the neutral 50 level.",
+    "1-month price return is +10.49% based on the dashboard data.",
+    "3-month price return is +23.88% based on the dashboard data.",
+    "6-month price return is +19.85% based on the dashboard data."
   ],
   "risks": [
-    "1-year price return is -11.66% based on the dashboard data."
+    "1-year price return is -11.74% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

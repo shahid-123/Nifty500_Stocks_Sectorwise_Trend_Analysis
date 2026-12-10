@@ -2,23 +2,23 @@
   "symbol": "MANKIND",
   "companyName": "Mankind Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:37+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:39+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "MANKIND.NS",
-  "price": 2758.0,
+  "price": 2773.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.0443,
-    "20 EMA": 2679.9356,
-    "50 EMA": 2576.2859,
-    "200 EMA": 2435.0512,
-    "1M %": 3.3617,
-    "3M %": 21.766,
-    "6M %": 15.3492,
-    "1Y %": 26.4906,
-    "From 52W High %": -0.5696,
-    "20EMA Slope %": 1.8455,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 75.9836,
+    "20 EMA": 2671.7183,
+    "50 EMA": 2568.869,
+    "200 EMA": 2431.8055,
+    "1M %": 9.2047,
+    "3M %": 20.1299,
+    "6M %": 17.6635,
+    "1Y %": 26.9183,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.9071,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1139284377600.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 62.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.36% based on the dashboard data.",
-    "3-month price return is +21.77% based on the dashboard data.",
-    "6-month price return is +15.35% based on the dashboard data.",
-    "1-year price return is +26.49% based on the dashboard data.",
+    "1-month price return is +9.20% based on the dashboard data.",
+    "3-month price return is +20.13% based on the dashboard data.",
+    "6-month price return is +17.66% based on the dashboard data.",
+    "1-year price return is +26.92% based on the dashboard data.",
     "Latest available quarterly revenue is +21.5% year-on-year.",
     "Latest available quarterly net income is +62.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.0, indicating an extended/overbought momentum reading."
+    "RSI(14) is 76.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

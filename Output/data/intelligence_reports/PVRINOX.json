@@ -2,23 +2,23 @@
   "symbol": "PVRINOX",
   "companyName": "PVR INOX Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-09T16:57:13+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:28+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "PVRINOX.NS",
-  "price": 1699.3,
+  "price": 1669.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.0105,
-    "20 EMA": 1646.2843,
-    "50 EMA": 1530.8216,
-    "200 EMA": 1260.8603,
-    "1M %": 6.8877,
-    "3M %": 45.3387,
-    "6M %": 75.7745,
-    "1Y %": 57.0663,
-    "From 52W High %": -0.8808,
-    "20EMA Slope %": 1.4855,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 49.0313,
+    "20 EMA": 1640.7037,
+    "50 EMA": 1523.9449,
+    "200 EMA": 1256.4539,
+    "1M %": 6.662,
+    "3M %": 35.6209,
+    "6M %": 72.7959,
+    "1Y %": 53.4835,
+    "From 52W High %": -2.5957,
+    "20EMA Slope %": 1.4556,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 163470376960.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 387.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.89% based on the dashboard data.",
-    "3-month price return is +45.34% based on the dashboard data.",
-    "6-month price return is +75.77% based on the dashboard data.",
-    "1-year price return is +57.07% based on the dashboard data.",
+    "1-month price return is +6.66% based on the dashboard data.",
+    "3-month price return is +35.62% based on the dashboard data.",
+    "6-month price return is +72.80% based on the dashboard data.",
+    "1-year price return is +53.48% based on the dashboard data.",
     "Latest available quarterly revenue is +17.0% year-on-year.",
     "Latest available quarterly net income is +387.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.0, below the neutral 50 level."
+    "RSI(14) is 49.0, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "RUBICON",
   "companyName": "Rubicon Research Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:00+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:09+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "RUBICON.NS",
-  "price": 1977.8,
+  "price": 1950.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.0312,
-    "20 EMA": 1841.7269,
-    "50 EMA": 1736.3683,
-    "200 EMA": 1407.0602,
-    "1M %": 11.6329,
-    "3M %": 9.2405,
-    "6M %": 69.136,
-    "1Y %": 211.6223,
-    "From 52W High %": -0.1212,
-    "20EMA Slope %": 4.439,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 73.4741,
+    "20 EMA": 1827.4034,
+    "50 EMA": 1726.5139,
+    "200 EMA": 1401.3242,
+    "1M %": 17.5676,
+    "3M %": 4.8479,
+    "6M %": 65.2878,
+    "1Y %": 217.4106,
+    "From 52W High %": -1.4847,
+    "20EMA Slope %": 4.9324,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 327403241472.0,
@@ -158,15 +158,15 @@
   "netIncomeYoYGrowthPct": 68.01,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +11.63% based on the dashboard data.",
-    "3-month price return is +9.24% based on the dashboard data.",
-    "6-month price return is +69.14% based on the dashboard data.",
-    "1-year price return is +211.62% based on the dashboard data.",
+    "1-month price return is +17.57% based on the dashboard data.",
+    "3-month price return is +4.85% based on the dashboard data.",
+    "6-month price return is +65.29% based on the dashboard data.",
+    "1-year price return is +217.41% based on the dashboard data.",
     "Latest available quarterly revenue is +39.9% year-on-year.",
     "Latest available quarterly net income is +68.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.0, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

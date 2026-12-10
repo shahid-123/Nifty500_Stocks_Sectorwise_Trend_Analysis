@@ -2,23 +2,23 @@
   "symbol": "CHOICEIN",
   "companyName": "Choice International Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:40+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:46+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CHOICEIN.NS",
-  "price": 764.8,
+  "price": 767.25,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 82.4675,
-    "20 EMA": 755.945,
-    "50 EMA": 749.2232,
-    "200 EMA": 742.891,
-    "1M %": 2.0346,
-    "3M %": 1.885,
-    "6M %": 17.1479,
-    "1Y %": 5.6938,
-    "From 52W High %": -10.0553,
-    "20EMA Slope %": 1.1226,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 73.6232,
+    "20 EMA": 755.0129,
+    "50 EMA": 748.5874,
+    "200 EMA": 742.6708,
+    "1M %": 2.5461,
+    "3M %": 1.8316,
+    "6M %": 18.3845,
+    "1Y %": 3.1735,
+    "From 52W High %": -9.7671,
+    "20EMA Slope %": 1.2666,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 170767450112.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 21.4,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.03% based on the dashboard data.",
-    "3-month price return is +1.89% based on the dashboard data.",
-    "6-month price return is +17.15% based on the dashboard data.",
-    "1-year price return is +5.69% based on the dashboard data.",
+    "1-month price return is +2.55% based on the dashboard data.",
+    "3-month price return is +1.83% based on the dashboard data.",
+    "6-month price return is +18.38% based on the dashboard data.",
+    "1-year price return is +3.17% based on the dashboard data.",
     "Latest available quarterly revenue is +35.9% year-on-year.",
     "Latest available quarterly net income is +21.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 82.5, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.6, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

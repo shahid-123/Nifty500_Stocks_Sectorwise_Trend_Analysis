@@ -2,27 +2,27 @@
   "symbol": "INDUSINDBK",
   "companyName": "IndusInd Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:39+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:03+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "INDUSINDBK.NS",
-  "price": 978.0,
+  "price": 937.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.9426,
-    "20 EMA": 935.5848,
-    "50 EMA": 925.4908,
-    "200 EMA": 922.4017,
-    "1M %": 9.2737,
-    "3M %": -2.5896,
-    "6M %": 6.1535,
-    "1Y %": 16.0164,
-    "From 52W High %": -8.5383,
-    "20EMA Slope %": 0.3837,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 51.2715,
+    "20 EMA": 931.12,
+    "50 EMA": 923.3476,
+    "200 EMA": 921.8429,
+    "1M %": 2.9937,
+    "3M %": -6.0339,
+    "6M %": 4.9124,
+    "1Y %": 11.6019,
+    "From 52W High %": -12.3258,
+    "20EMA Slope %": -0.0616,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 762003521536.0,
-    "Trailing P/E": 25.4356,
+    "Trailing P/E": 25.2844,
     "Forward P/E": 11.6875,
     "Price / book": 1.1217,
     "Return on equity (%)": 4.51,
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 105.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.9, above the neutral 50 level.",
-    "1-month price return is +9.27% based on the dashboard data.",
-    "6-month price return is +6.15% based on the dashboard data.",
-    "1-year price return is +16.02% based on the dashboard data.",
+    "RSI(14) is 51.3, above the neutral 50 level.",
+    "1-month price return is +2.99% based on the dashboard data.",
+    "6-month price return is +4.91% based on the dashboard data.",
+    "1-year price return is +11.60% based on the dashboard data.",
     "Latest available quarterly revenue is +0.3% year-on-year.",
     "Latest available quarterly net income is +105.6% year-on-year."
   ],
   "risks": [
-    "3-month price return is -2.59% based on the dashboard data."
+    "3-month price return is -6.03% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

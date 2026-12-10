@@ -2,23 +2,23 @@
   "symbol": "WOCKPHARMA",
   "companyName": "Wockhardt Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:31+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:42+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "WOCKPHARMA.NS",
-  "price": 2420.6001,
+  "price": 2398.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.7894,
-    "20 EMA": 2259.1207,
-    "50 EMA": 2131.7,
-    "200 EMA": 1873.7619,
-    "1M %": 19.1533,
-    "3M %": 7.6396,
-    "6M %": 28.2369,
-    "1Y %": 83.1152,
-    "From 52W High %": -3.2573,
-    "20EMA Slope %": 4.9237,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 70.6438,
+    "20 EMA": 2242.1229,
+    "50 EMA": 2119.9082,
+    "200 EMA": 1868.266,
+    "1M %": 23.1741,
+    "3M %": 7.8327,
+    "6M %": 26.6945,
+    "1Y %": 82.3172,
+    "From 52W High %": -4.1525,
+    "20EMA Slope %": 5.3284,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 393376989184.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -12.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +19.15% based on the dashboard data.",
-    "3-month price return is +7.64% based on the dashboard data.",
-    "6-month price return is +28.24% based on the dashboard data.",
-    "1-year price return is +83.12% based on the dashboard data.",
+    "1-month price return is +23.17% based on the dashboard data.",
+    "3-month price return is +7.83% based on the dashboard data.",
+    "6-month price return is +26.69% based on the dashboard data.",
+    "1-year price return is +82.32% based on the dashboard data.",
     "Latest available quarterly revenue is +31.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.8, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 70.6, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -12.2% year-on-year."
   ],
   "dataNotes": [

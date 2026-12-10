@@ -2,23 +2,23 @@
   "symbol": "DEEPAKFERT",
   "companyName": "Deepak Fertilisers And Petrochemicals Corporation Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T16:59:07+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:45+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "DEEPAKFERT.NS",
-  "price": 1482.5,
+  "price": 1509.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.347,
-    "20 EMA": 1434.0978,
-    "50 EMA": 1377.5067,
-    "200 EMA": 1352.0556,
-    "1M %": 25.9237,
-    "3M %": 9.184,
-    "6M %": -1.7113,
-    "1Y %": 19.5045,
-    "From 52W High %": -10.3159,
-    "20EMA Slope %": 3.3738,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 61.0608,
+    "20 EMA": 1429.0029,
+    "50 EMA": 1373.2213,
+    "200 EMA": 1350.7446,
+    "1M %": 30.6674,
+    "3M %": 12.1629,
+    "6M %": 4.7049,
+    "1Y %": 23.2082,
+    "From 52W High %": -8.6765,
+    "20EMA Slope %": 4.0942,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 187336605696.0,
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 61.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.3, above the neutral 50 level.",
-    "1-month price return is +25.92% based on the dashboard data.",
-    "3-month price return is +9.18% based on the dashboard data.",
-    "1-year price return is +19.50% based on the dashboard data.",
+    "RSI(14) is 61.1, above the neutral 50 level.",
+    "1-month price return is +30.67% based on the dashboard data.",
+    "3-month price return is +12.16% based on the dashboard data.",
+    "6-month price return is +4.70% based on the dashboard data.",
+    "1-year price return is +23.21% based on the dashboard data.",
     "Latest available quarterly revenue is +25.4% year-on-year.",
     "Latest available quarterly net income is +61.9% year-on-year."
   ],
   "risks": [
-    "6-month price return is -1.71% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

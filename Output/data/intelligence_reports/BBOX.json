@@ -2,23 +2,23 @@
   "symbol": "BBOX",
   "companyName": "Black Box Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-09T16:57:09+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:22+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BBOX.NS",
-  "price": 1117.45,
+  "price": 1073.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.3394,
-    "20 EMA": 935.1476,
-    "50 EMA": 882.3952,
-    "200 EMA": 781.376,
-    "1M %": 37.1525,
-    "3M %": 46.4356,
-    "6M %": 15.3452,
-    "1Y %": 112.6904,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 6.9438,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 72.059,
+    "20 EMA": 915.9579,
+    "50 EMA": 872.8012,
+    "200 EMA": 777.9984,
+    "1M %": 32.4126,
+    "3M %": 39.2917,
+    "6M %": 6.863,
+    "1Y %": 106.027,
+    "From 52W High %": -0.2731,
+    "20EMA Slope %": 5.329,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 198458212352.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 30.6,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +37.15% based on the dashboard data.",
-    "3-month price return is +46.44% based on the dashboard data.",
-    "6-month price return is +15.35% based on the dashboard data.",
-    "1-year price return is +112.69% based on the dashboard data.",
+    "1-month price return is +32.41% based on the dashboard data.",
+    "3-month price return is +39.29% based on the dashboard data.",
+    "6-month price return is +6.86% based on the dashboard data.",
+    "1-year price return is +106.03% based on the dashboard data.",
     "Latest available quarterly revenue is +22.2% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 72.1, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

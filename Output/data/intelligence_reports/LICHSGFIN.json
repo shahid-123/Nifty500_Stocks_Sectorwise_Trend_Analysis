@@ -2,23 +2,23 @@
   "symbol": "LICHSGFIN",
   "companyName": "LIC Housing Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:32+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:13+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "LICHSGFIN.NS",
-  "price": 590.3,
+  "price": 603.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.2956,
-    "20 EMA": 590.2044,
-    "50 EMA": 567.021,
-    "200 EMA": 543.1962,
-    "1M %": 6.9578,
-    "3M %": 6.3604,
-    "6M %": 8.9375,
-    "1Y %": 12.9318,
-    "From 52W High %": -5.1727,
-    "20EMA Slope %": 1.1733,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 40.6763,
+    "20 EMA": 590.1944,
+    "50 EMA": 566.0708,
+    "200 EMA": 542.7228,
+    "1M %": 12.6399,
+    "3M %": 7.238,
+    "6M %": 13.8396,
+    "1Y %": 17.8027,
+    "From 52W High %": -3.012,
+    "20EMA Slope %": 1.5112,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 324702175232.0,
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 10.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.96% based on the dashboard data.",
-    "3-month price return is +6.36% based on the dashboard data.",
-    "6-month price return is +8.94% based on the dashboard data.",
-    "1-year price return is +12.93% based on the dashboard data.",
+    "1-month price return is +12.64% based on the dashboard data.",
+    "3-month price return is +7.24% based on the dashboard data.",
+    "6-month price return is +13.84% based on the dashboard data.",
+    "1-year price return is +17.80% based on the dashboard data.",
     "Latest available quarterly revenue is +3.5% year-on-year.",
     "Latest available quarterly net income is +10.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.3, below the neutral 50 level."
+    "RSI(14) is 40.7, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

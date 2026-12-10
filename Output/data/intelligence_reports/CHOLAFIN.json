@@ -2,23 +2,23 @@
   "symbol": "CHOLAFIN",
   "companyName": "Cholamandalam Investment and Finance Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:59+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:56+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CHOLAFIN.NS",
-  "price": 1767.7,
+  "price": 1759.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 31.3261,
-    "20 EMA": 1773.8839,
-    "50 EMA": 1745.0553,
-    "200 EMA": 1699.6258,
-    "1M %": -1.2899,
-    "3M %": -3.3516,
-    "6M %": 18.2556,
-    "1Y %": 2.2249,
-    "From 52W High %": -8.8814,
-    "20EMA Slope %": -0.8402,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 28.3241,
+    "20 EMA": 1774.5349,
+    "50 EMA": 1744.131,
+    "200 EMA": 1698.9416,
+    "1M %": -1.4286,
+    "3M %": -3.5044,
+    "6M %": 20.8922,
+    "1Y %": 2.1519,
+    "From 52W High %": -9.3041,
+    "20EMA Slope %": -0.8675,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1516266323968.0,
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 43.29,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "6-month price return is +18.26% based on the dashboard data.",
-    "1-year price return is +2.22% based on the dashboard data.",
+    "6-month price return is +20.89% based on the dashboard data.",
+    "1-year price return is +2.15% based on the dashboard data.",
     "Latest available quarterly revenue is +30.2% year-on-year.",
     "Latest available quarterly net income is +43.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 31.3, below the neutral 50 level.",
-    "1-month price return is -1.29% based on the dashboard data.",
-    "3-month price return is -3.35% based on the dashboard data."
+    "RSI(14) is 28.3, below the neutral 50 level.",
+    "1-month price return is -1.43% based on the dashboard data.",
+    "3-month price return is -3.50% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

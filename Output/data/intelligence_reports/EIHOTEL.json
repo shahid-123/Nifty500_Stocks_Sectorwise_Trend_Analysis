@@ -2,23 +2,23 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:59:12+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:25+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "EIHOTEL.NS",
-  "price": 349.45,
+  "price": 347.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.1794,
-    "20 EMA": 337.004,
-    "50 EMA": 320.7138,
-    "200 EMA": 319.6616,
-    "1M %": 13.2556,
-    "3M %": 20.7707,
-    "6M %": 20.5687,
-    "1Y %": -7.925,
-    "From 52W High %": -7.925,
-    "20EMA Slope %": 2.8981,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 70.428,
+    "20 EMA": 335.6939,
+    "50 EMA": 319.5409,
+    "200 EMA": 319.3623,
+    "1M %": 10.9088,
+    "3M %": 17.3965,
+    "6M %": 22.1417,
+    "1Y %": -6.4945,
+    "From 52W High %": -8.5179,
+    "20EMA Slope %": 3.5746,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 218533511168.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 19.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.26% based on the dashboard data.",
-    "3-month price return is +20.77% based on the dashboard data.",
-    "6-month price return is +20.57% based on the dashboard data.",
+    "1-month price return is +10.91% based on the dashboard data.",
+    "3-month price return is +17.40% based on the dashboard data.",
+    "6-month price return is +22.14% based on the dashboard data.",
     "Latest available quarterly revenue is +16.1% year-on-year.",
     "Latest available quarterly net income is +19.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.2, indicating an extended/overbought momentum reading.",
-    "1-year price return is -7.92% based on the dashboard data."
+    "RSI(14) is 70.4, indicating an extended/overbought momentum reading.",
+    "1-year price return is -6.49% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

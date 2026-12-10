@@ -2,23 +2,23 @@
   "symbol": "HAL",
   "companyName": "Hindustan Aeronautics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:58:29+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:31+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "HAL.NS",
-  "price": 5438.0,
+  "price": 5505.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 86.0654,
-    "20 EMA": 5184.2593,
-    "50 EMA": 5001.5323,
-    "200 EMA": 4686.0611,
-    "1M %": 8.7818,
-    "3M %": 8.7491,
-    "6M %": 27.7973,
-    "1Y %": 27.6851,
-    "From 52W High %": -1.2171,
-    "20EMA Slope %": 3.6011,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 87.3034,
+    "20 EMA": 5157.5498,
+    "50 EMA": 4983.7173,
+    "200 EMA": 4678.5039,
+    "1M %": 10.5422,
+    "3M %": 9.4194,
+    "6M %": 30.1594,
+    "1Y %": 29.7377,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.0654,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 3636798423040.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 15.97,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.78% based on the dashboard data.",
-    "3-month price return is +8.75% based on the dashboard data.",
-    "6-month price return is +27.80% based on the dashboard data.",
-    "1-year price return is +27.69% based on the dashboard data.",
+    "1-month price return is +10.54% based on the dashboard data.",
+    "3-month price return is +9.42% based on the dashboard data.",
+    "6-month price return is +30.16% based on the dashboard data.",
+    "1-year price return is +29.74% based on the dashboard data.",
     "Latest available quarterly revenue is +14.8% year-on-year.",
     "Latest available quarterly net income is +16.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 86.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 87.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

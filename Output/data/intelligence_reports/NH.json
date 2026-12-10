@@ -2,23 +2,23 @@
   "symbol": "NH",
   "companyName": "Narayana Hrudayalaya Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:59:33+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:40+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "NH.NS",
-  "price": 2063.7,
+  "price": 2057.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 73.4239,
-    "20 EMA": 1969.0433,
-    "50 EMA": 1900.8641,
-    "200 EMA": 1856.6285,
-    "1M %": 9.0924,
-    "3M %": 9.1558,
-    "6M %": 6.9262,
-    "1Y %": 9.473,
-    "From 52W High %": -0.798,
-    "20EMA Slope %": 2.6774,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 69.7988,
+    "20 EMA": 1959.0794,
+    "50 EMA": 1894.2178,
+    "200 EMA": 1854.5474,
+    "1M %": 8.103,
+    "3M %": 8.422,
+    "6M %": 7.3051,
+    "1Y %": 7.1267,
+    "From 52W High %": -1.1104,
+    "20EMA Slope %": 2.5174,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 419137126400.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 16.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.09% based on the dashboard data.",
-    "3-month price return is +9.16% based on the dashboard data.",
-    "6-month price return is +6.93% based on the dashboard data.",
-    "1-year price return is +9.47% based on the dashboard data.",
+    "RSI(14) is 69.8, above the neutral 50 level.",
+    "1-month price return is +8.10% based on the dashboard data.",
+    "3-month price return is +8.42% based on the dashboard data.",
+    "6-month price return is +7.31% based on the dashboard data.",
+    "1-year price return is +7.13% based on the dashboard data.",
     "Latest available quarterly revenue is +73.0% year-on-year.",
     "Latest available quarterly net income is +16.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.4, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

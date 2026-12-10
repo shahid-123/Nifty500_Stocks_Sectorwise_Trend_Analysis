@@ -2,23 +2,23 @@
   "symbol": "ASTERDM",
   "companyName": "Aster DM Quality Care Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:59:26+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:36+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "ASTERDM.NS",
-  "price": 791.45,
+  "price": 773.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.7957,
-    "20 EMA": 754.3238,
-    "50 EMA": 739.5758,
-    "200 EMA": 721.6877,
-    "1M %": 7.9005,
-    "3M %": 1.4224,
-    "6M %": 0.1392,
-    "1Y %": 27.554,
-    "From 52W High %": -8.9974,
-    "20EMA Slope %": 1.9233,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 59.9114,
+    "20 EMA": 750.4158,
+    "50 EMA": 737.4584,
+    "200 EMA": 720.9865,
+    "1M %": 8.4975,
+    "3M %": -2.1003,
+    "6M %": 0.992,
+    "1Y %": 25.6185,
+    "From 52W High %": -11.0325,
+    "20EMA Slope %": 1.4005,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 689094590464.0,
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 206.38,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.8, above the neutral 50 level.",
-    "1-month price return is +7.90% based on the dashboard data.",
-    "3-month price return is +1.42% based on the dashboard data.",
-    "6-month price return is +0.14% based on the dashboard data.",
-    "1-year price return is +27.55% based on the dashboard data.",
+    "RSI(14) is 59.9, above the neutral 50 level.",
+    "1-month price return is +8.50% based on the dashboard data.",
+    "6-month price return is +0.99% based on the dashboard data.",
+    "1-year price return is +25.62% based on the dashboard data.",
     "Latest available quarterly revenue is +162.5% year-on-year.",
     "Latest available quarterly net income is +206.4% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "3-month price return is -2.10% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

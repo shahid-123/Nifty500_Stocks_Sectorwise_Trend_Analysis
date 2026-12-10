@@ -2,23 +2,23 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-09T16:58:22+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:21+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "LTTS.NS",
-  "price": 4555.6001,
+  "price": 4589.2998,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.5437,
-    "20 EMA": 4306.4581,
-    "50 EMA": 4044.0835,
-    "200 EMA": 3744.1336,
-    "1M %": 8.4099,
-    "3M %": 36.0966,
-    "6M %": 33.9582,
-    "1Y %": 1.781,
-    "From 52W High %": -1.4115,
-    "20EMA Slope %": 2.712,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 68.774,
+    "20 EMA": 4280.2326,
+    "50 EMA": 4023.2053,
+    "200 EMA": 3735.9782,
+    "1M %": 7.7376,
+    "3M %": 36.088,
+    "6M %": 45.7146,
+    "1Y %": 2.7326,
+    "From 52W High %": -0.6822,
+    "20EMA Slope %": 2.5154,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 483325345792.0,
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 73.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.41% based on the dashboard data.",
-    "3-month price return is +36.10% based on the dashboard data.",
-    "6-month price return is +33.96% based on the dashboard data.",
-    "1-year price return is +1.78% based on the dashboard data.",
+    "RSI(14) is 68.8, above the neutral 50 level.",
+    "1-month price return is +7.74% based on the dashboard data.",
+    "3-month price return is +36.09% based on the dashboard data.",
+    "6-month price return is +45.71% based on the dashboard data.",
+    "1-year price return is +2.73% based on the dashboard data.",
     "Latest available quarterly revenue is +12.1% year-on-year.",
     "Latest available quarterly net income is +73.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.5, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

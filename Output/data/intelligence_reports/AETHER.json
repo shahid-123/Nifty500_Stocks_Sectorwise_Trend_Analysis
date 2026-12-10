@@ -2,23 +2,23 @@
   "symbol": "AETHER",
   "companyName": "Aether Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T16:57:03+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:11+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "AETHER.NS",
-  "price": 1961.2,
+  "price": 1974.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 73.5807,
-    "20 EMA": 1787.3674,
-    "50 EMA": 1694.9833,
-    "200 EMA": 1433.4882,
-    "1M %": 23.3382,
-    "3M %": 21.7456,
-    "6M %": 72.7929,
-    "1Y %": 130.9332,
-    "From 52W High %": -0.6836,
-    "20EMA Slope %": 5.3658,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 73.3603,
+    "20 EMA": 1769.0692,
+    "50 EMA": 1684.1174,
+    "200 EMA": 1428.1846,
+    "1M %": 26.4374,
+    "3M %": 20.196,
+    "6M %": 73.7527,
+    "1Y %": 142.0272,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.7389,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 260371267584.0,
@@ -158,15 +158,15 @@
   "netIncomeYoYGrowthPct": 26.02,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +23.34% based on the dashboard data.",
-    "3-month price return is +21.75% based on the dashboard data.",
-    "6-month price return is +72.79% based on the dashboard data.",
-    "1-year price return is +130.93% based on the dashboard data.",
+    "1-month price return is +26.44% based on the dashboard data.",
+    "3-month price return is +20.20% based on the dashboard data.",
+    "6-month price return is +73.75% based on the dashboard data.",
+    "1-year price return is +142.03% based on the dashboard data.",
     "Latest available quarterly revenue is +24.0% year-on-year.",
     "Latest available quarterly net income is +26.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

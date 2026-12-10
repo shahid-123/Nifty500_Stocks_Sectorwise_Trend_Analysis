@@ -2,23 +2,23 @@
   "symbol": "CUPID",
   "companyName": "Cupid Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-09T16:56:55+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:04+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CUPID.NS",
-  "price": 469.5,
+  "price": 443.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 88.1825,
-    "20 EMA": 404.7736,
-    "50 EMA": 361.53,
-    "200 EMA": 244.2132,
-    "1M %": 36.9404,
-    "3M %": 67.8584,
-    "6M %": 221.884,
-    "1Y %": 499.5403,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 7.6092,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 83.5132,
+    "20 EMA": 397.9603,
+    "50 EMA": 357.1231,
+    "200 EMA": 241.949,
+    "1M %": 30.8646,
+    "3M %": 61.3901,
+    "6M %": 215.9507,
+    "1Y %": 483.5526,
+    "From 52W High %": -2.259,
+    "20EMA Slope %": 7.4517,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 631318183936.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 194.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +36.94% based on the dashboard data.",
-    "3-month price return is +67.86% based on the dashboard data.",
-    "6-month price return is +221.88% based on the dashboard data.",
-    "1-year price return is +499.54% based on the dashboard data.",
+    "1-month price return is +30.86% based on the dashboard data.",
+    "3-month price return is +61.39% based on the dashboard data.",
+    "6-month price return is +215.95% based on the dashboard data.",
+    "1-year price return is +483.55% based on the dashboard data.",
     "Latest available quarterly revenue is +158.7% year-on-year.",
     "Latest available quarterly net income is +194.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 88.2, indicating an extended/overbought momentum reading."
+    "RSI(14) is 83.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

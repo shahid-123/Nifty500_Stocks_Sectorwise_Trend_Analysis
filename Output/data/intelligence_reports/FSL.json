@@ -2,23 +2,23 @@
   "symbol": "FSL",
   "companyName": "Firstsource Solutions Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-09T16:59:42+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:51+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "FSL.NS",
-  "price": 298.05,
+  "price": 293.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.708,
-    "20 EMA": 287.5808,
-    "50 EMA": 283.2857,
-    "200 EMA": 276.8683,
-    "1M %": -0.0503,
-    "3M %": 16.9971,
-    "6M %": 18.745,
-    "1Y %": -10.7008,
-    "From 52W High %": -14.5109,
-    "20EMA Slope %": 1.5264,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 55.0658,
+    "20 EMA": 286.4788,
+    "50 EMA": 282.6831,
+    "200 EMA": 276.6554,
+    "1M %": 0.0851,
+    "3M %": 14.0031,
+    "6M %": 16.627,
+    "1Y %": -11.2546,
+    "From 52W High %": -15.7012,
+    "20EMA Slope %": 0.731,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 206216200192.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 37.49,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.7, above the neutral 50 level.",
-    "3-month price return is +17.00% based on the dashboard data.",
-    "6-month price return is +18.75% based on the dashboard data.",
+    "RSI(14) is 55.1, above the neutral 50 level.",
+    "1-month price return is +0.09% based on the dashboard data.",
+    "3-month price return is +14.00% based on the dashboard data.",
+    "6-month price return is +16.63% based on the dashboard data.",
     "Latest available quarterly revenue is +27.4% year-on-year.",
     "Latest available quarterly net income is +37.5% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.05% based on the dashboard data.",
-    "1-year price return is -10.70% based on the dashboard data."
+    "1-year price return is -11.25% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

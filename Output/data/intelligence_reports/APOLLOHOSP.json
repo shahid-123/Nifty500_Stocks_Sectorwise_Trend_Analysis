@@ -2,23 +2,23 @@
   "symbol": "APOLLOHOSP",
   "companyName": "Apollo Hospitals Enterprise Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:54+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:03+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "APOLLOHOSP.NS",
-  "price": 9360.0,
+  "price": 9350.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.309,
-    "20 EMA": 9045.7015,
-    "50 EMA": 8752.4503,
-    "200 EMA": 8333.5571,
-    "1M %": 9.4801,
-    "3M %": 4.3827,
-    "6M %": 9.9354,
-    "1Y %": 32.3274,
-    "From 52W High %": -0.2558,
-    "20EMA Slope %": 2.1972,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 72.3606,
+    "20 EMA": 9012.6174,
+    "50 EMA": 8727.6524,
+    "200 EMA": 8323.2411,
+    "1M %": 10.7033,
+    "3M %": 5.7992,
+    "6M %": 11.9924,
+    "1Y %": 32.0929,
+    "From 52W High %": -0.3623,
+    "20EMA Slope %": 2.1353,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1345824358400.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 45.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.48% based on the dashboard data.",
-    "3-month price return is +4.38% based on the dashboard data.",
-    "6-month price return is +9.94% based on the dashboard data.",
-    "1-year price return is +32.33% based on the dashboard data.",
+    "1-month price return is +10.70% based on the dashboard data.",
+    "3-month price return is +5.80% based on the dashboard data.",
+    "6-month price return is +11.99% based on the dashboard data.",
+    "1-year price return is +32.09% based on the dashboard data.",
     "Latest available quarterly revenue is +23.0% year-on-year.",
     "Latest available quarterly net income is +45.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 72.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

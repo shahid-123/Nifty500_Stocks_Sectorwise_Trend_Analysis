@@ -2,23 +2,23 @@
   "symbol": "CPPLUS",
   "companyName": "Aditya Infotech Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:02+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:13+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CPPLUS.NS",
-  "price": 4528.5,
+  "price": 4524.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 81.3147,
-    "20 EMA": 4231.8219,
-    "50 EMA": 4064.7632,
-    "200 EMA": 3279.2864,
-    "1M %": 7.186,
-    "3M %": 20.8857,
-    "6M %": 30.1061,
-    "1Y %": 205.3964,
+    "RSI 14": 77.2941,
+    "20 EMA": 4200.5927,
+    "50 EMA": 4045.8352,
+    "200 EMA": 3266.7315,
+    "1M %": 9.5174,
+    "3M %": 18.1728,
+    "6M %": 32.2191,
+    "1Y %": 201.9783,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.2554,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 1.8526,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 555533926400.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 165.1,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.19% based on the dashboard data.",
-    "3-month price return is +20.89% based on the dashboard data.",
-    "6-month price return is +30.11% based on the dashboard data.",
-    "1-year price return is +205.40% based on the dashboard data.",
+    "1-month price return is +9.52% based on the dashboard data.",
+    "3-month price return is +18.17% based on the dashboard data.",
+    "6-month price return is +32.22% based on the dashboard data.",
+    "1-year price return is +201.98% based on the dashboard data.",
     "Latest available quarterly revenue is +89.9% year-on-year.",
     "Latest available quarterly net income is +165.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 81.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 77.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

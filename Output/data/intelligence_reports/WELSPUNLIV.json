@@ -2,23 +2,23 @@
   "symbol": "WELSPUNLIV",
   "companyName": "Welspun Living Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:57:01+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:10+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "WELSPUNLIV.NS",
-  "price": 291.9,
+  "price": 287.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.3136,
-    "20 EMA": 273.6341,
-    "50 EMA": 249.8065,
-    "200 EMA": 193.2231,
-    "1M %": 15.7369,
-    "3M %": 38.8149,
-    "6M %": 105.0515,
-    "1Y %": 121.5378,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.5188,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 65.8498,
+    "20 EMA": 271.7114,
+    "50 EMA": 248.0884,
+    "200 EMA": 192.2314,
+    "1M %": 19.0841,
+    "3M %": 38.2354,
+    "6M %": 101.9262,
+    "1Y %": 117.7542,
+    "From 52W High %": -1.2713,
+    "20EMA Slope %": 3.8008,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 274807783424.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 1202.77,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +15.74% based on the dashboard data.",
-    "3-month price return is +38.81% based on the dashboard data.",
-    "6-month price return is +105.05% based on the dashboard data.",
-    "1-year price return is +121.54% based on the dashboard data.",
+    "RSI(14) is 65.8, above the neutral 50 level.",
+    "1-month price return is +19.08% based on the dashboard data.",
+    "3-month price return is +38.24% based on the dashboard data.",
+    "6-month price return is +101.93% based on the dashboard data.",
+    "1-year price return is +117.75% based on the dashboard data.",
     "Latest available quarterly revenue is +16.3% year-on-year.",
     "Latest available quarterly net income is +1202.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.3, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

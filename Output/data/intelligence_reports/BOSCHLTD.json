@@ -2,23 +2,23 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:57:34+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:46+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BOSCHLTD.NS",
-  "price": 56900.0,
+  "price": 56475.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 87.4516,
-    "20 EMA": 52239.1986,
-    "50 EMA": 49602.0569,
-    "200 EMA": 43616.8915,
-    "1M %": 14.8335,
-    "3M %": 15.8859,
-    "6M %": 51.4395,
-    "1Y %": 55.7217,
+    "RSI 14": 87.024,
+    "20 EMA": 51748.5879,
+    "50 EMA": 49304.1817,
+    "200 EMA": 43483.3929,
+    "1M %": 11.3905,
+    "3M %": 15.763,
+    "6M %": 55.2763,
+    "1Y %": 55.3399,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 4.364,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 4.2068,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": null,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 18.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.83% based on the dashboard data.",
-    "3-month price return is +15.89% based on the dashboard data.",
-    "6-month price return is +51.44% based on the dashboard data.",
-    "1-year price return is +55.72% based on the dashboard data.",
+    "1-month price return is +11.39% based on the dashboard data.",
+    "3-month price return is +15.76% based on the dashboard data.",
+    "6-month price return is +55.28% based on the dashboard data.",
+    "1-year price return is +55.34% based on the dashboard data.",
     "Latest available quarterly revenue is +28.2% year-on-year.",
     "Latest available quarterly net income is +18.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 87.5, indicating an extended/overbought momentum reading."
+    "RSI(14) is 87.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

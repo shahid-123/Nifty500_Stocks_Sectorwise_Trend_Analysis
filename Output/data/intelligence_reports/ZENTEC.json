@@ -2,23 +2,23 @@
   "symbol": "ZENTEC",
   "companyName": "Zen Technologies Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:58:08+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:01+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "ZENTEC.NS",
-  "price": 2016.6,
+  "price": 1896.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.5036,
-    "20 EMA": 1833.5351,
-    "50 EMA": 1758.5861,
-    "200 EMA": 1675.4512,
-    "1M %": 17.7508,
-    "3M %": 14.43,
-    "6M %": 13.1925,
-    "1Y %": 50.0005,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.4074,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 70.2523,
+    "20 EMA": 1814.2651,
+    "50 EMA": 1748.0549,
+    "200 EMA": 1672.0225,
+    "1M %": 10.1929,
+    "3M %": 3.9014,
+    "6M %": 8.2194,
+    "1Y %": 39.2742,
+    "From 52W High %": -4.9978,
+    "20EMA Slope %": 4.4316,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 181391114240.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 87.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +17.75% based on the dashboard data.",
-    "3-month price return is +14.43% based on the dashboard data.",
-    "6-month price return is +13.19% based on the dashboard data.",
-    "1-year price return is +50.00% based on the dashboard data.",
+    "1-month price return is +10.19% based on the dashboard data.",
+    "3-month price return is +3.90% based on the dashboard data.",
+    "6-month price return is +8.22% based on the dashboard data.",
+    "1-year price return is +39.27% based on the dashboard data.",
     "Latest available quarterly revenue is +118.1% year-on-year.",
     "Latest available quarterly net income is +87.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.5, indicating an extended/overbought momentum reading."
+    "RSI(14) is 70.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

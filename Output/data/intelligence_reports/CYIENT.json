@@ -2,23 +2,23 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:20+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:32+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "CYIENT.NS",
-  "price": 1462.1,
+  "price": 1421.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 94.0652,
-    "20 EMA": 1248.2152,
-    "50 EMA": 1166.4564,
-    "200 EMA": 1055.6261,
-    "1M %": 33.8184,
-    "3M %": 37.3911,
-    "6M %": 70.9597,
-    "1Y %": 30.5313,
+    "RSI 14": 93.4405,
+    "20 EMA": 1225.701,
+    "50 EMA": 1154.3893,
+    "200 EMA": 1051.5409,
+    "1M %": 28.2324,
+    "3M %": 32.1709,
+    "6M %": 66.505,
+    "1Y %": 25.7354,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 8.0603,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 6.7992,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 152431017984.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +33.82% based on the dashboard data.",
-    "3-month price return is +37.39% based on the dashboard data.",
-    "6-month price return is +70.96% based on the dashboard data.",
-    "1-year price return is +30.53% based on the dashboard data.",
+    "1-month price return is +28.23% based on the dashboard data.",
+    "3-month price return is +32.17% based on the dashboard data.",
+    "6-month price return is +66.50% based on the dashboard data.",
+    "1-year price return is +25.74% based on the dashboard data.",
     "Latest available quarterly revenue is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 94.1, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 93.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

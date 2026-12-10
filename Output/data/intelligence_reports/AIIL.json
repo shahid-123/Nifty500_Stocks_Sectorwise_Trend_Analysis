@@ -2,23 +2,23 @@
   "symbol": "AIIL",
   "companyName": "Authum Investment & Infrastructure Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:48+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:33+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "AIIL.NS",
-  "price": 548.7,
+  "price": 559.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.4118,
-    "20 EMA": 553.4831,
-    "50 EMA": 548.0721,
-    "200 EMA": 531.475,
-    "1M %": -7.2829,
-    "3M %": 6.7614,
-    "6M %": 16.5711,
-    "1Y %": 8.0288,
-    "From 52W High %": -17.847,
-    "20EMA Slope %": 0.195,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 44.6772,
+    "20 EMA": 553.9865,
+    "50 EMA": 548.0464,
+    "200 EMA": 531.3019,
+    "1M %": -1.9209,
+    "3M %": 6.2524,
+    "6M %": 22.4485,
+    "1Y %": 7.9761,
+    "From 52W High %": -16.2899,
+    "20EMA Slope %": 0.1487,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 465970036736.0,
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -45.59,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +6.76% based on the dashboard data.",
-    "6-month price return is +16.57% based on the dashboard data.",
-    "1-year price return is +8.03% based on the dashboard data.",
+    "3-month price return is +6.25% based on the dashboard data.",
+    "6-month price return is +22.45% based on the dashboard data.",
+    "1-year price return is +7.98% based on the dashboard data.",
     "Latest available quarterly revenue is +12.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.4, below the neutral 50 level.",
-    "1-month price return is -7.28% based on the dashboard data.",
+    "RSI(14) is 44.7, below the neutral 50 level.",
+    "1-month price return is -1.92% based on the dashboard data.",
     "Latest available quarterly net income is -45.6% year-on-year."
   ],
   "dataNotes": [

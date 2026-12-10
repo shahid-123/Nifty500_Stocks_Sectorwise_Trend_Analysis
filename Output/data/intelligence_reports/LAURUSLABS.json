@@ -2,23 +2,23 @@
   "symbol": "LAURUSLABS",
   "companyName": "Laurus Labs Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:56:59+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:08+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "LAURUSLABS.NS",
-  "price": 2715.5,
+  "price": 2750.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 79.3898,
-    "20 EMA": 2508.5766,
-    "50 EMA": 2307.5603,
-    "200 EMA": 1760.0035,
-    "1M %": 10.6561,
-    "3M %": 40.2508,
-    "6M %": 90.723,
-    "1Y %": 166.2388,
-    "From 52W High %": -1.3263,
-    "20EMA Slope %": 4.6952,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 81.7118,
+    "20 EMA": 2486.7952,
+    "50 EMA": 2290.9097,
+    "200 EMA": 1750.4005,
+    "1M %": 17.5214,
+    "3M %": 41.3104,
+    "6M %": 95.8548,
+    "1Y %": 174.2667,
+    "From 52W High %": -0.0727,
+    "20EMA Slope %": 4.5918,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1467217739776.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 170.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +10.66% based on the dashboard data.",
-    "3-month price return is +40.25% based on the dashboard data.",
-    "6-month price return is +90.72% based on the dashboard data.",
-    "1-year price return is +166.24% based on the dashboard data.",
+    "1-month price return is +17.52% based on the dashboard data.",
+    "3-month price return is +41.31% based on the dashboard data.",
+    "6-month price return is +95.85% based on the dashboard data.",
+    "1-year price return is +174.27% based on the dashboard data.",
     "Latest available quarterly revenue is +40.6% year-on-year.",
     "Latest available quarterly net income is +170.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 79.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 81.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

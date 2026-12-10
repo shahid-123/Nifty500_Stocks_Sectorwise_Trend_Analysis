@@ -2,23 +2,23 @@
   "symbol": "BEML",
   "companyName": "BEML Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:57:43+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:45+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BEML.NS",
-  "price": 2443.8999,
+  "price": 2467.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 83.7825,
-    "20 EMA": 2251.7089,
-    "50 EMA": 2117.9398,
-    "200 EMA": 1935.1789,
-    "1M %": 22.7104,
-    "3M %": 17.1842,
-    "6M %": 39.343,
-    "1Y %": 46.4178,
-    "From 52W High %": -0.9564,
-    "20EMA Slope %": 5.1086,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 81.3565,
+    "20 EMA": 2231.4783,
+    "50 EMA": 2104.6353,
+    "200 EMA": 1930.0661,
+    "1M %": 26.3312,
+    "3M %": 17.8775,
+    "6M %": 42.5306,
+    "1Y %": 51.6417,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.4002,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 203549982720.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -30.94,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +22.71% based on the dashboard data.",
-    "3-month price return is +17.18% based on the dashboard data.",
-    "6-month price return is +39.34% based on the dashboard data.",
-    "1-year price return is +46.42% based on the dashboard data.",
+    "1-month price return is +26.33% based on the dashboard data.",
+    "3-month price return is +17.88% based on the dashboard data.",
+    "6-month price return is +42.53% based on the dashboard data.",
+    "1-year price return is +51.64% based on the dashboard data.",
     "Latest available quarterly revenue is +88.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 83.8, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 81.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -30.9% year-on-year."
   ],
   "dataNotes": [

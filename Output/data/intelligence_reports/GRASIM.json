@@ -2,23 +2,23 @@
   "symbol": "GRASIM",
   "companyName": "Grasim Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T17:00:13+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:06+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GRASIM.NS",
-  "price": 3139.2,
+  "price": 3119.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.6383,
-    "20 EMA": 3100.6227,
-    "50 EMA": 3089.5288,
-    "200 EMA": 3026.6913,
-    "1M %": -0.9622,
-    "3M %": -4.8727,
-    "6M %": 1.7276,
-    "1Y %": 14.6751,
-    "From 52W High %": -7.138,
-    "20EMA Slope %": -0.3184,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 54.7864,
+    "20 EMA": 3096.5619,
+    "50 EMA": 3087.5014,
+    "200 EMA": 3025.5606,
+    "1M %": -3.3437,
+    "3M %": -5.6762,
+    "6M %": 2.5808,
+    "1Y %": 14.0156,
+    "From 52W High %": -7.7326,
+    "20EMA Slope %": -0.444,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 2129285873664.0,
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -139.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.6, above the neutral 50 level.",
-    "6-month price return is +1.73% based on the dashboard data.",
-    "1-year price return is +14.68% based on the dashboard data.",
+    "RSI(14) is 54.8, above the neutral 50 level.",
+    "6-month price return is +2.58% based on the dashboard data.",
+    "1-year price return is +14.02% based on the dashboard data.",
     "Latest available quarterly revenue is +24.9% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.96% based on the dashboard data.",
-    "3-month price return is -4.87% based on the dashboard data.",
+    "1-month price return is -3.34% based on the dashboard data.",
+    "3-month price return is -5.68% based on the dashboard data.",
     "Latest available quarterly net income is -139.4% year-on-year."
   ],
   "dataNotes": [

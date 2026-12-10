@@ -2,23 +2,23 @@
   "symbol": "TATACOMM",
   "companyName": "Tata Communications Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-09T17:00:17+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:06:09+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "TATACOMM.NS",
-  "price": 1766.7,
+  "price": 1756.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.8557,
-    "20 EMA": 1742.2181,
-    "50 EMA": 1732.9592,
-    "200 EMA": 1723.583,
-    "1M %": 3.8991,
-    "3M %": -0.3441,
-    "6M %": -9.77,
-    "1Y %": -1.3084,
-    "From 52W High %": -14.3086,
-    "20EMA Slope %": 0.6171,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 40.1291,
+    "20 EMA": 1739.641,
+    "50 EMA": 1731.5821,
+    "200 EMA": 1723.1497,
+    "1M %": 3.0209,
+    "3M %": 0.1997,
+    "6M %": -7.0065,
+    "1Y %": -2.1818,
+    "From 52W High %": -14.813,
+    "20EMA Slope %": 0.407,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 503774511104.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 79.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.90% based on the dashboard data.",
+    "1-month price return is +3.02% based on the dashboard data.",
+    "3-month price return is +0.20% based on the dashboard data.",
     "Latest available quarterly revenue is +12.2% year-on-year.",
     "Latest available quarterly net income is +79.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.9, below the neutral 50 level.",
-    "3-month price return is -0.34% based on the dashboard data.",
-    "6-month price return is -9.77% based on the dashboard data.",
-    "1-year price return is -1.31% based on the dashboard data."
+    "RSI(14) is 40.1, below the neutral 50 level.",
+    "6-month price return is -7.01% based on the dashboard data.",
+    "1-year price return is -2.18% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "M&M",
   "companyName": "Mahindra & Mahindra Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:59:58+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:49+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "M&M.NS",
-  "price": 3366.0,
+  "price": 3403.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.5868,
-    "20 EMA": 3361.2046,
-    "50 EMA": 3240.1282,
-    "200 EMA": 3195.7669,
-    "1M %": 2.2914,
-    "3M %": 6.8571,
-    "6M %": 13.7537,
-    "1Y %": -6.451,
-    "From 52W High %": -10.5473,
-    "20EMA Slope %": 0.411,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 50.3556,
+    "20 EMA": 3360.6998,
+    "50 EMA": 3234.9905,
+    "200 EMA": 3194.056,
+    "1M %": 3.5288,
+    "3M %": 7.6962,
+    "6M %": 15.9453,
+    "1Y %": -6.5937,
+    "From 52W High %": -9.5587,
+    "20EMA Slope %": 0.6515,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 4041765814272.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 12.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.6, above the neutral 50 level.",
-    "1-month price return is +2.29% based on the dashboard data.",
-    "3-month price return is +6.86% based on the dashboard data.",
-    "6-month price return is +13.75% based on the dashboard data.",
+    "RSI(14) is 50.4, above the neutral 50 level.",
+    "1-month price return is +3.53% based on the dashboard data.",
+    "3-month price return is +7.70% based on the dashboard data.",
+    "6-month price return is +15.95% based on the dashboard data.",
     "Latest available quarterly revenue is +26.6% year-on-year.",
     "Latest available quarterly net income is +12.4% year-on-year."
   ],
   "risks": [
-    "1-year price return is -6.45% based on the dashboard data."
+    "1-year price return is -6.59% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

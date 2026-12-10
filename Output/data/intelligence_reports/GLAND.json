@@ -2,23 +2,23 @@
   "symbol": "GLAND",
   "companyName": "Gland Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:16+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:26+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GLAND.NS",
-  "price": 3489.8999,
+  "price": 3423.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.7253,
-    "20 EMA": 3364.5861,
-    "50 EMA": 3196.3577,
-    "200 EMA": 2634.526,
-    "1M %": 5.6777,
-    "3M %": 15.3228,
-    "6M %": 53.6494,
-    "1Y %": 105.1018,
-    "From 52W High %": -0.4819,
-    "20EMA Slope %": 1.7931,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 65.9865,
+    "20 EMA": 3351.3952,
+    "50 EMA": 3184.3764,
+    "200 EMA": 2625.9293,
+    "1M %": 8.0333,
+    "3M %": 15.6997,
+    "6M %": 53.473,
+    "1Y %": 102.9752,
+    "From 52W High %": -2.364,
+    "20EMA Slope %": 1.8409,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 575884427264.0,
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 34.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.68% based on the dashboard data.",
-    "3-month price return is +15.32% based on the dashboard data.",
-    "6-month price return is +53.65% based on the dashboard data.",
-    "1-year price return is +105.10% based on the dashboard data.",
+    "RSI(14) is 66.0, above the neutral 50 level.",
+    "1-month price return is +8.03% based on the dashboard data.",
+    "3-month price return is +15.70% based on the dashboard data.",
+    "6-month price return is +53.47% based on the dashboard data.",
+    "1-year price return is +102.98% based on the dashboard data.",
     "Latest available quarterly revenue is +21.8% year-on-year.",
     "Latest available quarterly net income is +34.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.7, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

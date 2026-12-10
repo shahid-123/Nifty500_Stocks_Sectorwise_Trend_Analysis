@@ -2,23 +2,23 @@
   "symbol": "SUNTV",
   "companyName": "Sun TV Network Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-09T16:58:09+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:19+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "SUNTV.NS",
-  "price": 641.85,
+  "price": 635.25,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 35.8147,
-    "20 EMA": 644.5456,
-    "50 EMA": 615.1548,
-    "200 EMA": 562.0403,
-    "1M %": 5.2386,
-    "3M %": 43.7515,
-    "6M %": 26.9692,
-    "1Y %": 17.8376,
-    "From 52W High %": -7.8265,
-    "20EMA Slope %": 0.0445,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 44.497,
+    "20 EMA": 644.8293,
+    "50 EMA": 614.0652,
+    "200 EMA": 561.2382,
+    "1M %": 6.684,
+    "3M %": 40.9557,
+    "6M %": 27.2607,
+    "1Y %": 18.9091,
+    "From 52W High %": -8.7743,
+    "20EMA Slope %": 0.2645,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 252943187968.0,
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": 2.82,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.24% based on the dashboard data.",
-    "3-month price return is +43.75% based on the dashboard data.",
-    "6-month price return is +26.97% based on the dashboard data.",
-    "1-year price return is +17.84% based on the dashboard data.",
+    "1-month price return is +6.68% based on the dashboard data.",
+    "3-month price return is +40.96% based on the dashboard data.",
+    "6-month price return is +27.26% based on the dashboard data.",
+    "1-year price return is +18.91% based on the dashboard data.",
     "Latest available quarterly net income is +2.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 35.8, below the neutral 50 level.",
+    "RSI(14) is 44.5, below the neutral 50 level.",
     "Latest available quarterly revenue is -27.7% year-on-year."
   ],
   "dataNotes": [

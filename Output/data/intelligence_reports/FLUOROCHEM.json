@@ -2,23 +2,23 @@
   "symbol": "FLUOROCHEM",
   "companyName": "Gujarat Fluorochemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-09T16:57:23+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:35+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "FLUOROCHEM.NS",
-  "price": 5579.6001,
+  "price": 5411.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 75.0198,
-    "20 EMA": 4984.2033,
-    "50 EMA": 4751.7237,
-    "200 EMA": 4253.6564,
-    "1M %": 21.9718,
-    "3M %": 17.4244,
-    "6M %": 56.0102,
-    "1Y %": 60.1909,
+    "RSI 14": 73.2552,
+    "20 EMA": 4921.5299,
+    "50 EMA": 4717.9328,
+    "200 EMA": 4240.3303,
+    "1M %": 15.9811,
+    "3M %": 15.7825,
+    "6M %": 55.033,
+    "1Y %": 63.1961,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 4.8358,
-    "Latest local close date": "2026-12-09"
+    "20EMA Slope %": 3.7885,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 612919083008.0,
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 43.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +21.97% based on the dashboard data.",
-    "3-month price return is +17.42% based on the dashboard data.",
-    "6-month price return is +56.01% based on the dashboard data.",
-    "1-year price return is +60.19% based on the dashboard data.",
+    "1-month price return is +15.98% based on the dashboard data.",
+    "3-month price return is +15.78% based on the dashboard data.",
+    "6-month price return is +55.03% based on the dashboard data.",
+    "1-year price return is +63.20% based on the dashboard data.",
     "Latest available quarterly revenue is +45.5% year-on-year.",
     "Latest available quarterly net income is +43.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 75.0, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

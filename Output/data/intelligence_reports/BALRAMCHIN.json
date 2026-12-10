@@ -2,23 +2,23 @@
   "symbol": "BALRAMCHIN",
   "companyName": "Balrampur Chini Mills Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-09T16:58:01+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:29+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BALRAMCHIN.NS",
-  "price": 700.9,
+  "price": 678.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.5096,
-    "20 EMA": 668.2445,
-    "50 EMA": 660.5979,
-    "200 EMA": 603.041,
-    "1M %": 7.1057,
-    "3M %": 0.7334,
-    "6M %": 31.3315,
-    "1Y %": 69.3729,
-    "From 52W High %": -8.0714,
-    "20EMA Slope %": 2.0603,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 55.4701,
+    "20 EMA": 664.8071,
+    "50 EMA": 658.953,
+    "200 EMA": 602.0575,
+    "1M %": 1.8721,
+    "3M %": -4.0202,
+    "6M %": 24.064,
+    "1Y %": 59.1536,
+    "From 52W High %": -10.9831,
+    "20EMA Slope %": 1.9047,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 148339720192.0,
@@ -143,16 +143,15 @@
   "netIncomeYoYGrowthPct": 89.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.5, above the neutral 50 level.",
-    "1-month price return is +7.11% based on the dashboard data.",
-    "3-month price return is +0.73% based on the dashboard data.",
-    "6-month price return is +31.33% based on the dashboard data.",
-    "1-year price return is +69.37% based on the dashboard data.",
+    "RSI(14) is 55.5, above the neutral 50 level.",
+    "1-month price return is +1.87% based on the dashboard data.",
+    "6-month price return is +24.06% based on the dashboard data.",
+    "1-year price return is +59.15% based on the dashboard data.",
     "Latest available quarterly revenue is +12.3% year-on-year.",
     "Latest available quarterly net income is +89.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "3-month price return is -4.02% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

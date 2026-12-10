@@ -2,23 +2,23 @@
   "symbol": "ITCHOTELS",
   "companyName": "ITC Hotels Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:58:28+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:47+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "ITCHOTELS.NS",
-  "price": 199.63,
+  "price": 198.58,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 79.7144,
-    "20 EMA": 188.9418,
-    "50 EMA": 178.0116,
-    "200 EMA": 172.7469,
-    "1M %": 12.8491,
-    "3M %": 28.5365,
-    "6M %": 32.3192,
-    "1Y %": 0.9642,
-    "From 52W High %": -3.2645,
-    "20EMA Slope %": 3.4174,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 77.76,
+    "20 EMA": 187.8167,
+    "50 EMA": 177.1292,
+    "200 EMA": 172.4767,
+    "1M %": 13.8581,
+    "3M %": 26.6131,
+    "6M %": 32.0697,
+    "1Y %": -2.7101,
+    "From 52W High %": -4.3077,
+    "20EMA Slope %": 3.6605,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 415890407424.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 51.03,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.85% based on the dashboard data.",
-    "3-month price return is +28.54% based on the dashboard data.",
-    "6-month price return is +32.32% based on the dashboard data.",
-    "1-year price return is +0.96% based on the dashboard data.",
+    "1-month price return is +13.86% based on the dashboard data.",
+    "3-month price return is +26.61% based on the dashboard data.",
+    "6-month price return is +32.07% based on the dashboard data.",
     "Latest available quarterly revenue is +25.9% year-on-year.",
     "Latest available quarterly net income is +51.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 79.7, indicating an extended/overbought momentum reading."
+    "RSI(14) is 77.8, indicating an extended/overbought momentum reading.",
+    "1-year price return is -2.71% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

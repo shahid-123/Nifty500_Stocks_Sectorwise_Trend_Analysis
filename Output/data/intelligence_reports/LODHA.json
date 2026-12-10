@@ -2,23 +2,23 @@
   "symbol": "LODHA",
   "companyName": "Lodha Developers Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-09T16:59:14+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:16+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "LODHA.NS",
-  "price": 1187.5,
+  "price": 1198.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.0937,
-    "20 EMA": 1206.4181,
-    "50 EMA": 1168.9888,
-    "200 EMA": 1108.0141,
-    "1M %": -0.6276,
-    "3M %": 1.8439,
-    "6M %": 34.2124,
-    "1Y %": 10.7502,
-    "From 52W High %": -9.4715,
-    "20EMA Slope %": 0.2881,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 48.9689,
+    "20 EMA": 1208.4094,
+    "50 EMA": 1168.2332,
+    "200 EMA": 1107.2152,
+    "1M %": 1.6115,
+    "3M %": -1.1551,
+    "6M %": 38.0421,
+    "1Y %": 12.1463,
+    "From 52W High %": -8.671,
+    "20EMA Slope %": 0.8547,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1186610413568.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 50.14,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +1.84% based on the dashboard data.",
-    "6-month price return is +34.21% based on the dashboard data.",
-    "1-year price return is +10.75% based on the dashboard data.",
+    "1-month price return is +1.61% based on the dashboard data.",
+    "6-month price return is +38.04% based on the dashboard data.",
+    "1-year price return is +12.15% based on the dashboard data.",
     "Latest available quarterly revenue is +27.9% year-on-year.",
     "Latest available quarterly net income is +50.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.1, below the neutral 50 level.",
-    "1-month price return is -0.63% based on the dashboard data."
+    "RSI(14) is 49.0, below the neutral 50 level.",
+    "3-month price return is -1.16% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

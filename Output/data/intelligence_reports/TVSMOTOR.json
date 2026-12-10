@@ -2,23 +2,23 @@
   "symbol": "TVSMOTOR",
   "companyName": "TVS Motor Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-09T16:58:52+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:08+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "TVSMOTOR.NS",
-  "price": 4404.1001,
+  "price": 4377.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.817,
-    "20 EMA": 4420.6136,
-    "50 EMA": 4320.4678,
-    "200 EMA": 3956.8269,
-    "1M %": -2.2593,
-    "3M %": 6.0948,
-    "6M %": 31.1525,
-    "1Y %": 22.2712,
-    "From 52W High %": -4.5471,
-    "20EMA Slope %": -0.5487,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 45.7264,
+    "20 EMA": 4422.3519,
+    "50 EMA": 4317.0542,
+    "200 EMA": 3952.3317,
+    "1M %": -2.5402,
+    "3M %": 5.9131,
+    "6M %": 31.9508,
+    "1Y %": 21.5961,
+    "From 52W High %": -5.1215,
+    "20EMA Slope %": -0.543,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": null,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 95.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.8, above the neutral 50 level.",
-    "3-month price return is +6.09% based on the dashboard data.",
-    "6-month price return is +31.15% based on the dashboard data.",
-    "1-year price return is +22.27% based on the dashboard data.",
+    "3-month price return is +5.91% based on the dashboard data.",
+    "6-month price return is +31.95% based on the dashboard data.",
+    "1-year price return is +21.60% based on the dashboard data.",
     "Latest available quarterly revenue is +59.5% year-on-year.",
     "Latest available quarterly net income is +95.8% year-on-year."
   ],
   "risks": [
-    "1-month price return is -2.26% based on the dashboard data."
+    "RSI(14) is 45.7, below the neutral 50 level.",
+    "1-month price return is -2.54% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

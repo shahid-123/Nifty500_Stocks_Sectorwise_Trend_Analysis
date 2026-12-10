@@ -2,23 +2,23 @@
   "symbol": "GLENMARK",
   "companyName": "Glenmark Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:36+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:48+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "GLENMARK.NS",
-  "price": 3058.0,
+  "price": 2984.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 80.229,
-    "20 EMA": 2798.9251,
-    "50 EMA": 2606.4576,
-    "200 EMA": 2330.2317,
-    "1M %": 14.4847,
-    "3M %": 25.5852,
-    "6M %": 38.5338,
-    "1Y %": 57.9078,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.8412,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 78.9037,
+    "20 EMA": 2771.6541,
+    "50 EMA": 2588.0273,
+    "200 EMA": 2322.9175,
+    "1M %": 15.2471,
+    "3M %": 20.6264,
+    "6M %": 37.2787,
+    "1Y %": 55.4644,
+    "From 52W High %": -1.018,
+    "20EMA Slope %": 4.8229,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 863043059712.0,
@@ -143,13 +143,13 @@
   "netIncomeYoYGrowthPct": -56.78,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.48% based on the dashboard data.",
-    "3-month price return is +25.59% based on the dashboard data.",
-    "6-month price return is +38.53% based on the dashboard data.",
-    "1-year price return is +57.91% based on the dashboard data."
+    "1-month price return is +15.25% based on the dashboard data.",
+    "3-month price return is +20.63% based on the dashboard data.",
+    "6-month price return is +37.28% based on the dashboard data.",
+    "1-year price return is +55.46% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 80.2, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 78.9, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -30.8% year-on-year.",
     "Latest available quarterly net income is -56.8% year-on-year."
   ],

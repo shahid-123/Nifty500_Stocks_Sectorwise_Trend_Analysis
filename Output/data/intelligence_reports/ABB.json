@@ -2,23 +2,23 @@
   "symbol": "ABB",
   "companyName": "ABB India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-09T16:59:01+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:44+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "ABB.NS",
-  "price": 7291.0,
+  "price": 7509.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.0921,
-    "20 EMA": 7169.85,
-    "50 EMA": 7042.8244,
-    "200 EMA": 6764.6386,
-    "1M %": 5.4375,
-    "3M %": -1.4929,
-    "6M %": 6.4324,
-    "1Y %": 44.7529,
-    "From 52W High %": -5.4345,
-    "20EMA Slope %": 2.3045,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 77.4194,
+    "20 EMA": 7157.0974,
+    "50 EMA": 7032.6948,
+    "200 EMA": 6759.3486,
+    "1M %": 10.8577,
+    "3M %": 1.6583,
+    "6M %": 9.1967,
+    "1Y %": 50.8449,
+    "From 52W High %": -2.6005,
+    "20EMA Slope %": 2.8046,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1545023913984.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 25.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.1, above the neutral 50 level.",
-    "1-month price return is +5.44% based on the dashboard data.",
-    "6-month price return is +6.43% based on the dashboard data.",
-    "1-year price return is +44.75% based on the dashboard data.",
+    "1-month price return is +10.86% based on the dashboard data.",
+    "3-month price return is +1.66% based on the dashboard data.",
+    "6-month price return is +9.20% based on the dashboard data.",
+    "1-year price return is +50.84% based on the dashboard data.",
     "Latest available quarterly revenue is +19.2% year-on-year.",
     "Latest available quarterly net income is +25.8% year-on-year."
   ],
   "risks": [
-    "3-month price return is -1.49% based on the dashboard data."
+    "RSI(14) is 77.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

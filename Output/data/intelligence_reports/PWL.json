@@ -2,23 +2,23 @@
   "symbol": "PWL",
   "companyName": "Physicswallah Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-09T16:58:25+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:24+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "PWL.NS",
-  "price": 147.16,
+  "price": 137.92,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.7749,
-    "20 EMA": 136.4123,
-    "50 EMA": 133.1079,
-    "200 EMA": 127.4792,
-    "1M %": 16.1942,
-    "3M %": 17.3806,
-    "6M %": 38.4905,
-    "1Y %": 6.7228,
-    "From 52W High %": -2.7877,
-    "20EMA Slope %": 1.9859,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 60.7741,
+    "20 EMA": 135.281,
+    "50 EMA": 132.5344,
+    "200 EMA": 127.2814,
+    "1M %": 6.0923,
+    "3M %": 8.9157,
+    "6M %": 30.6927,
+    "1Y %": -0.3756,
+    "From 52W High %": -8.8915,
+    "20EMA Slope %": 1.3598,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 428284116992.0,
@@ -178,15 +178,15 @@
   "netIncomeYoYGrowthPct": 101.26,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.19% based on the dashboard data.",
-    "3-month price return is +17.38% based on the dashboard data.",
-    "6-month price return is +38.49% based on the dashboard data.",
-    "1-year price return is +6.72% based on the dashboard data.",
+    "RSI(14) is 60.8, above the neutral 50 level.",
+    "1-month price return is +6.09% based on the dashboard data.",
+    "3-month price return is +8.92% based on the dashboard data.",
+    "6-month price return is +30.69% based on the dashboard data.",
     "Latest available quarterly revenue is +18.2% year-on-year.",
     "Latest available quarterly net income is +101.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.8, indicating an extended/overbought momentum reading."
+    "1-year price return is -0.38% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

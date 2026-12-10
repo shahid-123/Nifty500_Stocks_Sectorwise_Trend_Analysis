@@ -2,23 +2,23 @@
   "symbol": "HCLTECH",
   "companyName": "HCL Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-09T16:58:14+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:57+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "HCLTECH.NS",
-  "price": 1604.6,
+  "price": 1555.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.7883,
-    "20 EMA": 1439.2595,
-    "50 EMA": 1383.4809,
-    "200 EMA": 1331.6872,
-    "1M %": 14.0441,
-    "3M %": 31.638,
-    "6M %": 42.6687,
-    "1Y %": 1.2787,
-    "From 52W High %": -3.6354,
-    "20EMA Slope %": 3.2517,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 72.318,
+    "20 EMA": 1421.8552,
+    "50 EMA": 1374.4557,
+    "200 EMA": 1328.9444,
+    "1M %": 7.9861,
+    "3M %": 22.8538,
+    "6M %": 37.6583,
+    "1Y %": -3.6538,
+    "From 52W High %": -6.6142,
+    "20EMA Slope %": 2.0114,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 4343051321344.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 33.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.04% based on the dashboard data.",
-    "3-month price return is +31.64% based on the dashboard data.",
-    "6-month price return is +42.67% based on the dashboard data.",
-    "1-year price return is +1.28% based on the dashboard data.",
+    "1-month price return is +7.99% based on the dashboard data.",
+    "3-month price return is +22.85% based on the dashboard data.",
+    "6-month price return is +37.66% based on the dashboard data.",
     "Latest available quarterly revenue is +17.4% year-on-year.",
     "Latest available quarterly net income is +33.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.8, indicating an extended/overbought momentum reading."
+    "RSI(14) is 72.3, indicating an extended/overbought momentum reading.",
+    "1-year price return is -3.65% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "TORNTPHARM",
   "companyName": "Torrent Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:59:05+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:21+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "TORNTPHARM.NS",
-  "price": 5030.0,
+  "price": 4925.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.4344,
-    "20 EMA": 4909.7026,
-    "50 EMA": 4826.9795,
-    "200 EMA": 4574.7925,
-    "1M %": 5.2301,
-    "3M %": 2.0284,
-    "6M %": 12.455,
-    "1Y %": 34.8217,
-    "From 52W High %": -2.832,
-    "20EMA Slope %": 1.2371,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 64.4322,
+    "20 EMA": 4897.0397,
+    "50 EMA": 4818.693,
+    "200 EMA": 4570.2175,
+    "1M %": 3.6842,
+    "3M %": -0.7056,
+    "6M %": 11.6679,
+    "1Y %": 32.1443,
+    "From 52W High %": -4.8603,
+    "20EMA Slope %": 1.4722,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1913250381824.0,
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -9.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.23% based on the dashboard data.",
-    "3-month price return is +2.03% based on the dashboard data.",
-    "6-month price return is +12.46% based on the dashboard data.",
-    "1-year price return is +34.82% based on the dashboard data.",
+    "RSI(14) is 64.4, above the neutral 50 level.",
+    "1-month price return is +3.68% based on the dashboard data.",
+    "6-month price return is +11.67% based on the dashboard data.",
+    "1-year price return is +32.14% based on the dashboard data.",
     "Latest available quarterly revenue is +50.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.4, indicating an extended/overbought momentum reading.",
+    "3-month price return is -0.71% based on the dashboard data.",
     "Latest available quarterly net income is -9.6% year-on-year."
   ],
   "dataNotes": [

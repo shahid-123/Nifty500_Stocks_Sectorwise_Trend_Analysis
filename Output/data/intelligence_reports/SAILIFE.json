@@ -2,23 +2,23 @@
   "symbol": "SAILIFE",
   "companyName": "Sai Life Sciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:08+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:16+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "SAILIFE.NS",
-  "price": 2004.2,
+  "price": 2007.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 86.0768,
-    "20 EMA": 1840.8728,
-    "50 EMA": 1707.0289,
-    "200 EMA": 1383.0413,
-    "1M %": 9.1137,
-    "3M %": 19.6252,
-    "6M %": 62.9828,
-    "1Y %": 127.4011,
-    "From 52W High %": -0.1743,
-    "20EMA Slope %": 4.0637,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 88.5147,
+    "20 EMA": 1823.6805,
+    "50 EMA": 1694.8995,
+    "200 EMA": 1376.7985,
+    "1M %": 12.4699,
+    "3M %": 21.893,
+    "6M %": 68.0646,
+    "1Y %": 133.4263,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.7619,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 425837821952.0,
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 62.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.11% based on the dashboard data.",
-    "3-month price return is +19.63% based on the dashboard data.",
-    "6-month price return is +62.98% based on the dashboard data.",
-    "1-year price return is +127.40% based on the dashboard data.",
+    "1-month price return is +12.47% based on the dashboard data.",
+    "3-month price return is +21.89% based on the dashboard data.",
+    "6-month price return is +68.06% based on the dashboard data.",
+    "1-year price return is +133.43% based on the dashboard data.",
     "Latest available quarterly revenue is +32.7% year-on-year.",
     "Latest available quarterly net income is +62.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 86.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 88.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

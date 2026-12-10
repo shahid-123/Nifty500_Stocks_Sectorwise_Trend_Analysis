@@ -2,23 +2,23 @@
   "symbol": "LENSKART",
   "companyName": "Lenskart Solutions Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:57:49+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:03:55+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "LENSKART.NS",
-  "price": 715.65,
+  "price": 721.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.2661,
-    "20 EMA": 717.1188,
-    "50 EMA": 696.1749,
-    "200 EMA": 600.8708,
-    "1M %": -0.4382,
-    "3M %": 3.1345,
-    "6M %": 42.1633,
-    "1Y %": 75.2112,
-    "From 52W High %": -3.8557,
-    "20EMA Slope %": 0.0727,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 41.7557,
+    "20 EMA": 717.2734,
+    "50 EMA": 695.38,
+    "200 EMA": 599.7173,
+    "1M %": -0.476,
+    "3M %": 3.6723,
+    "6M %": 42.9307,
+    "1Y %": 76.8326,
+    "From 52W High %": -3.0967,
+    "20EMA Slope %": 0.148,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1239854088192.0,
@@ -158,15 +158,15 @@
   "netIncomeYoYGrowthPct": 122.15,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +3.13% based on the dashboard data.",
-    "6-month price return is +42.16% based on the dashboard data.",
-    "1-year price return is +75.21% based on the dashboard data.",
+    "3-month price return is +3.67% based on the dashboard data.",
+    "6-month price return is +42.93% based on the dashboard data.",
+    "1-year price return is +76.83% based on the dashboard data.",
     "Latest available quarterly revenue is +35.7% year-on-year.",
     "Latest available quarterly net income is +122.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.3, below the neutral 50 level.",
-    "1-month price return is -0.44% based on the dashboard data."
+    "RSI(14) is 41.8, below the neutral 50 level.",
+    "1-month price return is -0.48% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

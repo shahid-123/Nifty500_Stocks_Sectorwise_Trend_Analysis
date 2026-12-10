@@ -2,23 +2,23 @@
   "symbol": "VIJAYA",
   "companyName": "Vijaya Diagnostic Centre Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-09T16:58:10+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:09+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "VIJAYA.NS",
-  "price": 1598.6,
+  "price": 1639.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.2487,
-    "20 EMA": 1559.8319,
-    "50 EMA": 1506.0149,
-    "200 EMA": 1343.6566,
-    "1M %": 8.1377,
-    "3M %": 6.7995,
-    "6M %": 23.5008,
-    "1Y %": 55.3287,
-    "From 52W High %": -2.4947,
-    "20EMA Slope %": 2.6018,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 70.5223,
+    "20 EMA": 1555.7511,
+    "50 EMA": 1502.2359,
+    "200 EMA": 1341.0943,
+    "1M %": 11.6369,
+    "3M %": 9.2332,
+    "6M %": 25.5563,
+    "1Y %": 61.6476,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.6491,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 164666327040.0,
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 54.12,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.2, above the neutral 50 level.",
-    "1-month price return is +8.14% based on the dashboard data.",
-    "3-month price return is +6.80% based on the dashboard data.",
-    "6-month price return is +23.50% based on the dashboard data.",
-    "1-year price return is +55.33% based on the dashboard data.",
+    "1-month price return is +11.64% based on the dashboard data.",
+    "3-month price return is +9.23% based on the dashboard data.",
+    "6-month price return is +25.56% based on the dashboard data.",
+    "1-year price return is +61.65% based on the dashboard data.",
     "Latest available quarterly revenue is +35.8% year-on-year.",
     "Latest available quarterly net income is +54.1% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 70.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

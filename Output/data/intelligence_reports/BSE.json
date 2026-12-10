@@ -2,23 +2,23 @@
   "symbol": "BSE",
   "companyName": "BSE Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:58:15+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:04:35+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "BSE.NS",
-  "price": 4114.5,
+  "price": 4048.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.7543,
-    "20 EMA": 3929.3251,
-    "50 EMA": 3724.3729,
-    "200 EMA": 3421.2184,
-    "1M %": 7.8054,
-    "3M %": 25.0684,
-    "6M %": 3.229,
-    "1Y %": 51.9015,
-    "From 52W High %": -6.3125,
-    "20EMA Slope %": 2.6986,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 60.0926,
+    "20 EMA": 3909.833,
+    "50 EMA": 3708.4493,
+    "200 EMA": 3414.2507,
+    "1M %": 6.5263,
+    "3M %": 19.2693,
+    "6M %": 3.6219,
+    "1Y %": 45.0145,
+    "From 52W High %": -7.8267,
+    "20EMA Slope %": 2.5953,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 1671018184704.0,
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 44.9,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.81% based on the dashboard data.",
-    "3-month price return is +25.07% based on the dashboard data.",
-    "6-month price return is +3.23% based on the dashboard data.",
-    "1-year price return is +51.90% based on the dashboard data.",
+    "RSI(14) is 60.1, above the neutral 50 level.",
+    "1-month price return is +6.53% based on the dashboard data.",
+    "3-month price return is +19.27% based on the dashboard data.",
+    "6-month price return is +3.62% based on the dashboard data.",
+    "1-year price return is +45.01% based on the dashboard data.",
     "Latest available quarterly revenue is +34.1% year-on-year.",
     "Latest available quarterly net income is +44.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.8, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,23 +2,23 @@
   "symbol": "SBIN",
   "companyName": "State Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-09T16:59:02+00:00",
-  "dataAsOf": "2026-12-09",
+  "generatedAt": "2026-12-10T01:05:10+00:00",
+  "dataAsOf": "2026-12-08",
   "yahooTicker": "SBIN.NS",
-  "price": 1132.5,
+  "price": 1123.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.3797,
-    "20 EMA": 1109.1034,
-    "50 EMA": 1063.876,
-    "200 EMA": 1017.4322,
-    "1M %": 8.6852,
-    "3M %": 13.1934,
-    "6M %": 12.945,
-    "1Y %": 20.1765,
-    "From 52W High %": -6.0993,
-    "20EMA Slope %": 1.0117,
-    "Latest local close date": "2026-12-09"
+    "RSI 14": 53.2967,
+    "20 EMA": 1106.6406,
+    "50 EMA": 1061.075,
+    "200 EMA": 1016.2757,
+    "1M %": 10.2602,
+    "3M %": 11.4087,
+    "6M %": 14.3643,
+    "1Y %": 19.536,
+    "From 52W High %": -6.8869,
+    "20EMA Slope %": 1.1316,
+    "Latest local close date": "2026-12-08"
   },
   "valuation": {
     "Market cap": 10453674622976.0,
@@ -130,15 +130,16 @@
   "netIncomeYoYGrowthPct": 19.62,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.69% based on the dashboard data.",
-    "3-month price return is +13.19% based on the dashboard data.",
-    "6-month price return is +12.95% based on the dashboard data.",
-    "1-year price return is +20.18% based on the dashboard data.",
+    "RSI(14) is 53.3, above the neutral 50 level.",
+    "1-month price return is +10.26% based on the dashboard data.",
+    "3-month price return is +11.41% based on the dashboard data.",
+    "6-month price return is +14.36% based on the dashboard data.",
+    "1-year price return is +19.54% based on the dashboard data.",
     "Latest available quarterly revenue is +4.6% year-on-year.",
     "Latest available quarterly net income is +19.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.4, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
