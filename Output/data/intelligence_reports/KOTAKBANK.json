@@ -2,34 +2,34 @@
   "symbol": "KOTAKBANK",
   "companyName": "Kotak Mahindra Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-10T01:04:22+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:03+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "KOTAKBANK.NS",
-  "price": 518.8,
+  "price": 510.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.8674,
-    "20 EMA": 503.7547,
-    "50 EMA": 474.3755,
-    "200 EMA": 427.3239,
-    "1M %": 8.0833,
-    "3M %": 23.7448,
-    "6M %": 37.8138,
-    "1Y %": 21.9027,
-    "From 52W High %": -2.104,
-    "20EMA Slope %": 2.3581,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 46.5721,
+    "20 EMA": 506.0528,
+    "50 EMA": 478.7194,
+    "200 EMA": 429.8523,
+    "1M %": 4.5725,
+    "3M %": 21.7184,
+    "6M %": 29.8794,
+    "1Y %": 17.1637,
+    "From 52W High %": -3.7645,
+    "20EMA Slope %": 1.2021,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 5160497577984.0,
-    "Trailing P/E": 24.2044,
-    "Forward P/E": 21.1414,
-    "Price / book": 2.6459,
+    "Market cap": 5054044045312.0,
+    "Trailing P/E": 23.951,
+    "Forward P/E": 20.7053,
+    "Price / book": 2.5913,
     "Return on equity (%)": 11.83,
     "Profit margin (%)": 28.74,
     "Operating margin (%)": 29.630000000000003,
     "Debt / equity": null,
-    "Dividend yield (%)": 12.0
+    "Dividend yield (%)": 13.0
   },
   "quarterly": {
     "Revenue": [
@@ -114,16 +114,15 @@
   "netIncomeYoYGrowthPct": 26.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.9, above the neutral 50 level.",
-    "1-month price return is +8.08% based on the dashboard data.",
-    "3-month price return is +23.74% based on the dashboard data.",
-    "6-month price return is +37.81% based on the dashboard data.",
-    "1-year price return is +21.90% based on the dashboard data.",
+    "1-month price return is +4.57% based on the dashboard data.",
+    "3-month price return is +21.72% based on the dashboard data.",
+    "6-month price return is +29.88% based on the dashboard data.",
+    "1-year price return is +17.16% based on the dashboard data.",
     "Latest available quarterly revenue is +15.9% year-on-year.",
     "Latest available quarterly net income is +26.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 46.6, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

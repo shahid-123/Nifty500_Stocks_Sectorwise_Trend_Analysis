@@ -2,34 +2,34 @@
   "symbol": "MCX",
   "companyName": "Multi Commodity Exchange of India Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-10T01:03:21+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:44:40+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "MCX.NS",
-  "price": 4116.0,
+  "price": 4100.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.3118,
-    "20 EMA": 3818.4337,
-    "50 EMA": 3559.5079,
-    "200 EMA": 3011.8163,
-    "1M %": 16.6667,
-    "3M %": 23.1598,
-    "6M %": 46.1182,
-    "1Y %": 102.5967,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.4186,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 75.3591,
+    "20 EMA": 3895.1191,
+    "50 EMA": 3622.332,
+    "200 EMA": 3044.4347,
+    "1M %": 13.3348,
+    "3M %": 25.1526,
+    "6M %": 47.9072,
+    "1Y %": 106.7844,
+    "From 52W High %": -1.131,
+    "20EMA Slope %": 3.6729,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 70.7783,
-    "Forward P/E": 48.0379,
-    "Price / book": 21.2121,
+    "Trailing P/E": 71.008,
+    "Forward P/E": 47.4946,
+    "Price / book": 20.9722,
     "Return on equity (%)": 44.39,
     "Profit margin (%)": 55.93,
     "Operating margin (%)": 73.1,
     "Debt / equity": 0.182,
-    "Dividend yield (%)": 20.0
+    "Dividend yield (%)": 19.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 123.72,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.3, above the neutral 50 level.",
-    "1-month price return is +16.67% based on the dashboard data.",
-    "3-month price return is +23.16% based on the dashboard data.",
-    "6-month price return is +46.12% based on the dashboard data.",
-    "1-year price return is +102.60% based on the dashboard data.",
+    "1-month price return is +13.33% based on the dashboard data.",
+    "3-month price return is +25.15% based on the dashboard data.",
+    "6-month price return is +47.91% based on the dashboard data.",
+    "1-year price return is +106.78% based on the dashboard data.",
     "Latest available quarterly revenue is +114.3% year-on-year.",
     "Latest available quarterly net income is +123.7% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 75.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

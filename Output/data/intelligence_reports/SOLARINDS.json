@@ -2,34 +2,34 @@
   "symbol": "SOLARINDS",
   "companyName": "Solar Industries India Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-10T01:04:40+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:02+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "SOLARINDS.NS",
-  "price": 20250.0,
+  "price": 20105.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.2629,
-    "20 EMA": 19536.5108,
-    "50 EMA": 19417.3607,
-    "200 EMA": 17915.6889,
-    "1M %": 8.8242,
-    "3M %": -9.8196,
-    "6M %": 11.858,
-    "1Y %": 62.9299,
-    "From 52W High %": -9.8196,
-    "20EMA Slope %": 2.2066,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 66.2247,
+    "20 EMA": 19691.3646,
+    "50 EMA": 19498.5674,
+    "200 EMA": 17981.3199,
+    "1M %": 5.9775,
+    "3M %": -9.8026,
+    "6M %": 17.3612,
+    "1Y %": 61.4776,
+    "From 52W High %": -10.4654,
+    "20EMA Slope %": 1.403,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 1827899179008.0,
-    "Trailing P/E": 79.9652,
-    "Forward P/E": 55.4627,
-    "Price / book": 23.8202,
+    "Market cap": 1808896229376.0,
+    "Trailing P/E": 79.1338,
+    "Forward P/E": 54.8861,
+    "Price / book": 23.5725,
     "Return on equity (%)": 35.13,
     "Profit margin (%)": 17.7,
     "Operating margin (%)": 25.6,
     "Debt / equity": 22.384,
-    "Dividend yield (%)": 6.0
+    "Dividend yield (%)": 5.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 78.86,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.3, above the neutral 50 level.",
-    "1-month price return is +8.82% based on the dashboard data.",
-    "6-month price return is +11.86% based on the dashboard data.",
-    "1-year price return is +62.93% based on the dashboard data.",
+    "RSI(14) is 66.2, above the neutral 50 level.",
+    "1-month price return is +5.98% based on the dashboard data.",
+    "6-month price return is +17.36% based on the dashboard data.",
+    "1-year price return is +61.48% based on the dashboard data.",
     "Latest available quarterly revenue is +69.0% year-on-year.",
     "Latest available quarterly net income is +78.9% year-on-year."
   ],
   "risks": [
-    "3-month price return is -9.82% based on the dashboard data."
+    "3-month price return is -9.80% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

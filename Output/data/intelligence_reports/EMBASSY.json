@@ -1,0 +1,182 @@
+{
+  "symbol": "EMBASSY",
+  "companyName": "Embassy Office Parks REIT",
+  "sector": "Realty",
+  "generatedAt": "2026-12-11T03:47:54+00:00",
+  "dataAsOf": "2026-12-11",
+  "yahooTicker": "EMBASSY.NS",
+  "price": 430.75,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 62.8908,
+    "20 EMA": 423.5858,
+    "50 EMA": 422.6551,
+    "200 EMA": 417.5359,
+    "1M %": 2.5351,
+    "3M %": -0.1952,
+    "6M %": 3.0015,
+    "1Y %": 4.0638,
+    "From 52W High %": -3.1809,
+    "20EMA Slope %": 0.7301,
+    "Latest local close date": "2026-12-11"
+  },
+  "valuation": {
+    "Market cap": 350644862976.0,
+    "Trailing P/E": 35.8797,
+    "Forward P/E": 26.9864,
+    "Price / book": 1.7028,
+    "Return on equity (%)": null,
+    "Profit margin (%)": null,
+    "Operating margin (%)": null,
+    "Debt / equity": null,
+    "Dividend yield (%)": null
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 11244130000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 11934760000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11535650000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 12408120000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13026340000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 5722760000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6261150000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5176430000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6498980000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6733970000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 2321790000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3812210000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -4300240000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1952180000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8310140000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [
+      {
+        "period": "2025-03",
+        "value": 8097190000.0
+      }
+    ],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 205947500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 210721990000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 233354030000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 244999180000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5647310000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 8445670000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 9561460000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19639730000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 15.85,
+  "netIncomeYoYGrowthPct": 257.92,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 62.9, above the neutral 50 level.",
+    "1-month price return is +2.54% based on the dashboard data.",
+    "6-month price return is +3.00% based on the dashboard data.",
+    "1-year price return is +4.06% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.8% year-on-year.",
+    "Latest available quarterly net income is +257.9% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -0.20% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "EMBASSY company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "EMBASSY concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=EMBASSY+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "EMBASSY financials on Screener",
+      "url": "https://www.screener.in/company/EMBASSY/"
+    }
+  ]
+}

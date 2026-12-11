@@ -2,34 +2,34 @@
   "symbol": "TORNTPHARM",
   "companyName": "Torrent Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-10T01:05:21+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:54+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "TORNTPHARM.NS",
-  "price": 4925.0,
+  "price": 4964.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.4322,
-    "20 EMA": 4897.0397,
-    "50 EMA": 4818.693,
-    "200 EMA": 4570.2175,
-    "1M %": 3.6842,
-    "3M %": -0.7056,
-    "6M %": 11.6679,
-    "1Y %": 32.1443,
-    "From 52W High %": -4.8603,
-    "20EMA Slope %": 1.4722,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 64.891,
+    "20 EMA": 4925.2395,
+    "50 EMA": 4840.0022,
+    "200 EMA": 4583.1495,
+    "1M %": 4.2638,
+    "3M %": -0.0302,
+    "6M %": 8.5692,
+    "1Y %": 31.8234,
+    "From 52W High %": -4.1069,
+    "20EMA Slope %": 0.8694,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 1913250381824.0,
-    "Trailing P/E": 84.9662,
-    "Forward P/E": 55.3383,
-    "Price / book": 10.4053,
+    "Market cap": 1896133820416.0,
+    "Trailing P/E": 84.2061,
+    "Forward P/E": 54.8432,
+    "Price / book": 10.3122,
     "Return on equity (%)": 15.65,
     "Profit margin (%)": 12.21,
     "Operating margin (%)": 22.17,
     "Debt / equity": 76.781,
-    "Dividend yield (%)": 76.0
+    "Dividend yield (%)": 77.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -9.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.4, above the neutral 50 level.",
-    "1-month price return is +3.68% based on the dashboard data.",
-    "6-month price return is +11.67% based on the dashboard data.",
-    "1-year price return is +32.14% based on the dashboard data.",
+    "RSI(14) is 64.9, above the neutral 50 level.",
+    "1-month price return is +4.26% based on the dashboard data.",
+    "6-month price return is +8.57% based on the dashboard data.",
+    "1-year price return is +31.82% based on the dashboard data.",
     "Latest available quarterly revenue is +50.8% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.71% based on the dashboard data.",
+    "3-month price return is -0.03% based on the dashboard data.",
     "Latest available quarterly net income is -9.6% year-on-year."
   ],
   "dataNotes": [

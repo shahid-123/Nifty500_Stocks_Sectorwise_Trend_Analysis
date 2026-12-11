@@ -1,0 +1,170 @@
+{
+  "symbol": "CEATLTD",
+  "companyName": "CEAT Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-11T03:47:40+00:00",
+  "dataAsOf": "2026-12-11",
+  "yahooTicker": "CEATLTD.NS",
+  "price": 3570.1001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 52.3374,
+    "20 EMA": 3509.5576,
+    "50 EMA": 3450.3118,
+    "200 EMA": 3449.6283,
+    "1M %": 0.569,
+    "3M %": 8.8943,
+    "6M %": 14.5297,
+    "1Y %": -4.3662,
+    "From 52W High %": -11.2913,
+    "20EMA Slope %": 0.4433,
+    "Latest local close date": "2026-12-11"
+  },
+  "valuation": {
+    "Market cap": 142877343744.0,
+    "Trailing P/E": 27.9365,
+    "Forward P/E": 15.8951,
+    "Price / book": 2.8793,
+    "Return on equity (%)": 10.79,
+    "Profit margin (%)": 2.96,
+    "Operating margin (%)": 7.13,
+    "Debt / equity": 81.807,
+    "Dividend yield (%)": 99.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 37730000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 41570500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 42188900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 43180000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 47620000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3290000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3752100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4086800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1790000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2640000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1860000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1557700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2438500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 40000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1120000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 21363800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 32720900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 40650000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 479400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 395300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 320000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 26.21,
+  "netIncomeYoYGrowthPct": -39.78,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 52.3, above the neutral 50 level.",
+    "1-month price return is +0.57% based on the dashboard data.",
+    "3-month price return is +8.89% based on the dashboard data.",
+    "6-month price return is +14.53% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.2% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -4.37% based on the dashboard data.",
+    "Latest available quarterly net income is -39.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CEATLTD company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CEATLTD concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CEATLTD+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CEATLTD financials on Screener",
+      "url": "https://www.screener.in/company/CEATLTD/"
+    }
+  ]
+}

@@ -2,34 +2,34 @@
   "symbol": "TATACOMM",
   "companyName": "Tata Communications Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-10T01:06:09+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:48:00+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "TATACOMM.NS",
-  "price": 1756.3,
+  "price": 1738.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.1291,
-    "20 EMA": 1739.641,
-    "50 EMA": 1731.5821,
-    "200 EMA": 1723.1497,
-    "1M %": 3.0209,
-    "3M %": 0.1997,
-    "6M %": -7.0065,
-    "1Y %": -2.1818,
-    "From 52W High %": -14.813,
-    "20EMA Slope %": 0.407,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 47.2222,
+    "20 EMA": 1744.0021,
+    "50 EMA": 1734.4596,
+    "200 EMA": 1724.1592,
+    "1M %": -0.4637,
+    "3M %": -1.2943,
+    "6M %": -10.7522,
+    "1Y %": -1.1654,
+    "From 52W High %": -15.6618,
+    "20EMA Slope %": 0.4895,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 503774511104.0,
-    "Trailing P/E": 45.4281,
-    "Forward P/E": 22.6562,
-    "Price / book": 14.8114,
+    "Market cap": 494393098240.0,
+    "Trailing P/E": 44.5822,
+    "Forward P/E": 22.2343,
+    "Price / book": 14.5355,
     "Return on equity (%)": 33.76,
     "Profit margin (%)": 4.24,
     "Operating margin (%)": 8.459999999999999,
     "Debt / equity": 371.497,
-    "Dividend yield (%)": 99.0
+    "Dividend yield (%)": 100.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 79.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.02% based on the dashboard data.",
-    "3-month price return is +0.20% based on the dashboard data.",
     "Latest available quarterly revenue is +12.2% year-on-year.",
     "Latest available quarterly net income is +79.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.1, below the neutral 50 level.",
-    "6-month price return is -7.01% based on the dashboard data.",
-    "1-year price return is -2.18% based on the dashboard data."
+    "RSI(14) is 47.2, below the neutral 50 level.",
+    "1-month price return is -0.46% based on the dashboard data.",
+    "3-month price return is -1.29% based on the dashboard data.",
+    "6-month price return is -10.75% based on the dashboard data.",
+    "1-year price return is -1.17% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

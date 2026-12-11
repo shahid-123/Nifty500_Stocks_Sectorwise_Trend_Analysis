@@ -2,34 +2,34 @@
   "symbol": "BBOX",
   "companyName": "Black Box Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-10T01:03:22+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:44:36+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "BBOX.NS",
-  "price": 1073.8,
+  "price": 1126.05,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.059,
-    "20 EMA": 915.9579,
-    "50 EMA": 872.8012,
-    "200 EMA": 777.9984,
-    "1M %": 32.4126,
-    "3M %": 39.2917,
-    "6M %": 6.863,
-    "1Y %": 106.027,
-    "From 52W High %": -0.2731,
-    "20EMA Slope %": 5.329,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 77.2776,
+    "20 EMA": 969.7784,
+    "50 EMA": 901.1307,
+    "200 EMA": 788.2011,
+    "1M %": 29.6994,
+    "3M %": 40.6156,
+    "6M %": 14.0694,
+    "1Y %": 119.4795,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 9.7237,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 198458212352.0,
-    "Trailing P/E": 80.5079,
-    "Forward P/E": 37.7517,
-    "Price / book": 14.0256,
+    "Market cap": 199985594368.0,
+    "Trailing P/E": 81.1275,
+    "Forward P/E": 38.0422,
+    "Price / book": 14.1336,
     "Return on equity (%)": 20.94,
     "Profit margin (%)": 3.47,
     "Operating margin (%)": 7.28,
     "Debt / equity": 109.552,
-    "Dividend yield (%)": 10.0
+    "Dividend yield (%)": 9.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 30.6,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +32.41% based on the dashboard data.",
-    "3-month price return is +39.29% based on the dashboard data.",
-    "6-month price return is +6.86% based on the dashboard data.",
-    "1-year price return is +106.03% based on the dashboard data.",
+    "1-month price return is +29.70% based on the dashboard data.",
+    "3-month price return is +40.62% based on the dashboard data.",
+    "6-month price return is +14.07% based on the dashboard data.",
+    "1-year price return is +119.48% based on the dashboard data.",
     "Latest available quarterly revenue is +22.2% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 77.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

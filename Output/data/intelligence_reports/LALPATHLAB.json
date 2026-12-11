@@ -2,34 +2,34 @@
   "symbol": "LALPATHLAB",
   "companyName": "Dr. Lal PathLabs Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-10T01:04:33+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:04+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "LALPATHLAB.NS",
-  "price": 2014.7,
+  "price": 2013.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.2877,
-    "20 EMA": 1991.1791,
-    "50 EMA": 1955.3181,
-    "200 EMA": 1771.2553,
-    "1M %": 2.5232,
-    "3M %": 5.6056,
-    "6M %": 31.3137,
-    "1Y %": 37.146,
-    "From 52W High %": -1.2644,
-    "20EMA Slope %": 0.3034,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 51.5164,
+    "20 EMA": 2002.2671,
+    "50 EMA": 1964.2839,
+    "200 EMA": 1779.048,
+    "1M %": -0.7591,
+    "3M %": 5.7258,
+    "6M %": 27.3026,
+    "1Y %": 40.9647,
+    "From 52W High %": -1.5934,
+    "20EMA Slope %": 0.7775,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 342096412672.0,
-    "Trailing P/E": 58.4376,
-    "Forward P/E": 44.806,
-    "Price / book": 12.448,
+    "Market cap": 336996499456.0,
+    "Trailing P/E": 56.9161,
+    "Forward P/E": 44.138,
+    "Price / book": 12.2624,
     "Return on equity (%)": 22.61,
     "Profit margin (%)": 19.23,
     "Operating margin (%)": 23.76,
     "Debt / equity": 8.394,
-    "Dividend yield (%)": 100.0
+    "Dividend yield (%)": 99.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 45.17,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.3, above the neutral 50 level.",
-    "1-month price return is +2.52% based on the dashboard data.",
-    "3-month price return is +5.61% based on the dashboard data.",
-    "6-month price return is +31.31% based on the dashboard data.",
-    "1-year price return is +37.15% based on the dashboard data.",
+    "RSI(14) is 51.5, above the neutral 50 level.",
+    "3-month price return is +5.73% based on the dashboard data.",
+    "6-month price return is +27.30% based on the dashboard data.",
+    "1-year price return is +40.96% based on the dashboard data.",
     "Latest available quarterly revenue is +30.5% year-on-year.",
     "Latest available quarterly net income is +45.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "1-month price return is -0.76% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

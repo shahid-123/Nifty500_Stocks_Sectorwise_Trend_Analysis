@@ -2,34 +2,34 @@
   "symbol": "HEROMOTOCO",
   "companyName": "Hero MotoCorp Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-10T01:05:57+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:47:52+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "HEROMOTOCO.NS",
-  "price": 5575.0,
+  "price": 5409.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.939,
-    "20 EMA": 5463.7424,
-    "50 EMA": 5380.2198,
-    "200 EMA": 5238.0992,
-    "1M %": 1.1246,
-    "3M %": 4.528,
-    "6M %": 18.4589,
-    "1Y %": -6.4818,
-    "From 52W High %": -9.184,
-    "20EMA Slope %": -0.3612,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 44.4444,
+    "20 EMA": 5451.571,
+    "50 EMA": 5384.4158,
+    "200 EMA": 5243.4037,
+    "1M %": 1.1974,
+    "3M %": 3.5909,
+    "6M %": 13.4892,
+    "1Y %": -6.4212,
+    "From 52W High %": -11.8882,
+    "20EMA Slope %": -0.0799,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 1087879512064.0,
-    "Trailing P/E": 18.1378,
-    "Forward P/E": 16.8519,
-    "Price / book": 4.6473,
+    "Market cap": 1079772971008.0,
+    "Trailing P/E": 18.0027,
+    "Forward P/E": 16.7263,
+    "Price / book": 4.6127,
     "Return on equity (%)": 26.93,
     "Profit margin (%)": 11.200000000000001,
     "Operating margin (%)": 12.389999999999999,
     "Debt / equity": 6.007,
-    "Dividend yield (%)": 342.0
+    "Dividend yield (%)": 332.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 42.21,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.9, above the neutral 50 level.",
-    "1-month price return is +1.12% based on the dashboard data.",
-    "3-month price return is +4.53% based on the dashboard data.",
-    "6-month price return is +18.46% based on the dashboard data.",
+    "1-month price return is +1.20% based on the dashboard data.",
+    "3-month price return is +3.59% based on the dashboard data.",
+    "6-month price return is +13.49% based on the dashboard data.",
     "Latest available quarterly revenue is +22.5% year-on-year.",
     "Latest available quarterly net income is +42.2% year-on-year."
   ],
   "risks": [
-    "1-year price return is -6.48% based on the dashboard data."
+    "RSI(14) is 44.4, below the neutral 50 level.",
+    "1-year price return is -6.42% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

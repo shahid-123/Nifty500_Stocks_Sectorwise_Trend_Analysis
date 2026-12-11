@@ -2,34 +2,34 @@
   "symbol": "FORCEMOT",
   "companyName": "Force Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-10T01:03:38+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:44:58+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "FORCEMOT.NS",
-  "price": 24190.0,
+  "price": 24215.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 86.5256,
-    "20 EMA": 21087.2955,
-    "50 EMA": 19529.7959,
-    "200 EMA": 18571.3184,
-    "1M %": 27.5306,
-    "3M %": 37.6387,
-    "6M %": 40.338,
-    "1Y %": 40.9987,
-    "From 52W High %": -5.886,
-    "20EMA Slope %": 6.807,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 86.2546,
+    "20 EMA": 21887.2152,
+    "50 EMA": 20054.4142,
+    "200 EMA": 18736.7016,
+    "1M %": 21.8549,
+    "3M %": 36.7693,
+    "6M %": 42.0609,
+    "1Y %": 43.0315,
+    "From 52W High %": -5.7888,
+    "20EMA Slope %": 6.4841,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 317152624640.0,
-    "Trailing P/E": 24.926,
-    "Forward P/E": 23.3805,
-    "Price / book": 6.8386,
+    "Market cap": 319063195648.0,
+    "Trailing P/E": 26.6709,
+    "Forward P/E": 23.5214,
+    "Price / book": 6.8798,
     "Return on equity (%)": 29.330000000000002,
     "Profit margin (%)": 11.899999999999999,
     "Operating margin (%)": 12.55,
     "Debt / equity": null,
-    "Dividend yield (%)": 22.0
+    "Dividend yield (%)": 21.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -16.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +27.53% based on the dashboard data.",
-    "3-month price return is +37.64% based on the dashboard data.",
-    "6-month price return is +40.34% based on the dashboard data.",
-    "1-year price return is +41.00% based on the dashboard data.",
+    "1-month price return is +21.85% based on the dashboard data.",
+    "3-month price return is +36.77% based on the dashboard data.",
+    "6-month price return is +42.06% based on the dashboard data.",
+    "1-year price return is +43.03% based on the dashboard data.",
     "Latest available quarterly revenue is +40.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 86.5, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 86.3, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -16.2% year-on-year."
   ],
   "dataNotes": [

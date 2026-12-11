@@ -2,34 +2,34 @@
   "symbol": "JINDALSTEL",
   "companyName": "Jindal Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-10T01:06:00+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:47:57+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "JINDALSTEL.NS",
-  "price": 1151.9,
+  "price": 1122.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 53.1142,
-    "20 EMA": 1123.7138,
-    "50 EMA": 1113.5318,
-    "200 EMA": 1107.9181,
-    "1M %": -1.1245,
-    "3M %": 1.3729,
-    "6M %": -0.2021,
-    "1Y %": 15.6855,
-    "From 52W High %": -10.4622,
-    "20EMA Slope %": 0.0285,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 47.5684,
+    "20 EMA": 1127.6473,
+    "50 EMA": 1116.459,
+    "200 EMA": 1108.8567,
+    "1M %": -3.3916,
+    "3M %": 0.1606,
+    "6M %": 0.2684,
+    "1Y %": 10.9991,
+    "From 52W High %": -12.7631,
+    "20EMA Slope %": 0.5142,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 1169141268480.0,
-    "Trailing P/E": 40.9447,
-    "Forward P/E": 13.6452,
-    "Price / book": 2.2319,
+    "Market cap": 1120176832512.0,
+    "Trailing P/E": 39.3422,
+    "Forward P/E": 13.0681,
+    "Price / book": 2.1384,
     "Return on equity (%)": 5.46,
     "Profit margin (%)": 4.65,
     "Operating margin (%)": 9.3,
     "Debt / equity": 41.616,
-    "Dividend yield (%)": 18.0
+    "Dividend yield (%)": 17.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -48.16,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 53.1, above the neutral 50 level.",
-    "3-month price return is +1.37% based on the dashboard data.",
-    "1-year price return is +15.69% based on the dashboard data.",
+    "3-month price return is +0.16% based on the dashboard data.",
+    "6-month price return is +0.27% based on the dashboard data.",
+    "1-year price return is +11.00% based on the dashboard data.",
     "Latest available quarterly revenue is +35.6% year-on-year."
   ],
   "risks": [
-    "1-month price return is -1.12% based on the dashboard data.",
-    "6-month price return is -0.20% based on the dashboard data.",
+    "RSI(14) is 47.6, below the neutral 50 level.",
+    "1-month price return is -3.39% based on the dashboard data.",
     "Latest available quarterly net income is -48.2% year-on-year."
   ],
   "dataNotes": [

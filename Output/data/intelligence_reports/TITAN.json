@@ -2,34 +2,34 @@
   "symbol": "TITAN",
   "companyName": "Titan Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-10T01:05:30+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:47:07+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "TITAN.NS",
-  "price": 4828.7002,
+  "price": 4813.7002,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.0932,
-    "20 EMA": 4687.3055,
-    "50 EMA": 4684.3231,
-    "200 EMA": 4499.339,
-    "1M %": -3.426,
-    "3M %": -3.1742,
-    "6M %": 15.5554,
-    "1Y %": 28.6049,
-    "From 52W High %": -6.5871,
-    "20EMA Slope %": -0.2712,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 63.1966,
+    "20 EMA": 4712.2263,
+    "50 EMA": 4695.4161,
+    "200 EMA": 4507.6908,
+    "1M %": -3.1449,
+    "3M %": -3.9086,
+    "6M %": 19.9815,
+    "1Y %": 25.6111,
+    "From 52W High %": -6.8773,
+    "20EMA Slope %": 0.8428,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 4228752867328.0,
-    "Trailing P/E": 60.1514,
-    "Forward P/E": 53.7916,
-    "Price / book": 23.1626,
+    "Market cap": 4168682045440.0,
+    "Trailing P/E": 59.297,
+    "Forward P/E": 53.0275,
+    "Price / book": 22.8336,
     "Return on equity (%)": 45.269999999999996,
     "Profit margin (%)": 7.46,
     "Operating margin (%)": 10.15,
     "Debt / equity": 218.562,
-    "Dividend yield (%)": 32.0
+    "Dividend yield (%)": 31.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 119.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "6-month price return is +15.56% based on the dashboard data.",
-    "1-year price return is +28.60% based on the dashboard data.",
+    "RSI(14) is 63.2, above the neutral 50 level.",
+    "6-month price return is +19.98% based on the dashboard data.",
+    "1-year price return is +25.61% based on the dashboard data.",
     "Latest available quarterly revenue is +37.3% year-on-year.",
     "Latest available quarterly net income is +119.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.1, below the neutral 50 level.",
-    "1-month price return is -3.43% based on the dashboard data.",
-    "3-month price return is -3.17% based on the dashboard data."
+    "1-month price return is -3.14% based on the dashboard data.",
+    "3-month price return is -3.91% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

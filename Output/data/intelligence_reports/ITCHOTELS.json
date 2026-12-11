@@ -2,34 +2,34 @@
   "symbol": "ITCHOTELS",
   "companyName": "ITC Hotels Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-10T01:04:47+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:45:49+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "ITCHOTELS.NS",
-  "price": 198.58,
+  "price": 202.65,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.76,
-    "20 EMA": 187.8167,
-    "50 EMA": 177.1292,
-    "200 EMA": 172.4767,
-    "1M %": 13.8581,
-    "3M %": 26.6131,
-    "6M %": 32.0697,
-    "1Y %": -2.7101,
-    "From 52W High %": -4.3077,
-    "20EMA Slope %": 3.6605,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 77.2673,
+    "20 EMA": 191.4285,
+    "50 EMA": 179.9061,
+    "200 EMA": 173.339,
+    "1M %": 17.0102,
+    "3M %": 31.8563,
+    "6M %": 35.7425,
+    "1Y %": 6.5942,
+    "From 52W High %": -1.8011,
+    "20EMA Slope %": 3.141,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 415890407424.0,
-    "Trailing P/E": 44.3622,
-    "Forward P/E": 33.2021,
-    "Price / book": 3.5242,
+    "Market cap": 419265347584.0,
+    "Trailing P/E": 44.7222,
+    "Forward P/E": 33.4715,
+    "Price / book": 3.5528,
     "Return on equity (%)": 8.21,
     "Profit margin (%)": 20.830000000000002,
     "Operating margin (%)": 25.590000000000003,
     "Debt / equity": 0.711,
-    "Dividend yield (%)": 51.0
+    "Dividend yield (%)": 50.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 51.03,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.86% based on the dashboard data.",
-    "3-month price return is +26.61% based on the dashboard data.",
-    "6-month price return is +32.07% based on the dashboard data.",
+    "1-month price return is +17.01% based on the dashboard data.",
+    "3-month price return is +31.86% based on the dashboard data.",
+    "6-month price return is +35.74% based on the dashboard data.",
+    "1-year price return is +6.59% based on the dashboard data.",
     "Latest available quarterly revenue is +25.9% year-on-year.",
     "Latest available quarterly net income is +51.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.8, indicating an extended/overbought momentum reading.",
-    "1-year price return is -2.71% based on the dashboard data."
+    "RSI(14) is 77.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

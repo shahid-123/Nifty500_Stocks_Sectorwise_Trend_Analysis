@@ -1,0 +1,178 @@
+{
+  "symbol": "ABBOTINDIA",
+  "companyName": "Abbott India Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-11T03:47:38+00:00",
+  "dataAsOf": "2026-12-11",
+  "yahooTicker": "ABBOTINDIA.NS",
+  "price": 27480.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 58.7056,
+    "20 EMA": 27242.4329,
+    "50 EMA": 26771.8034,
+    "200 EMA": 26733.2942,
+    "1M %": 5.247,
+    "3M %": 7.5538,
+    "6M %": 7.8958,
+    "1Y %": -0.2906,
+    "From 52W High %": -3.4773,
+    "20EMA Slope %": 1.1205,
+    "Latest local close date": "2026-12-11"
+  },
+  "valuation": {
+    "Market cap": 581274632192.0,
+    "Trailing P/E": 35.1693,
+    "Forward P/E": 29.9737,
+    "Price / book": 13.6127,
+    "Return on equity (%)": 39.92,
+    "Profit margin (%)": 22.96,
+    "Operating margin (%)": 27.200000000000003,
+    "Debt / equity": 3.614,
+    "Dividend yield (%)": 189.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 17571500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 17240400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 17095100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 18136800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19510100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4835300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4447000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4617800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5027500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5483600000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 4152700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3759600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3949300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4285200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4534500000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1966700000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 1824500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1719900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1543300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5605900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5911000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4423300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8374400000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 11.03,
+  "netIncomeYoYGrowthPct": 9.19,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 58.7, above the neutral 50 level.",
+    "1-month price return is +5.25% based on the dashboard data.",
+    "3-month price return is +7.55% based on the dashboard data.",
+    "6-month price return is +7.90% based on the dashboard data.",
+    "Latest available quarterly revenue is +11.0% year-on-year.",
+    "Latest available quarterly net income is +9.2% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -0.29% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ABBOTINDIA company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ABBOTINDIA concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ABBOTINDIA+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ABBOTINDIA financials on Screener",
+      "url": "https://www.screener.in/company/ABBOTINDIA/"
+    }
+  ]
+}

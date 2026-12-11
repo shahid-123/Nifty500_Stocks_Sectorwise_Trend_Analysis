@@ -2,34 +2,34 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-10T01:03:32+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:44:50+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "CYIENT.NS",
-  "price": 1421.2,
+  "price": 1409.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 93.4405,
-    "20 EMA": 1225.701,
-    "50 EMA": 1154.3893,
-    "200 EMA": 1051.5409,
-    "1M %": 28.2324,
-    "3M %": 32.1709,
-    "6M %": 66.505,
-    "1Y %": 25.7354,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 6.7992,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 81.0303,
+    "20 EMA": 1282.0247,
+    "50 EMA": 1187.1345,
+    "200 EMA": 1063.1535,
+    "1M %": 28.1545,
+    "3M %": 34.4303,
+    "6M %": 68.2106,
+    "1Y %": 23.3675,
+    "From 52W High %": -3.5839,
+    "20EMA Slope %": 8.0775,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 152431017984.0,
-    "Trailing P/E": 43.0409,
-    "Forward P/E": 20.2647,
-    "Price / book": 3.0169,
+    "Market cap": 146968051712.0,
+    "Trailing P/E": 41.4984,
+    "Forward P/E": 19.5384,
+    "Price / book": 2.9088,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 173.0
+    "Dividend yield (%)": 169.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +28.23% based on the dashboard data.",
-    "3-month price return is +32.17% based on the dashboard data.",
-    "6-month price return is +66.50% based on the dashboard data.",
-    "1-year price return is +25.74% based on the dashboard data.",
+    "1-month price return is +28.15% based on the dashboard data.",
+    "3-month price return is +34.43% based on the dashboard data.",
+    "6-month price return is +68.21% based on the dashboard data.",
+    "1-year price return is +23.37% based on the dashboard data.",
     "Latest available quarterly revenue is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 93.4, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 81.0, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

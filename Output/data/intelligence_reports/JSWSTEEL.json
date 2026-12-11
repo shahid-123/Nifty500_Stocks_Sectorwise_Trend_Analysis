@@ -2,34 +2,34 @@
   "symbol": "JSWSTEEL",
   "companyName": "JSW Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-10T01:05:35+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:47:31+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "JSWSTEEL.NS",
-  "price": 1353.3,
+  "price": 1315.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.8484,
-    "20 EMA": 1321.4913,
-    "50 EMA": 1299.7833,
-    "200 EMA": 1249.8925,
-    "1M %": -0.28,
-    "3M %": 4.3167,
-    "6M %": 7.9617,
-    "1Y %": 21.6221,
-    "From 52W High %": -0.28,
-    "20EMA Slope %": 0.4593,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 44.324,
+    "20 EMA": 1323.2068,
+    "50 EMA": 1303.0826,
+    "200 EMA": 1252.242,
+    "1M %": -2.8301,
+    "3M %": 3.9526,
+    "6M %": 3.1391,
+    "1Y %": 19.6448,
+    "From 52W High %": -3.2092,
+    "20EMA Slope %": 0.6152,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 3317540061184.0,
-    "Trailing P/E": 11.6269,
-    "Forward P/E": 17.9452,
-    "Price / book": 2.9264,
+    "Market cap": 3181527171072.0,
+    "Trailing P/E": 11.1502,
+    "Forward P/E": 17.2095,
+    "Price / book": 2.8064,
     "Return on equity (%)": 31.929999999999996,
     "Profit margin (%)": 14.29,
     "Operating margin (%)": 14.530000000000001,
     "Debt / equity": 61.529,
-    "Dividend yield (%)": 53.0
+    "Dividend yield (%)": 52.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 141.71,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.8, above the neutral 50 level.",
-    "3-month price return is +4.32% based on the dashboard data.",
-    "6-month price return is +7.96% based on the dashboard data.",
-    "1-year price return is +21.62% based on the dashboard data.",
+    "3-month price return is +3.95% based on the dashboard data.",
+    "6-month price return is +3.14% based on the dashboard data.",
+    "1-year price return is +19.64% based on the dashboard data.",
     "Latest available quarterly revenue is +26.5% year-on-year.",
     "Latest available quarterly net income is +141.7% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.28% based on the dashboard data."
+    "RSI(14) is 44.3, below the neutral 50 level.",
+    "1-month price return is -2.83% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "ABB",
   "companyName": "ABB India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-10T01:04:44+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:23+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "ABB.NS",
-  "price": 7509.5,
+  "price": 7419.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.4194,
-    "20 EMA": 7157.0974,
-    "50 EMA": 7032.6948,
-    "200 EMA": 6759.3486,
-    "1M %": 10.8577,
-    "3M %": 1.6583,
-    "6M %": 9.1967,
-    "1Y %": 50.8449,
-    "From 52W High %": -2.6005,
-    "20EMA Slope %": 2.8046,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 69.7352,
+    "20 EMA": 7215.0473,
+    "50 EMA": 7071.7499,
+    "200 EMA": 6777.596,
+    "1M %": 6.5489,
+    "3M %": 1.9934,
+    "6M %": 11.7181,
+    "1Y %": 43.768,
+    "From 52W High %": -3.7743,
+    "20EMA Slope %": 1.809,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 1545023913984.0,
-    "Trailing P/E": 97.3951,
-    "Forward P/E": 58.9702,
-    "Price / book": 16.5497,
+    "Market cap": 1547990597632.0,
+    "Trailing P/E": 97.5821,
+    "Forward P/E": 59.0835,
+    "Price / book": 16.5815,
     "Return on equity (%)": null,
     "Profit margin (%)": 20.69,
     "Operating margin (%)": 12.76,
     "Debt / equity": 1.547,
-    "Dividend yield (%)": 40.0
+    "Dividend yield (%)": 39.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 25.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +10.86% based on the dashboard data.",
-    "3-month price return is +1.66% based on the dashboard data.",
-    "6-month price return is +9.20% based on the dashboard data.",
-    "1-year price return is +50.84% based on the dashboard data.",
+    "RSI(14) is 69.7, above the neutral 50 level.",
+    "1-month price return is +6.55% based on the dashboard data.",
+    "3-month price return is +1.99% based on the dashboard data.",
+    "6-month price return is +11.72% based on the dashboard data.",
+    "1-year price return is +43.77% based on the dashboard data.",
     "Latest available quarterly revenue is +19.2% year-on-year.",
     "Latest available quarterly net income is +25.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.4, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "SUNTV",
   "companyName": "Sun TV Network Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-10T01:04:19+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-11T03:46:26+00:00",
+  "dataAsOf": "2026-12-11",
   "yahooTicker": "SUNTV.NS",
-  "price": 635.25,
+  "price": 615.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.497,
-    "20 EMA": 644.8293,
-    "50 EMA": 614.0652,
-    "200 EMA": 561.2382,
-    "1M %": 6.684,
-    "3M %": 40.9557,
-    "6M %": 27.2607,
-    "1Y %": 18.9091,
-    "From 52W High %": -8.7743,
-    "20EMA Slope %": 0.2645,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 31.7856,
+    "20 EMA": 639.2493,
+    "50 EMA": 615.1698,
+    "200 EMA": 563.0959,
+    "1M %": -5.8954,
+    "3M %": 30.086,
+    "6M %": 24.7739,
+    "1Y %": 12.6087,
+    "From 52W High %": -11.6321,
+    "20EMA Slope %": -0.8203,
+    "Latest local close date": "2026-12-11"
   },
   "valuation": {
-    "Market cap": 252943187968.0,
-    "Trailing P/E": 16.4198,
-    "Forward P/E": 13.923,
-    "Price / book": 1.8786,
+    "Market cap": 237475381248.0,
+    "Trailing P/E": 15.4157,
+    "Forward P/E": 13.0716,
+    "Price / book": 1.7637,
     "Return on equity (%)": 11.92,
     "Profit margin (%)": 37.15,
     "Operating margin (%)": 38.07,
     "Debt / equity": 0.802,
-    "Dividend yield (%)": 227.99999999999997
+    "Dividend yield (%)": 236.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": 2.82,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.68% based on the dashboard data.",
-    "3-month price return is +40.96% based on the dashboard data.",
-    "6-month price return is +27.26% based on the dashboard data.",
-    "1-year price return is +18.91% based on the dashboard data.",
+    "3-month price return is +30.09% based on the dashboard data.",
+    "6-month price return is +24.77% based on the dashboard data.",
+    "1-year price return is +12.61% based on the dashboard data.",
     "Latest available quarterly net income is +2.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.5, below the neutral 50 level.",
+    "RSI(14) is 31.8, below the neutral 50 level.",
+    "1-month price return is -5.90% based on the dashboard data.",
     "Latest available quarterly revenue is -27.7% year-on-year."
   ],
   "dataNotes": [
