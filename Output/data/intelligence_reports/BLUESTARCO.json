@@ -2,34 +2,34 @@
   "symbol": "BLUESTARCO",
   "companyName": "Blue Star Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-11T03:47:06+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:25+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "BLUESTARCO.NS",
   "price": 1753.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.3659,
-    "20 EMA": 1729.8228,
-    "50 EMA": 1662.8964,
-    "200 EMA": 1654.8332,
-    "1M %": 12.0987,
-    "3M %": 12.516,
-    "6M %": 13.155,
-    "1Y %": 0.8818,
+    "RSI 14": 48.2451,
+    "20 EMA": 1725.7641,
+    "50 EMA": 1658.552,
+    "200 EMA": 1653.6774,
+    "1M %": 11.1252,
+    "3M %": 15.786,
+    "6M %": 11.3737,
+    "1Y %": 1.8618,
     "From 52W High %": -12.6495,
-    "20EMA Slope %": 1.5125,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.6445,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 357587288064.0,
-    "Trailing P/E": 66.9477,
-    "Forward P/E": 45.6269,
-    "Price / book": 10.2496,
+    "Market cap": 360815656960.0,
+    "Trailing P/E": 67.552,
+    "Forward P/E": 45.8193,
+    "Price / book": 10.3421,
     "Return on equity (%)": 16.18,
     "Profit margin (%)": 4.01,
     "Operating margin (%)": 5.25,
     "Debt / equity": 22.339,
-    "Dividend yield (%)": 47.0
+    "Dividend yield (%)": 48.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": 2.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.10% based on the dashboard data.",
-    "3-month price return is +12.52% based on the dashboard data.",
-    "6-month price return is +13.15% based on the dashboard data.",
-    "1-year price return is +0.88% based on the dashboard data.",
+    "1-month price return is +11.13% based on the dashboard data.",
+    "3-month price return is +15.79% based on the dashboard data.",
+    "6-month price return is +11.37% based on the dashboard data.",
+    "1-year price return is +1.86% based on the dashboard data.",
     "Latest available quarterly net income is +2.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.4, below the neutral 50 level.",
+    "RSI(14) is 48.2, below the neutral 50 level.",
     "Latest available quarterly revenue is -1.7% year-on-year."
   ],
   "dataNotes": [

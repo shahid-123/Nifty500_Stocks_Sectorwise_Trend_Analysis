@@ -2,34 +2,34 @@
   "symbol": "RKFORGE",
   "companyName": "Ramkrishna Forgings Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-11T03:45:07+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:00+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "RKFORGE.NS",
   "price": 825.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.7192,
-    "20 EMA": 787.5956,
-    "50 EMA": 746.8782,
-    "200 EMA": 664.991,
-    "1M %": 7.9378,
-    "3M %": 16.3786,
-    "6M %": 47.2879,
-    "1Y %": 59.6106,
+    "RSI 14": 66.9497,
+    "20 EMA": 784.34,
+    "50 EMA": 743.9713,
+    "200 EMA": 663.4545,
+    "1M %": 15.6995,
+    "3M %": 13.8415,
+    "6M %": 48.8373,
+    "1Y %": 58.5119,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.732,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.8127,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 153169494016.0,
-    "Trailing P/E": 81.3202,
-    "Forward P/E": 36.5221,
-    "Price / book": 4.1775,
+    "Market cap": 155498397696.0,
+    "Trailing P/E": 82.5567,
+    "Forward P/E": 37.0774,
+    "Price / book": 4.241,
     "Return on equity (%)": 5.609999999999999,
     "Profit margin (%)": 3.7900000000000005,
     "Operating margin (%)": 10.209999999999999,
     "Debt / equity": 63.959,
-    "Dividend yield (%)": 49.0
+    "Dividend yield (%)": 48.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 643.05,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.94% based on the dashboard data.",
-    "3-month price return is +16.38% based on the dashboard data.",
-    "6-month price return is +47.29% based on the dashboard data.",
-    "1-year price return is +59.61% based on the dashboard data.",
+    "RSI(14) is 66.9, above the neutral 50 level.",
+    "1-month price return is +15.70% based on the dashboard data.",
+    "3-month price return is +13.84% based on the dashboard data.",
+    "6-month price return is +48.84% based on the dashboard data.",
+    "1-year price return is +58.51% based on the dashboard data.",
     "Latest available quarterly revenue is +54.9% year-on-year.",
     "Latest available quarterly net income is +643.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.7, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

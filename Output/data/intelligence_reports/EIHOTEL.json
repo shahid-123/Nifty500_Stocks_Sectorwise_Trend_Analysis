@@ -2,34 +2,34 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-11T03:46:30+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:06+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "EIHOTEL.NS",
   "price": 356.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.2044,
-    "20 EMA": 339.9189,
-    "50 EMA": 323.194,
-    "200 EMA": 320.3201,
-    "1M %": 14.3247,
-    "3M %": 24.4022,
-    "6M %": 23.6074,
-    "1Y %": -4.9224,
+    "RSI 14": 75.0135,
+    "20 EMA": 338.8465,
+    "50 EMA": 322.1113,
+    "200 EMA": 320.0267,
+    "1M %": 15.4918,
+    "3M %": 25.0132,
+    "6M %": 22.0481,
+    "1Y %": -5.4373,
     "From 52W High %": -6.107,
-    "20EMA Slope %": 2.2355,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.522,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 223536431104.0,
-    "Trailing P/E": 29.0138,
-    "Forward P/E": 22.5663,
-    "Price / book": 4.1171,
+    "Market cap": 227538747392.0,
+    "Trailing P/E": 30.7826,
+    "Forward P/E": 22.9703,
+    "Price / book": 4.1908,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 23.150000000000002,
     "Operating margin (%)": 31.06,
     "Debt / equity": 5.276,
-    "Dividend yield (%)": 43.0
+    "Dividend yield (%)": 42.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 19.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.2, above the neutral 50 level.",
-    "1-month price return is +14.32% based on the dashboard data.",
-    "3-month price return is +24.40% based on the dashboard data.",
-    "6-month price return is +23.61% based on the dashboard data.",
+    "1-month price return is +15.49% based on the dashboard data.",
+    "3-month price return is +25.01% based on the dashboard data.",
+    "6-month price return is +22.05% based on the dashboard data.",
     "Latest available quarterly revenue is +16.1% year-on-year.",
     "Latest available quarterly net income is +19.9% year-on-year."
   ],
   "risks": [
-    "1-year price return is -4.92% based on the dashboard data."
+    "RSI(14) is 75.0, indicating an extended/overbought momentum reading.",
+    "1-year price return is -5.44% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "NAUKRI",
   "companyName": "Info Edge (India) Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-11T03:47:03+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:28+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "NAUKRI.NS",
   "price": 1283.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.1239,
-    "20 EMA": 1224.5212,
-    "50 EMA": 1217.0526,
-    "200 EMA": 1198.0551,
-    "1M %": 7.8151,
-    "3M %": 2.8277,
-    "6M %": 33.8596,
-    "1Y %": -3.7607,
+    "RSI 14": 70.1771,
+    "20 EMA": 1218.3656,
+    "50 EMA": 1214.3608,
+    "200 EMA": 1197.2014,
+    "1M %": 6.8989,
+    "3M %": 1.6735,
+    "6M %": 32.8328,
+    "1Y %": -3.7106,
     "From 52W High %": -7.3933,
-    "20EMA Slope %": 2.2685,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.8443,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 826468007936.0,
-    "Trailing P/E": 44.5477,
-    "Forward P/E": 54.0666,
-    "Price / book": 1.7904,
+    "Market cap": 826208813056.0,
+    "Trailing P/E": 46.9268,
+    "Forward P/E": 54.0497,
+    "Price / book": 1.7898,
     "Return on equity (%)": 4.45,
     "Profit margin (%)": 50.760000000000005,
     "Operating margin (%)": 34.4,
     "Debt / equity": 0.495,
-    "Dividend yield (%)": 74.0
+    "Dividend yield (%)": 70.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 51.62,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.1, above the neutral 50 level.",
-    "1-month price return is +7.82% based on the dashboard data.",
-    "3-month price return is +2.83% based on the dashboard data.",
-    "6-month price return is +33.86% based on the dashboard data.",
+    "1-month price return is +6.90% based on the dashboard data.",
+    "3-month price return is +1.67% based on the dashboard data.",
+    "6-month price return is +32.83% based on the dashboard data.",
     "Latest available quarterly revenue is +12.2% year-on-year.",
     "Latest available quarterly net income is +51.6% year-on-year."
   ],
   "risks": [
-    "1-year price return is -3.76% based on the dashboard data."
+    "RSI(14) is 70.2, indicating an extended/overbought momentum reading.",
+    "1-year price return is -3.71% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

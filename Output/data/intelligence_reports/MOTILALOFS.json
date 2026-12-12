@@ -2,34 +2,34 @@
   "symbol": "MOTILALOFS",
   "companyName": "Motilal Oswal Financial Services Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:44:56+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:37:55+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "MOTILALOFS.NS",
   "price": 1283.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.1166,
-    "20 EMA": 1217.7037,
-    "50 EMA": 1139.4806,
-    "200 EMA": 985.5991,
-    "1M %": 10.9382,
-    "3M %": 24.9878,
-    "6M %": 54.2809,
-    "1Y %": 55.3581,
+    "RSI 14": 69.3188,
+    "20 EMA": 1210.8305,
+    "50 EMA": 1133.6226,
+    "200 EMA": 982.6102,
+    "1M %": 11.8278,
+    "3M %": 26.4039,
+    "6M %": 52.5565,
+    "1Y %": 55.3674,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.4373,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.33,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 773619777536.0,
-    "Trailing P/E": 29.1525,
-    "Forward P/E": 21.05,
-    "Price / book": 4.9734,
+    "Market cap": 781096714240.0,
+    "Trailing P/E": 29.4075,
+    "Forward P/E": 21.2535,
+    "Price / book": 5.0214,
     "Return on equity (%)": 18.93,
     "Profit margin (%)": 27.96,
     "Operating margin (%)": 35.11,
     "Debt / equity": 172.269,
-    "Dividend yield (%)": 49.0
+    "Dividend yield (%)": 47.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -7.0,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +10.94% based on the dashboard data.",
-    "3-month price return is +24.99% based on the dashboard data.",
-    "6-month price return is +54.28% based on the dashboard data.",
-    "1-year price return is +55.36% based on the dashboard data.",
+    "RSI(14) is 69.3, above the neutral 50 level.",
+    "1-month price return is +11.83% based on the dashboard data.",
+    "3-month price return is +26.40% based on the dashboard data.",
+    "6-month price return is +52.56% based on the dashboard data.",
+    "1-year price return is +55.37% based on the dashboard data.",
     "Latest available quarterly revenue is +20.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.1, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -7.0% year-on-year."
   ],
   "dataNotes": [

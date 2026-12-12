@@ -2,34 +2,34 @@
   "symbol": "INDIANB",
   "companyName": "Indian Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:47:02+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:26+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "INDIANB.NS",
   "price": 927.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.0525,
-    "20 EMA": 921.3925,
-    "50 EMA": 898.1976,
-    "200 EMA": 851.8769,
-    "1M %": -0.898,
-    "3M %": 8.6116,
-    "6M %": 12.2752,
-    "1Y %": 20.9669,
+    "RSI 14": 43.2295,
+    "20 EMA": 920.8023,
+    "50 EMA": 897.022,
+    "200 EMA": 851.1219,
+    "1M %": -0.7176,
+    "3M %": 8.2312,
+    "6M %": 11.2244,
+    "1Y %": 20.9437,
     "From 52W High %": -4.5184,
-    "20EMA Slope %": 0.3881,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.2728,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1242641596416.0,
-    "Trailing P/E": 9.3527,
-    "Forward P/E": 8.0437,
-    "Price / book": 1.4304,
+    "Market cap": 1250454011904.0,
+    "Trailing P/E": 9.4297,
+    "Forward P/E": 8.0943,
+    "Price / book": 1.4394,
     "Return on equity (%)": 16.14,
     "Profit margin (%)": 36.38,
     "Operating margin (%)": 48.15,
     "Debt / equity": null,
-    "Dividend yield (%)": 198.0
+    "Dividend yield (%)": 197.0
   },
   "quarterly": {
     "Revenue": [
@@ -122,15 +122,15 @@
   "netIncomeYoYGrowthPct": 55.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +8.61% based on the dashboard data.",
-    "6-month price return is +12.28% based on the dashboard data.",
-    "1-year price return is +20.97% based on the dashboard data.",
+    "3-month price return is +8.23% based on the dashboard data.",
+    "6-month price return is +11.22% based on the dashboard data.",
+    "1-year price return is +20.94% based on the dashboard data.",
     "Latest available quarterly revenue is +33.0% year-on-year.",
     "Latest available quarterly net income is +55.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.1, below the neutral 50 level.",
-    "1-month price return is -0.90% based on the dashboard data."
+    "RSI(14) is 43.2, below the neutral 50 level.",
+    "1-month price return is -0.72% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

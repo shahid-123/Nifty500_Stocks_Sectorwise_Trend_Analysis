@@ -2,34 +2,34 @@
   "symbol": "LT",
   "companyName": "Larsen & Toubro Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-11T03:47:49+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:58+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "LT.NS",
   "price": 4113.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.9322,
-    "20 EMA": 4111.234,
-    "50 EMA": 4024.4926,
-    "200 EMA": 3932.881,
-    "1M %": -2.3504,
-    "3M %": 4.6379,
-    "6M %": 6.4992,
-    "1Y %": 3.7282,
+    "RSI 14": 40.786,
+    "20 EMA": 4108.7147,
+    "50 EMA": 4019.9193,
+    "200 EMA": 3930.827,
+    "1M %": -1.7204,
+    "3M %": 3.9949,
+    "6M %": 4.9904,
+    "1Y %": 4.0556,
     "From 52W High %": -5.9964,
-    "20EMA Slope %": 0.4187,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.4,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 5626278182912.0,
-    "Trailing P/E": 31.6698,
-    "Forward P/E": 22.6829,
-    "Price / book": 4.9776,
+    "Market cap": 5728506478592.0,
+    "Trailing P/E": 32.0713,
+    "Forward P/E": 23.095,
+    "Price / book": 5.0681,
     "Return on equity (%)": 17.87,
     "Profit margin (%)": 5.79,
     "Operating margin (%)": 10.5,
     "Debt / equity": 105.287,
-    "Dividend yield (%)": 91.0
+    "Dividend yield (%)": 92.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 43.82,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +4.64% based on the dashboard data.",
-    "6-month price return is +6.50% based on the dashboard data.",
-    "1-year price return is +3.73% based on the dashboard data.",
+    "3-month price return is +3.99% based on the dashboard data.",
+    "6-month price return is +4.99% based on the dashboard data.",
+    "1-year price return is +4.06% based on the dashboard data.",
     "Latest available quarterly revenue is +23.7% year-on-year.",
     "Latest available quarterly net income is +43.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.9, below the neutral 50 level.",
-    "1-month price return is -2.35% based on the dashboard data."
+    "RSI(14) is 40.8, below the neutral 50 level.",
+    "1-month price return is -1.72% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

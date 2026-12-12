@@ -2,34 +2,34 @@
   "symbol": "CANBK",
   "companyName": "Canara Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:47:47+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:54+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "CANBK.NS",
   "price": 135.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.0458,
-    "20 EMA": 132.1268,
-    "50 EMA": 128.6358,
-    "200 EMA": 127.4124,
-    "1M %": 2.6455,
-    "3M %": 9.5161,
-    "6M %": 6.6604,
-    "1Y %": -4.4416,
+    "RSI 14": 49.6047,
+    "20 EMA": 131.7402,
+    "50 EMA": 128.3434,
+    "200 EMA": 127.3281,
+    "1M %": 6.0109,
+    "3M %": 8.9888,
+    "6M %": 5.1099,
+    "1Y %": -3.6275,
     "From 52W High %": -11.7349,
-    "20EMA Slope %": 1.4522,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.2563,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1224265826304.0,
-    "Trailing P/E": 6.0525,
-    "Forward P/E": 5.6424,
-    "Price / book": 0.9568,
+    "Market cap": 1233608638464.0,
+    "Trailing P/E": 6.0987,
+    "Forward P/E": 5.6854,
+    "Price / book": 0.9641,
     "Return on equity (%)": 15.120000000000001,
     "Profit margin (%)": 46.550000000000004,
     "Operating margin (%)": 41.120000000000005,
     "Debt / equity": null,
-    "Dividend yield (%)": 316.0
+    "Dividend yield (%)": 309.0
   },
   "quarterly": {
     "Revenue": [
@@ -130,14 +130,14 @@
   "netIncomeYoYGrowthPct": 68.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.65% based on the dashboard data.",
-    "3-month price return is +9.52% based on the dashboard data.",
-    "6-month price return is +6.66% based on the dashboard data.",
+    "1-month price return is +6.01% based on the dashboard data.",
+    "3-month price return is +8.99% based on the dashboard data.",
+    "6-month price return is +5.11% based on the dashboard data.",
     "Latest available quarterly net income is +68.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.0, below the neutral 50 level.",
-    "1-year price return is -4.44% based on the dashboard data.",
+    "RSI(14) is 49.6, below the neutral 50 level.",
+    "1-year price return is -3.63% based on the dashboard data.",
     "Latest available quarterly revenue is -13.7% year-on-year."
   ],
   "dataNotes": [

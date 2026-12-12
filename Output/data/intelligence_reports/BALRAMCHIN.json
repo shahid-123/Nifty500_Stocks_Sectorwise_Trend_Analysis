@@ -2,34 +2,34 @@
   "symbol": "BALRAMCHIN",
   "companyName": "Balrampur Chini Mills Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-11T03:45:45+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:28+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "BALRAMCHIN.NS",
   "price": 697.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.2858,
-    "20 EMA": 673.8351,
-    "50 EMA": 663.5597,
-    "200 EMA": 604.944,
-    "1M %": 7.5903,
-    "3M %": 1.4844,
-    "6M %": 27.9123,
-    "1Y %": 57.4647,
+    "RSI 14": 64.0534,
+    "20 EMA": 671.0212,
+    "50 EMA": 662.0412,
+    "200 EMA": 603.9799,
+    "1M %": 6.5709,
+    "3M %": -0.4945,
+    "6M %": 30.7731,
+    "1Y %": 56.7086,
     "From 52W High %": -8.5305,
-    "20EMA Slope %": 2.0219,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.1939,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 147546062848.0,
-    "Trailing P/E": 33.103,
-    "Forward P/E": 17.6382,
-    "Price / book": 3.1063,
+    "Market cap": 146561925120.0,
+    "Trailing P/E": 33.9627,
+    "Forward P/E": 17.5206,
+    "Price / book": 3.0856,
     "Return on equity (%)": 9.68,
     "Profit margin (%)": 6.38,
     "Operating margin (%)": 9.030000000000001,
     "Debt / equity": 32.522,
-    "Dividend yield (%)": 59.0
+    "Dividend yield (%)": 56.99999999999999
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 89.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.59% based on the dashboard data.",
-    "3-month price return is +1.48% based on the dashboard data.",
-    "6-month price return is +27.91% based on the dashboard data.",
-    "1-year price return is +57.46% based on the dashboard data.",
+    "RSI(14) is 64.1, above the neutral 50 level.",
+    "1-month price return is +6.57% based on the dashboard data.",
+    "6-month price return is +30.77% based on the dashboard data.",
+    "1-year price return is +56.71% based on the dashboard data.",
     "Latest available quarterly revenue is +12.3% year-on-year.",
     "Latest available quarterly net income is +89.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
+    "3-month price return is -0.49% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "DEEPAKFERT",
   "companyName": "Deepak Fertilisers And Petrochemicals Corporation Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-11T03:46:59+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:15+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "DEEPAKFERT.NS",
   "price": 1450.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.4395,
-    "20 EMA": 1437.1095,
-    "50 EMA": 1383.1348,
-    "200 EMA": 1354.0089,
-    "1M %": 16.1303,
-    "3M %": 9.8682,
-    "6M %": -2.7308,
-    "1Y %": 18.7379,
+    "RSI 14": 50.1382,
+    "20 EMA": 1435.679,
+    "50 EMA": 1380.377,
+    "200 EMA": 1353.0371,
+    "1M %": 23.2226,
+    "3M %": 8.6178,
+    "6M %": -2.2948,
+    "1Y %": 18.8152,
     "From 52W High %": -12.2397,
-    "20EMA Slope %": 1.8584,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.6037,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 180702412800.0,
-    "Trailing P/E": 16.129,
-    "Forward P/E": 11.5199,
-    "Price / book": 2.3812,
+    "Market cap": 184973574144.0,
+    "Trailing P/E": 15.866,
+    "Forward P/E": 11.7922,
+    "Price / book": 2.4374,
     "Return on equity (%)": 15.17,
     "Profit margin (%)": 9.370000000000001,
     "Operating margin (%)": 15.299999999999999,
     "Debt / equity": 66.775,
-    "Dividend yield (%)": 66.0
+    "Dividend yield (%)": 69.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 61.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.4, above the neutral 50 level.",
-    "1-month price return is +16.13% based on the dashboard data.",
-    "3-month price return is +9.87% based on the dashboard data.",
-    "1-year price return is +18.74% based on the dashboard data.",
+    "RSI(14) is 50.1, above the neutral 50 level.",
+    "1-month price return is +23.22% based on the dashboard data.",
+    "3-month price return is +8.62% based on the dashboard data.",
+    "1-year price return is +18.82% based on the dashboard data.",
     "Latest available quarterly revenue is +25.4% year-on-year.",
     "Latest available quarterly net income is +61.9% year-on-year."
   ],
   "risks": [
-    "6-month price return is -2.73% based on the dashboard data."
+    "6-month price return is -2.29% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

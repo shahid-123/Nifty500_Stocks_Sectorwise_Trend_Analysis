@@ -2,34 +2,34 @@
   "symbol": "CDSL",
   "companyName": "Central Depository Services (India) Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:47:30+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:39+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "CDSL.NS",
   "price": 1433.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.828,
-    "20 EMA": 1415.9406,
-    "50 EMA": 1376.797,
-    "200 EMA": 1348.7899,
-    "1M %": 1.9119,
-    "3M %": 5.4338,
-    "6M %": 21.5745,
-    "1Y %": -4.9728,
+    "RSI 14": 52.1685,
+    "20 EMA": 1414.0502,
+    "50 EMA": 1374.4663,
+    "200 EMA": 1347.9346,
+    "1M %": 5.7448,
+    "3M %": 5.8229,
+    "6M %": 20.4913,
+    "1Y %": -2.1848,
     "From 52W High %": -6.6826,
-    "20EMA Slope %": 0.4569,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.5067,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 294000295936.0,
-    "Trailing P/E": 57.1365,
-    "Forward P/E": 46.543,
-    "Price / book": 14.8189,
+    "Market cap": 290760785920.0,
+    "Trailing P/E": 57.5828,
+    "Forward P/E": 46.0301,
+    "Price / book": 14.6556,
     "Return on equity (%)": 26.43,
     "Profit margin (%)": 37.22,
     "Operating margin (%)": 49.5,
     "Debt / equity": 0.083,
-    "Dividend yield (%)": 91.0
+    "Dividend yield (%)": 89.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 23.99,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.8, above the neutral 50 level.",
-    "1-month price return is +1.91% based on the dashboard data.",
-    "3-month price return is +5.43% based on the dashboard data.",
-    "6-month price return is +21.57% based on the dashboard data.",
+    "RSI(14) is 52.2, above the neutral 50 level.",
+    "1-month price return is +5.74% based on the dashboard data.",
+    "3-month price return is +5.82% based on the dashboard data.",
+    "6-month price return is +20.49% based on the dashboard data.",
     "Latest available quarterly revenue is +23.7% year-on-year.",
     "Latest available quarterly net income is +24.0% year-on-year."
   ],
   "risks": [
-    "1-year price return is -4.97% based on the dashboard data."
+    "1-year price return is -2.18% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

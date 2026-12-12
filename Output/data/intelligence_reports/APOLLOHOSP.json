@@ -2,34 +2,34 @@
   "symbol": "APOLLOHOSP",
   "companyName": "Apollo Hospitals Enterprise Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-11T03:46:37+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:07+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "APOLLOHOSP.NS",
   "price": 9275.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.3253,
-    "20 EMA": 9094.6218,
-    "50 EMA": 8795.8336,
-    "200 EMA": 8353.0364,
-    "1M %": 7.7987,
-    "3M %": 4.9683,
-    "6M %": 9.3347,
-    "1Y %": 32.6503,
+    "RSI 14": 70.2032,
+    "20 EMA": 9067.5394,
+    "50 EMA": 8772.9424,
+    "200 EMA": 8342.9247,
+    "1M %": 8.4859,
+    "3M %": 4.2135,
+    "6M %": 9.3927,
+    "1Y %": 32.4802,
     "From 52W High %": -1.1616,
-    "20EMA Slope %": 1.7516,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.86,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1337197330432.0,
-    "Trailing P/E": 59.4021,
-    "Forward P/E": 42.3575,
-    "Price / book": 12.6078,
+    "Market cap": 1345824358400.0,
+    "Trailing P/E": 59.7854,
+    "Forward P/E": 42.6308,
+    "Price / book": 12.6891,
     "Return on equity (%)": 22.53,
     "Profit margin (%)": 8.05,
     "Operating margin (%)": 12.09,
     "Debt / equity": 73.041,
-    "Dividend yield (%)": 21.0
+    "Dividend yield (%)": 22.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 45.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.3, above the neutral 50 level.",
-    "1-month price return is +7.80% based on the dashboard data.",
-    "3-month price return is +4.97% based on the dashboard data.",
-    "6-month price return is +9.33% based on the dashboard data.",
-    "1-year price return is +32.65% based on the dashboard data.",
+    "1-month price return is +8.49% based on the dashboard data.",
+    "3-month price return is +4.21% based on the dashboard data.",
+    "6-month price return is +9.39% based on the dashboard data.",
+    "1-year price return is +32.48% based on the dashboard data.",
     "Latest available quarterly revenue is +23.0% year-on-year.",
     "Latest available quarterly net income is +45.5% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 70.2, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

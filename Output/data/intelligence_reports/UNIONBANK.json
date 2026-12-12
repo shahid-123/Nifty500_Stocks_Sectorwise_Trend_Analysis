@@ -2,34 +2,34 @@
   "symbol": "UNIONBANK",
   "companyName": "Union Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:45:28+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:18+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "UNIONBANK.NS",
   "price": 213.92,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.1546,
-    "20 EMA": 208.3417,
-    "50 EMA": 198.0057,
-    "200 EMA": 178.3396,
-    "1M %": 5.8015,
-    "3M %": 20.1123,
-    "6M %": 33.8495,
-    "1Y %": 46.307,
+    "RSI 14": 53.8416,
+    "20 EMA": 207.7545,
+    "50 EMA": 197.3562,
+    "200 EMA": 177.9821,
+    "1M %": 8.5888,
+    "3M %": 19.375,
+    "6M %": 32.3136,
+    "1Y %": 48.7478,
     "From 52W High %": -2.2527,
-    "20EMA Slope %": 1.3948,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.2903,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1620690731008.0,
-    "Trailing P/E": 7.2535,
-    "Forward P/E": 7.3802,
-    "Price / book": 1.1358,
+    "Market cap": 1628553347072.0,
+    "Trailing P/E": 7.4025,
+    "Forward P/E": 7.416,
+    "Price / book": 1.1414,
     "Return on equity (%)": 16.29,
     "Profit margin (%)": 41.46,
     "Operating margin (%)": 42.54,
     "Debt / equity": null,
-    "Dividend yield (%)": 236.0
+    "Dividend yield (%)": 234.0
   },
   "quarterly": {
     "Revenue": [
@@ -130,15 +130,16 @@
   "netIncomeYoYGrowthPct": 30.56,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.80% based on the dashboard data.",
-    "3-month price return is +20.11% based on the dashboard data.",
-    "6-month price return is +33.85% based on the dashboard data.",
-    "1-year price return is +46.31% based on the dashboard data.",
+    "RSI(14) is 53.8, above the neutral 50 level.",
+    "1-month price return is +8.59% based on the dashboard data.",
+    "3-month price return is +19.38% based on the dashboard data.",
+    "6-month price return is +32.31% based on the dashboard data.",
+    "1-year price return is +48.75% based on the dashboard data.",
     "Latest available quarterly revenue is +12.4% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.2, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

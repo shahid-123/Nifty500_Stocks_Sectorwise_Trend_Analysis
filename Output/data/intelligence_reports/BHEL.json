@@ -2,34 +2,34 @@
   "symbol": "BHEL",
   "companyName": "Bharat Heavy Electricals Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-11T03:46:08+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:46+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "BHEL.NS",
   "price": 429.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.1808,
-    "20 EMA": 430.356,
-    "50 EMA": 425.5742,
-    "200 EMA": 385.1207,
-    "1M %": -0.625,
-    "3M %": -0.3944,
-    "6M %": 16.1972,
-    "1Y %": 55.763,
+    "RSI 14": 46.3694,
+    "20 EMA": 430.4672,
+    "50 EMA": 425.4222,
+    "200 EMA": 384.6767,
+    "1M %": 1.5014,
+    "3M %": -0.0466,
+    "6M %": 14.1492,
+    "1Y %": 56.6127,
     "From 52W High %": -7.4785,
-    "20EMA Slope %": 0.1409,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.3573,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1483010736128.0,
-    "Trailing P/E": 51.4994,
-    "Forward P/E": 26.3928,
-    "Price / book": 5.5379,
+    "Market cap": 1510345015296.0,
+    "Trailing P/E": 52.4486,
+    "Forward P/E": 26.8793,
+    "Price / book": 5.6399,
     "Return on equity (%)": 11.25,
     "Profit margin (%)": 7.6,
     "Operating margin (%)": 8.41,
     "Debt / equity": 22.496,
-    "Dividend yield (%)": 32.0
+    "Dividend yield (%)": 33.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 80.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "6-month price return is +16.20% based on the dashboard data.",
-    "1-year price return is +55.76% based on the dashboard data.",
+    "1-month price return is +1.50% based on the dashboard data.",
+    "6-month price return is +14.15% based on the dashboard data.",
+    "1-year price return is +56.61% based on the dashboard data.",
     "Latest available quarterly revenue is +69.5% year-on-year.",
     "Latest available quarterly net income is +80.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.2, below the neutral 50 level.",
-    "1-month price return is -0.62% based on the dashboard data.",
-    "3-month price return is -0.39% based on the dashboard data."
+    "RSI(14) is 46.4, below the neutral 50 level.",
+    "3-month price return is -0.05% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

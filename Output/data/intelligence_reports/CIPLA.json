@@ -2,29 +2,29 @@
   "symbol": "CIPLA",
   "companyName": "Cipla Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-11T03:47:35+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:45+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "CIPLA.NS",
   "price": 1492.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.6429,
-    "20 EMA": 1450.9648,
-    "50 EMA": 1417.804,
-    "200 EMA": 1400.2651,
-    "1M %": 5.0778,
-    "3M %": 9.224,
-    "6M %": 7.858,
-    "1Y %": -0.4168,
+    "RSI 14": 68.4211,
+    "20 EMA": 1447.1215,
+    "50 EMA": 1414.9716,
+    "200 EMA": 1399.3929,
+    "1M %": 6.2829,
+    "3M %": 8.6434,
+    "6M %": 8.3515,
+    "1Y %": 1.0126,
     "From 52W High %": -1.6203,
-    "20EMA Slope %": 1.8015,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 1.8682,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 1203274252288.0,
-    "Trailing P/E": 41.8841,
-    "Forward P/E": 23.9877,
-    "Price / book": 3.3994,
+    "Market cap": 1208606392320.0,
+    "Trailing P/E": 41.7411,
+    "Forward P/E": 24.094,
+    "Price / book": 3.4145,
     "Return on equity (%)": 8.33,
     "Profit margin (%)": 10.35,
     "Operating margin (%)": 13.04,
@@ -33,6 +33,10 @@
   },
   "quarterly": {
     "Revenue": [
+      {
+        "period": "2026-03",
+        "value": 64642600000.0
+      },
       {
         "period": "2026-06",
         "value": 70770200000.0
@@ -123,13 +127,13 @@
   "netIncomeYoYGrowthPct": -32.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.6, above the neutral 50 level.",
-    "1-month price return is +5.08% based on the dashboard data.",
-    "3-month price return is +9.22% based on the dashboard data.",
-    "6-month price return is +7.86% based on the dashboard data."
+    "RSI(14) is 68.4, above the neutral 50 level.",
+    "1-month price return is +6.28% based on the dashboard data.",
+    "3-month price return is +8.64% based on the dashboard data.",
+    "6-month price return is +8.35% based on the dashboard data.",
+    "1-year price return is +1.01% based on the dashboard data."
   ],
   "risks": [
-    "1-year price return is -0.42% based on the dashboard data.",
     "Latest available quarterly net income is -32.4% year-on-year."
   ],
   "dataNotes": [

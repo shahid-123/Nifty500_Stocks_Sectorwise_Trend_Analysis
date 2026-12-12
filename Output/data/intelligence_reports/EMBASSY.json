@@ -2,23 +2,23 @@
   "symbol": "EMBASSY",
   "companyName": "Embassy Office Parks REIT",
   "sector": "Realty",
-  "generatedAt": "2026-12-11T03:47:54+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:40:02+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "EMBASSY.NS",
-  "price": 430.75,
+  "price": 426.67,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 62.8908,
-    "20 EMA": 423.5858,
-    "50 EMA": 422.6551,
-    "200 EMA": 417.5359,
-    "1M %": 2.5351,
-    "3M %": -0.1952,
-    "6M %": 3.0015,
-    "1Y %": 4.0638,
-    "From 52W High %": -3.1809,
-    "20EMA Slope %": 0.7301,
-    "Latest local close date": "2026-12-11"
+    "RSI 14": 58.35,
+    "20 EMA": 422.4431,
+    "50 EMA": 422.1647,
+    "200 EMA": 417.3625,
+    "1M %": 1.605,
+    "3M %": -1.1203,
+    "6M %": 2.5152,
+    "1Y %": 3.8713,
+    "From 52W High %": -4.098,
+    "20EMA Slope %": 0.5216,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
     "Market cap": 350644862976.0,
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 257.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 62.9, above the neutral 50 level.",
-    "1-month price return is +2.54% based on the dashboard data.",
-    "6-month price return is +3.00% based on the dashboard data.",
-    "1-year price return is +4.06% based on the dashboard data.",
+    "RSI(14) is 58.4, above the neutral 50 level.",
+    "1-month price return is +1.60% based on the dashboard data.",
+    "6-month price return is +2.52% based on the dashboard data.",
+    "1-year price return is +3.87% based on the dashboard data.",
     "Latest available quarterly revenue is +15.8% year-on-year.",
     "Latest available quarterly net income is +257.9% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.20% based on the dashboard data."
+    "3-month price return is -1.12% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "ANGELONE",
   "companyName": "Angel One Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:45:22+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:09+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "ANGELONE.NS",
   "price": 386.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.8515,
-    "20 EMA": 368.4148,
-    "50 EMA": 340.8307,
-    "200 EMA": 306.0472,
-    "1M %": 14.214,
-    "3M %": 27.3293,
-    "6M %": 20.326,
-    "1Y %": 53.5854,
+    "RSI 14": 74.1904,
+    "20 EMA": 366.5111,
+    "50 EMA": 338.9667,
+    "200 EMA": 305.2386,
+    "1M %": 14.3491,
+    "3M %": 30.6271,
+    "6M %": 18.1008,
+    "1Y %": 59.7269,
     "From 52W High %": -1.7789,
-    "20EMA Slope %": 3.3874,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 3.869,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 350123294720.0,
-    "Trailing P/E": 31.0976,
-    "Forward P/E": 21.8214,
-    "Price / book": 5.2361,
+    "Market cap": 354883141632.0,
+    "Trailing P/E": 31.3673,
+    "Forward P/E": 22.1181,
+    "Price / book": 5.3073,
     "Return on equity (%)": 18.42,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.869999999999997,
     "Debt / equity": 113.707,
-    "Dividend yield (%)": 166.0
+    "Dividend yield (%)": 167.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 192.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.21% based on the dashboard data.",
-    "3-month price return is +27.33% based on the dashboard data.",
-    "6-month price return is +20.33% based on the dashboard data.",
-    "1-year price return is +53.59% based on the dashboard data.",
+    "1-month price return is +14.35% based on the dashboard data.",
+    "3-month price return is +30.63% based on the dashboard data.",
+    "6-month price return is +18.10% based on the dashboard data.",
+    "1-year price return is +59.73% based on the dashboard data.",
     "Latest available quarterly revenue is +25.1% year-on-year.",
     "Latest available quarterly net income is +192.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 74.2, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

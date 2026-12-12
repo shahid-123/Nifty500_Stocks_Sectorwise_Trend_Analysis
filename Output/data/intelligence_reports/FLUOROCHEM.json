@@ -2,34 +2,34 @@
   "symbol": "FLUOROCHEM",
   "companyName": "Gujarat Fluorochemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-11T03:45:00+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:37:56+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "FLUOROCHEM.NS",
   "price": 5536.7998,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.2767,
-    "20 EMA": 5084.4475,
-    "50 EMA": 4812.0909,
-    "200 EMA": 4279.0645,
-    "1M %": 14.7666,
-    "3M %": 16.0745,
-    "6M %": 50.5357,
-    "1Y %": 59.2591,
+    "RSI 14": 69.9101,
+    "20 EMA": 5036.8315,
+    "50 EMA": 4782.511,
+    "200 EMA": 4266.424,
+    "1M %": 21.0362,
+    "3M %": 15.7568,
+    "6M %": 52.1688,
+    "1Y %": 56.6387,
     "From 52W High %": -0.7671,
-    "20EMA Slope %": 5.6074,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 5.4619,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 608217464832.0,
-    "Trailing P/E": 87.9975,
-    "Forward P/E": 49.1354,
-    "Price / book": 7.2512,
+    "Market cap": 621970718720.0,
+    "Trailing P/E": 92.08,
+    "Forward P/E": 50.2464,
+    "Price / book": 7.4152,
     "Return on equity (%)": 8.3,
     "Profit margin (%)": 11.88,
     "Operating margin (%)": 17.61,
     "Debt / equity": 26.223,
-    "Dividend yield (%)": 6.0
+    "Dividend yield (%)": 5.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 43.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.77% based on the dashboard data.",
-    "3-month price return is +16.07% based on the dashboard data.",
-    "6-month price return is +50.54% based on the dashboard data.",
-    "1-year price return is +59.26% based on the dashboard data.",
+    "RSI(14) is 69.9, above the neutral 50 level.",
+    "1-month price return is +21.04% based on the dashboard data.",
+    "3-month price return is +15.76% based on the dashboard data.",
+    "6-month price return is +52.17% based on the dashboard data.",
+    "1-year price return is +56.64% based on the dashboard data.",
     "Latest available quarterly revenue is +45.5% year-on-year.",
     "Latest available quarterly net income is +43.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.3, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

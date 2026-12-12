@@ -2,34 +2,34 @@
   "symbol": "HINDPETRO",
   "companyName": "Hindustan Petroleum Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-11T03:47:59+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:40:01+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "HINDPETRO.NS",
   "price": 384.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.525,
-    "20 EMA": 381.6266,
-    "50 EMA": 372.684,
-    "200 EMA": 371.6223,
-    "1M %": -3.8361,
-    "3M %": 9.3182,
-    "6M %": 10.6438,
-    "1Y %": -9.6921,
+    "RSI 14": 46.1367,
+    "20 EMA": 381.2926,
+    "50 EMA": 372.1895,
+    "200 EMA": 371.4898,
+    "1M %": -0.2463,
+    "3M %": 9.1167,
+    "6M %": 8.0728,
+    "1Y %": -9.9834,
     "From 52W High %": -18.9211,
-    "20EMA Slope %": 0.7219,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.6549,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 833042513920.0,
-    "Trailing P/E": 58.0,
-    "Forward P/E": 6.6303,
-    "Price / book": 1.5808,
+    "Market cap": 837298159616.0,
+    "Trailing P/E": 58.2963,
+    "Forward P/E": 6.6642,
+    "Price / book": 1.5889,
     "Return on equity (%)": 2.62,
     "Profit margin (%)": 0.29,
     "Operating margin (%)": 0.72,
     "Debt / equity": 140.204,
-    "Dividend yield (%)": 625.0
+    "Dividend yield (%)": 630.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -11.82,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +9.32% based on the dashboard data.",
-    "6-month price return is +10.64% based on the dashboard data.",
+    "3-month price return is +9.12% based on the dashboard data.",
+    "6-month price return is +8.07% based on the dashboard data.",
     "Latest available quarterly revenue is +21.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.5, below the neutral 50 level.",
-    "1-month price return is -3.84% based on the dashboard data.",
-    "1-year price return is -9.69% based on the dashboard data.",
+    "RSI(14) is 46.1, below the neutral 50 level.",
+    "1-month price return is -0.25% based on the dashboard data.",
+    "1-year price return is -9.98% based on the dashboard data.",
     "Latest available quarterly net income is -11.8% year-on-year."
   ],
   "dataNotes": [

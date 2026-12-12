@@ -2,34 +2,34 @@
   "symbol": "GABRIEL",
   "companyName": "Gabriel India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-11T03:45:25+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:17+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "GABRIEL.NS",
   "price": 1459.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 36.4617,
-    "20 EMA": 1480.6421,
-    "50 EMA": 1450.9404,
-    "200 EMA": 1283.2534,
-    "1M %": 3.6211,
-    "3M %": 8.5588,
-    "6M %": 45.1883,
-    "1Y %": 52.125,
+    "RSI 14": 34.1328,
+    "20 EMA": 1479.9066,
+    "50 EMA": 1449.3716,
+    "200 EMA": 1281.1726,
+    "1M %": 2.7602,
+    "3M %": 9.1832,
+    "6M %": 44.3583,
+    "1Y %": 53.4157,
     "From 52W High %": -11.0773,
-    "20EMA Slope %": -0.0138,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": -0.3111,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 280207556608.0,
-    "Trailing P/E": 68.7124,
-    "Forward P/E": 37.173,
-    "Price / book": 11.7182,
+    "Market cap": 280744132608.0,
+    "Trailing P/E": 68.844,
+    "Forward P/E": 37.2442,
+    "Price / book": 11.7407,
     "Return on equity (%)": 15.18,
     "Profit margin (%)": 5.25,
     "Operating margin (%)": 6.99,
     "Debt / equity": 59.067,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 36.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 15.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.62% based on the dashboard data.",
-    "3-month price return is +8.56% based on the dashboard data.",
-    "6-month price return is +45.19% based on the dashboard data.",
-    "1-year price return is +52.12% based on the dashboard data.",
+    "1-month price return is +2.76% based on the dashboard data.",
+    "3-month price return is +9.18% based on the dashboard data.",
+    "6-month price return is +44.36% based on the dashboard data.",
+    "1-year price return is +53.42% based on the dashboard data.",
     "Latest available quarterly revenue is +22.9% year-on-year.",
     "Latest available quarterly net income is +15.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 36.5, below the neutral 50 level."
+    "RSI(14) is 34.1, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

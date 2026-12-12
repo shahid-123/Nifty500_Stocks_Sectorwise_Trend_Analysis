@@ -2,34 +2,34 @@
   "symbol": "BAJFINANCE",
   "companyName": "Bajaj Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:47:10+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:35+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "BAJFINANCE.NS",
   "price": 1073.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.0164,
-    "20 EMA": 1078.2455,
-    "50 EMA": 1051.8598,
-    "200 EMA": 1004.9017,
-    "1M %": -0.5006,
-    "3M %": 3.7603,
-    "6M %": 24.0593,
-    "1Y %": 7.313,
+    "RSI 14": 46.4319,
+    "20 EMA": 1077.0889,
+    "50 EMA": 1050.2944,
+    "200 EMA": 1004.0392,
+    "1M %": 0.8029,
+    "3M %": 2.8654,
+    "6M %": 22.158,
+    "1Y %": 6.8988,
     "From 52W High %": -7.3697,
-    "20EMA Slope %": 0.367,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.124,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 6782347378688.0,
-    "Trailing P/E": 30.7677,
-    "Forward P/E": 21.2053,
-    "Price / book": 5.4058,
+    "Market cap": 6946503000064.0,
+    "Trailing P/E": 31.5124,
+    "Forward P/E": 21.702,
+    "Price / book": 5.5366,
     "Return on equity (%)": 19.03,
     "Profit margin (%)": 43.75,
     "Operating margin (%)": 60.07,
     "Debt / equity": 342.416,
-    "Dividend yield (%)": 50.0
+    "Dividend yield (%)": 49.0
   },
   "quarterly": {
     "Revenue": [
@@ -122,15 +122,15 @@
   "netIncomeYoYGrowthPct": 28.53,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +3.76% based on the dashboard data.",
-    "6-month price return is +24.06% based on the dashboard data.",
-    "1-year price return is +7.31% based on the dashboard data.",
+    "1-month price return is +0.80% based on the dashboard data.",
+    "3-month price return is +2.87% based on the dashboard data.",
+    "6-month price return is +22.16% based on the dashboard data.",
+    "1-year price return is +6.90% based on the dashboard data.",
     "Latest available quarterly revenue is +23.2% year-on-year.",
     "Latest available quarterly net income is +28.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.0, below the neutral 50 level.",
-    "1-month price return is -0.50% based on the dashboard data."
+    "RSI(14) is 46.4, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "FEDERALBNK",
   "companyName": "The Federal Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:46:48+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:08+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "FEDERALBNK.NS",
   "price": 352.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 37.2479,
-    "20 EMA": 355.7812,
-    "50 EMA": 350.2237,
-    "200 EMA": 320.9981,
-    "1M %": -2.6549,
-    "3M %": 2.1771,
-    "6M %": 14.0283,
-    "1Y %": 35.3785,
+    "RSI 14": 43.3012,
+    "20 EMA": 356.1792,
+    "50 EMA": 350.1512,
+    "200 EMA": 320.6865,
+    "1M %": 2.2958,
+    "3M %": 1.7341,
+    "6M %": 13.5334,
+    "1Y %": 36.0565,
     "From 52W High %": -6.7797,
-    "20EMA Slope %": -0.2107,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": -0.1177,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 859380580352.0,
-    "Trailing P/E": 17.2434,
-    "Forward P/E": 14.0675,
-    "Price / book": 2.0085,
+    "Market cap": 854685908992.0,
+    "Trailing P/E": 16.8896,
+    "Forward P/E": 13.9907,
+    "Price / book": 1.9975,
     "Return on equity (%)": 13.270000000000001,
     "Profit margin (%)": 31.419999999999998,
     "Operating margin (%)": 42.89,
     "Debt / equity": null,
-    "Dividend yield (%)": 33.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 63.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +2.18% based on the dashboard data.",
-    "6-month price return is +14.03% based on the dashboard data.",
-    "1-year price return is +35.38% based on the dashboard data.",
+    "1-month price return is +2.30% based on the dashboard data.",
+    "3-month price return is +1.73% based on the dashboard data.",
+    "6-month price return is +13.53% based on the dashboard data.",
+    "1-year price return is +36.06% based on the dashboard data.",
     "Latest available quarterly revenue is +35.6% year-on-year.",
     "Latest available quarterly net income is +63.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 37.2, below the neutral 50 level.",
-    "1-month price return is -2.65% based on the dashboard data."
+    "RSI(14) is 43.3, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

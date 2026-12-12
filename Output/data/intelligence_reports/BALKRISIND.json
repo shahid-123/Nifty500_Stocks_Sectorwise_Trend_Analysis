@@ -2,34 +2,34 @@
   "symbol": "BALKRISIND",
   "companyName": "Balkrishna Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-11T03:47:29+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:54+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "BALKRISIND.NS",
   "price": 2308.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.9878,
-    "20 EMA": 2318.0799,
-    "50 EMA": 2267.0828,
-    "200 EMA": 2257.6809,
-    "1M %": 0.1649,
-    "3M %": 6.8348,
-    "6M %": 17.5579,
-    "1Y %": 0.3204,
+    "RSI 14": 47.8261,
+    "20 EMA": 2319.0778,
+    "50 EMA": 2265.3882,
+    "200 EMA": 2257.1692,
+    "1M %": -1.325,
+    "3M %": 5.4513,
+    "6M %": 11.3956,
+    "1Y %": 0.4244,
     "From 52W High %": -14.5679,
-    "20EMA Slope %": 0.0974,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.3269,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 444822847488.0,
-    "Trailing P/E": 31.2169,
-    "Forward P/E": 22.9112,
-    "Price / book": 3.8153,
+    "Market cap": 456615198720.0,
+    "Trailing P/E": 32.0445,
+    "Forward P/E": 23.5186,
+    "Price / book": 3.9164,
     "Return on equity (%)": 12.889999999999999,
     "Profit margin (%)": 11.31,
     "Operating margin (%)": 16.91,
     "Debt / equity": 51.884,
-    "Dividend yield (%)": 68.0
+    "Dividend yield (%)": 69.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 1.5,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.16% based on the dashboard data.",
-    "3-month price return is +6.83% based on the dashboard data.",
-    "6-month price return is +17.56% based on the dashboard data.",
-    "1-year price return is +0.32% based on the dashboard data.",
+    "3-month price return is +5.45% based on the dashboard data.",
+    "6-month price return is +11.40% based on the dashboard data.",
+    "1-year price return is +0.42% based on the dashboard data.",
     "Latest available quarterly revenue is +25.8% year-on-year.",
     "Latest available quarterly net income is +1.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.0, below the neutral 50 level."
+    "RSI(14) is 47.8, below the neutral 50 level.",
+    "1-month price return is -1.32% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

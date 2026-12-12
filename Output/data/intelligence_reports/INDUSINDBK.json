@@ -2,34 +2,34 @@
   "symbol": "INDUSINDBK",
   "companyName": "IndusInd Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-11T03:47:18+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:36+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "INDUSINDBK.NS",
   "price": 969.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 41.4647,
-    "20 EMA": 942.5077,
-    "50 EMA": 929.2108,
-    "200 EMA": 923.422,
-    "1M %": 7.7667,
-    "3M %": -0.8485,
-    "6M %": 9.283,
-    "1Y %": 16.2672,
+    "RSI 14": 58.4629,
+    "20 EMA": 938.8529,
+    "50 EMA": 927.2324,
+    "200 EMA": 922.8743,
+    "1M %": 8.3687,
+    "3M %": -2.3558,
+    "6M %": 9.9011,
+    "1Y %": 16.5043,
     "From 52W High %": -9.2958,
-    "20EMA Slope %": 1.3139,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 0.7963,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 752342138880.0,
-    "Trailing P/E": 24.9638,
-    "Forward P/E": 11.5393,
-    "Price / book": 1.1075,
+    "Market cap": 759471276032.0,
+    "Trailing P/E": 25.3511,
+    "Forward P/E": 11.6487,
+    "Price / book": 1.118,
     "Return on equity (%)": 4.51,
     "Profit margin (%)": 15.68,
     "Operating margin (%)": 19.37,
     "Debt / equity": null,
-    "Dividend yield (%)": 16.0
+    "Dividend yield (%)": 15.0
   },
   "quarterly": {
     "Revenue": [
@@ -114,15 +114,15 @@
   "netIncomeYoYGrowthPct": 105.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.77% based on the dashboard data.",
-    "6-month price return is +9.28% based on the dashboard data.",
-    "1-year price return is +16.27% based on the dashboard data.",
+    "RSI(14) is 58.5, above the neutral 50 level.",
+    "1-month price return is +8.37% based on the dashboard data.",
+    "6-month price return is +9.90% based on the dashboard data.",
+    "1-year price return is +16.50% based on the dashboard data.",
     "Latest available quarterly revenue is +0.3% year-on-year.",
     "Latest available quarterly net income is +105.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 41.5, below the neutral 50 level.",
-    "3-month price return is -0.85% based on the dashboard data."
+    "3-month price return is -2.36% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

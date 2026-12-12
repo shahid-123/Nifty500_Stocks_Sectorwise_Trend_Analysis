@@ -2,34 +2,34 @@
   "symbol": "AEGISVOPAK",
   "companyName": "Aegis Vopak Terminals Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-11T03:45:27+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:14+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "AEGISVOPAK.NS",
   "price": 313.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.6258,
-    "20 EMA": 293.5086,
-    "50 EMA": 281.9803,
-    "200 EMA": 261.0157,
-    "1M %": 17.8106,
-    "3M %": 6.2691,
-    "6M %": 57.5915,
-    "1Y %": 27.2103,
+    "RSI 14": 73.313,
+    "20 EMA": 291.3937,
+    "50 EMA": 280.6897,
+    "200 EMA": 260.4872,
+    "1M %": 22.9274,
+    "3M %": 7.4525,
+    "6M %": 58.6191,
+    "1Y %": 29.3602,
     "From 52W High %": -1.4766,
-    "20EMA Slope %": 3.8812,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 3.8584,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 347632336896.0,
-    "Trailing P/E": 121.139,
-    "Forward P/E": 42.9794,
-    "Price / book": 7.8226,
+    "Market cap": 345804177408.0,
+    "Trailing P/E": 121.9141,
+    "Forward P/E": 42.7534,
+    "Price / book": 7.7815,
     "Return on equity (%)": 7.04,
     "Profit margin (%)": 30.659999999999997,
     "Operating margin (%)": 54.76,
     "Debt / equity": 89.715,
-    "Dividend yield (%)": 7.000000000000001
+    "Dividend yield (%)": 6.0
   },
   "quarterly": {
     "Revenue": [
@@ -158,14 +158,14 @@
   "netIncomeYoYGrowthPct": -2.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +17.81% based on the dashboard data.",
-    "3-month price return is +6.27% based on the dashboard data.",
-    "6-month price return is +57.59% based on the dashboard data.",
-    "1-year price return is +27.21% based on the dashboard data.",
+    "1-month price return is +22.93% based on the dashboard data.",
+    "3-month price return is +7.45% based on the dashboard data.",
+    "6-month price return is +58.62% based on the dashboard data.",
+    "1-year price return is +29.36% based on the dashboard data.",
     "Latest available quarterly revenue is +16.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.6, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 73.3, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -2.3% year-on-year."
   ],
   "dataNotes": [

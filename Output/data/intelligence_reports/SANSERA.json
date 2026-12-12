@@ -2,34 +2,34 @@
   "symbol": "SANSERA",
   "companyName": "Sansera Engineering Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-11T03:44:21+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:37:31+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "SANSERA.NS",
   "price": 5363.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.5578,
-    "20 EMA": 4963.9457,
-    "50 EMA": 4611.6034,
-    "200 EMA": 3565.7089,
-    "1M %": 15.2177,
-    "3M %": 30.0009,
-    "6M %": 87.6257,
-    "1Y %": 220.0541,
+    "RSI 14": 79.1349,
+    "20 EMA": 4919.1921,
+    "50 EMA": 4579.804,
+    "200 EMA": 3547.359,
+    "1M %": 15.2598,
+    "3M %": 30.6971,
+    "6M %": 86.3363,
+    "1Y %": 226.1395,
     "From 52W High %": -0.5249,
-    "20EMA Slope %": 4.6902,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 4.5788,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 334935719936.0,
-    "Trailing P/E": 83.844,
-    "Forward P/E": 59.3534,
-    "Price / book": 10.1143,
+    "Market cap": 338170478592.0,
+    "Trailing P/E": 84.6537,
+    "Forward P/E": 59.9267,
+    "Price / book": 10.212,
     "Return on equity (%)": 12.559999999999999,
     "Profit margin (%)": 9.569999999999999,
     "Operating margin (%)": 13.320000000000002,
     "Debt / equity": 24.078,
-    "Dividend yield (%)": 8.0
+    "Dividend yield (%)": 7.000000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 50.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +15.22% based on the dashboard data.",
-    "3-month price return is +30.00% based on the dashboard data.",
-    "6-month price return is +87.63% based on the dashboard data.",
-    "1-year price return is +220.05% based on the dashboard data.",
+    "1-month price return is +15.26% based on the dashboard data.",
+    "3-month price return is +30.70% based on the dashboard data.",
+    "6-month price return is +86.34% based on the dashboard data.",
+    "1-year price return is +226.14% based on the dashboard data.",
     "Latest available quarterly revenue is +32.3% year-on-year.",
     "Latest available quarterly net income is +50.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.1, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

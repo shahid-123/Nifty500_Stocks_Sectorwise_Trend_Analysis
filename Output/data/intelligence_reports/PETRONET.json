@@ -2,34 +2,34 @@
   "symbol": "PETRONET",
   "companyName": "Petronet LNG Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-11T03:45:42+00:00",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-12T03:38:27+00:00",
+  "dataAsOf": "2026-12-10",
   "yahooTicker": "PETRONET.NS",
   "price": 345.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.205,
-    "20 EMA": 332.0156,
-    "50 EMA": 314.8862,
-    "200 EMA": 288.7586,
-    "1M %": 4.7605,
-    "3M %": 23.0159,
-    "6M %": 35.8591,
-    "1Y %": 31.8249,
+    "RSI 14": 62.4155,
+    "20 EMA": 330.5962,
+    "50 EMA": 313.6366,
+    "200 EMA": 288.1883,
+    "1M %": 7.8171,
+    "3M %": 22.3767,
+    "6M %": 33.2007,
+    "1Y %": 32.411,
     "From 52W High %": -0.3317,
-    "20EMA Slope %": 2.2522,
-    "Latest local close date": "2026-12-11"
+    "20EMA Slope %": 2.4895,
+    "Latest local close date": "2026-12-10"
   },
   "valuation": {
-    "Market cap": 516900061184.0,
-    "Trailing P/E": 11.1521,
-    "Forward P/E": 11.8653,
-    "Price / book": 2.1325,
+    "Market cap": 517500043264.0,
+    "Trailing P/E": 10.9385,
+    "Forward P/E": 11.8791,
+    "Price / book": 2.135,
     "Return on equity (%)": 20.45,
     "Profit margin (%)": 13.889999999999999,
     "Operating margin (%)": 16.76,
     "Debt / equity": 8.733,
-    "Dividend yield (%)": 294.0
+    "Dividend yield (%)": 289.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,11 +143,11 @@
   "netIncomeYoYGrowthPct": 51.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.2, above the neutral 50 level.",
-    "1-month price return is +4.76% based on the dashboard data.",
-    "3-month price return is +23.02% based on the dashboard data.",
-    "6-month price return is +35.86% based on the dashboard data.",
-    "1-year price return is +31.82% based on the dashboard data.",
+    "RSI(14) is 62.4, above the neutral 50 level.",
+    "1-month price return is +7.82% based on the dashboard data.",
+    "3-month price return is +22.38% based on the dashboard data.",
+    "6-month price return is +33.20% based on the dashboard data.",
+    "1-year price return is +32.41% based on the dashboard data.",
     "Latest available quarterly net income is +51.3% year-on-year."
   ],
   "risks": [
