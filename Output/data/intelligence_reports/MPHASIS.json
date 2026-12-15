@@ -2,34 +2,34 @@
   "symbol": "MPHASIS",
   "companyName": "Mphasis Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-12T03:40:03+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:55:53+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "MPHASIS.NS",
-  "price": 2459.0,
+  "price": 2517.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.8149,
-    "20 EMA": 2453.1397,
-    "50 EMA": 2436.766,
-    "200 EMA": 2404.8812,
-    "1M %": 0.1629,
-    "3M %": 7.3003,
-    "6M %": 9.8844,
-    "1Y %": -11.6387,
-    "From 52W High %": -14.5137,
-    "20EMA Slope %": 0.2387,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 48.8195,
+    "20 EMA": 2452.3392,
+    "50 EMA": 2438.0017,
+    "200 EMA": 2406.1119,
+    "1M %": 2.5417,
+    "3M %": 5.8621,
+    "6M %": 11.9146,
+    "1Y %": -10.8013,
+    "From 52W High %": -12.0307,
+    "20EMA Slope %": 0.2998,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 458647437312.0,
-    "Trailing P/E": 22.9191,
-    "Forward P/E": 18.6751,
-    "Price / book": 4.246,
+    "Market cap": 480557826048.0,
+    "Trailing P/E": 24.0139,
+    "Forward P/E": 19.5672,
+    "Price / book": 4.4488,
     "Return on equity (%)": 19.61,
     "Profit margin (%)": 11.63,
     "Operating margin (%)": 15.03,
     "Debt / equity": 29.582,
-    "Dividend yield (%)": 252.0
+    "Dividend yield (%)": 256.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 27.04,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.8, above the neutral 50 level.",
-    "1-month price return is +0.16% based on the dashboard data.",
-    "3-month price return is +7.30% based on the dashboard data.",
-    "6-month price return is +9.88% based on the dashboard data.",
+    "1-month price return is +2.54% based on the dashboard data.",
+    "3-month price return is +5.86% based on the dashboard data.",
+    "6-month price return is +11.91% based on the dashboard data.",
     "Latest available quarterly revenue is +22.7% year-on-year.",
     "Latest available quarterly net income is +27.0% year-on-year."
   ],
   "risks": [
-    "1-year price return is -11.64% based on the dashboard data."
+    "RSI(14) is 48.8, below the neutral 50 level.",
+    "1-year price return is -10.80% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

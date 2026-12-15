@@ -1,0 +1,170 @@
+{
+  "symbol": "CEMPRO",
+  "companyName": "Cemindia Projects Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-15T07:54:33+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "CEMPRO.NS",
+  "price": 1290.8,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 29.945,
+    "20 EMA": 1292.4484,
+    "50 EMA": 1283.9483,
+    "200 EMA": 1139.2219,
+    "1M %": -1.8254,
+    "3M %": 6.934,
+    "6M %": 9.5291,
+    "1Y %": 57.0704,
+    "From 52W High %": -21.2735,
+    "20EMA Slope %": -1.4064,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 238163820544.0,
+    "Trailing P/E": 35.5268,
+    "Forward P/E": 23.2853,
+    "Price / book": 8.4714,
+    "Return on equity (%)": 26.729999999999997,
+    "Profit margin (%)": 5.800000000000001,
+    "Operating margin (%)": 8.92,
+    "Debt / equity": 35.173,
+    "Dividend yield (%)": 23.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 21952100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 23154800000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 29734900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 27209200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 27486500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 1634800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1792100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3190500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2319200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2255800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1372300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1108900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2421700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1408300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1305900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 9925300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 10012300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9213200000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3647500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4746900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2403300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 25.21,
+  "netIncomeYoYGrowthPct": -4.84,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "3-month price return is +6.93% based on the dashboard data.",
+    "6-month price return is +9.53% based on the dashboard data.",
+    "1-year price return is +57.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 29.9, below the neutral 50 level.",
+    "1-month price return is -1.83% based on the dashboard data.",
+    "Latest available quarterly net income is -4.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CEMPRO company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CEMPRO concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CEMPRO+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CEMPRO financials on Screener",
+      "url": "https://www.screener.in/company/CEMPRO/"
+    }
+  ]
+}

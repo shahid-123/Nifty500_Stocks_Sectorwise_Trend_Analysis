@@ -1,0 +1,178 @@
+{
+  "symbol": "ASIANPAINT",
+  "companyName": "Asian Paints Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-15T07:55:57+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "ASIANPAINT.NS",
+  "price": 2619.3999,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.7205,
+    "20 EMA": 2570.0395,
+    "50 EMA": 2524.509,
+    "200 EMA": 2524.0358,
+    "1M %": 2.7216,
+    "3M %": 9.2722,
+    "6M %": -3.3194,
+    "1Y %": -4.7417,
+    "From 52W High %": -9.5594,
+    "20EMA Slope %": 0.8347,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 2512614850560.0,
+    "Trailing P/E": 51.952,
+    "Forward P/E": 43.3594,
+    "Price / book": 11.5593,
+    "Return on equity (%)": 23.02,
+    "Profit margin (%)": 12.53,
+    "Operating margin (%)": 15.709999999999999,
+    "Debt / equity": 20.508,
+    "Dividend yield (%)": 109.00000000000001
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 85137000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 88497200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 92284600000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 105214400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 99538900000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 11984500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14678900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14766300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 18645700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 12434000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 9935900000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10598700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11721200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15392500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 10676300000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 22902900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 35570900000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 39289300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 45957000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 4446500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5990400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6728300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2596600000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 16.92,
+  "netIncomeYoYGrowthPct": 7.45,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +2.72% based on the dashboard data.",
+    "3-month price return is +9.27% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.9% year-on-year.",
+    "Latest available quarterly net income is +7.5% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.7, below the neutral 50 level.",
+    "6-month price return is -3.32% based on the dashboard data.",
+    "1-year price return is -4.74% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ASIANPAINT company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ASIANPAINT concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ASIANPAINT+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ASIANPAINT financials on Screener",
+      "url": "https://www.screener.in/company/ASIANPAINT/"
+    }
+  ]
+}

@@ -2,34 +2,34 @@
   "symbol": "BSE",
   "companyName": "BSE Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-12T03:38:33+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:54:17+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "BSE.NS",
-  "price": 4039.0,
+  "price": 4076.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.7217,
-    "20 EMA": 3939.7703,
-    "50 EMA": 3736.7112,
-    "200 EMA": 3427.3655,
-    "1M %": 5.8272,
-    "3M %": 22.1718,
-    "6M %": 3.0574,
-    "1Y %": 56.8595,
-    "From 52W High %": -8.0317,
-    "20EMA Slope %": 2.3283,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 65.1095,
+    "20 EMA": 3979.5107,
+    "50 EMA": 3777.0286,
+    "200 EMA": 3447.047,
+    "1M %": 3.5122,
+    "3M %": 23.142,
+    "6M %": -0.9516,
+    "1Y %": 54.2806,
+    "From 52W High %": -7.1892,
+    "20EMA Slope %": 1.7821,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 1659037286400.0,
-    "Trailing P/E": 54.5977,
-    "Forward P/E": 42.1708,
-    "Price / book": 18.2227,
+    "Market cap": 1654976020480.0,
+    "Trailing P/E": 54.464,
+    "Forward P/E": 42.0676,
+    "Price / book": 18.1781,
     "Return on equity (%)": 38.67,
     "Profit margin (%)": 49.75,
     "Operating margin (%)": 78.53,
     "Debt / equity": 0.0,
-    "Dividend yield (%)": 25.0
+    "Dividend yield (%)": 24.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,16 +143,15 @@
   "netIncomeYoYGrowthPct": 44.9,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.7, above the neutral 50 level.",
-    "1-month price return is +5.83% based on the dashboard data.",
-    "3-month price return is +22.17% based on the dashboard data.",
-    "6-month price return is +3.06% based on the dashboard data.",
-    "1-year price return is +56.86% based on the dashboard data.",
+    "RSI(14) is 65.1, above the neutral 50 level.",
+    "1-month price return is +3.51% based on the dashboard data.",
+    "3-month price return is +23.14% based on the dashboard data.",
+    "1-year price return is +54.28% based on the dashboard data.",
     "Latest available quarterly revenue is +34.1% year-on-year.",
     "Latest available quarterly net income is +44.9% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "6-month price return is -0.95% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

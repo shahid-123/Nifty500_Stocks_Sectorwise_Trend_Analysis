@@ -1,0 +1,170 @@
+{
+  "symbol": "AZAD",
+  "companyName": "Azad Engineering Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-15T07:53:45+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "AZAD.NS",
+  "price": 2720.8,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 89.9366,
+    "20 EMA": 2588.0891,
+    "50 EMA": 2579.7998,
+    "200 EMA": 2344.3346,
+    "1M %": 10.7863,
+    "3M %": 0.5878,
+    "6M %": 28.2187,
+    "1Y %": 69.9544,
+    "From 52W High %": -11.1605,
+    "20EMA Slope %": 3.2402,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 175714009088.0,
+    "Trailing P/E": 127.3783,
+    "Forward P/E": 79.0088,
+    "Price / book": 10.9883,
+    "Return on equity (%)": 8.95,
+    "Profit margin (%)": 20.05,
+    "Operating margin (%)": 27.500000000000004,
+    "Debt / equity": 36.236,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 1370920000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1587190000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1615390000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1725990000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1909350000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 390880000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 479760000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 445170000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 457390000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 497650000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 297170000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 345130000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 359850000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 357450000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 308750000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 2633650000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4743230000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5781150000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 408330000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 245920000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 115570000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 39.28,
+  "netIncomeYoYGrowthPct": 3.9,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +10.79% based on the dashboard data.",
+    "3-month price return is +0.59% based on the dashboard data.",
+    "6-month price return is +28.22% based on the dashboard data.",
+    "1-year price return is +69.95% based on the dashboard data.",
+    "Latest available quarterly revenue is +39.3% year-on-year.",
+    "Latest available quarterly net income is +3.9% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 89.9, indicating an extended/overbought momentum reading."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "AZAD company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "AZAD concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=AZAD+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "AZAD financials on Screener",
+      "url": "https://www.screener.in/company/AZAD/"
+    }
+  ]
+}

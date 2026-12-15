@@ -2,34 +2,34 @@
   "symbol": "ABDL",
   "companyName": "Allied Blenders and Distillers Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-12T03:38:01+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:53:59+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "ABDL.NS",
-  "price": 829.55,
+  "price": 803.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.5613,
-    "20 EMA": 824.275,
-    "50 EMA": 766.6862,
-    "200 EMA": 647.7174,
-    "1M %": 15.3595,
-    "3M %": 35.6693,
-    "6M %": 46.3587,
-    "1Y %": 35.7561,
-    "From 52W High %": -7.6328,
-    "20EMA Slope %": 2.1807,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 48.9045,
+    "20 EMA": 821.4979,
+    "50 EMA": 772.0268,
+    "200 EMA": 652.6341,
+    "1M %": 5.9786,
+    "3M %": 27.1374,
+    "6M %": 29.0042,
+    "1Y %": 29.3648,
+    "From 52W High %": -10.589,
+    "20EMA Slope %": -0.0548,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 229390286848.0,
-    "Trailing P/E": 100.5024,
-    "Forward P/E": 53.0176,
-    "Price / book": 13.9575,
+    "Market cap": 224579289088.0,
+    "Trailing P/E": 98.3946,
+    "Forward P/E": 51.9056,
+    "Price / book": 13.6648,
     "Return on equity (%)": 13.320000000000002,
     "Profit margin (%)": 5.52,
     "Operating margin (%)": 11.450000000000001,
     "Debt / equity": 84.092,
-    "Dividend yield (%)": 65.0
+    "Dividend yield (%)": 66.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 26.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.6, above the neutral 50 level.",
-    "1-month price return is +15.36% based on the dashboard data.",
-    "3-month price return is +35.67% based on the dashboard data.",
-    "6-month price return is +46.36% based on the dashboard data.",
-    "1-year price return is +35.76% based on the dashboard data.",
+    "1-month price return is +5.98% based on the dashboard data.",
+    "3-month price return is +27.14% based on the dashboard data.",
+    "6-month price return is +29.00% based on the dashboard data.",
+    "1-year price return is +29.36% based on the dashboard data.",
     "Latest available quarterly revenue is +24.4% year-on-year.",
     "Latest available quarterly net income is +26.4% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 48.9, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

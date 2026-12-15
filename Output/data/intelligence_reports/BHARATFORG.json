@@ -1,0 +1,178 @@
+{
+  "symbol": "BHARATFORG",
+  "companyName": "Bharat Forge Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-15T07:54:55+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "BHARATFORG.NS",
+  "price": 1976.4,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 72.7256,
+    "20 EMA": 1846.9162,
+    "50 EMA": 1838.9873,
+    "200 EMA": 1832.9242,
+    "1M %": 12.9049,
+    "3M %": 5.2845,
+    "6M %": -1.8858,
+    "1Y %": 40.3481,
+    "From 52W High %": -12.7494,
+    "20EMA Slope %": 2.6112,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 965515476992.0,
+    "Trailing P/E": 138.3613,
+    "Forward P/E": 43.5388,
+    "Price / book": 8.2101,
+    "Return on equity (%)": 6.68,
+    "Profit margin (%)": 3.7199999999999998,
+    "Operating margin (%)": 10.66,
+    "Debt / equity": 68.151,
+    "Dividend yield (%)": 44.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 40319270000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 43429340000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 45280430000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 46399410000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 48699660000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4847660000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5010590000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5231180000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4461760000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4979090000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 2991990000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2642140000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2325650000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -897270000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2758650000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 66982590000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 66583670000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 73086150000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 78276920000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 5943630000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 7778280000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8478850000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 26790770000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 20.79,
+  "netIncomeYoYGrowthPct": -7.8,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +12.90% based on the dashboard data.",
+    "3-month price return is +5.28% based on the dashboard data.",
+    "1-year price return is +40.35% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 72.7, indicating an extended/overbought momentum reading.",
+    "6-month price return is -1.89% based on the dashboard data.",
+    "Latest available quarterly net income is -7.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BHARATFORG company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BHARATFORG concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BHARATFORG+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BHARATFORG financials on Screener",
+      "url": "https://www.screener.in/company/BHARATFORG/"
+    }
+  ]
+}

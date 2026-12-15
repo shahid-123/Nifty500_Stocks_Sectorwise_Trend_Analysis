@@ -2,34 +2,34 @@
   "symbol": "M&M",
   "companyName": "Mahindra & Mahindra Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-12T03:39:46+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:55:18+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "M&M.NS",
-  "price": 3406.0,
+  "price": 3534.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 39.2259,
-    "20 EMA": 3365.4708,
-    "50 EMA": 3246.6329,
-    "200 EMA": 3197.8588,
-    "1M %": 3.507,
-    "3M %": 9.0339,
-    "6M %": 16.5713,
-    "1Y %": -5.1854,
-    "From 52W High %": -9.4843,
-    "20EMA Slope %": 0.414,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 52.5275,
+    "20 EMA": 3404.2249,
+    "50 EMA": 3276.8502,
+    "200 EMA": 3207.181,
+    "1M %": 6.0396,
+    "3M %": 16.6628,
+    "6M %": 13.9462,
+    "1Y %": -1.014,
+    "From 52W High %": -6.0747,
+    "20EMA Slope %": 1.2951,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 4178652692480.0,
-    "Trailing P/E": 19.9598,
-    "Forward P/E": 22.6299,
-    "Price / book": 3.9731,
+    "Market cap": 4241332371456.0,
+    "Trailing P/E": 20.2592,
+    "Forward P/E": 22.9693,
+    "Price / book": 4.0327,
     "Return on equity (%)": 20.07,
     "Profit margin (%)": 8.559999999999999,
     "Operating margin (%)": 16.81,
     "Debt / equity": 133.325,
-    "Dividend yield (%)": 97.0
+    "Dividend yield (%)": 94.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 12.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.51% based on the dashboard data.",
-    "3-month price return is +9.03% based on the dashboard data.",
-    "6-month price return is +16.57% based on the dashboard data.",
+    "RSI(14) is 52.5, above the neutral 50 level.",
+    "1-month price return is +6.04% based on the dashboard data.",
+    "3-month price return is +16.66% based on the dashboard data.",
+    "6-month price return is +13.95% based on the dashboard data.",
     "Latest available quarterly revenue is +26.6% year-on-year.",
     "Latest available quarterly net income is +12.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 39.2, below the neutral 50 level.",
-    "1-year price return is -5.19% based on the dashboard data."
+    "1-year price return is -1.01% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

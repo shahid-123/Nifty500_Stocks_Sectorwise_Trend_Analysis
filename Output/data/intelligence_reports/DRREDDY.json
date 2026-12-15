@@ -2,34 +2,34 @@
   "symbol": "DRREDDY",
   "companyName": "Dr. Reddy's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-12T03:39:12+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:55:16+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "DRREDDY.NS",
-  "price": 1417.0,
+  "price": 1375.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 53.2551,
-    "20 EMA": 1392.557,
-    "50 EMA": 1338.4005,
-    "200 EMA": 1270.515,
-    "1M %": 2.3105,
-    "3M %": 23.972,
-    "6M %": 12.1323,
-    "1Y %": 14.0059,
-    "From 52W High %": -2.0597,
-    "20EMA Slope %": 1.6314,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 45.7627,
+    "20 EMA": 1386.8692,
+    "50 EMA": 1342.0273,
+    "200 EMA": 1273.4669,
+    "1M %": -0.3261,
+    "3M %": 20.131,
+    "6M %": 8.1847,
+    "1Y %": 8.0918,
+    "From 52W High %": -4.9281,
+    "20EMA Slope %": 0.1857,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 1140324302848.0,
-    "Trailing P/E": 40.4435,
-    "Forward P/E": 23.1044,
-    "Price / book": 2.9506,
+    "Market cap": 1148327821312.0,
+    "Trailing P/E": 41.0063,
+    "Forward P/E": 23.2666,
+    "Price / book": 2.9714,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 8.48,
     "Operating margin (%)": 9.11,
     "Debt / equity": 18.565,
-    "Dividend yield (%)": 56.00000000000001
+    "Dividend yield (%)": 57.99999999999999
   },
   "quarterly": {
     "Revenue": [
@@ -214,13 +214,13 @@
   "netIncomeYoYGrowthPct": -35.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 53.3, above the neutral 50 level.",
-    "1-month price return is +2.31% based on the dashboard data.",
-    "3-month price return is +23.97% based on the dashboard data.",
-    "6-month price return is +12.13% based on the dashboard data.",
-    "1-year price return is +14.01% based on the dashboard data."
+    "3-month price return is +20.13% based on the dashboard data.",
+    "6-month price return is +8.18% based on the dashboard data.",
+    "1-year price return is +8.09% based on the dashboard data."
   ],
   "risks": [
+    "RSI(14) is 45.8, below the neutral 50 level.",
+    "1-month price return is -0.33% based on the dashboard data.",
     "Latest available quarterly revenue is -1.5% year-on-year.",
     "Latest available quarterly net income is -35.6% year-on-year."
   ],

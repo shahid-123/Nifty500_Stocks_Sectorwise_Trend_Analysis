@@ -2,34 +2,34 @@
   "symbol": "PNB",
   "companyName": "Punjab National Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-12T03:38:11+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:54:01+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "PNB.NS",
-  "price": 151.18,
+  "price": 145.26,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.0711,
-    "20 EMA": 146.3204,
-    "50 EMA": 135.9441,
-    "200 EMA": 119.9674,
-    "1M %": 14.383,
-    "3M %": 29.3795,
-    "6M %": 45.1675,
-    "1Y %": 32.7894,
-    "From 52W High %": -2.6717,
-    "20EMA Slope %": 2.2379,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 44.4919,
+    "20 EMA": 146.4571,
+    "50 EMA": 137.1897,
+    "200 EMA": 120.7667,
+    "1M %": 1.7156,
+    "3M %": 26.6434,
+    "6M %": 34.5498,
+    "1Y %": 25.8918,
+    "From 52W High %": -6.483,
+    "20EMA Slope %": 1.0069,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 1734859685888.0,
-    "Trailing P/E": 7.6045,
-    "Forward P/E": 8.1633,
-    "Price / book": 1.0781,
+    "Market cap": 1668430430208.0,
+    "Trailing P/E": 7.3133,
+    "Forward P/E": 7.8507,
+    "Price / book": 1.0368,
     "Return on equity (%)": 15.06,
     "Profit margin (%)": 38.78,
     "Operating margin (%)": 47.79,
     "Debt / equity": null,
-    "Dividend yield (%)": 198.0
+    "Dividend yield (%)": 206.99999999999997
   },
   "quarterly": {
     "Revenue": [
@@ -130,14 +130,14 @@
   "netIncomeYoYGrowthPct": 178.24,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.38% based on the dashboard data.",
-    "3-month price return is +29.38% based on the dashboard data.",
-    "6-month price return is +45.17% based on the dashboard data.",
-    "1-year price return is +32.79% based on the dashboard data.",
+    "1-month price return is +1.72% based on the dashboard data.",
+    "3-month price return is +26.64% based on the dashboard data.",
+    "6-month price return is +34.55% based on the dashboard data.",
+    "1-year price return is +25.89% based on the dashboard data.",
     "Latest available quarterly net income is +178.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.1, below the neutral 50 level.",
+    "RSI(14) is 44.5, below the neutral 50 level.",
     "Latest available quarterly revenue is -5.2% year-on-year."
   ],
   "dataNotes": [

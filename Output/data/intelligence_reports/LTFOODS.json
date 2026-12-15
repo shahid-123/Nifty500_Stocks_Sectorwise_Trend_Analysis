@@ -1,0 +1,171 @@
+{
+  "symbol": "LTFOODS",
+  "companyName": "LT Foods Limited",
+  "sector": "Consumer Defensive",
+  "generatedAt": "2026-12-15T07:55:37+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "LTFOODS.NS",
+  "price": 425.05,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 51.8039,
+    "20 EMA": 414.4787,
+    "50 EMA": 413.7921,
+    "200 EMA": 408.1689,
+    "1M %": 0.0824,
+    "3M %": 1.1898,
+    "6M %": 11.7388,
+    "1Y %": 11.3095,
+    "From 52W High %": -7.1765,
+    "20EMA Slope %": 0.4252,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 147530416128.0,
+    "Trailing P/E": 22.467,
+    "Forward P/E": 14.0215,
+    "Price / book": 3.0099,
+    "Return on equity (%)": 14.45,
+    "Profit margin (%)": 5.42,
+    "Operating margin (%)": 8.28,
+    "Debt / equity": 36.657,
+    "Dividend yield (%)": 96.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 24639167000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 28092011000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 29067035000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 31518314000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 32341434000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 2130610000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2514544000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1997055000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2798158000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2624850000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1685046000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1573521000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1356739000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1834458000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1801989000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 12610389000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 16100461000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17977911000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 1426310000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2329485000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13152137000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 31.26,
+  "netIncomeYoYGrowthPct": 6.94,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 51.8, above the neutral 50 level.",
+    "1-month price return is +0.08% based on the dashboard data.",
+    "3-month price return is +1.19% based on the dashboard data.",
+    "6-month price return is +11.74% based on the dashboard data.",
+    "1-year price return is +11.31% based on the dashboard data.",
+    "Latest available quarterly revenue is +31.3% year-on-year.",
+    "Latest available quarterly net income is +6.9% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "LTFOODS company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "LTFOODS concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=LTFOODS+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "LTFOODS financials on Screener",
+      "url": "https://www.screener.in/company/LTFOODS/"
+    }
+  ]
+}

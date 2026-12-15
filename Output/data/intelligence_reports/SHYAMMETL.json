@@ -2,34 +2,34 @@
   "symbol": "SHYAMMETL",
   "companyName": "Shyam Metalics and Energy Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-12T03:37:59+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:53:42+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "SHYAMMETL.NS",
-  "price": 1347.7,
+  "price": 1299.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.7107,
-    "20 EMA": 1321.7444,
-    "50 EMA": 1244.8542,
-    "200 EMA": 1061.4255,
-    "1M %": 2.0598,
-    "3M %": 24.0862,
-    "6M %": 39.7158,
-    "1Y %": 71.4874,
-    "From 52W High %": -3.0571,
-    "20EMA Slope %": 1.6825,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 51.4476,
+    "20 EMA": 1324.3127,
+    "50 EMA": 1254.7873,
+    "200 EMA": 1069.4576,
+    "1M %": -1.2463,
+    "3M %": 23.703,
+    "6M %": 34.58,
+    "1Y %": 61.308,
+    "From 52W High %": -6.5242,
+    "20EMA Slope %": 0.7233,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 377768968192.0,
-    "Trailing P/E": 27.5086,
-    "Forward P/E": 16.3189,
-    "Price / book": 2.9529,
+    "Market cap": 361817473024.0,
+    "Trailing P/E": 26.347,
+    "Forward P/E": 15.6298,
+    "Price / book": 2.8282,
     "Return on equity (%)": 10.94,
     "Profit margin (%)": 6.43,
     "Operating margin (%)": 10.25,
     "Debt / equity": 10.28,
-    "Dividend yield (%)": 33.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,16 +143,15 @@
   "netIncomeYoYGrowthPct": 88.47,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.7, above the neutral 50 level.",
-    "1-month price return is +2.06% based on the dashboard data.",
-    "3-month price return is +24.09% based on the dashboard data.",
-    "6-month price return is +39.72% based on the dashboard data.",
-    "1-year price return is +71.49% based on the dashboard data.",
+    "RSI(14) is 51.4, above the neutral 50 level.",
+    "3-month price return is +23.70% based on the dashboard data.",
+    "6-month price return is +34.58% based on the dashboard data.",
+    "1-year price return is +61.31% based on the dashboard data.",
     "Latest available quarterly revenue is +33.4% year-on-year.",
     "Latest available quarterly net income is +88.5% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "1-month price return is -1.25% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

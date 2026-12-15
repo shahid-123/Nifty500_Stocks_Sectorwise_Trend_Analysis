@@ -2,34 +2,34 @@
   "symbol": "HDFCAMC",
   "companyName": "HDFC Asset Management Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-12T03:39:42+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:55:38+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "HDFCAMC.NS",
-  "price": 2678.6001,
+  "price": 2702.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.7349,
-    "20 EMA": 2624.0976,
-    "50 EMA": 2555.4215,
-    "200 EMA": 2531.3361,
-    "1M %": 2.2523,
-    "3M %": 10.0583,
-    "6M %": 9.4289,
-    "1Y %": 4.8972,
-    "From 52W High %": -4.4145,
-    "20EMA Slope %": 0.461,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 52.995,
+    "20 EMA": 2647.6747,
+    "50 EMA": 2573.4301,
+    "200 EMA": 2536.7484,
+    "1M %": 1.4908,
+    "3M %": 12.1918,
+    "6M %": 3.0424,
+    "1Y %": 5.9384,
+    "From 52W High %": -3.5545,
+    "20EMA Slope %": 1.3063,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 1151478136832.0,
-    "Trailing P/E": 38.7421,
-    "Forward P/E": 31.1185,
-    "Price / book": 13.3482,
+    "Market cap": 1159419396096.0,
+    "Trailing P/E": 39.0092,
+    "Forward P/E": 31.3331,
+    "Price / book": 13.4402,
     "Return on equity (%)": 36.41,
     "Profit margin (%)": 60.760000000000005,
     "Operating margin (%)": 80.14,
     "Debt / equity": null,
-    "Dividend yield (%)": 200.99999999999997
+    "Dividend yield (%)": 196.0
   },
   "quarterly": {
     "Revenue": [
@@ -122,15 +122,16 @@
   "netIncomeYoYGrowthPct": 0.16,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.25% based on the dashboard data.",
-    "3-month price return is +10.06% based on the dashboard data.",
-    "6-month price return is +9.43% based on the dashboard data.",
-    "1-year price return is +4.90% based on the dashboard data.",
+    "RSI(14) is 53.0, above the neutral 50 level.",
+    "1-month price return is +1.49% based on the dashboard data.",
+    "3-month price return is +12.19% based on the dashboard data.",
+    "6-month price return is +3.04% based on the dashboard data.",
+    "1-year price return is +5.94% based on the dashboard data.",
     "Latest available quarterly revenue is +20.9% year-on-year.",
     "Latest available quarterly net income is +0.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.7, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

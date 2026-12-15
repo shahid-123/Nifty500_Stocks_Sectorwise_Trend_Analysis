@@ -1,0 +1,178 @@
+{
+  "symbol": "COHANCE",
+  "companyName": "Cohance Lifesciences Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-15T07:54:28+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "COHANCE.NS",
+  "price": 540.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 64.5263,
+    "20 EMA": 519.8603,
+    "50 EMA": 489.0119,
+    "200 EMA": 486.8586,
+    "1M %": 17.7497,
+    "3M %": 27.4788,
+    "6M %": 26.4637,
+    "1Y %": 1.8292,
+    "From 52W High %": -5.7838,
+    "20EMA Slope %": 4.9917,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 206712045568.0,
+    "Trailing P/E": 453.9916,
+    "Forward P/E": 60.8875,
+    "Price / book": 5.2545,
+    "Return on equity (%)": -0.13999999999999999,
+    "Profit margin (%)": 2.3,
+    "Operating margin (%)": 1.66,
+    "Debt / equity": 11.247,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5555700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5445500000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6191200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4222600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4766500000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 769300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 484100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 474500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -483800000.0
+      },
+      {
+        "period": "2026-09",
+        "value": -147900000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 740800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 367200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 195500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": -241200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 152200000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 4859300000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4507700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4004900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4484100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 966500000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 825700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 491400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 986300000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": -14.21,
+  "netIncomeYoYGrowthPct": -79.45,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 64.5, above the neutral 50 level.",
+    "1-month price return is +17.75% based on the dashboard data.",
+    "3-month price return is +27.48% based on the dashboard data.",
+    "6-month price return is +26.46% based on the dashboard data.",
+    "1-year price return is +1.83% based on the dashboard data."
+  ],
+  "risks": [
+    "Latest available quarterly revenue is -14.2% year-on-year.",
+    "Latest available quarterly net income is -79.5% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "COHANCE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "COHANCE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=COHANCE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "COHANCE financials on Screener",
+      "url": "https://www.screener.in/company/COHANCE/"
+    }
+  ]
+}

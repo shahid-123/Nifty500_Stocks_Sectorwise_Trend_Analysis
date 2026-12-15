@@ -2,34 +2,34 @@
   "symbol": "SAGILITY",
   "companyName": "Sagility Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-10T01:05:41+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-15T07:55:59+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "SAGILITY.NS",
-  "price": 46.89,
+  "price": 44.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.1509,
-    "20 EMA": 45.182,
-    "50 EMA": 44.6153,
-    "200 EMA": 43.7811,
-    "1M %": 7.8923,
-    "3M %": 2.9497,
-    "6M %": 20.9122,
-    "1Y %": -1.8814,
-    "From 52W High %": -12.415,
-    "20EMA Slope %": 0.4844,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 44.6478,
+    "20 EMA": 45.085,
+    "50 EMA": 44.6832,
+    "200 EMA": 43.8414,
+    "1M %": 1.892,
+    "3M %": -1.6433,
+    "6M %": 12.3834,
+    "1Y %": -11.6483,
+    "From 52W High %": -16.5056,
+    "20EMA Slope %": -0.2146,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 219694759936.0,
-    "Trailing P/E": 21.3318,
-    "Forward P/E": 15.3616,
-    "Price / book": 2.1378,
+    "Market cap": 209114939392.0,
+    "Trailing P/E": 20.3045,
+    "Forward P/E": 14.6218,
+    "Price / book": 2.0349,
     "Return on equity (%)": 10.74,
     "Profit margin (%)": 12.85,
     "Operating margin (%)": 18.09,
     "Debt / equity": 8.819,
-    "Dividend yield (%)": 64.0
+    "Dividend yield (%)": 68.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 91.31,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.2, above the neutral 50 level.",
-    "1-month price return is +7.89% based on the dashboard data.",
-    "3-month price return is +2.95% based on the dashboard data.",
-    "6-month price return is +20.91% based on the dashboard data.",
+    "1-month price return is +1.89% based on the dashboard data.",
+    "6-month price return is +12.38% based on the dashboard data.",
     "Latest available quarterly revenue is +32.0% year-on-year.",
     "Latest available quarterly net income is +91.3% year-on-year."
   ],
   "risks": [
-    "1-year price return is -1.88% based on the dashboard data."
+    "RSI(14) is 44.6, below the neutral 50 level.",
+    "3-month price return is -1.64% based on the dashboard data.",
+    "1-year price return is -11.65% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

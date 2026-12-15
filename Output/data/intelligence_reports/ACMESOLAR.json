@@ -1,0 +1,170 @@
+{
+  "symbol": "ACMESOLAR",
+  "companyName": "ACME Solar Holdings Limited",
+  "sector": "Utilities",
+  "generatedAt": "2026-12-15T07:53:52+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "ACMESOLAR.NS",
+  "price": 415.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 49.4949,
+    "20 EMA": 410.4304,
+    "50 EMA": 410.043,
+    "200 EMA": 364.4487,
+    "1M %": 0.3741,
+    "3M %": -1.0704,
+    "6M %": 19.7696,
+    "1Y %": 80.538,
+    "From 52W High %": -9.3208,
+    "20EMA Slope %": -0.375,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 293494128640.0,
+    "Trailing P/E": 35.9256,
+    "Forward P/E": 15.9686,
+    "Price / book": 3.3325,
+    "Return on equity (%)": 11.5,
+    "Profit margin (%)": 27.13,
+    "Operating margin (%)": 68.72,
+    "Debt / equity": 330.058,
+    "Dividend yield (%)": 5.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 5109840000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4966220000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5477680000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8574780000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8870110000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 3502610000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3242970000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3560430000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5794620000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5811560000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1308300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1137140000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1393170000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2353300000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2683990000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 109757290000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 198962940000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 275964390000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 12280990000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13394440000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 43840750000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 73.59,
+  "netIncomeYoYGrowthPct": 105.15,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +0.37% based on the dashboard data.",
+    "6-month price return is +19.77% based on the dashboard data.",
+    "1-year price return is +80.54% based on the dashboard data.",
+    "Latest available quarterly revenue is +73.6% year-on-year.",
+    "Latest available quarterly net income is +105.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 49.5, below the neutral 50 level.",
+    "3-month price return is -1.07% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ACMESOLAR company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ACMESOLAR concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ACMESOLAR+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ACMESOLAR financials on Screener",
+      "url": "https://www.screener.in/company/ACMESOLAR/"
+    }
+  ]
+}

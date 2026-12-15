@@ -1,0 +1,170 @@
+{
+  "symbol": "ZENSARTECH",
+  "companyName": "Zensar Technologies Limited",
+  "sector": "Technology",
+  "generatedAt": "2026-12-15T07:55:04+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "ZENSARTECH.NS",
+  "price": 571.0,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 59.6939,
+    "20 EMA": 560.2513,
+    "50 EMA": 532.6411,
+    "200 EMA": 531.9911,
+    "1M %": 3.9032,
+    "3M %": 29.7138,
+    "6M %": 29.7109,
+    "1Y %": -19.7274,
+    "From 52W High %": -21.4727,
+    "20EMA Slope %": 3.0132,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 129695170560.0,
+    "Trailing P/E": 16.2632,
+    "Forward P/E": 14.9263,
+    "Price / book": 2.6773,
+    "Return on equity (%)": 17.150000000000002,
+    "Profit margin (%)": 13.13,
+    "Operating margin (%)": 14.000000000000002,
+    "Debt / equity": 1.325,
+    "Dividend yield (%)": 261.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 13850000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14307000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14504000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15083000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 15852000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1875000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2296000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2129000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1924000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2129000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1820000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1998000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2106000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1838000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1902000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 1252000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 793000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 645000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2708000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4163000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3905000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 14.45,
+  "netIncomeYoYGrowthPct": 4.51,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 59.7, above the neutral 50 level.",
+    "1-month price return is +3.90% based on the dashboard data.",
+    "3-month price return is +29.71% based on the dashboard data.",
+    "6-month price return is +29.71% based on the dashboard data.",
+    "Latest available quarterly revenue is +14.4% year-on-year.",
+    "Latest available quarterly net income is +4.5% year-on-year."
+  ],
+  "risks": [
+    "1-year price return is -19.73% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ZENSARTECH company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ZENSARTECH concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ZENSARTECH+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ZENSARTECH financials on Screener",
+      "url": "https://www.screener.in/company/ZENSARTECH/"
+    }
+  ]
+}

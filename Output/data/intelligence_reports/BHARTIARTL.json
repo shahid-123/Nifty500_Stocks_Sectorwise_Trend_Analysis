@@ -2,34 +2,34 @@
   "symbol": "BHARTIARTL",
   "companyName": "Bharti Airtel Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-10T01:05:52+00:00",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-15T07:55:44+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "BHARTIARTL.NS",
-  "price": 2033.8,
+  "price": 2019.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 34.6549,
-    "20 EMA": 2068.5148,
-    "50 EMA": 2009.0929,
-    "200 EMA": 1921.8018,
-    "1M %": -3.4833,
-    "3M %": 10.2928,
-    "6M %": 13.5717,
-    "1Y %": -1.2848,
-    "From 52W High %": -5.9166,
-    "20EMA Slope %": -0.65,
-    "Latest local close date": "2026-12-08"
+    "RSI 14": 34.7678,
+    "20 EMA": 2049.2691,
+    "50 EMA": 2010.9991,
+    "200 EMA": 1926.5716,
+    "1M %": -4.1263,
+    "3M %": 10.3092,
+    "6M %": 11.0423,
+    "1Y %": -1.217,
+    "From 52W High %": -6.5967,
+    "20EMA Slope %": -0.9304,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 12671694929920.0,
-    "Trailing P/E": 40.3998,
-    "Forward P/E": 24.4559,
-    "Price / book": 8.0135,
+    "Market cap": 12604933144576.0,
+    "Trailing P/E": 39.7755,
+    "Forward P/E": 24.3271,
+    "Price / book": 7.9712,
     "Return on equity (%)": 21.39,
     "Profit margin (%)": 13.56,
     "Operating margin (%)": 32.74,
     "Debt / equity": 100.02,
-    "Dividend yield (%)": 117.0
+    "Dividend yield (%)": 119.0
   },
   "quarterly": {
     "Revenue": [
@@ -210,15 +210,15 @@
   "netIncomeYoYGrowthPct": 49.42,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +10.29% based on the dashboard data.",
-    "6-month price return is +13.57% based on the dashboard data.",
+    "3-month price return is +10.31% based on the dashboard data.",
+    "6-month price return is +11.04% based on the dashboard data.",
     "Latest available quarterly revenue is +23.1% year-on-year.",
     "Latest available quarterly net income is +49.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 34.7, below the neutral 50 level.",
-    "1-month price return is -3.48% based on the dashboard data.",
-    "1-year price return is -1.28% based on the dashboard data."
+    "RSI(14) is 34.8, below the neutral 50 level.",
+    "1-month price return is -4.13% based on the dashboard data.",
+    "1-year price return is -1.22% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

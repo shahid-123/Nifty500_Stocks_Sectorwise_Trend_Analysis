@@ -1,0 +1,162 @@
+{
+  "symbol": "ENRIN",
+  "companyName": "Siemens Energy India Limited",
+  "sector": "Industrials",
+  "generatedAt": "2026-12-15T07:55:26+00:00",
+  "dataAsOf": "2026-12-15",
+  "yahooTicker": "ENRIN.NS",
+  "price": 3403.6001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 77.0729,
+    "20 EMA": 3258.5795,
+    "50 EMA": 3164.7589,
+    "200 EMA": 3154.3836,
+    "1M %": 8.8838,
+    "3M %": 12.3783,
+    "6M %": -4.1482,
+    "1Y %": 15.7352,
+    "From 52W High %": -12.0994,
+    "20EMA Slope %": 2.9651,
+    "Latest local close date": "2026-12-15"
+  },
+  "valuation": {
+    "Market cap": 1211842428928.0,
+    "Trailing P/E": 68.0444,
+    "Forward P/E": 46.2669,
+    "Price / book": 20.2893,
+    "Return on equity (%)": 34.4,
+    "Profit margin (%)": 17.39,
+    "Operating margin (%)": 21.66,
+    "Debt / equity": 4.621,
+    "Dividend yield (%)": 12.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 17846000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 26015000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 19109000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 23941000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 24856000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4763000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": -1500000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5591000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6743000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8016000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 2627000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 3596000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3129000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3746000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4409000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-09",
+        "value": 1476000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2157000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-09",
+        "value": 1322000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2718000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 39.28,
+  "netIncomeYoYGrowthPct": 67.83,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +8.88% based on the dashboard data.",
+    "3-month price return is +12.38% based on the dashboard data.",
+    "1-year price return is +15.74% based on the dashboard data.",
+    "Latest available quarterly revenue is +39.3% year-on-year.",
+    "Latest available quarterly net income is +67.8% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 77.1, indicating an extended/overbought momentum reading.",
+    "6-month price return is -4.15% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ENRIN company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ENRIN concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ENRIN+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ENRIN financials on Screener",
+      "url": "https://www.screener.in/company/ENRIN/"
+    }
+  ]
+}

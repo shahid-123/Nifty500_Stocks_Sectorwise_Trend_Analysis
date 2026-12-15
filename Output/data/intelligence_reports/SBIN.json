@@ -2,34 +2,34 @@
   "symbol": "SBIN",
   "companyName": "State Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-12T03:39:11+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-15T07:55:02+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "SBIN.NS",
-  "price": 1130.5,
+  "price": 1125.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.0137,
-    "20 EMA": 1111.1411,
-    "50 EMA": 1066.4887,
-    "200 EMA": 1018.5573,
-    "1M %": 8.4933,
-    "3M %": 11.9639,
-    "6M %": 12.6838,
-    "1Y %": 19.9143,
-    "From 52W High %": -6.2651,
-    "20EMA Slope %": 1.0395,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 45.9401,
+    "20 EMA": 1116.164,
+    "50 EMA": 1073.7643,
+    "200 EMA": 1021.8799,
+    "1M %": 4.1667,
+    "3M %": 16.219,
+    "6M %": 10.2023,
+    "1Y %": 18.4056,
+    "From 52W High %": -6.7211,
+    "20EMA Slope %": 0.8606,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 10532134322176.0,
-    "Trailing P/E": 11.717,
-    "Forward P/E": 10.7119,
-    "Price / book": 1.5683,
+    "Market cap": 10380752453632.0,
+    "Trailing P/E": 11.479,
+    "Forward P/E": 10.5846,
+    "Price / book": 1.5457,
     "Return on equity (%)": 14.67,
     "Profit margin (%)": 23.04,
     "Operating margin (%)": 30.25,
     "Debt / equity": null,
-    "Dividend yield (%)": 153.0
+    "Dividend yield (%)": 154.0
   },
   "quarterly": {
     "Revenue": [
@@ -130,15 +130,15 @@
   "netIncomeYoYGrowthPct": 19.62,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.49% based on the dashboard data.",
-    "3-month price return is +11.96% based on the dashboard data.",
-    "6-month price return is +12.68% based on the dashboard data.",
-    "1-year price return is +19.91% based on the dashboard data.",
+    "1-month price return is +4.17% based on the dashboard data.",
+    "3-month price return is +16.22% based on the dashboard data.",
+    "6-month price return is +10.20% based on the dashboard data.",
+    "1-year price return is +18.41% based on the dashboard data.",
     "Latest available quarterly revenue is +4.6% year-on-year.",
     "Latest available quarterly net income is +19.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.0, below the neutral 50 level."
+    "RSI(14) is 45.9, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
