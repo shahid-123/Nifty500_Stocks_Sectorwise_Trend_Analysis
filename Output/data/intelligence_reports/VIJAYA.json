@@ -2,34 +2,34 @@
   "symbol": "VIJAYA",
   "companyName": "Vijaya Diagnostic Centre Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-15T07:53:47+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:51:40+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "VIJAYA.NS",
-  "price": 1584.5,
+  "price": 1574.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.1527,
-    "20 EMA": 1573.997,
-    "50 EMA": 1520.302,
-    "200 EMA": 1353.8075,
-    "1M %": 12.3679,
-    "3M %": 9.905,
-    "6M %": 23.6517,
-    "1Y %": 60.4265,
-    "From 52W High %": -3.3547,
-    "20EMA Slope %": 1.1728,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 48.1974,
+    "20 EMA": 1578.2019,
+    "50 EMA": 1524.2441,
+    "200 EMA": 1356.4783,
+    "1M %": 5.8756,
+    "3M %": 9.4973,
+    "6M %": 21.445,
+    "1Y %": 61.0996,
+    "From 52W High %": -3.9402,
+    "20EMA Slope %": 1.1777,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 163193339904.0,
-    "Trailing P/E": 80.2177,
-    "Forward P/E": 56.3207,
-    "Price / book": 15.4178,
+    "Market cap": 162410479616.0,
+    "Trailing P/E": 77.5553,
+    "Forward P/E": 56.0505,
+    "Price / book": 15.3438,
     "Return on equity (%)": 21.19,
     "Profit margin (%)": 22.36,
     "Operating margin (%)": 32.07,
     "Debt / equity": 48.116,
-    "Dividend yield (%)": 12.0
+    "Dividend yield (%)": 13.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 54.12,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.37% based on the dashboard data.",
-    "3-month price return is +9.90% based on the dashboard data.",
-    "6-month price return is +23.65% based on the dashboard data.",
-    "1-year price return is +60.43% based on the dashboard data.",
+    "1-month price return is +5.88% based on the dashboard data.",
+    "3-month price return is +9.50% based on the dashboard data.",
+    "6-month price return is +21.45% based on the dashboard data.",
+    "1-year price return is +61.10% based on the dashboard data.",
     "Latest available quarterly revenue is +35.8% year-on-year.",
     "Latest available quarterly net income is +54.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.2, below the neutral 50 level."
+    "RSI(14) is 48.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

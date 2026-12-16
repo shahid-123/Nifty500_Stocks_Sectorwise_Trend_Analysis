@@ -2,34 +2,34 @@
   "symbol": "MAHABANK",
   "companyName": "Bank of Maharashtra",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-15T07:53:28+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:51:43+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "MAHABANK.NS",
-  "price": 103.72,
+  "price": 93.43,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.0401,
-    "20 EMA": 99.2535,
-    "50 EMA": 92.6638,
-    "200 EMA": 81.1215,
-    "1M %": 13.108,
-    "3M %": 30.367,
-    "6M %": 16.3824,
-    "1Y %": 86.2414,
-    "From 52W High %": -3.2102,
-    "20EMA Slope %": 3.9684,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 48.8693,
+    "20 EMA": 98.7454,
+    "50 EMA": 92.7142,
+    "200 EMA": 81.2493,
+    "1M %": 1.5543,
+    "3M %": 16.4817,
+    "6M %": 5.9417,
+    "1Y %": 70.3765,
+    "From 52W High %": -12.8126,
+    "20EMA Slope %": 2.3907,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 797306585088.0,
-    "Trailing P/E": 9.9673,
-    "Forward P/E": 7.6785,
-    "Price / book": 2.1329,
+    "Market cap": 717545144320.0,
+    "Trailing P/E": 8.953,
+    "Forward P/E": 6.9104,
+    "Price / book": 1.9195,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 52.65,
     "Operating margin (%)": 55.85,
     "Debt / equity": null,
-    "Dividend yield (%)": 212.0
+    "Dividend yield (%)": 211.0
   },
   "quarterly": {
     "Revenue": [
@@ -122,16 +122,15 @@
   "netIncomeYoYGrowthPct": 42.02,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.0, above the neutral 50 level.",
-    "1-month price return is +13.11% based on the dashboard data.",
-    "3-month price return is +30.37% based on the dashboard data.",
-    "6-month price return is +16.38% based on the dashboard data.",
-    "1-year price return is +86.24% based on the dashboard data.",
+    "1-month price return is +1.55% based on the dashboard data.",
+    "3-month price return is +16.48% based on the dashboard data.",
+    "6-month price return is +5.94% based on the dashboard data.",
+    "1-year price return is +70.38% based on the dashboard data.",
     "Latest available quarterly revenue is +23.5% year-on-year.",
     "Latest available quarterly net income is +42.0% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 48.9, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

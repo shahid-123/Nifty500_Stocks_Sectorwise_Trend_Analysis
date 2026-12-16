@@ -2,23 +2,23 @@
   "symbol": "EMBASSY",
   "companyName": "Embassy Office Parks REIT",
   "sector": "Realty",
-  "generatedAt": "2026-12-15T07:55:51+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:53:37+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "EMBASSY.NS",
-  "price": 432.05,
+  "price": 429.87,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.1622,
-    "20 EMA": 424.9348,
-    "50 EMA": 423.2827,
-    "200 EMA": 417.7966,
-    "1M %": 1.9924,
-    "3M %": 0.0126,
-    "6M %": 3.7016,
-    "1Y %": 4.347,
-    "From 52W High %": -2.8887,
-    "20EMA Slope %": 0.9162,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 61.3503,
+    "20 EMA": 425.047,
+    "50 EMA": 423.38,
+    "200 EMA": 417.874,
+    "1M %": 2.35,
+    "3M %": -0.5147,
+    "6M %": 3.2096,
+    "1Y %": 3.0014,
+    "From 52W High %": -3.3787,
+    "20EMA Slope %": 0.7225,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
     "Market cap": 350644862976.0,
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 257.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.99% based on the dashboard data.",
-    "3-month price return is +0.01% based on the dashboard data.",
-    "6-month price return is +3.70% based on the dashboard data.",
-    "1-year price return is +4.35% based on the dashboard data.",
+    "RSI(14) is 61.4, above the neutral 50 level.",
+    "1-month price return is +2.35% based on the dashboard data.",
+    "6-month price return is +3.21% based on the dashboard data.",
+    "1-year price return is +3.00% based on the dashboard data.",
     "Latest available quarterly revenue is +15.8% year-on-year.",
     "Latest available quarterly net income is +257.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.2, indicating an extended/overbought momentum reading."
+    "3-month price return is -0.51% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

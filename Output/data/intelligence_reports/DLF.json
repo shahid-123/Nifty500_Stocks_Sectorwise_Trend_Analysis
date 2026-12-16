@@ -2,34 +2,34 @@
   "symbol": "DLF",
   "companyName": "DLF Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-15T07:54:07+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:52:01+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "DLF.NS",
-  "price": 805.85,
+  "price": 801.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.0725,
-    "20 EMA": 785.7258,
-    "50 EMA": 747.336,
-    "200 EMA": 683.715,
-    "1M %": 6.2076,
-    "3M %": 29.7979,
-    "6M %": 32.7964,
-    "1Y %": 16.9175,
-    "From 52W High %": -0.5123,
-    "20EMA Slope %": 0.9514,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 47.1963,
+    "20 EMA": 787.6358,
+    "50 EMA": 749.6377,
+    "200 EMA": 684.9333,
+    "1M %": 6.2339,
+    "3M %": 28.7412,
+    "6M %": 29.0111,
+    "1Y %": 17.3302,
+    "From 52W High %": -1.0429,
+    "20EMA Slope %": 1.0771,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 1996710215680.0,
-    "Trailing P/E": 43.7446,
-    "Forward P/E": 32.0013,
-    "Price / book": 4.3861,
+    "Market cap": 1984828538880.0,
+    "Trailing P/E": 43.4843,
+    "Forward P/E": 31.8109,
+    "Price / book": 4.36,
     "Return on equity (%)": 10.31,
     "Profit margin (%)": 71.64,
     "Operating margin (%)": 13.07,
     "Debt / equity": 0.69,
-    "Dividend yield (%)": 100.0
+    "Dividend yield (%)": 99.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": 70.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.1, above the neutral 50 level.",
-    "1-month price return is +6.21% based on the dashboard data.",
-    "3-month price return is +29.80% based on the dashboard data.",
-    "6-month price return is +32.80% based on the dashboard data.",
-    "1-year price return is +16.92% based on the dashboard data.",
+    "1-month price return is +6.23% based on the dashboard data.",
+    "3-month price return is +28.74% based on the dashboard data.",
+    "6-month price return is +29.01% based on the dashboard data.",
+    "1-year price return is +17.33% based on the dashboard data.",
     "Latest available quarterly net income is +70.6% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 47.2, below the neutral 50 level.",
     "Latest available quarterly revenue is -53.6% year-on-year."
   ],
   "dataNotes": [

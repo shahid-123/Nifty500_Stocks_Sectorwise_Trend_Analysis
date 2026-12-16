@@ -2,34 +2,34 @@
   "symbol": "BANKBARODA",
   "companyName": "Bank of Baroda Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-15T07:55:01+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:52:53+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "BANKBARODA.NS",
-  "price": 297.25,
+  "price": 289.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.7536,
-    "20 EMA": 283.9115,
-    "50 EMA": 267.7493,
-    "200 EMA": 257.4622,
-    "1M %": 8.5488,
-    "3M %": 27.7396,
-    "6M %": 7.6798,
-    "1Y %": 7.6339,
-    "From 52W High %": -5.4202,
-    "20EMA Slope %": 2.9543,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 63.1991,
+    "20 EMA": 284.3367,
+    "50 EMA": 268.5564,
+    "200 EMA": 257.7691,
+    "1M %": 6.9948,
+    "3M %": 23.0318,
+    "6M %": 4.9936,
+    "1Y %": 5.5155,
+    "From 52W High %": -8.0134,
+    "20EMA Slope %": 2.4456,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 1536928907264.0,
-    "Trailing P/E": 7.774,
-    "Forward P/E": 6.7199,
-    "Price / book": 0.8792,
+    "Market cap": 1495299391488.0,
+    "Trailing P/E": 7.5634,
+    "Forward P/E": 6.5236,
+    "Price / book": 0.8554,
     "Return on equity (%)": 11.88,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 43.46,
     "Debt / equity": null,
-    "Dividend yield (%)": 289.0
+    "Dividend yield (%)": 287.0
   },
   "quarterly": {
     "Revenue": [
@@ -130,15 +130,16 @@
   "netIncomeYoYGrowthPct": 94.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.55% based on the dashboard data.",
-    "3-month price return is +27.74% based on the dashboard data.",
-    "6-month price return is +7.68% based on the dashboard data.",
-    "1-year price return is +7.63% based on the dashboard data.",
+    "RSI(14) is 63.2, above the neutral 50 level.",
+    "1-month price return is +6.99% based on the dashboard data.",
+    "3-month price return is +23.03% based on the dashboard data.",
+    "6-month price return is +4.99% based on the dashboard data.",
+    "1-year price return is +5.52% based on the dashboard data.",
     "Latest available quarterly revenue is +27.8% year-on-year.",
     "Latest available quarterly net income is +94.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.8, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

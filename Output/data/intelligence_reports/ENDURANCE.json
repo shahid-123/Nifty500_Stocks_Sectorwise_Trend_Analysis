@@ -1,0 +1,179 @@
+{
+  "symbol": "ENDURANCE",
+  "companyName": "Endurance Technologies Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-16T04:52:31+00:00",
+  "dataAsOf": "2026-12-16",
+  "yahooTicker": "ENDURANCE.NS",
+  "price": 2977.1001,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 67.2238,
+    "20 EMA": 2686.974,
+    "50 EMA": 2609.4299,
+    "200 EMA": 2599.7657,
+    "1M %": 17.4584,
+    "3M %": 13.2666,
+    "6M %": 14.2852,
+    "1Y %": 14.5173,
+    "From 52W High %": -1.7297,
+    "20EMA Slope %": 5.3155,
+    "Latest local close date": "2026-12-16"
+  },
+  "valuation": {
+    "Market cap": 418879897600.0,
+    "Trailing P/E": 41.1938,
+    "Forward P/E": 30.4607,
+    "Price / book": 5.7984,
+    "Return on equity (%)": 15.09,
+    "Profit margin (%)": 6.05,
+    "Operating margin (%)": 7.68,
+    "Debt / equity": 18.799,
+    "Dividend yield (%)": 38.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 35828200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 36082200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 40859500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 43148900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 47861800000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2968200000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2992200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3559400000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3138900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3205800000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 2272700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2216400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2764500000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2445200000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2742900000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 9436700000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 12289000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13266600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13580100000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 10188600000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 5972600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8747700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 9150500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 33.59,
+  "netIncomeYoYGrowthPct": 20.69,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 67.2, above the neutral 50 level.",
+    "1-month price return is +17.46% based on the dashboard data.",
+    "3-month price return is +13.27% based on the dashboard data.",
+    "6-month price return is +14.29% based on the dashboard data.",
+    "1-year price return is +14.52% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.6% year-on-year.",
+    "Latest available quarterly net income is +20.7% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "ENDURANCE company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "ENDURANCE concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=ENDURANCE+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "ENDURANCE financials on Screener",
+      "url": "https://www.screener.in/company/ENDURANCE/"
+    }
+  ]
+}

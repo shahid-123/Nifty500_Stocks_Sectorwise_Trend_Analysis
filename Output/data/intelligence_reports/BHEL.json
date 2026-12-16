@@ -2,34 +2,34 @@
   "symbol": "BHEL",
   "companyName": "Bharat Heavy Electricals Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-15T07:54:31+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:51:56+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "BHEL.NS",
-  "price": 434.3,
+  "price": 442.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.5049,
-    "20 EMA": 430.9531,
-    "50 EMA": 426.2028,
-    "200 EMA": 386.0847,
-    "1M %": -0.4584,
-    "3M %": 5.1956,
-    "6M %": 13.8046,
-    "1Y %": 54.1759,
-    "From 52W High %": -6.4009,
-    "20EMA Slope %": 0.0393,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 65.6313,
+    "20 EMA": 431.9716,
+    "50 EMA": 426.8074,
+    "200 EMA": 386.6372,
+    "1M %": 2.79,
+    "3M %": 7.6717,
+    "6M %": 15.4415,
+    "1Y %": 58.7708,
+    "From 52W High %": -4.7198,
+    "20EMA Slope %": 0.3209,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 1511737786368.0,
-    "Trailing P/E": 52.497,
-    "Forward P/E": 26.9041,
-    "Price / book": 5.6451,
+    "Market cap": 1541509480448.0,
+    "Trailing P/E": 53.5308,
+    "Forward P/E": 27.4339,
+    "Price / book": 5.7563,
     "Return on equity (%)": 11.25,
     "Profit margin (%)": 7.6,
     "Operating margin (%)": 8.41,
     "Debt / equity": 22.496,
-    "Dividend yield (%)": 33.0
+    "Dividend yield (%)": 32.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 80.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.5, above the neutral 50 level.",
-    "3-month price return is +5.20% based on the dashboard data.",
-    "6-month price return is +13.80% based on the dashboard data.",
-    "1-year price return is +54.18% based on the dashboard data.",
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +2.79% based on the dashboard data.",
+    "3-month price return is +7.67% based on the dashboard data.",
+    "6-month price return is +15.44% based on the dashboard data.",
+    "1-year price return is +58.77% based on the dashboard data.",
     "Latest available quarterly revenue is +69.5% year-on-year.",
     "Latest available quarterly net income is +80.2% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.46% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

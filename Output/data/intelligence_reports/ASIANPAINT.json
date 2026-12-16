@@ -2,34 +2,34 @@
   "symbol": "ASIANPAINT",
   "companyName": "Asian Paints Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-15T07:55:57+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:53:41+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "ASIANPAINT.NS",
-  "price": 2619.3999,
+  "price": 2620.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.7205,
-    "20 EMA": 2570.0395,
-    "50 EMA": 2524.509,
-    "200 EMA": 2524.0358,
-    "1M %": 2.7216,
-    "3M %": 9.2722,
-    "6M %": -3.3194,
-    "1Y %": -4.7417,
-    "From 52W High %": -9.5594,
-    "20EMA Slope %": 0.8347,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 64.8297,
+    "20 EMA": 2576.5899,
+    "50 EMA": 2529.0618,
+    "200 EMA": 2525.2053,
+    "1M %": 1.8501,
+    "3M %": 8.6938,
+    "6M %": -3.5885,
+    "1Y %": -5.067,
+    "From 52W High %": -8.5249,
+    "20EMA Slope %": 0.9897,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 2512614850560.0,
-    "Trailing P/E": 51.952,
-    "Forward P/E": 43.3594,
-    "Price / book": 11.5593,
+    "Market cap": 2515011108864.0,
+    "Trailing P/E": 52.0016,
+    "Forward P/E": 43.4008,
+    "Price / book": 11.5703,
     "Return on equity (%)": 23.02,
     "Profit margin (%)": 12.53,
     "Operating margin (%)": 15.709999999999999,
     "Debt / equity": 20.508,
-    "Dividend yield (%)": 109.00000000000001
+    "Dividend yield (%)": 110.00000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 7.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.72% based on the dashboard data.",
-    "3-month price return is +9.27% based on the dashboard data.",
+    "RSI(14) is 64.8, above the neutral 50 level.",
+    "1-month price return is +1.85% based on the dashboard data.",
+    "3-month price return is +8.69% based on the dashboard data.",
     "Latest available quarterly revenue is +16.9% year-on-year.",
     "Latest available quarterly net income is +7.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.7, below the neutral 50 level.",
-    "6-month price return is -3.32% based on the dashboard data.",
-    "1-year price return is -4.74% based on the dashboard data."
+    "6-month price return is -3.59% based on the dashboard data.",
+    "1-year price return is -5.07% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

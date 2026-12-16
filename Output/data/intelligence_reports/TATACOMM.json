@@ -2,34 +2,34 @@
   "symbol": "TATACOMM",
   "companyName": "Tata Communications Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-15T07:55:56+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:53:45+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "TATACOMM.NS",
-  "price": 1827.6,
+  "price": 1820.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.6939,
-    "20 EMA": 1761.742,
-    "50 EMA": 1742.6281,
-    "200 EMA": 1726.4537,
-    "1M %": 3.0853,
-    "3M %": 4.5418,
-    "6M %": -4.6373,
-    "1Y %": 2.891,
-    "From 52W High %": -11.3547,
-    "20EMA Slope %": 1.2704,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 65.973,
+    "20 EMA": 1772.1761,
+    "50 EMA": 1747.7987,
+    "200 EMA": 1727.9431,
+    "1M %": -1.6482,
+    "3M %": 1.1504,
+    "6M %": -4.0265,
+    "1Y %": 0.6439,
+    "From 52W High %": -11.7233,
+    "20EMA Slope %": 1.7195,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 520855027712.0,
-    "Trailing P/E": 47.2478,
-    "Forward P/E": 23.4244,
-    "Price / book": 15.3135,
+    "Market cap": 518744899584.0,
+    "Trailing P/E": 46.7781,
+    "Forward P/E": 23.3295,
+    "Price / book": 15.2515,
     "Return on equity (%)": 33.76,
     "Profit margin (%)": 4.24,
     "Operating margin (%)": 8.459999999999999,
     "Debt / equity": 371.497,
-    "Dividend yield (%)": 93.0
+    "Dividend yield (%)": 96.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 79.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.7, above the neutral 50 level.",
-    "1-month price return is +3.09% based on the dashboard data.",
-    "3-month price return is +4.54% based on the dashboard data.",
-    "1-year price return is +2.89% based on the dashboard data.",
+    "RSI(14) is 66.0, above the neutral 50 level.",
+    "3-month price return is +1.15% based on the dashboard data.",
+    "1-year price return is +0.64% based on the dashboard data.",
     "Latest available quarterly revenue is +12.2% year-on-year.",
     "Latest available quarterly net income is +79.5% year-on-year."
   ],
   "risks": [
-    "6-month price return is -4.64% based on the dashboard data."
+    "1-month price return is -1.65% based on the dashboard data.",
+    "6-month price return is -4.03% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "360ONE",
   "companyName": "360 One Wam Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-15T07:54:52+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:52:40+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "360ONE.NS",
-  "price": 1279.3,
+  "price": 1261.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.4878,
-    "20 EMA": 1225.0481,
-    "50 EMA": 1168.1666,
-    "200 EMA": 1113.2504,
-    "1M %": 8.7101,
-    "3M %": 22.4722,
-    "6M %": 13.9486,
-    "1Y %": 13.2183,
-    "From 52W High %": -0.4436,
-    "20EMA Slope %": 2.7149,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 60.7457,
+    "20 EMA": 1228.9918,
+    "50 EMA": 1172.0337,
+    "200 EMA": 1114.7796,
+    "1M %": 6.9805,
+    "3M %": 21.4997,
+    "6M %": 12.0678,
+    "1Y %": 12.7382,
+    "From 52W High %": -1.8444,
+    "20EMA Slope %": 2.2914,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 554007199744.0,
-    "Trailing P/E": 43.1318,
-    "Forward P/E": 31.481,
-    "Price / book": 5.0178,
+    "Market cap": 547368009728.0,
+    "Trailing P/E": 42.6149,
+    "Forward P/E": 31.1038,
+    "Price / book": 4.9577,
     "Return on equity (%)": 12.65,
     "Profit margin (%)": 25.35,
     "Operating margin (%)": 59.38,
     "Debt / equity": 167.375,
-    "Dividend yield (%)": 105.0
+    "Dividend yield (%)": 106.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 5.42,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.71% based on the dashboard data.",
-    "3-month price return is +22.47% based on the dashboard data.",
-    "6-month price return is +13.95% based on the dashboard data.",
-    "1-year price return is +13.22% based on the dashboard data.",
+    "RSI(14) is 60.7, above the neutral 50 level.",
+    "1-month price return is +6.98% based on the dashboard data.",
+    "3-month price return is +21.50% based on the dashboard data.",
+    "6-month price return is +12.07% based on the dashboard data.",
+    "1-year price return is +12.74% based on the dashboard data.",
     "Latest available quarterly revenue is +42.5% year-on-year.",
     "Latest available quarterly net income is +5.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.5, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "OBEROIRLTY",
   "companyName": "Oberoi Realty Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-15T07:55:07+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:52:54+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "OBEROIRLTY.NS",
-  "price": 1869.1,
+  "price": 1868.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.077,
-    "20 EMA": 1872.2485,
-    "50 EMA": 1822.3448,
-    "200 EMA": 1752.8853,
-    "1M %": 3.9775,
-    "3M %": 12.1608,
-    "6M %": 12.2216,
-    "1Y %": 13.4297,
-    "From 52W High %": -5.8815,
-    "20EMA Slope %": 0.2912,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 45.2136,
+    "20 EMA": 1876.2954,
+    "50 EMA": 1826.118,
+    "200 EMA": 1754.5541,
+    "1M %": 5.3225,
+    "3M %": 9.573,
+    "6M %": 9.8266,
+    "1Y %": 15.3907,
+    "From 52W High %": -5.9369,
+    "20EMA Slope %": 0.3688,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 680663384064.0,
-    "Trailing P/E": 25.679,
-    "Forward P/E": 17.5468,
-    "Price / book": 3.5651,
+    "Market cap": 678918094848.0,
+    "Trailing P/E": 25.8114,
+    "Forward P/E": 17.5019,
+    "Price / book": 3.556,
     "Return on equity (%)": 14.69,
     "Profit margin (%)": 42.34,
     "Operating margin (%)": 55.300000000000004,
     "Debt / equity": 13.82,
-    "Dividend yield (%)": 42.0
+    "Dividend yield (%)": 43.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 80.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.1, above the neutral 50 level.",
-    "1-month price return is +3.98% based on the dashboard data.",
-    "3-month price return is +12.16% based on the dashboard data.",
-    "6-month price return is +12.22% based on the dashboard data.",
-    "1-year price return is +13.43% based on the dashboard data.",
+    "1-month price return is +5.32% based on the dashboard data.",
+    "3-month price return is +9.57% based on the dashboard data.",
+    "6-month price return is +9.83% based on the dashboard data.",
+    "1-year price return is +15.39% based on the dashboard data.",
     "Latest available quarterly revenue is +69.2% year-on-year.",
     "Latest available quarterly net income is +80.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 45.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

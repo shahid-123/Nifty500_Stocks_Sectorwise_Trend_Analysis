@@ -2,34 +2,34 @@
   "symbol": "BHARATFORG",
   "companyName": "Bharat Forge Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-15T07:54:55+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:52:38+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "BHARATFORG.NS",
-  "price": 1976.4,
+  "price": 1958.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.7256,
-    "20 EMA": 1846.9162,
-    "50 EMA": 1838.9873,
-    "200 EMA": 1832.9242,
-    "1M %": 12.9049,
-    "3M %": 5.2845,
-    "6M %": -1.8858,
-    "1Y %": 40.3481,
-    "From 52W High %": -12.7494,
-    "20EMA Slope %": 2.6112,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 69.9907,
+    "20 EMA": 1857.4226,
+    "50 EMA": 1843.6214,
+    "200 EMA": 1834.1599,
+    "1M %": 14.1983,
+    "3M %": 3.8992,
+    "6M %": -2.3783,
+    "1Y %": 38.7532,
+    "From 52W High %": -13.5396,
+    "20EMA Slope %": 2.7135,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 965515476992.0,
-    "Trailing P/E": 138.3613,
-    "Forward P/E": 43.5388,
-    "Price / book": 8.2101,
+    "Market cap": 957892198400.0,
+    "Trailing P/E": 128.5377,
+    "Forward P/E": 43.1951,
+    "Price / book": 8.1452,
     "Return on equity (%)": 6.68,
     "Profit margin (%)": 3.7199999999999998,
     "Operating margin (%)": 10.66,
     "Debt / equity": 68.151,
-    "Dividend yield (%)": 44.0
+    "Dividend yield (%)": 43.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,14 +143,14 @@
   "netIncomeYoYGrowthPct": -7.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.90% based on the dashboard data.",
-    "3-month price return is +5.28% based on the dashboard data.",
-    "1-year price return is +40.35% based on the dashboard data.",
+    "RSI(14) is 70.0, above the neutral 50 level.",
+    "1-month price return is +14.20% based on the dashboard data.",
+    "3-month price return is +3.90% based on the dashboard data.",
+    "1-year price return is +38.75% based on the dashboard data.",
     "Latest available quarterly revenue is +20.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.7, indicating an extended/overbought momentum reading.",
-    "6-month price return is -1.89% based on the dashboard data.",
+    "6-month price return is -2.38% based on the dashboard data.",
     "Latest available quarterly net income is -7.8% year-on-year."
   ],
   "dataNotes": [

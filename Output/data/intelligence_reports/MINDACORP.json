@@ -2,34 +2,34 @@
   "symbol": "MINDACORP",
   "companyName": "Minda Corporation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-15T07:54:11+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-16T04:51:45+00:00",
+  "dataAsOf": "2026-12-16",
   "yahooTicker": "MINDACORP.NS",
-  "price": 798.95,
+  "price": 809.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 75.0618,
-    "20 EMA": 724.2535,
-    "50 EMA": 702.8578,
-    "200 EMA": 652.4726,
-    "1M %": 8.5309,
-    "3M %": 17.6743,
-    "6M %": 20.7228,
-    "1Y %": 35.1667,
+    "RSI 14": 80.7362,
+    "20 EMA": 732.2135,
+    "50 EMA": 706.9714,
+    "200 EMA": 654.0173,
+    "1M %": 14.498,
+    "3M %": 20.4825,
+    "6M %": 23.2704,
+    "1Y %": 35.6359,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.3163,
-    "Latest local close date": "2026-12-15"
+    "20EMA Slope %": 3.4173,
+    "Latest local close date": "2026-12-16"
   },
   "valuation": {
-    "Market cap": 194226470912.0,
-    "Trailing P/E": 34.1706,
-    "Forward P/E": 33.2011,
-    "Price / book": 6.3209,
+    "Market cap": 196717330432.0,
+    "Trailing P/E": 34.6088,
+    "Forward P/E": 33.6269,
+    "Price / book": 6.402,
     "Return on equity (%)": 20.02,
     "Profit margin (%)": 7.66,
     "Operating margin (%)": 8.28,
     "Debt / equity": 54.689,
-    "Dividend yield (%)": 21.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 118.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.53% based on the dashboard data.",
-    "3-month price return is +17.67% based on the dashboard data.",
-    "6-month price return is +20.72% based on the dashboard data.",
-    "1-year price return is +35.17% based on the dashboard data.",
+    "1-month price return is +14.50% based on the dashboard data.",
+    "3-month price return is +20.48% based on the dashboard data.",
+    "6-month price return is +23.27% based on the dashboard data.",
+    "1-year price return is +35.64% based on the dashboard data.",
     "Latest available quarterly revenue is +58.0% year-on-year.",
     "Latest available quarterly net income is +118.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 75.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 80.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
