@@ -2,34 +2,34 @@
   "symbol": "UNITDSPR",
   "companyName": "United Spirits Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-12T03:39:50+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-16T20:03:27+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "UNITDSPR.NS",
-  "price": 1440.0,
+  "price": 1425.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.6638,
-    "20 EMA": 1449.0451,
-    "50 EMA": 1423.9462,
-    "200 EMA": 1393.0586,
-    "1M %": 0.5306,
-    "3M %": 2.8571,
-    "6M %": 15.175,
-    "1Y %": 1.4724,
-    "From 52W High %": -7.455,
-    "20EMA Slope %": 0.5413,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 22.5231,
+    "20 EMA": 1443.0679,
+    "50 EMA": 1424.1742,
+    "200 EMA": 1394.0304,
+    "1M %": 0.5788,
+    "3M %": 3.9691,
+    "6M %": 12.9354,
+    "1Y %": 0.0046,
+    "From 52W High %": -8.419,
+    "20EMA Slope %": -0.4779,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 1010266865664.0,
-    "Trailing P/E": 60.0338,
-    "Forward P/E": 47.5842,
-    "Price / book": 11.1456,
+    "Market cap": 1008278700032.0,
+    "Trailing P/E": 59.9156,
+    "Forward P/E": 47.4906,
+    "Price / book": 11.1236,
     "Return on equity (%)": 19.25,
     "Profit margin (%)": 14.69,
     "Operating margin (%)": 15.64,
     "Debt / equity": 4.743,
-    "Dividend yield (%)": 118.0
+    "Dividend yield (%)": 119.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 2.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.53% based on the dashboard data.",
-    "3-month price return is +2.86% based on the dashboard data.",
-    "6-month price return is +15.18% based on the dashboard data.",
-    "1-year price return is +1.47% based on the dashboard data.",
+    "1-month price return is +0.58% based on the dashboard data.",
+    "3-month price return is +3.97% based on the dashboard data.",
+    "6-month price return is +12.94% based on the dashboard data.",
+    "1-year price return is +0.00% based on the dashboard data.",
     "Latest available quarterly revenue is +28.1% year-on-year.",
     "Latest available quarterly net income is +2.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.7, below the neutral 50 level."
+    "RSI(14) is 22.5, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

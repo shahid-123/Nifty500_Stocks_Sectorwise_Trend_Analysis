@@ -2,29 +2,29 @@
   "symbol": "HDFCBANK",
   "companyName": "HDFC Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-16T04:53:10+00:00",
-  "dataAsOf": "2026-12-16",
+  "generatedAt": "2026-12-16T20:03:04+00:00",
+  "dataAsOf": "2026-12-15",
   "yahooTicker": "HDFCBANK.NS",
-  "price": 872.95,
+  "price": 874.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.0397,
-    "20 EMA": 849.6853,
-    "50 EMA": 805.537,
-    "200 EMA": 792.4363,
-    "1M %": 6.9137,
-    "3M %": 20.991,
-    "6M %": 13.0575,
-    "1Y %": -10.7525,
-    "From 52W High %": -11.4029,
-    "20EMA Slope %": 1.5463,
-    "Latest local close date": "2026-12-16"
+    "RSI 14": 63.308,
+    "20 EMA": 847.2363,
+    "50 EMA": 802.7855,
+    "200 EMA": 791.6271,
+    "1M %": 8.7313,
+    "3M %": 22.0013,
+    "6M %": 14.319,
+    "1Y %": -10.7862,
+    "From 52W High %": -11.4087,
+    "20EMA Slope %": 1.634,
+    "Latest local close date": "2026-12-15"
   },
   "valuation": {
-    "Market cap": 13459233177600.0,
-    "Trailing P/E": 19.0601,
-    "Forward P/E": 14.2269,
-    "Price / book": 2.2085,
+    "Market cap": 13567277400064.0,
+    "Trailing P/E": 19.2131,
+    "Forward P/E": 14.3411,
+    "Price / book": 2.2262,
     "Return on equity (%)": 11.0,
     "Profit margin (%)": 26.529999999999998,
     "Operating margin (%)": 36.6,
@@ -98,13 +98,13 @@
   "netIncomeYoYGrowthPct": null,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.0, above the neutral 50 level.",
-    "1-month price return is +6.91% based on the dashboard data.",
-    "3-month price return is +20.99% based on the dashboard data.",
-    "6-month price return is +13.06% based on the dashboard data."
+    "RSI(14) is 63.3, above the neutral 50 level.",
+    "1-month price return is +8.73% based on the dashboard data.",
+    "3-month price return is +22.00% based on the dashboard data.",
+    "6-month price return is +14.32% based on the dashboard data."
   ],
   "risks": [
-    "1-year price return is -10.75% based on the dashboard data."
+    "1-year price return is -10.79% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
