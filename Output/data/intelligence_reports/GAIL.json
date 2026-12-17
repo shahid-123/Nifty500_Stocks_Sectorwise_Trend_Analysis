@@ -2,34 +2,34 @@
   "symbol": "GAIL",
   "companyName": "GAIL (India) Limited",
   "sector": "Utilities",
-  "generatedAt": "2026-12-16T20:03:15+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:11+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "GAIL.NS",
-  "price": 186.65,
+  "price": 187.01,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.0173,
-    "20 EMA": 192.2533,
-    "50 EMA": 185.0302,
-    "200 EMA": 174.3234,
-    "1M %": -0.7181,
-    "3M %": 9.2287,
-    "6M %": 6.7168,
-    "1Y %": 13.6387,
-    "From 52W High %": -7.4708,
-    "20EMA Slope %": 1.7371,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 52.4748,
+    "20 EMA": 191.3237,
+    "50 EMA": 185.1918,
+    "200 EMA": 174.5771,
+    "1M %": 0.0053,
+    "3M %": 8.7267,
+    "6M %": 7.1548,
+    "1Y %": 14.3899,
+    "From 52W High %": -7.2923,
+    "20EMA Slope %": 0.1833,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 1231249342464.0,
-    "Trailing P/E": 9.5298,
-    "Forward P/E": 10.4643,
-    "Price / book": 1.2725,
+    "Market cap": 1229605568512.0,
+    "Trailing P/E": 9.517,
+    "Forward P/E": 10.4503,
+    "Price / book": 1.2708,
     "Return on equity (%)": 13.600000000000001,
     "Profit margin (%)": 7.9399999999999995,
     "Operating margin (%)": 9.9,
     "Debt / equity": 24.939,
-    "Dividend yield (%)": 295.0
+    "Dividend yield (%)": 294.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,16 @@
   "netIncomeYoYGrowthPct": 99.21,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +9.23% based on the dashboard data.",
-    "6-month price return is +6.72% based on the dashboard data.",
-    "1-year price return is +13.64% based on the dashboard data.",
+    "RSI(14) is 52.5, above the neutral 50 level.",
+    "1-month price return is +0.01% based on the dashboard data.",
+    "3-month price return is +8.73% based on the dashboard data.",
+    "6-month price return is +7.15% based on the dashboard data.",
+    "1-year price return is +14.39% based on the dashboard data.",
     "Latest available quarterly revenue is +33.5% year-on-year.",
     "Latest available quarterly net income is +99.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.0, below the neutral 50 level.",
-    "1-month price return is -0.72% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "BAJAJHLDNG",
   "companyName": "Bajaj Holdings & Investment Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-16T20:02:47+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:14+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "BAJAJHLDNG.NS",
-  "price": 11972.0,
+  "price": 11676.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.0689,
-    "20 EMA": 11758.5062,
-    "50 EMA": 11427.9119,
-    "200 EMA": 11031.7396,
-    "1M %": 7.8947,
-    "3M %": 8.4809,
-    "6M %": 18.5203,
-    "1Y %": 10.2061,
-    "From 52W High %": -5.3522,
-    "20EMA Slope %": 0.9241,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 49.6054,
+    "20 EMA": 11748.7091,
+    "50 EMA": 11449.2489,
+    "200 EMA": 11045.0879,
+    "1M %": 2.565,
+    "3M %": 6.6636,
+    "6M %": 13.2341,
+    "1Y %": 7.3843,
+    "From 52W High %": -7.6923,
+    "20EMA Slope %": 0.859,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 1306140606464.0,
-    "Trailing P/E": 14.0569,
+    "Market cap": 1299463012352.0,
+    "Trailing P/E": 13.9851,
     "Forward P/E": null,
-    "Price / book": 1.7701,
+    "Price / book": 1.761,
     "Return on equity (%)": 11.58,
     "Profit margin (%)": 948.61,
     "Operating margin (%)": 80.07,
     "Debt / equity": null,
-    "Dividend yield (%)": 109.00000000000001
+    "Dividend yield (%)": 111.00000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -122,16 +122,15 @@
   "netIncomeYoYGrowthPct": 27.86,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.1, above the neutral 50 level.",
-    "1-month price return is +7.89% based on the dashboard data.",
-    "3-month price return is +8.48% based on the dashboard data.",
-    "6-month price return is +18.52% based on the dashboard data.",
-    "1-year price return is +10.21% based on the dashboard data.",
+    "1-month price return is +2.56% based on the dashboard data.",
+    "3-month price return is +6.66% based on the dashboard data.",
+    "6-month price return is +13.23% based on the dashboard data.",
+    "1-year price return is +7.38% based on the dashboard data.",
     "Latest available quarterly revenue is +20.9% year-on-year.",
     "Latest available quarterly net income is +27.9% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 49.6, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "EMCURE",
   "companyName": "Emcure Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-16T20:01:42+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:49:38+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "EMCURE.NS",
-  "price": 2222.3,
+  "price": 2207.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 38.125,
-    "20 EMA": 2223.6969,
-    "50 EMA": 2135.9762,
-    "200 EMA": 1870.9271,
-    "1M %": -5.9025,
-    "3M %": 11.5053,
-    "6M %": 30.5477,
-    "1Y %": 59.5687,
-    "From 52W High %": -5.9025,
-    "20EMA Slope %": -0.4494,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 38.0014,
+    "20 EMA": 2218.2339,
+    "50 EMA": 2140.3719,
+    "200 EMA": 1877.3031,
+    "1M %": -5.6382,
+    "3M %": 15.588,
+    "6M %": 28.1679,
+    "1Y %": 58.9046,
+    "From 52W High %": -6.5292,
+    "20EMA Slope %": -0.4517,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 413296984064.0,
-    "Trailing P/E": 37.7963,
-    "Forward P/E": 26.3794,
-    "Price / book": 7.733,
+    "Market cap": 418856468480.0,
+    "Trailing P/E": 38.3047,
+    "Forward P/E": 26.7342,
+    "Price / book": 7.837,
     "Return on equity (%)": 21.37,
     "Profit margin (%)": 10.69,
     "Operating margin (%)": 15.620000000000001,
     "Debt / equity": 32.875,
-    "Dividend yield (%)": 16.0
+    "Dividend yield (%)": 17.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 33.72,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +11.51% based on the dashboard data.",
-    "6-month price return is +30.55% based on the dashboard data.",
-    "1-year price return is +59.57% based on the dashboard data.",
+    "3-month price return is +15.59% based on the dashboard data.",
+    "6-month price return is +28.17% based on the dashboard data.",
+    "1-year price return is +58.90% based on the dashboard data.",
     "Latest available quarterly revenue is +24.3% year-on-year.",
     "Latest available quarterly net income is +33.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 38.1, below the neutral 50 level.",
-    "1-month price return is -5.90% based on the dashboard data."
+    "RSI(14) is 38.0, below the neutral 50 level.",
+    "1-month price return is -5.64% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

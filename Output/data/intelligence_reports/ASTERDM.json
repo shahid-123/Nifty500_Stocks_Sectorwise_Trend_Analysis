@@ -2,34 +2,34 @@
   "symbol": "ASTERDM",
   "companyName": "Aster DM Quality Care Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-16T20:01:53+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:49:54+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "ASTERDM.NS",
-  "price": 856.1,
+  "price": 860.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.0454,
-    "20 EMA": 774.695,
-    "50 EMA": 750.5816,
-    "200 EMA": 725.2669,
-    "1M %": 18.4913,
-    "3M %": 15.4941,
-    "6M %": 8.8217,
-    "1Y %": 39.1568,
-    "From 52W High %": -1.5638,
-    "20EMA Slope %": 3.2354,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 73.006,
+    "20 EMA": 791.3152,
+    "50 EMA": 759.495,
+    "200 EMA": 728.0654,
+    "1M %": 16.5933,
+    "3M %": 13.1138,
+    "6M %": 12.3311,
+    "1Y %": 42.0279,
+    "From 52W High %": -1.4264,
+    "20EMA Slope %": 4.6295,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 759967383552.0,
-    "Trailing P/E": 111.0496,
-    "Forward P/E": 49.6431,
-    "Price / book": 9.2029,
+    "Market cap": 749127532544.0,
+    "Trailing P/E": 109.4656,
+    "Forward P/E": 48.935,
+    "Price / book": 9.0716,
     "Return on equity (%)": 8.05,
     "Profit margin (%)": 7.23,
     "Operating margin (%)": 15.72,
     "Debt / equity": 64.363,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,16 +135,15 @@
   "netIncomeYoYGrowthPct": 206.38,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.0, above the neutral 50 level.",
-    "1-month price return is +18.49% based on the dashboard data.",
-    "3-month price return is +15.49% based on the dashboard data.",
-    "6-month price return is +8.82% based on the dashboard data.",
-    "1-year price return is +39.16% based on the dashboard data.",
+    "1-month price return is +16.59% based on the dashboard data.",
+    "3-month price return is +13.11% based on the dashboard data.",
+    "6-month price return is +12.33% based on the dashboard data.",
+    "1-year price return is +42.03% based on the dashboard data.",
     "Latest available quarterly revenue is +162.5% year-on-year.",
     "Latest available quarterly net income is +206.4% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 73.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

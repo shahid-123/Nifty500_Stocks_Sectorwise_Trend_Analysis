@@ -2,34 +2,34 @@
   "symbol": "BELRISE",
   "companyName": "Belrise Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:02:17+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:50:34+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "BELRISE.NS",
-  "price": 241.9,
+  "price": 240.44,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.4003,
-    "20 EMA": 236.3016,
-    "50 EMA": 232.6699,
-    "200 EMA": 217.3491,
-    "1M %": 12.4071,
-    "3M %": 6.7237,
-    "6M %": 1.7732,
-    "1Y %": 50.3783,
-    "From 52W High %": -7.2183,
-    "20EMA Slope %": 0.1632,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 49.1082,
+    "20 EMA": 237.4082,
+    "50 EMA": 233.423,
+    "200 EMA": 217.847,
+    "1M %": 2.0283,
+    "3M %": 4.8263,
+    "6M %": 0.9091,
+    "1Y %": 53.0295,
+    "From 52W High %": -7.7783,
+    "20EMA Slope %": 0.6855,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 236536348672.0,
-    "Trailing P/E": 40.0278,
-    "Forward P/E": 27.0931,
-    "Price / book": 3.3188,
+    "Market cap": 232542011392.0,
+    "Trailing P/E": 39.3519,
+    "Forward P/E": 26.6356,
+    "Price / book": 3.2628,
     "Return on equity (%)": 8.93,
     "Profit margin (%)": 5.3,
     "Operating margin (%)": 8.0,
     "Debt / equity": 20.305,
-    "Dividend yield (%)": 23.0
+    "Dividend yield (%)": 22.0
   },
   "quarterly": {
     "Revenue": [
@@ -158,16 +158,15 @@
   "netIncomeYoYGrowthPct": 25.24,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.4, above the neutral 50 level.",
-    "1-month price return is +12.41% based on the dashboard data.",
-    "3-month price return is +6.72% based on the dashboard data.",
-    "6-month price return is +1.77% based on the dashboard data.",
-    "1-year price return is +50.38% based on the dashboard data.",
+    "1-month price return is +2.03% based on the dashboard data.",
+    "3-month price return is +4.83% based on the dashboard data.",
+    "6-month price return is +0.91% based on the dashboard data.",
+    "1-year price return is +53.03% based on the dashboard data.",
     "Latest available quarterly revenue is +16.7% year-on-year.",
     "Latest available quarterly net income is +25.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 49.1, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "TVSMOTOR",
   "companyName": "TVS Motor Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:02:31+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:50:47+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "TVSMOTOR.NS",
-  "price": 4475.2002,
+  "price": 4345.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.2451,
-    "20 EMA": 4420.7073,
-    "50 EMA": 4334.9144,
-    "200 EMA": 3974.8616,
-    "1M %": -0.4405,
-    "3M %": 10.4988,
-    "6M %": 29.3597,
-    "1Y %": 23.3985,
-    "From 52W High %": -3.0061,
-    "20EMA Slope %": -0.0372,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 41.394,
+    "20 EMA": 4406.5427,
+    "50 EMA": 4335.5015,
+    "200 EMA": 3982.1417,
+    "1M %": -2.7137,
+    "3M %": 5.9317,
+    "6M %": 25.9895,
+    "1Y %": 19.8216,
+    "From 52W High %": -5.828,
+    "20EMA Slope %": -0.1018,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 53.8796,
-    "Forward P/E": 30.2949,
-    "Price / book": 18.1719,
+    "Trailing P/E": 53.9417,
+    "Forward P/E": 30.3298,
+    "Price / book": 18.1929,
     "Return on equity (%)": 37.230000000000004,
     "Profit margin (%)": 5.82,
     "Operating margin (%)": 12.76,
     "Debt / equity": 320.877,
-    "Dividend yield (%)": 27.0
+    "Dividend yield (%)": 28.000000000000004
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 95.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +10.50% based on the dashboard data.",
-    "6-month price return is +29.36% based on the dashboard data.",
-    "1-year price return is +23.40% based on the dashboard data.",
+    "3-month price return is +5.93% based on the dashboard data.",
+    "6-month price return is +25.99% based on the dashboard data.",
+    "1-year price return is +19.82% based on the dashboard data.",
     "Latest available quarterly revenue is +59.5% year-on-year.",
     "Latest available quarterly net income is +95.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.2, below the neutral 50 level.",
-    "1-month price return is -0.44% based on the dashboard data."
+    "RSI(14) is 41.4, below the neutral 50 level.",
+    "1-month price return is -2.71% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "IOC",
   "companyName": "Indian Oil Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-16T20:03:38+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:52+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "IOC.NS",
-  "price": 146.05,
+  "price": 142.42,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.752,
-    "20 EMA": 144.7469,
-    "50 EMA": 141.4728,
-    "200 EMA": 141.0903,
-    "1M %": 1.3955,
-    "3M %": 10.6188,
-    "6M %": 1.9805,
-    "1Y %": -8.7618,
-    "From 52W High %": -20.4089,
-    "20EMA Slope %": 0.8402,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 45.6405,
+    "20 EMA": 144.3696,
+    "50 EMA": 141.5652,
+    "200 EMA": 141.1217,
+    "1M %": -2.1572,
+    "3M %": 6.0699,
+    "6M %": -1.1901,
+    "1Y %": -10.8231,
+    "From 52W High %": -22.3871,
+    "20EMA Slope %": 0.109,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 4.091,
-    "Forward P/E": 7.4372,
-    "Price / book": 0.8442,
+    "Trailing P/E": 4.0761,
+    "Forward P/E": 7.4102,
+    "Price / book": 0.8411,
     "Return on equity (%)": 22.62,
     "Profit margin (%)": 5.06,
     "Operating margin (%)": 8.09,
     "Debt / equity": 58.206,
-    "Dividend yield (%)": 223.0
+    "Dividend yield (%)": 227.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 214.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.40% based on the dashboard data.",
-    "3-month price return is +10.62% based on the dashboard data.",
-    "6-month price return is +1.98% based on the dashboard data.",
+    "3-month price return is +6.07% based on the dashboard data.",
     "Latest available quarterly revenue is +32.0% year-on-year.",
     "Latest available quarterly net income is +214.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.8, below the neutral 50 level.",
-    "1-year price return is -8.76% based on the dashboard data."
+    "RSI(14) is 45.6, below the neutral 50 level.",
+    "1-month price return is -2.16% based on the dashboard data.",
+    "6-month price return is -1.19% based on the dashboard data.",
+    "1-year price return is -10.82% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

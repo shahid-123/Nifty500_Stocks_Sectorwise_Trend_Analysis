@@ -2,34 +2,34 @@
   "symbol": "GRAPHITE",
   "companyName": "Graphite India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-12T03:38:31+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-17T16:50:09+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "GRAPHITE.NS",
-  "price": 819.0,
+  "price": 802.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.4838,
-    "20 EMA": 804.0647,
-    "50 EMA": 783.3873,
-    "200 EMA": 713.5598,
-    "1M %": 7.3254,
-    "3M %": -0.7032,
-    "6M %": 29.9727,
-    "1Y %": 52.9916,
-    "From 52W High %": -3.7829,
-    "20EMA Slope %": 1.5739,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 53.4756,
+    "20 EMA": 799.4131,
+    "50 EMA": 785.0857,
+    "200 EMA": 717.4362,
+    "1M %": 1.2305,
+    "3M %": -1.474,
+    "6M %": 22.447,
+    "1Y %": 52.1969,
+    "From 52W High %": -5.7683,
+    "20EMA Slope %": -0.5785,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 158557061120.0,
-    "Trailing P/E": 68.1975,
-    "Forward P/E": 15.5222,
-    "Price / book": 2.658,
+    "Market cap": 156710764544.0,
+    "Trailing P/E": 67.4034,
+    "Forward P/E": 15.3414,
+    "Price / book": 2.6271,
     "Return on equity (%)": 3.83,
     "Profit margin (%)": 7.430000000000001,
     "Operating margin (%)": 7.9,
     "Debt / equity": 4.576,
-    "Dividend yield (%)": 85.0
+    "Dividend yield (%)": 90.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 24.68,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.5, above the neutral 50 level.",
-    "1-month price return is +7.33% based on the dashboard data.",
-    "6-month price return is +29.97% based on the dashboard data.",
-    "1-year price return is +52.99% based on the dashboard data.",
+    "RSI(14) is 53.5, above the neutral 50 level.",
+    "1-month price return is +1.23% based on the dashboard data.",
+    "6-month price return is +22.45% based on the dashboard data.",
+    "1-year price return is +52.20% based on the dashboard data.",
     "Latest available quarterly revenue is +13.3% year-on-year.",
     "Latest available quarterly net income is +24.7% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.70% based on the dashboard data."
+    "3-month price return is -1.47% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

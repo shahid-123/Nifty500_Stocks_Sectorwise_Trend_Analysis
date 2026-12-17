@@ -2,34 +2,34 @@
   "symbol": "SUNPHARMA",
   "companyName": "Sun Pharmaceutical Industries Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-16T20:02:45+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:50:39+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "SUNPHARMA.NS",
-  "price": 2042.6,
+  "price": 2075.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.9947,
-    "20 EMA": 1918.664,
-    "50 EMA": 1879.3996,
-    "200 EMA": 1832.7424,
-    "1M %": 8.6489,
-    "3M %": 11.3134,
-    "6M %": 13.3972,
-    "1Y %": 14.699,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 1.733,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 70.0297,
+    "20 EMA": 1947.8256,
+    "50 EMA": 1894.7904,
+    "200 EMA": 1837.6311,
+    "1M %": 10.9626,
+    "3M %": 11.123,
+    "6M %": 14.2847,
+    "1Y %": 16.7914,
+    "From 52W High %": -0.4462,
+    "20EMA Slope %": 2.8727,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 5000933670912.0,
-    "Trailing P/E": 45.6083,
-    "Forward P/E": 33.4478,
-    "Price / book": 5.5932,
+    "Market cap": 4978619973632.0,
+    "Trailing P/E": 45.4048,
+    "Forward P/E": 33.2985,
+    "Price / book": 5.5682,
     "Return on equity (%)": 13.100000000000001,
     "Profit margin (%)": 17.79,
     "Operating margin (%)": 23.26,
     "Debt / equity": 3.619,
-    "Dividend yield (%)": 78.0
+    "Dividend yield (%)": 77.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -12.73,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.0, above the neutral 50 level.",
-    "1-month price return is +8.65% based on the dashboard data.",
-    "3-month price return is +11.31% based on the dashboard data.",
-    "6-month price return is +13.40% based on the dashboard data.",
-    "1-year price return is +14.70% based on the dashboard data.",
+    "1-month price return is +10.96% based on the dashboard data.",
+    "3-month price return is +11.12% based on the dashboard data.",
+    "6-month price return is +14.28% based on the dashboard data.",
+    "1-year price return is +16.79% based on the dashboard data.",
     "Latest available quarterly revenue is +16.8% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 70.0, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -12.7% year-on-year."
   ],
   "dataNotes": [

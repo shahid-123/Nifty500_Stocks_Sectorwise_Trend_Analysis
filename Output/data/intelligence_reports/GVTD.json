@@ -2,34 +2,34 @@
   "symbol": "GVT&D",
   "companyName": "GE Vernova T&D India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-12T03:39:27+00:00",
-  "dataAsOf": "2026-12-10",
+  "generatedAt": "2026-12-17T16:51:25+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "GVT&D.NS",
-  "price": 4330.8999,
+  "price": 4267.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.281,
-    "20 EMA": 4268.4221,
-    "50 EMA": 4237.9683,
-    "200 EMA": 4084.5605,
-    "1M %": 5.4773,
-    "3M %": -4.7107,
-    "6M %": -10.7764,
-    "1Y %": 49.3608,
-    "From 52W High %": -21.5394,
-    "20EMA Slope %": 0.1475,
-    "Latest local close date": "2026-12-10"
+    "RSI 14": 50.1672,
+    "20 EMA": 4229.1142,
+    "50 EMA": 4224.7163,
+    "200 EMA": 4088.3908,
+    "1M %": -1.2269,
+    "3M %": -1.7047,
+    "6M %": -16.9809,
+    "1Y %": 44.0111,
+    "From 52W High %": -22.697,
+    "20EMA Slope %": -0.9209,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 1064129396736.0,
-    "Trailing P/E": 73.7402,
-    "Forward P/E": 51.0529,
-    "Price / book": 32.3137,
+    "Market cap": 1092550524928.0,
+    "Trailing P/E": 75.7097,
+    "Forward P/E": 52.4164,
+    "Price / book": 33.1768,
     "Return on equity (%)": 53.410000000000004,
     "Profit margin (%)": 19.96,
     "Operating margin (%)": 27.08,
     "Debt / equity": 0.835,
-    "Dividend yield (%)": 23.0
+    "Dividend yield (%)": 24.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 48.14,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.48% based on the dashboard data.",
-    "1-year price return is +49.36% based on the dashboard data.",
+    "RSI(14) is 50.2, above the neutral 50 level.",
+    "1-year price return is +44.01% based on the dashboard data.",
     "Latest available quarterly revenue is +52.4% year-on-year.",
     "Latest available quarterly net income is +48.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.3, below the neutral 50 level.",
-    "3-month price return is -4.71% based on the dashboard data.",
-    "6-month price return is -10.78% based on the dashboard data."
+    "1-month price return is -1.23% based on the dashboard data.",
+    "3-month price return is -1.70% based on the dashboard data.",
+    "6-month price return is -16.98% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

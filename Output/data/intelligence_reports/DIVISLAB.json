@@ -2,34 +2,34 @@
   "symbol": "DIVISLAB",
   "companyName": "Divi's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-16T20:00:47+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:48:44+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "DIVISLAB.NS",
-  "price": 12920.0,
+  "price": 12734.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.8817,
-    "20 EMA": 12166.2589,
-    "50 EMA": 11088.2563,
-    "200 EMA": 8773.0259,
-    "1M %": 12.9173,
-    "3M %": 40.4653,
-    "6M %": 96.312,
-    "1Y %": 104.3841,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.4686,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 74.695,
+    "20 EMA": 12257.8763,
+    "50 EMA": 11209.8298,
+    "200 EMA": 8850.1587,
+    "1M %": 14.2063,
+    "3M %": 36.5869,
+    "6M %": 91.8888,
+    "1Y %": 103.1863,
+    "From 52W High %": -1.4396,
+    "20EMA Slope %": 2.7814,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 3345435066368.0,
-    "Trailing P/E": 99.4398,
-    "Forward P/E": 71.3522,
-    "Price / book": 18.5728,
+    "Market cap": 3380476903424.0,
+    "Trailing P/E": 100.4813,
+    "Forward P/E": 72.0996,
+    "Price / book": 18.7673,
     "Return on equity (%)": 20.13,
     "Profit margin (%)": 27.589999999999996,
     "Operating margin (%)": 33.95,
     "Debt / equity": 0.033,
-    "Dividend yield (%)": 23.0
+    "Dividend yield (%)": 24.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 106.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.92% based on the dashboard data.",
-    "3-month price return is +40.47% based on the dashboard data.",
-    "6-month price return is +96.31% based on the dashboard data.",
-    "1-year price return is +104.38% based on the dashboard data.",
+    "1-month price return is +14.21% based on the dashboard data.",
+    "3-month price return is +36.59% based on the dashboard data.",
+    "6-month price return is +91.89% based on the dashboard data.",
+    "1-year price return is +103.19% based on the dashboard data.",
     "Latest available quarterly revenue is +52.5% year-on-year.",
     "Latest available quarterly net income is +106.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 74.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

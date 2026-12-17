@@ -2,34 +2,34 @@
   "symbol": "IDFCFIRSTB",
   "companyName": "IDFC First Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-15T07:55:54+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:50+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "IDFCFIRSTB.NS",
-  "price": 82.73,
+  "price": 82.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 30.5099,
-    "20 EMA": 83.8083,
-    "50 EMA": 82.3658,
-    "200 EMA": 79.2351,
-    "1M %": 4.0106,
-    "3M %": -2.441,
-    "6M %": 5.9275,
-    "1Y %": -1.0695,
-    "From 52W High %": -7.0136,
-    "20EMA Slope %": -0.3492,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 37.2194,
+    "20 EMA": 83.3634,
+    "50 EMA": 82.2838,
+    "200 EMA": 79.2754,
+    "1M %": -1.0647,
+    "3M %": -4.2048,
+    "6M %": 7.1891,
+    "1Y %": -1.1996,
+    "From 52W High %": -7.0473,
+    "20EMA Slope %": -0.7431,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 713899835392.0,
-    "Trailing P/E": 24.0494,
-    "Forward P/E": 12.0094,
-    "Price / book": 1.4351,
+    "Market cap": 713640902656.0,
+    "Trailing P/E": 23.971,
+    "Forward P/E": 12.0383,
+    "Price / book": 1.4346,
     "Return on equity (%)": 6.25,
     "Profit margin (%)": 11.07,
     "Operating margin (%)": 13.65,
     "Debt / equity": null,
-    "Dividend yield (%)": 30.0
+    "Dividend yield (%)": 31.0
   },
   "quarterly": {
     "Revenue": [
@@ -130,15 +130,15 @@
   "netIncomeYoYGrowthPct": 131.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.01% based on the dashboard data.",
-    "6-month price return is +5.93% based on the dashboard data.",
+    "6-month price return is +7.19% based on the dashboard data.",
     "Latest available quarterly revenue is +18.6% year-on-year.",
     "Latest available quarterly net income is +131.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 30.5, below the neutral 50 level.",
-    "3-month price return is -2.44% based on the dashboard data.",
-    "1-year price return is -1.07% based on the dashboard data."
+    "RSI(14) is 37.2, below the neutral 50 level.",
+    "1-month price return is -1.06% based on the dashboard data.",
+    "3-month price return is -4.20% based on the dashboard data.",
+    "1-year price return is -1.20% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

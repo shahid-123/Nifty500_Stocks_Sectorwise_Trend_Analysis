@@ -2,34 +2,34 @@
   "symbol": "FSL",
   "companyName": "Firstsource Solutions Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-16T20:03:36+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:35+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "FSL.NS",
-  "price": 290.65,
+  "price": 293.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.4475,
-    "20 EMA": 289.5223,
-    "50 EMA": 284.8054,
-    "200 EMA": 277.5247,
-    "1M %": -0.206,
-    "3M %": 2.5763,
-    "6M %": 17.8868,
-    "1Y %": -13.4508,
-    "From 52W High %": -16.6334,
-    "20EMA Slope %": 1.0624,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 56.7452,
+    "20 EMA": 290.7985,
+    "50 EMA": 285.7157,
+    "200 EMA": 277.9041,
+    "1M %": 2.673,
+    "3M %": 7.5979,
+    "6M %": 20.5044,
+    "1Y %": -11.309,
+    "From 52W High %": -15.7155,
+    "20EMA Slope %": 0.8927,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 207254028288.0,
-    "Trailing P/E": 29.1391,
-    "Forward P/E": 18.0464,
-    "Price / book": 4.2429,
+    "Market cap": 203310301184.0,
+    "Trailing P/E": 28.5846,
+    "Forward P/E": 17.703,
+    "Price / book": 4.1622,
     "Return on equity (%)": 15.659999999999998,
     "Profit margin (%)": 6.8500000000000005,
     "Operating margin (%)": 12.24,
     "Debt / equity": 59.879,
-    "Dividend yield (%)": 189.0
+    "Dividend yield (%)": 184.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 37.49,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.4, above the neutral 50 level.",
-    "3-month price return is +2.58% based on the dashboard data.",
-    "6-month price return is +17.89% based on the dashboard data.",
+    "RSI(14) is 56.7, above the neutral 50 level.",
+    "1-month price return is +2.67% based on the dashboard data.",
+    "3-month price return is +7.60% based on the dashboard data.",
+    "6-month price return is +20.50% based on the dashboard data.",
     "Latest available quarterly revenue is +27.4% year-on-year.",
     "Latest available quarterly net income is +37.5% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.21% based on the dashboard data.",
-    "1-year price return is -13.45% based on the dashboard data."
+    "1-year price return is -11.31% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

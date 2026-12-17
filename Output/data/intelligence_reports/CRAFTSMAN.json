@@ -2,34 +2,34 @@
   "symbol": "CRAFTSMAN",
   "companyName": "Craftsman Automation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:01:05+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:49:00+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "CRAFTSMAN.NS",
-  "price": 12957.0,
+  "price": 13433.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.5741,
-    "20 EMA": 12288.5418,
-    "50 EMA": 11592.9769,
-    "200 EMA": 9913.0583,
-    "1M %": 16.9721,
-    "3M %": 16.7402,
-    "6M %": 38.9398,
-    "1Y %": 82.9605,
-    "From 52W High %": -4.77,
-    "20EMA Slope %": 4.1342,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 70.7679,
+    "20 EMA": 12484.3483,
+    "50 EMA": 11729.3009,
+    "200 EMA": 9981.4088,
+    "1M %": 19.9911,
+    "3M %": 22.8216,
+    "6M %": 41.5949,
+    "1Y %": 91.737,
+    "From 52W High %": -1.2715,
+    "20EMA Slope %": 4.4282,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 347749318656.0,
-    "Trailing P/E": 62.0294,
-    "Forward P/E": 39.1577,
-    "Price / book": 6.3101,
+    "Market cap": 351332499456.0,
+    "Trailing P/E": 62.6715,
+    "Forward P/E": 39.5612,
+    "Price / book": 6.3751,
     "Return on equity (%)": 12.35,
     "Profit margin (%)": 5.46,
     "Operating margin (%)": 10.040000000000001,
     "Debt / equity": 70.635,
-    "Dividend yield (%)": 9.0
+    "Dividend yield (%)": 8.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,16 +143,15 @@
   "netIncomeYoYGrowthPct": 68.59,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.6, above the neutral 50 level.",
-    "1-month price return is +16.97% based on the dashboard data.",
-    "3-month price return is +16.74% based on the dashboard data.",
-    "6-month price return is +38.94% based on the dashboard data.",
-    "1-year price return is +82.96% based on the dashboard data.",
+    "1-month price return is +19.99% based on the dashboard data.",
+    "3-month price return is +22.82% based on the dashboard data.",
+    "6-month price return is +41.59% based on the dashboard data.",
+    "1-year price return is +91.74% based on the dashboard data.",
     "Latest available quarterly revenue is +47.1% year-on-year.",
     "Latest available quarterly net income is +68.6% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 70.8, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

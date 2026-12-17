@@ -2,34 +2,34 @@
   "symbol": "ULTRACEMCO",
   "companyName": "UltraTech Cement Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-16T20:03:18+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:21+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "ULTRACEMCO.NS",
-  "price": 12113.0,
+  "price": 12050.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 33.4935,
-    "20 EMA": 12231.5252,
-    "50 EMA": 11939.6723,
-    "200 EMA": 11592.7258,
-    "1M %": 0.1074,
-    "3M %": 13.2374,
-    "6M %": 7.7991,
-    "1Y %": 5.3909,
-    "From 52W High %": -6.3838,
-    "20EMA Slope %": -0.211,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 37.0715,
+    "20 EMA": 12193.4254,
+    "50 EMA": 11945.8951,
+    "200 EMA": 11601.1895,
+    "1M %": -1.9528,
+    "3M %": 11.9472,
+    "6M %": 8.1154,
+    "1Y %": 6.5508,
+    "From 52W High %": -6.8707,
+    "20EMA Slope %": -0.4734,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 3525834702848.0,
-    "Trailing P/E": 40.5451,
-    "Forward P/E": 29.234,
-    "Price / book": 4.793,
+    "Market cap": 3543478566912.0,
+    "Trailing P/E": 40.748,
+    "Forward P/E": 29.3803,
+    "Price / book": 4.817,
     "Return on equity (%)": 11.5,
     "Profit margin (%)": 9.21,
     "Operating margin (%)": 14.069999999999999,
     "Debt / equity": 37.694,
-    "Dividend yield (%)": 198.0
+    "Dividend yield (%)": 200.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,14 +135,14 @@
   "netIncomeYoYGrowthPct": -32.89,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.11% based on the dashboard data.",
-    "3-month price return is +13.24% based on the dashboard data.",
-    "6-month price return is +7.80% based on the dashboard data.",
-    "1-year price return is +5.39% based on the dashboard data.",
+    "3-month price return is +11.95% based on the dashboard data.",
+    "6-month price return is +8.12% based on the dashboard data.",
+    "1-year price return is +6.55% based on the dashboard data.",
     "Latest available quarterly revenue is +9.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 33.5, below the neutral 50 level.",
+    "RSI(14) is 37.1, below the neutral 50 level.",
+    "1-month price return is -1.95% based on the dashboard data.",
     "Latest available quarterly net income is -32.9% year-on-year."
   ],
   "dataNotes": [

@@ -2,34 +2,34 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:02:24+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:50:36+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "EIHOTEL.NS",
-  "price": 369.95,
+  "price": 365.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.9329,
-    "20 EMA": 346.375,
-    "50 EMA": 327.2716,
-    "200 EMA": 321.4349,
-    "1M %": 16.8694,
-    "3M %": 30.3559,
-    "6M %": 20.0545,
-    "1Y %": -0.1266,
-    "From 52W High %": -2.5236,
-    "20EMA Slope %": 3.1818,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 67.7944,
+    "20 EMA": 350.6249,
+    "50 EMA": 330.5534,
+    "200 EMA": 322.397,
+    "1M %": 17.6035,
+    "3M %": 21.7406,
+    "6M %": 16.4677,
+    "1Y %": 0.3164,
+    "From 52W High %": -3.1154,
+    "20EMA Slope %": 3.476,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 234511564800.0,
-    "Trailing P/E": 31.9421,
-    "Forward P/E": 23.6742,
-    "Price / book": 4.3192,
+    "Market cap": 228320460800.0,
+    "Trailing P/E": 31.0988,
+    "Forward P/E": 23.0492,
+    "Price / book": 4.2052,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 23.150000000000002,
     "Operating margin (%)": 31.06,
     "Debt / equity": 5.276,
-    "Dividend yield (%)": 41.0
+    "Dividend yield (%)": 40.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,16 @@
   "netIncomeYoYGrowthPct": 19.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.9, above the neutral 50 level.",
-    "1-month price return is +16.87% based on the dashboard data.",
-    "3-month price return is +30.36% based on the dashboard data.",
-    "6-month price return is +20.05% based on the dashboard data.",
+    "RSI(14) is 67.8, above the neutral 50 level.",
+    "1-month price return is +17.60% based on the dashboard data.",
+    "3-month price return is +21.74% based on the dashboard data.",
+    "6-month price return is +16.47% based on the dashboard data.",
+    "1-year price return is +0.32% based on the dashboard data.",
     "Latest available quarterly revenue is +16.1% year-on-year.",
     "Latest available quarterly net income is +19.9% year-on-year."
   ],
   "risks": [
-    "1-year price return is -0.13% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

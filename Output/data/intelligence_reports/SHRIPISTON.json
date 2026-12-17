@@ -1,0 +1,171 @@
+{
+  "symbol": "SHRIPISTON",
+  "companyName": "SPR Auto Technologies Limited",
+  "sector": "Consumer Cyclical",
+  "generatedAt": "2026-12-17T16:50:04+00:00",
+  "dataAsOf": "2026-12-17",
+  "yahooTicker": "SHRIPISTON.NS",
+  "price": 4490.2002,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 66.3119,
+    "20 EMA": 4359.3231,
+    "50 EMA": 4345.2468,
+    "200 EMA": 3980.1506,
+    "1M %": 3.8893,
+    "3M %": 2.3898,
+    "6M %": 21.3712,
+    "1Y %": 48.3007,
+    "From 52W High %": -5.4535,
+    "20EMA Slope %": 2.5293,
+    "Latest local close date": "2026-12-17"
+  },
+  "valuation": {
+    "Market cap": 208283648000.0,
+    "Trailing P/E": 34.1876,
+    "Forward P/E": 25.1411,
+    "Price / book": 4.8483,
+    "Return on equity (%)": 16.86,
+    "Profit margin (%)": 10.39,
+    "Operating margin (%)": 14.530000000000001,
+    "Debt / equity": 31.449,
+    "Dividend yield (%)": 22.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 9633000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 10232000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14558000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 14744000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 16482000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 1636000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1730000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2162000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2046000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2184000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1337000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1230000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1563000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1444000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1585000000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 5077790000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 19684700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 13532000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 420760000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1047470000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1682000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 71.1,
+  "netIncomeYoYGrowthPct": 18.55,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 66.3, above the neutral 50 level.",
+    "1-month price return is +3.89% based on the dashboard data.",
+    "3-month price return is +2.39% based on the dashboard data.",
+    "6-month price return is +21.37% based on the dashboard data.",
+    "1-year price return is +48.30% based on the dashboard data.",
+    "Latest available quarterly revenue is +71.1% year-on-year.",
+    "Latest available quarterly net income is +18.6% year-on-year."
+  ],
+  "risks": [
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "SHRIPISTON company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "SHRIPISTON concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=SHRIPISTON+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "SHRIPISTON financials on Screener",
+      "url": "https://www.screener.in/company/SHRIPISTON/"
+    }
+  ]
+}

@@ -2,34 +2,34 @@
   "symbol": "ENDURANCE",
   "companyName": "Endurance Technologies Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T04:52:31+00:00",
-  "dataAsOf": "2026-12-16",
+  "generatedAt": "2026-12-17T16:50:44+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "ENDURANCE.NS",
-  "price": 2977.1001,
+  "price": 2914.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.2238,
-    "20 EMA": 2686.974,
-    "50 EMA": 2609.4299,
-    "200 EMA": 2599.7657,
-    "1M %": 17.4584,
-    "3M %": 13.2666,
-    "6M %": 14.2852,
-    "1Y %": 14.5173,
-    "From 52W High %": -1.7297,
-    "20EMA Slope %": 5.3155,
-    "Latest local close date": "2026-12-16"
+    "RSI 14": 71.3075,
+    "20 EMA": 2708.0037,
+    "50 EMA": 2621.1143,
+    "200 EMA": 2602.8245,
+    "1M %": 16.2883,
+    "3M %": 8.3061,
+    "6M %": 13.2206,
+    "1Y %": 11.6525,
+    "From 52W High %": -3.8026,
+    "20EMA Slope %": 5.691,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 418879897600.0,
-    "Trailing P/E": 41.1938,
-    "Forward P/E": 30.4607,
-    "Price / book": 5.7984,
+    "Market cap": 409933742080.0,
+    "Trailing P/E": 40.314,
+    "Forward P/E": 29.8101,
+    "Price / book": 5.6746,
     "Return on equity (%)": 15.09,
     "Profit margin (%)": 6.05,
     "Operating margin (%)": 7.68,
     "Debt / equity": 18.799,
-    "Dividend yield (%)": 38.0
+    "Dividend yield (%)": 39.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,16 +143,15 @@
   "netIncomeYoYGrowthPct": 20.69,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.2, above the neutral 50 level.",
-    "1-month price return is +17.46% based on the dashboard data.",
-    "3-month price return is +13.27% based on the dashboard data.",
-    "6-month price return is +14.29% based on the dashboard data.",
-    "1-year price return is +14.52% based on the dashboard data.",
+    "1-month price return is +16.29% based on the dashboard data.",
+    "3-month price return is +8.31% based on the dashboard data.",
+    "6-month price return is +13.22% based on the dashboard data.",
+    "1-year price return is +11.65% based on the dashboard data.",
     "Latest available quarterly revenue is +33.6% year-on-year.",
     "Latest available quarterly net income is +20.7% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

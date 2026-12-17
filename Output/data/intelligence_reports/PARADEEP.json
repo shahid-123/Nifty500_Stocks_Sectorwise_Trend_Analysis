@@ -1,0 +1,170 @@
+{
+  "symbol": "PARADEEP",
+  "companyName": "Paradeep Phosphates Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-17T16:51:23+00:00",
+  "dataAsOf": "2026-12-17",
+  "yahooTicker": "PARADEEP.NS",
+  "price": 153.65,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 69.5526,
+    "20 EMA": 143.0083,
+    "50 EMA": 142.7558,
+    "200 EMA": 141.8159,
+    "1M %": 8.648,
+    "3M %": -0.104,
+    "6M %": 15.7178,
+    "1Y %": 0.0619,
+    "From 52W High %": -6.4589,
+    "20EMA Slope %": 2.5118,
+    "Latest local close date": "2026-12-17"
+  },
+  "valuation": {
+    "Market cap": 159568625664.0,
+    "Trailing P/E": 18.7607,
+    "Forward P/E": 14.4612,
+    "Price / book": 2.2434,
+    "Return on equity (%)": 12.53,
+    "Profit margin (%)": 3.56,
+    "Operating margin (%)": 7.19,
+    "Debt / equity": 138.269,
+    "Dividend yield (%)": 99.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-06",
+        "value": 45035000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 57486700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 47019700000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 61242500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 73640600000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-06",
+        "value": 4946800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3707000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3166300000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 6145500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3038400000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 3167500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1820600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1556000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3925400000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1210100000.0
+      }
+    ],
+    "Diluted EPS": [],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 50997527000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 69062776000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 98790800000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 9345032000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3634481000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2228500000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 63.52,
+  "netIncomeYoYGrowthPct": -61.8,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 69.6, above the neutral 50 level.",
+    "1-month price return is +8.65% based on the dashboard data.",
+    "6-month price return is +15.72% based on the dashboard data.",
+    "1-year price return is +0.06% based on the dashboard data.",
+    "Latest available quarterly revenue is +63.5% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -0.10% based on the dashboard data.",
+    "Latest available quarterly net income is -61.8% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "PARADEEP company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "PARADEEP concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=PARADEEP+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "PARADEEP financials on Screener",
+      "url": "https://www.screener.in/company/PARADEEP/"
+    }
+  ]
+}

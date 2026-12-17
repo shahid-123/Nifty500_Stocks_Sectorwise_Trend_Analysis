@@ -2,34 +2,34 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:01:08+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:49:08+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "BOSCHLTD.NS",
-  "price": 58000.0,
+  "price": 57950.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 92.5624,
-    "20 EMA": 53944.8674,
-    "50 EMA": 50751.7329,
-    "200 EMA": 44155.7877,
-    "1M %": 17.4327,
-    "3M %": 23.2207,
-    "6M %": 49.4284,
-    "1Y %": 60.3892,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.2441,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 93.7687,
+    "20 EMA": 54684.3473,
+    "50 EMA": 51310.8845,
+    "200 EMA": 44430.4113,
+    "1M %": 18.0605,
+    "3M %": 21.3994,
+    "6M %": 48.6907,
+    "1Y %": 62.1441,
+    "From 52W High %": -0.2582,
+    "20EMA Slope %": 3.8137,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 62.161,
-    "Forward P/E": 51.309,
-    "Price / book": 22.3503,
+    "Trailing P/E": 62.0005,
+    "Forward P/E": 51.1765,
+    "Price / book": 22.2926,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 11.09,
     "Operating margin (%)": 11.700000000000001,
     "Debt / equity": 2.68,
-    "Dividend yield (%)": 47.0
+    "Dividend yield (%)": 46.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 18.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +17.43% based on the dashboard data.",
-    "3-month price return is +23.22% based on the dashboard data.",
-    "6-month price return is +49.43% based on the dashboard data.",
-    "1-year price return is +60.39% based on the dashboard data.",
+    "1-month price return is +18.06% based on the dashboard data.",
+    "3-month price return is +21.40% based on the dashboard data.",
+    "6-month price return is +48.69% based on the dashboard data.",
+    "1-year price return is +62.14% based on the dashboard data.",
     "Latest available quarterly revenue is +28.2% year-on-year.",
     "Latest available quarterly net income is +18.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 92.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 93.8, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

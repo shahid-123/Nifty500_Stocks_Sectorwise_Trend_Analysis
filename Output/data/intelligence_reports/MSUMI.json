@@ -2,34 +2,34 @@
   "symbol": "MSUMI",
   "companyName": "Motherson Sumi Wiring India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:02:53+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:51:01+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "MSUMI.NS",
-  "price": 42.86,
+  "price": 42.56,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.1821,
-    "20 EMA": 40.8493,
-    "50 EMA": 39.2917,
-    "200 EMA": 39.1038,
-    "1M %": 9.8411,
-    "3M %": 22.2476,
-    "6M %": 14.8194,
-    "1Y %": -5.412,
-    "From 52W High %": -16.4609,
-    "20EMA Slope %": 1.2678,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 53.8988,
+    "20 EMA": 41.1553,
+    "50 EMA": 39.5411,
+    "200 EMA": 39.1717,
+    "1M %": 7.3392,
+    "3M %": 17.9928,
+    "6M %": 16.1629,
+    "1Y %": -4.3682,
+    "From 52W High %": -17.0457,
+    "20EMA Slope %": 1.9624,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 281911951360.0,
-    "Trailing P/E": 40.875,
-    "Forward P/E": 28.4257,
-    "Price / book": 13.0479,
+    "Market cap": 282243563520.0,
+    "Trailing P/E": 40.9231,
+    "Forward P/E": 28.4591,
+    "Price / book": 13.0632,
     "Return on equity (%)": 34.42,
     "Profit margin (%)": 5.029999999999999,
     "Operating margin (%)": 6.74,
     "Debt / equity": 13.838,
-    "Dividend yield (%)": 135.0
+    "Dividend yield (%)": 136.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 56.09,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.2, above the neutral 50 level.",
-    "1-month price return is +9.84% based on the dashboard data.",
-    "3-month price return is +22.25% based on the dashboard data.",
-    "6-month price return is +14.82% based on the dashboard data.",
+    "RSI(14) is 53.9, above the neutral 50 level.",
+    "1-month price return is +7.34% based on the dashboard data.",
+    "3-month price return is +17.99% based on the dashboard data.",
+    "6-month price return is +16.16% based on the dashboard data.",
     "Latest available quarterly revenue is +62.9% year-on-year.",
     "Latest available quarterly net income is +56.1% year-on-year."
   ],
   "risks": [
-    "1-year price return is -5.41% based on the dashboard data."
+    "1-year price return is -4.37% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

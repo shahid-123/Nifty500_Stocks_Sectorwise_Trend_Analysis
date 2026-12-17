@@ -2,34 +2,34 @@
   "symbol": "SONACOMS",
   "companyName": "Sona BLW Precision Forgings Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-16T20:00:54+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-17T16:48:51+00:00",
+  "dataAsOf": "2026-12-17",
   "yahooTicker": "SONACOMS.NS",
-  "price": 999.0,
+  "price": 1005.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 82.3513,
-    "20 EMA": 946.1853,
-    "50 EMA": 895.3056,
-    "200 EMA": 743.8455,
-    "1M %": 8.7051,
-    "3M %": 26.4557,
-    "6M %": 68.006,
-    "1Y %": 106.4405,
+    "RSI 14": 79.0457,
+    "20 EMA": 954.7866,
+    "50 EMA": 902.8362,
+    "200 EMA": 748.7803,
+    "1M %": 11.7039,
+    "3M %": 29.194,
+    "6M %": 67.6376,
+    "1Y %": 106.4086,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.713,
-    "Latest local close date": "2026-12-15"
+    "20EMA Slope %": 2.486,
+    "Latest local close date": "2026-12-17"
   },
   "valuation": {
-    "Market cap": 613971460096.0,
-    "Trailing P/E": 81.75,
-    "Forward P/E": 55.4324,
-    "Price / book": 9.5333,
+    "Market cap": 628992180224.0,
+    "Trailing P/E": 83.75,
+    "Forward P/E": 56.7886,
+    "Price / book": 9.7666,
     "Return on equity (%)": 11.88,
     "Profit margin (%)": 14.099999999999998,
     "Operating margin (%)": 17.49,
     "Debt / equity": 10.085,
-    "Dividend yield (%)": 36.0
+    "Dividend yield (%)": 37.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 79.13,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.71% based on the dashboard data.",
-    "3-month price return is +26.46% based on the dashboard data.",
-    "6-month price return is +68.01% based on the dashboard data.",
-    "1-year price return is +106.44% based on the dashboard data.",
+    "1-month price return is +11.70% based on the dashboard data.",
+    "3-month price return is +29.19% based on the dashboard data.",
+    "6-month price return is +67.64% based on the dashboard data.",
+    "1-year price return is +106.41% based on the dashboard data.",
     "Latest available quarterly revenue is +79.9% year-on-year.",
     "Latest available quarterly net income is +79.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 82.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
