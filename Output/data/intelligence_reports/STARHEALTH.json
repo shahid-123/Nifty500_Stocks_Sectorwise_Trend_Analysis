@@ -2,29 +2,29 @@
   "symbol": "STARHEALTH",
   "companyName": "Star Health and Allied Insurance Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:16+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:51+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "STARHEALTH.NS",
-  "price": 617.2,
+  "price": 628.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.2018,
-    "20 EMA": 595.0372,
-    "50 EMA": 575.8001,
-    "200 EMA": 544.2585,
-    "1M %": 12.3919,
-    "3M %": 10.1062,
-    "6M %": 15.6455,
-    "1Y %": 33.6799,
-    "From 52W High %": -2.0784,
-    "20EMA Slope %": 2.0581,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 73.0246,
+    "20 EMA": 598.2146,
+    "50 EMA": 577.8629,
+    "200 EMA": 545.0958,
+    "1M %": 12.2544,
+    "3M %": 14.8707,
+    "6M %": 11.0934,
+    "1Y %": 36.1647,
+    "From 52W High %": -0.3014,
+    "20EMA Slope %": 2.2247,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 363162664960.0,
-    "Trailing P/E": 34.8898,
-    "Forward P/E": 19.8331,
-    "Price / book": 4.2997,
+    "Market cap": 369752801280.0,
+    "Trailing P/E": 35.5229,
+    "Forward P/E": 20.193,
+    "Price / book": 4.3777,
     "Return on equity (%)": 11.48,
     "Profit margin (%)": 5.029999999999999,
     "Operating margin (%)": 7.13,
@@ -35,23 +35,11 @@
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 42802800000.0
-      },
-      {
-        "period": "2025-12",
-        "value": 45666200000.0
-      },
-      {
-        "period": "2026-03",
-        "value": 46481600000.0
-      },
-      {
-        "period": "2026-06",
-        "value": 52854400000.0
+        "value": 43957800000.0
       },
       {
         "period": "2026-09",
-        "value": 50331000000.0
+        "value": 50737700000.0
       }
     ],
     "Operating income": [],
@@ -77,7 +65,28 @@
         "value": 2648100000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.35
+      },
+      {
+        "period": "2025-12",
+        "value": 2.18
+      },
+      {
+        "period": "2026-03",
+        "value": 1.89
+      },
+      {
+        "period": "2026-06",
+        "value": 9.33
+      },
+      {
+        "period": "2026-09",
+        "value": 4.49
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -122,19 +131,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 17.59,
+  "revenueYoYGrowthPct": null,
   "netIncomeYoYGrowthPct": 232.76,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.39% based on the dashboard data.",
-    "3-month price return is +10.11% based on the dashboard data.",
-    "6-month price return is +15.65% based on the dashboard data.",
-    "1-year price return is +33.68% based on the dashboard data.",
-    "Latest available quarterly revenue is +17.6% year-on-year.",
+    "1-month price return is +12.25% based on the dashboard data.",
+    "3-month price return is +14.87% based on the dashboard data.",
+    "6-month price return is +11.09% based on the dashboard data.",
+    "1-year price return is +36.16% based on the dashboard data.",
     "Latest available quarterly net income is +232.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.2, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
@@ -142,6 +150,7 @@
     "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
     "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
     "This is an automated screening report, not a buy/sell recommendation.",
+    "Revenue YoY could not be calculated because fewer than five quarterly observations were available.",
     "Quarterly operating cash-flow data was not returned by Yahoo Finance."
   ],
   "concallAndDisclosureSources": [

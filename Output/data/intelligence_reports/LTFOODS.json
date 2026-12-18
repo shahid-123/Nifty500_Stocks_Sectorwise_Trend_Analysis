@@ -2,40 +2,40 @@
   "symbol": "LTFOODS",
   "companyName": "LT Foods Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:51:13+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:44+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LTFOODS.NS",
-  "price": 433.7,
+  "price": 438.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.8277,
-    "20 EMA": 418.137,
-    "50 EMA": 415.4048,
-    "200 EMA": 408.6968,
-    "1M %": 3.225,
-    "3M %": 3.0411,
-    "6M %": 13.8038,
-    "1Y %": 9.9507,
-    "From 52W High %": -5.2875,
-    "20EMA Slope %": 1.3136,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 78.3486,
+    "20 EMA": 420.0478,
+    "50 EMA": 416.2988,
+    "200 EMA": 408.9904,
+    "1M %": 4.52,
+    "3M %": 3.5444,
+    "6M %": 13.6605,
+    "1Y %": 11.3021,
+    "From 52W High %": -4.3048,
+    "20EMA Slope %": 1.6924,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 150603595776.0,
-    "Trailing P/E": 22.935,
-    "Forward P/E": 14.3135,
-    "Price / book": 3.0726,
+    "Market cap": 152166236160.0,
+    "Trailing P/E": 23.1729,
+    "Forward P/E": 14.462,
+    "Price / book": 3.1045,
     "Return on equity (%)": 14.45,
     "Profit margin (%)": 5.42,
     "Operating margin (%)": 8.28,
     "Debt / equity": 36.657,
-    "Dividend yield (%)": 93.0
+    "Dividend yield (%)": 92.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 24639167000.0
+        "period": "2025-09",
+        "value": 27657353000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1801989000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.72
+      },
+      {
+        "period": "2025-12",
+        "value": 4.53
+      },
+      {
+        "period": "2026-03",
+        "value": 3.91
+      },
+      {
+        "period": "2026-06",
+        "value": 5.28
+      },
+      {
+        "period": "2026-09",
+        "value": 5.19
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 31.26,
+  "revenueYoYGrowthPct": 16.94,
   "netIncomeYoYGrowthPct": 6.94,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.8, above the neutral 50 level.",
-    "1-month price return is +3.23% based on the dashboard data.",
-    "3-month price return is +3.04% based on the dashboard data.",
-    "6-month price return is +13.80% based on the dashboard data.",
-    "1-year price return is +9.95% based on the dashboard data.",
-    "Latest available quarterly revenue is +31.3% year-on-year.",
+    "1-month price return is +4.52% based on the dashboard data.",
+    "3-month price return is +3.54% based on the dashboard data.",
+    "6-month price return is +13.66% based on the dashboard data.",
+    "1-year price return is +11.30% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.9% year-on-year.",
     "Latest available quarterly net income is +6.9% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 78.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

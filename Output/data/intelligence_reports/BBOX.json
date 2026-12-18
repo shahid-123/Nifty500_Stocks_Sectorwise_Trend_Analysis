@@ -2,29 +2,29 @@
   "symbol": "BBOX",
   "companyName": "Black Box Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:49:05+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:37+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BBOX.NS",
-  "price": 1025.45,
+  "price": 1101.55,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.4372,
-    "20 EMA": 988.6651,
-    "50 EMA": 919.6155,
-    "200 EMA": 797.5105,
-    "1M %": 15.2385,
-    "3M %": 33.8009,
-    "6M %": 0.8485,
-    "1Y %": 104.9784,
-    "From 52W High %": -8.9339,
-    "20EMA Slope %": 3.7066,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 69.9186,
+    "20 EMA": 999.416,
+    "50 EMA": 926.7502,
+    "200 EMA": 800.5357,
+    "1M %": 25.1761,
+    "3M %": 37.4961,
+    "6M %": 5.8582,
+    "1Y %": 113.272,
+    "From 52W High %": -2.1757,
+    "20EMA Slope %": 3.5641,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 182119088128.0,
-    "Trailing P/E": 73.8797,
-    "Forward P/E": 34.6436,
-    "Price / book": 12.8559,
+    "Market cap": 195634413568.0,
+    "Trailing P/E": 79.3624,
+    "Forward P/E": 37.2145,
+    "Price / book": 13.8099,
     "Return on equity (%)": 20.94,
     "Profit margin (%)": 3.47,
     "Operating margin (%)": 7.28,
@@ -98,7 +98,28 @@
         "value": 726800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.25
+      },
+      {
+        "period": "2025-12",
+        "value": 2.89
+      },
+      {
+        "period": "2026-03",
+        "value": 3.75
+      },
+      {
+        "period": "2026-06",
+        "value": 3.15
+      },
+      {
+        "period": "2026-09",
+        "value": 4.09
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 30.6,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.4, above the neutral 50 level.",
-    "1-month price return is +15.24% based on the dashboard data.",
-    "3-month price return is +33.80% based on the dashboard data.",
-    "6-month price return is +0.85% based on the dashboard data.",
-    "1-year price return is +104.98% based on the dashboard data.",
+    "RSI(14) is 69.9, above the neutral 50 level.",
+    "1-month price return is +25.18% based on the dashboard data.",
+    "3-month price return is +37.50% based on the dashboard data.",
+    "6-month price return is +5.86% based on the dashboard data.",
+    "1-year price return is +113.27% based on the dashboard data.",
     "Latest available quarterly revenue is +22.2% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],

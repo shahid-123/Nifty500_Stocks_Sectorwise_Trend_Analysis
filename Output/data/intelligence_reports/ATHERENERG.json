@@ -2,29 +2,29 @@
   "symbol": "ATHERENERG",
   "companyName": "Ather Energy Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:48:35+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:18+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ATHERENERG.NS",
-  "price": 2175.0,
+  "price": 2200.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.8612,
-    "20 EMA": 1985.3841,
-    "50 EMA": 1834.9084,
-    "200 EMA": 1375.2861,
-    "1M %": 13.9579,
-    "3M %": 40.3226,
-    "6M %": 119.6526,
-    "1Y %": 229.1465,
+    "RSI 14": 70.2525,
+    "20 EMA": 2005.8332,
+    "50 EMA": 1849.2296,
+    "200 EMA": 1383.4932,
+    "1M %": 15.7277,
+    "3M %": 34.1524,
+    "6M %": 127.0368,
+    "1Y %": 231.9152,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.996,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 3.574,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 864285753344.0,
+    "Market cap": 874259873792.0,
     "Trailing P/E": null,
-    "Forward P/E": 915.7895,
-    "Price / book": 21.3148,
+    "Forward P/E": 926.3579,
+    "Price / book": 21.5607,
     "Return on equity (%)": -6.7,
     "Profit margin (%)": -4.88,
     "Operating margin (%)": -7.04,
@@ -98,7 +98,28 @@
         "value": 12600000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -4.11
+      },
+      {
+        "period": "2025-12",
+        "value": -2.22
+      },
+      {
+        "period": "2026-03",
+        "value": -2.62
+      },
+      {
+        "period": "2026-06",
+        "value": -1.33
+      },
+      {
+        "period": "2026-09",
+        "value": 0.03
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -158,14 +179,14 @@
   "netIncomeYoYGrowthPct": -99.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.96% based on the dashboard data.",
-    "3-month price return is +40.32% based on the dashboard data.",
-    "6-month price return is +119.65% based on the dashboard data.",
-    "1-year price return is +229.15% based on the dashboard data.",
+    "1-month price return is +15.73% based on the dashboard data.",
+    "3-month price return is +34.15% based on the dashboard data.",
+    "6-month price return is +127.04% based on the dashboard data.",
+    "1-year price return is +231.92% based on the dashboard data.",
     "Latest available quarterly revenue is +62.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.9, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 70.3, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -99.2% year-on-year."
   ],
   "dataNotes": [

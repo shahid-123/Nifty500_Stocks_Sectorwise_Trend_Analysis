@@ -2,29 +2,29 @@
   "symbol": "AEGISVOPAK",
   "companyName": "Aegis Vopak Terminals Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-17T16:50:30+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:09+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "AEGISVOPAK.NS",
-  "price": 311.9,
+  "price": 312.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.7949,
-    "20 EMA": 299.2812,
-    "50 EMA": 286.2667,
-    "200 EMA": 262.9735,
-    "1M %": 11.6081,
-    "3M %": 0.3862,
-    "6M %": 31.1015,
-    "1Y %": 20.4424,
-    "From 52W High %": -2.0107,
-    "20EMA Slope %": 2.7068,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 78.0005,
+    "20 EMA": 300.5258,
+    "50 EMA": 287.2895,
+    "200 EMA": 263.4648,
+    "1M %": 11.466,
+    "3M %": -0.8255,
+    "6M %": 28.5795,
+    "1Y %": 19.9221,
+    "From 52W High %": -1.8693,
+    "20EMA Slope %": 2.4373,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 345582567424.0,
-    "Trailing P/E": 121.8359,
-    "Forward P/E": 42.726,
-    "Price / book": 7.7765,
+    "Market cap": 346081165312.0,
+    "Trailing P/E": 122.0117,
+    "Forward P/E": 42.7877,
+    "Price / book": 7.7877,
     "Return on equity (%)": 7.04,
     "Profit margin (%)": 30.659999999999997,
     "Operating margin (%)": 54.76,
@@ -98,7 +98,28 @@
         "value": 865696000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.8
+      },
+      {
+        "period": "2025-12",
+        "value": 0.56
+      },
+      {
+        "period": "2026-03",
+        "value": 0.62
+      },
+      {
+        "period": "2026-06",
+        "value": 0.6
+      },
+      {
+        "period": "2026-09",
+        "value": 0.78
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -158,14 +179,14 @@
   "netIncomeYoYGrowthPct": -2.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +11.61% based on the dashboard data.",
-    "3-month price return is +0.39% based on the dashboard data.",
-    "6-month price return is +31.10% based on the dashboard data.",
-    "1-year price return is +20.44% based on the dashboard data.",
+    "1-month price return is +11.47% based on the dashboard data.",
+    "6-month price return is +28.58% based on the dashboard data.",
+    "1-year price return is +19.92% based on the dashboard data.",
     "Latest available quarterly revenue is +16.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.8, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 78.0, indicating an extended/overbought momentum reading.",
+    "3-month price return is -0.83% based on the dashboard data.",
     "Latest available quarterly net income is -2.3% year-on-year."
   ],
   "dataNotes": [

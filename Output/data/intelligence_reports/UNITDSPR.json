@@ -2,56 +2,56 @@
   "symbol": "UNITDSPR",
   "companyName": "United Spirits Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-16T20:03:27+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-18T16:30:10+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "UNITDSPR.NS",
-  "price": 1425.0,
+  "price": 1435.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 22.5231,
-    "20 EMA": 1443.0679,
-    "50 EMA": 1424.1742,
-    "200 EMA": 1394.0304,
-    "1M %": 0.5788,
-    "3M %": 3.9691,
-    "6M %": 12.9354,
-    "1Y %": 0.0046,
-    "From 52W High %": -8.419,
-    "20EMA Slope %": -0.4779,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 38.4393,
+    "20 EMA": 1437.2295,
+    "50 EMA": 1423.7289,
+    "200 EMA": 1394.8004,
+    "1M %": -0.4164,
+    "3M %": 4.6681,
+    "6M %": 7.0911,
+    "1Y %": 4.4127,
+    "From 52W High %": -7.7763,
+    "20EMA Slope %": -0.644,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1008278700032.0,
-    "Trailing P/E": 59.9156,
-    "Forward P/E": 47.4906,
-    "Price / book": 11.1236,
+    "Market cap": 1018929545216.0,
+    "Trailing P/E": 60.5485,
+    "Forward P/E": 47.9922,
+    "Price / book": 11.2411,
     "Return on equity (%)": 19.25,
     "Profit margin (%)": 14.69,
     "Operating margin (%)": 15.64,
     "Debt / equity": 4.743,
-    "Dividend yield (%)": 119.0
+    "Dividend yield (%)": 121.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 25490000000.0
+        "period": "2025-09",
+        "value": 71990000000.0
       },
       {
         "period": "2025-12",
-        "value": 36940000000.0
+        "value": 79420000000.0
       },
       {
         "period": "2026-03",
-        "value": 30540000000.0
+        "value": 68550000000.0
       },
       {
         "period": "2026-06",
-        "value": 27080000000.0
+        "value": 61220000000.0
       },
       {
         "period": "2026-09",
-        "value": 32640000000.0
+        "value": 70140000000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 4280000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.3793
+      },
+      {
+        "period": "2025-12",
+        "value": 5.88
+      },
+      {
+        "period": "2026-03",
+        "value": 7.6
+      },
+      {
+        "period": "2026-06",
+        "value": 6.5206
+      },
+      {
+        "period": "2026-09",
+        "value": 6.0277
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 28.05,
+  "revenueYoYGrowthPct": -2.57,
   "netIncomeYoYGrowthPct": 2.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.58% based on the dashboard data.",
-    "3-month price return is +3.97% based on the dashboard data.",
-    "6-month price return is +12.94% based on the dashboard data.",
-    "1-year price return is +0.00% based on the dashboard data.",
-    "Latest available quarterly revenue is +28.1% year-on-year.",
+    "3-month price return is +4.67% based on the dashboard data.",
+    "6-month price return is +7.09% based on the dashboard data.",
+    "1-year price return is +4.41% based on the dashboard data.",
     "Latest available quarterly net income is +2.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 22.5, below the neutral 50 level."
+    "RSI(14) is 38.4, below the neutral 50 level.",
+    "1-month price return is -0.42% based on the dashboard data.",
+    "Latest available quarterly revenue is -2.6% year-on-year."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

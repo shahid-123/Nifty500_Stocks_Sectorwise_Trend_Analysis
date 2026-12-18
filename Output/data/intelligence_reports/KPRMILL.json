@@ -2,29 +2,29 @@
   "symbol": "KPRMILL",
   "companyName": "K.P.R. Mill Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:21+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:16+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "KPRMILL.NS",
-  "price": 1258.2,
+  "price": 1258.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.8404,
-    "20 EMA": 1218.5562,
-    "50 EMA": 1177.2386,
-    "200 EMA": 1089.4963,
-    "1M %": 3.3769,
-    "3M %": 14.8621,
-    "6M %": 20.8689,
-    "1Y %": 31.0076,
+    "RSI 14": 67.5867,
+    "20 EMA": 1222.3985,
+    "50 EMA": 1180.441,
+    "200 EMA": 1091.1819,
+    "1M %": 4.2567,
+    "3M %": 10.2944,
+    "6M %": 6.3441,
+    "1Y %": 31.0262,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 1.4935,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 1.4869,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 430961852416.0,
-    "Trailing P/E": 41.3745,
-    "Forward P/E": 34.3927,
-    "Price / book": 6.9213,
+    "Market cap": 431201648640.0,
+    "Trailing P/E": 41.3976,
+    "Forward P/E": 34.4119,
+    "Price / book": 6.9252,
     "Return on equity (%)": 17.98,
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 18.47,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 16864000000.0
+        "period": "2025-09",
+        "value": 15688600000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3450000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.38
+      },
+      {
+        "period": "2025-12",
+        "value": 6.1
+      },
+      {
+        "period": "2026-03",
+        "value": 6.65
+      },
+      {
+        "period": "2026-06",
+        "value": 7.56
+      },
+      {
+        "period": "2026-09",
+        "value": 10.09
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 10.96,
+  "revenueYoYGrowthPct": 19.27,
   "netIncomeYoYGrowthPct": 62.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.8, above the neutral 50 level.",
-    "1-month price return is +3.38% based on the dashboard data.",
-    "3-month price return is +14.86% based on the dashboard data.",
-    "6-month price return is +20.87% based on the dashboard data.",
-    "1-year price return is +31.01% based on the dashboard data.",
-    "Latest available quarterly revenue is +11.0% year-on-year.",
+    "RSI(14) is 67.6, above the neutral 50 level.",
+    "1-month price return is +4.26% based on the dashboard data.",
+    "3-month price return is +10.29% based on the dashboard data.",
+    "6-month price return is +6.34% based on the dashboard data.",
+    "1-year price return is +31.03% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.3% year-on-year.",
     "Latest available quarterly net income is +62.2% year-on-year."
   ],
   "risks": [

@@ -2,23 +2,23 @@
   "symbol": "EMBASSY",
   "companyName": "Embassy Office Parks REIT",
   "sector": "Realty",
-  "generatedAt": "2026-12-17T16:51:43+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:18+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "EMBASSY.NS",
-  "price": 429.03,
+  "price": 424.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.3214,
-    "20 EMA": 425.2885,
-    "50 EMA": 423.5395,
-    "200 EMA": 417.9685,
-    "1M %": 2.014,
-    "3M %": -0.682,
-    "6M %": 3.2168,
-    "1Y %": 5.3458,
-    "From 52W High %": -3.5675,
-    "20EMA Slope %": 0.6736,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 57.3398,
+    "20 EMA": 424.8594,
+    "50 EMA": 423.4218,
+    "200 EMA": 417.9928,
+    "1M %": 0.6207,
+    "3M %": -2.0432,
+    "6M %": 1.9564,
+    "1Y %": 5.4125,
+    "From 52W High %": -4.5408,
+    "20EMA Slope %": 0.3546,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
     "Market cap": 350644862976.0,
@@ -43,7 +43,7 @@
       },
       {
         "period": "2026-03",
-        "value": 11535650000.0
+        "value": 12046810000.0
       },
       {
         "period": "2026-06",
@@ -98,7 +98,28 @@
         "value": 8310140000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.45
+      },
+      {
+        "period": "2025-12",
+        "value": 4.02
+      },
+      {
+        "period": "2026-03",
+        "value": -4.54
+      },
+      {
+        "period": "2026-06",
+        "value": 2.06
+      },
+      {
+        "period": "2026-09",
+        "value": 8.77
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -149,14 +170,14 @@
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
     "RSI(14) is 57.3, above the neutral 50 level.",
-    "1-month price return is +2.01% based on the dashboard data.",
-    "6-month price return is +3.22% based on the dashboard data.",
-    "1-year price return is +5.35% based on the dashboard data.",
+    "1-month price return is +0.62% based on the dashboard data.",
+    "6-month price return is +1.96% based on the dashboard data.",
+    "1-year price return is +5.41% based on the dashboard data.",
     "Latest available quarterly revenue is +15.8% year-on-year.",
     "Latest available quarterly net income is +257.9% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.68% based on the dashboard data."
+    "3-month price return is -2.04% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "URBANCO",
   "companyName": "Urban Company Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:49:14+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:47+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "URBANCO.NS",
-  "price": 191.35,
+  "price": 206.25,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.4272,
-    "20 EMA": 184.4145,
-    "50 EMA": 173.2107,
-    "200 EMA": 153.9064,
-    "1M %": 18.3877,
-    "3M %": 17.5296,
-    "6M %": 47.1357,
-    "1Y %": 56.2168,
-    "From 52W High %": -3.0747,
-    "20EMA Slope %": 2.8867,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 66.6546,
+    "20 EMA": 186.4941,
+    "50 EMA": 174.5063,
+    "200 EMA": 154.4272,
+    "1M %": 19.406,
+    "3M %": 21.962,
+    "6M %": 57.0352,
+    "1Y %": 67.9424,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.4648,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 314397360128.0,
+    "Market cap": 338878758912.0,
     "Trailing P/E": null,
-    "Forward P/E": -76.9021,
-    "Price / book": 14.6966,
+    "Forward P/E": -82.8902,
+    "Price / book": 15.841,
     "Return on equity (%)": -21.529999999999998,
     "Profit margin (%)": -24.349999999999998,
     "Operating margin (%)": -25.869999999999997,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 3672700000.0
+        "period": "2025-09",
+        "value": 3800300000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": -1824800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -0.4
+      },
+      {
+        "period": "2025-12",
+        "value": -0.14
+      },
+      {
+        "period": "2026-03",
+        "value": -1.08
+      },
+      {
+        "period": "2026-06",
+        "value": -0.6
+      },
+      {
+        "period": "2026-09",
+        "value": -1.2
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -178,16 +199,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 46.29,
+  "revenueYoYGrowthPct": 41.38,
   "netIncomeYoYGrowthPct": -2729.39,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.4, above the neutral 50 level.",
-    "1-month price return is +18.39% based on the dashboard data.",
-    "3-month price return is +17.53% based on the dashboard data.",
-    "6-month price return is +47.14% based on the dashboard data.",
-    "1-year price return is +56.22% based on the dashboard data.",
-    "Latest available quarterly revenue is +46.3% year-on-year."
+    "RSI(14) is 66.7, above the neutral 50 level.",
+    "1-month price return is +19.41% based on the dashboard data.",
+    "3-month price return is +21.96% based on the dashboard data.",
+    "6-month price return is +57.04% based on the dashboard data.",
+    "1-year price return is +67.94% based on the dashboard data.",
+    "Latest available quarterly revenue is +41.4% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -2729.4% year-on-year."

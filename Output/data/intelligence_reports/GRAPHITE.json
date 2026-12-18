@@ -2,34 +2,34 @@
   "symbol": "GRAPHITE",
   "companyName": "Graphite India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:09+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:09+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GRAPHITE.NS",
-  "price": 802.1,
+  "price": 868.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 53.4756,
-    "20 EMA": 799.4131,
-    "50 EMA": 785.0857,
-    "200 EMA": 717.4362,
-    "1M %": 1.2305,
-    "3M %": -1.474,
-    "6M %": 22.447,
-    "1Y %": 52.1969,
-    "From 52W High %": -5.7683,
-    "20EMA Slope %": -0.5785,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 65.5014,
+    "20 EMA": 805.9785,
+    "50 EMA": 788.3509,
+    "200 EMA": 718.9378,
+    "1M %": 10.9712,
+    "3M %": 4.5135,
+    "6M %": 35.2565,
+    "1Y %": 66.7868,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 0.09,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 156710764544.0,
-    "Trailing P/E": 67.4034,
-    "Forward P/E": 15.3414,
-    "Price / book": 2.6271,
+    "Market cap": 169654403072.0,
+    "Trailing P/E": 72.9706,
+    "Forward P/E": 15.3351,
+    "Price / book": 2.8441,
     "Return on equity (%)": 3.83,
     "Profit margin (%)": 7.430000000000001,
     "Operating margin (%)": 7.9,
     "Debt / equity": 4.576,
-    "Dividend yield (%)": 90.0
+    "Dividend yield (%)": 87.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 960000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.91
+      },
+      {
+        "period": "2025-12",
+        "value": 3.5
+      },
+      {
+        "period": "2026-03",
+        "value": -5.31
+      },
+      {
+        "period": "2026-06",
+        "value": 8.82
+      },
+      {
+        "period": "2026-09",
+        "value": 4.89
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,16 @@
   "netIncomeYoYGrowthPct": 24.68,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 53.5, above the neutral 50 level.",
-    "1-month price return is +1.23% based on the dashboard data.",
-    "6-month price return is +22.45% based on the dashboard data.",
-    "1-year price return is +52.20% based on the dashboard data.",
+    "RSI(14) is 65.5, above the neutral 50 level.",
+    "1-month price return is +10.97% based on the dashboard data.",
+    "3-month price return is +4.51% based on the dashboard data.",
+    "6-month price return is +35.26% based on the dashboard data.",
+    "1-year price return is +66.79% based on the dashboard data.",
     "Latest available quarterly revenue is +13.3% year-on-year.",
     "Latest available quarterly net income is +24.7% year-on-year."
   ],
   "risks": [
-    "3-month price return is -1.47% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

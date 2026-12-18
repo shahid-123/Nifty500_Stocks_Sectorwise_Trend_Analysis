@@ -2,40 +2,40 @@
   "symbol": "PARADEEP",
   "companyName": "Paradeep Phosphates Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:23+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:41+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PARADEEP.NS",
-  "price": 153.65,
+  "price": 156.22,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.5526,
-    "20 EMA": 143.0083,
-    "50 EMA": 142.7558,
-    "200 EMA": 141.8159,
-    "1M %": 8.648,
-    "3M %": -0.104,
-    "6M %": 15.7178,
-    "1Y %": 0.0619,
-    "From 52W High %": -6.4589,
-    "20EMA Slope %": 2.5118,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 77.6244,
+    "20 EMA": 144.2666,
+    "50 EMA": 143.2838,
+    "200 EMA": 141.9592,
+    "1M %": 12.4047,
+    "3M %": 0.3856,
+    "6M %": 17.5131,
+    "1Y %": 3.3484,
+    "From 52W High %": -4.8943,
+    "20EMA Slope %": 3.5264,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 159568625664.0,
-    "Trailing P/E": 18.7607,
-    "Forward P/E": 14.4612,
-    "Price / book": 2.2434,
+    "Market cap": 162237628416.0,
+    "Trailing P/E": 19.0745,
+    "Forward P/E": 14.7031,
+    "Price / book": 2.2809,
     "Return on equity (%)": 12.53,
     "Profit margin (%)": 3.56,
     "Operating margin (%)": 7.19,
     "Debt / equity": 138.269,
-    "Dividend yield (%)": 99.0
+    "Dividend yield (%)": 98.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 45035000000.0
+        "period": "2025-09",
+        "value": 68722000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1210100000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.29
+      },
+      {
+        "period": "2025-12",
+        "value": 1.75
+      },
+      {
+        "period": "2026-03",
+        "value": 1.5
+      },
+      {
+        "period": "2026-06",
+        "value": 3.78
+      },
+      {
+        "period": "2026-09",
+        "value": 1.16
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 63.52,
+  "revenueYoYGrowthPct": 7.16,
   "netIncomeYoYGrowthPct": -61.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.6, above the neutral 50 level.",
-    "1-month price return is +8.65% based on the dashboard data.",
-    "6-month price return is +15.72% based on the dashboard data.",
-    "1-year price return is +0.06% based on the dashboard data.",
-    "Latest available quarterly revenue is +63.5% year-on-year."
+    "1-month price return is +12.40% based on the dashboard data.",
+    "3-month price return is +0.39% based on the dashboard data.",
+    "6-month price return is +17.51% based on the dashboard data.",
+    "1-year price return is +3.35% based on the dashboard data.",
+    "Latest available quarterly revenue is +7.2% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.10% based on the dashboard data.",
+    "RSI(14) is 77.6, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -61.8% year-on-year."
   ],
   "dataNotes": [

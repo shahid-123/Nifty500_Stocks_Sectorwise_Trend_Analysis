@@ -2,29 +2,29 @@
   "symbol": "WOCKPHARMA",
   "companyName": "Wockhardt Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:39+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:03+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "WOCKPHARMA.NS",
-  "price": 2247.7,
+  "price": 2370.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.2227,
-    "20 EMA": 2278.9075,
-    "50 EMA": 2169.1612,
-    "200 EMA": 1899.1317,
-    "1M %": 11.8871,
-    "3M %": 8.464,
-    "6M %": 11.1182,
-    "1Y %": 65.4058,
-    "From 52W High %": -10.1675,
-    "20EMA Slope %": 0.3796,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 54.1236,
+    "20 EMA": 2287.6211,
+    "50 EMA": 2177.0529,
+    "200 EMA": 1903.8209,
+    "1M %": 16.9644,
+    "3M %": 13.6283,
+    "6M %": 19.1635,
+    "1Y %": 71.8304,
+    "From 52W High %": -5.2636,
+    "20EMA Slope %": 0.4952,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 365278625792.0,
-    "Trailing P/E": 92.9954,
+    "Market cap": 385218838528.0,
+    "Trailing P/E": 98.072,
     "Forward P/E": null,
-    "Price / book": 7.0981,
+    "Price / book": 7.4856,
     "Return on equity (%)": 7.8100000000000005,
     "Profit margin (%)": 10.68,
     "Operating margin (%)": 15.160000000000002,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 7380000000.0
+        "period": "2025-09",
+        "value": 7820000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 790000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.81
+      },
+      {
+        "period": "2025-12",
+        "value": 3.61
+      },
+      {
+        "period": "2026-03",
+        "value": 10.22
+      },
+      {
+        "period": "2026-06",
+        "value": 6.55
+      },
+      {
+        "period": "2026-09",
+        "value": 4.85
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 31.3,
+  "revenueYoYGrowthPct": 23.91,
   "netIncomeYoYGrowthPct": -12.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.2, above the neutral 50 level.",
-    "1-month price return is +11.89% based on the dashboard data.",
-    "3-month price return is +8.46% based on the dashboard data.",
-    "6-month price return is +11.12% based on the dashboard data.",
-    "1-year price return is +65.41% based on the dashboard data.",
-    "Latest available quarterly revenue is +31.3% year-on-year."
+    "RSI(14) is 54.1, above the neutral 50 level.",
+    "1-month price return is +16.96% based on the dashboard data.",
+    "3-month price return is +13.63% based on the dashboard data.",
+    "6-month price return is +19.16% based on the dashboard data.",
+    "1-year price return is +71.83% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.9% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -12.2% year-on-year."

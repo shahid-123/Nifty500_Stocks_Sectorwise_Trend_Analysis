@@ -2,40 +2,40 @@
   "symbol": "ULTRACEMCO",
   "companyName": "UltraTech Cement Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:21+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:06+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ULTRACEMCO.NS",
-  "price": 12050.0,
+  "price": 12119.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 37.0715,
-    "20 EMA": 12193.4254,
-    "50 EMA": 11945.8951,
-    "200 EMA": 11601.1895,
-    "1M %": -1.9528,
-    "3M %": 11.9472,
-    "6M %": 8.1154,
-    "1Y %": 6.5508,
-    "From 52W High %": -6.8707,
-    "20EMA Slope %": -0.4734,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 31.3568,
+    "20 EMA": 12186.3372,
+    "50 EMA": 11952.6836,
+    "200 EMA": 11606.3418,
+    "1M %": -2.4863,
+    "3M %": 10.0327,
+    "6M %": 8.1922,
+    "1Y %": 7.8996,
+    "From 52W High %": -6.3374,
+    "20EMA Slope %": -0.4915,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3543478566912.0,
-    "Trailing P/E": 40.748,
-    "Forward P/E": 29.3803,
-    "Price / book": 4.817,
+    "Market cap": 3563769036800.0,
+    "Trailing P/E": 40.9813,
+    "Forward P/E": 29.5485,
+    "Price / book": 4.8446,
     "Return on equity (%)": 11.5,
     "Profit margin (%)": 9.21,
     "Operating margin (%)": 14.069999999999999,
     "Debt / equity": 37.694,
-    "Dividend yield (%)": 200.0
+    "Dividend yield (%)": 199.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 212754500000.0
+        "period": "2025-09",
+        "value": 196069300000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 14937700000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 41.84
+      },
+      {
+        "period": "2025-12",
+        "value": 58.62
+      },
+      {
+        "period": "2026-03",
+        "value": 101.35
+      },
+      {
+        "period": "2026-06",
+        "value": 88.31
+      },
+      {
+        "period": "2026-09",
+        "value": 50.75
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 9.49,
+  "revenueYoYGrowthPct": 18.81,
   "netIncomeYoYGrowthPct": -32.89,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +11.95% based on the dashboard data.",
-    "6-month price return is +8.12% based on the dashboard data.",
-    "1-year price return is +6.55% based on the dashboard data.",
-    "Latest available quarterly revenue is +9.5% year-on-year."
+    "3-month price return is +10.03% based on the dashboard data.",
+    "6-month price return is +8.19% based on the dashboard data.",
+    "1-year price return is +7.90% based on the dashboard data.",
+    "Latest available quarterly revenue is +18.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 37.1, below the neutral 50 level.",
-    "1-month price return is -1.95% based on the dashboard data.",
+    "RSI(14) is 31.4, below the neutral 50 level.",
+    "1-month price return is -2.49% based on the dashboard data.",
     "Latest available quarterly net income is -32.9% year-on-year."
   ],
   "dataNotes": [

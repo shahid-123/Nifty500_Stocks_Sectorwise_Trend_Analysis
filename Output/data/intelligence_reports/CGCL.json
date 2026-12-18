@@ -1,0 +1,191 @@
+{
+  "symbol": "CGCL",
+  "companyName": "Capri Global Capital Limited",
+  "sector": "Financial Services",
+  "generatedAt": "2026-12-18T16:29:03+00:00",
+  "dataAsOf": "2026-12-18",
+  "yahooTicker": "CGCL.NS",
+  "price": 257.74,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 75.6171,
+    "20 EMA": 238.8937,
+    "50 EMA": 238.7073,
+    "200 EMA": 225.4212,
+    "1M %": 7.4454,
+    "3M %": -4.77,
+    "6M %": 16.8108,
+    "1Y %": 45.4191,
+    "From 52W High %": -7.9171,
+    "20EMA Slope %": 3.3211,
+    "Latest local close date": "2026-12-18"
+  },
+  "valuation": {
+    "Market cap": 247985553408.0,
+    "Trailing P/E": 18.9934,
+    "Forward P/E": 11.8049,
+    "Price / book": 3.1148,
+    "Return on equity (%)": 17.91,
+    "Profit margin (%)": 36.36,
+    "Operating margin (%)": 48.25,
+    "Debt / equity": 383.398,
+    "Dividend yield (%)": 8.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 11217710000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 12203130000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 13849810000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 15764750000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 17855970000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3385530000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3434730000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4333190000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 5077660000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 6129370000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-06",
+        "value": 1749040000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2554390000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2828150000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3533810000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4183330000.0
+      }
+    ],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.44
+      },
+      {
+        "period": "2025-12",
+        "value": 2.65
+      },
+      {
+        "period": "2026-03",
+        "value": 2.93
+      },
+      {
+        "period": "2026-06",
+        "value": 3.66
+      },
+      {
+        "period": "2026-09",
+        "value": 4.33
+      }
+    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 155768110000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 241120980000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 304889670000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 14627680000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 20346680000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 27866140000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 59.18,
+  "netIncomeYoYGrowthPct": 139.18,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +7.45% based on the dashboard data.",
+    "6-month price return is +16.81% based on the dashboard data.",
+    "1-year price return is +45.42% based on the dashboard data.",
+    "Latest available quarterly revenue is +59.2% year-on-year.",
+    "Latest available quarterly net income is +139.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 75.6, indicating an extended/overbought momentum reading.",
+    "3-month price return is -4.77% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CGCL company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CGCL concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CGCL+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CGCL financials on Screener",
+      "url": "https://www.screener.in/company/CGCL/"
+    }
+  ]
+}

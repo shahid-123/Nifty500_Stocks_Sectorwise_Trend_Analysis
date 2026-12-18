@@ -2,34 +2,34 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:50:15+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:40+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LTTS.NS",
-  "price": 4461.8999,
+  "price": 4525.2002,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.5995,
-    "20 EMA": 4379.9229,
-    "50 EMA": 4134.9361,
-    "200 EMA": 3786.4188,
-    "1M %": 6.0337,
-    "3M %": 34.8892,
-    "6M %": 29.8316,
-    "1Y %": 1.1778,
-    "From 52W High %": -3.4392,
-    "20EMA Slope %": 1.1746,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 57.2421,
+    "20 EMA": 4393.7588,
+    "50 EMA": 4150.2405,
+    "200 EMA": 3793.7699,
+    "1M %": 10.4866,
+    "3M %": 35.8548,
+    "6M %": 33.4509,
+    "1Y %": 1.044,
+    "From 52W High %": -2.0694,
+    "20EMA Slope %": 1.2263,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 473414565888.0,
-    "Trailing P/E": 34.998,
-    "Forward P/E": 27.0551,
-    "Price / book": 6.6854,
+    "Market cap": 480130826240.0,
+    "Trailing P/E": 35.4946,
+    "Forward P/E": 27.4389,
+    "Price / book": 6.7802,
     "Return on equity (%)": 20.21,
     "Profit margin (%)": 13.239999999999998,
     "Operating margin (%)": 15.5,
     "Debt / equity": 7.863,
-    "Dividend yield (%)": 133.0
+    "Dividend yield (%)": 134.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 5482000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 30.97
+      },
+      {
+        "period": "2025-12",
+        "value": 28.52
+      },
+      {
+        "period": "2026-03",
+        "value": 31.29
+      },
+      {
+        "period": "2026-06",
+        "value": 33.59
+      },
+      {
+        "period": "2026-09",
+        "value": 51.61
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,11 +156,11 @@
   "netIncomeYoYGrowthPct": 73.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.6, above the neutral 50 level.",
-    "1-month price return is +6.03% based on the dashboard data.",
-    "3-month price return is +34.89% based on the dashboard data.",
-    "6-month price return is +29.83% based on the dashboard data.",
-    "1-year price return is +1.18% based on the dashboard data.",
+    "RSI(14) is 57.2, above the neutral 50 level.",
+    "1-month price return is +10.49% based on the dashboard data.",
+    "3-month price return is +35.85% based on the dashboard data.",
+    "6-month price return is +33.45% based on the dashboard data.",
+    "1-year price return is +1.04% based on the dashboard data.",
     "Latest available quarterly revenue is +12.1% year-on-year.",
     "Latest available quarterly net income is +73.7% year-on-year."
   ],

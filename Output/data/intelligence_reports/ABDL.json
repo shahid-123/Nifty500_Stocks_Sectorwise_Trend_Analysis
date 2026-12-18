@@ -2,56 +2,56 @@
   "symbol": "ABDL",
   "companyName": "Allied Blenders and Distillers Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:49:48+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:38+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ABDL.NS",
-  "price": 810.25,
+  "price": 797.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.66,
-    "20 EMA": 820.64,
-    "50 EMA": 775.4595,
-    "200 EMA": 655.8809,
-    "1M %": 2.3495,
-    "3M %": 24.0622,
-    "6M %": 29.6733,
-    "1Y %": 33.7478,
-    "From 52W High %": -9.7818,
-    "20EMA Slope %": -0.441,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 33.6819,
+    "20 EMA": 818.4076,
+    "50 EMA": 776.3121,
+    "200 EMA": 657.287,
+    "1M %": -0.1065,
+    "3M %": 23.1007,
+    "6M %": 27.0706,
+    "1Y %": 31.1108,
+    "From 52W High %": -11.2348,
+    "20EMA Slope %": -0.6593,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 226635137024.0,
-    "Trailing P/E": 99.2953,
-    "Forward P/E": 52.3808,
-    "Price / book": 13.7898,
+    "Market cap": 222984929280.0,
+    "Trailing P/E": 97.6961,
+    "Forward P/E": 51.5371,
+    "Price / book": 13.5677,
     "Return on equity (%)": 13.320000000000002,
     "Profit margin (%)": 5.52,
     "Operating margin (%)": 11.450000000000001,
     "Debt / equity": 84.092,
-    "Dividend yield (%)": 65.0
+    "Dividend yield (%)": 67.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 9228561000.0
+        "period": "2025-09",
+        "value": 19525944000.0
       },
       {
         "period": "2025-12",
-        "value": 10029786000.0
+        "value": 19336143000.0
       },
       {
         "period": "2026-03",
-        "value": 10068872000.0
+        "value": 19087683000.0
       },
       {
         "period": "2026-06",
-        "value": 9789358000.0
+        "value": 18091526000.0
       },
       {
         "period": "2026-09",
-        "value": 11478482000.0
+        "value": 20854591000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 715165000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.23
+      },
+      {
+        "period": "2025-12",
+        "value": 2.38
+      },
+      {
+        "period": "2026-03",
+        "value": 1.46
+      },
+      {
+        "period": "2026-06",
+        "value": 1.76
+      },
+      {
+        "period": "2026-09",
+        "value": 2.56
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 24.38,
+  "revenueYoYGrowthPct": 6.8,
   "netIncomeYoYGrowthPct": 26.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.35% based on the dashboard data.",
-    "3-month price return is +24.06% based on the dashboard data.",
-    "6-month price return is +29.67% based on the dashboard data.",
-    "1-year price return is +33.75% based on the dashboard data.",
-    "Latest available quarterly revenue is +24.4% year-on-year.",
+    "3-month price return is +23.10% based on the dashboard data.",
+    "6-month price return is +27.07% based on the dashboard data.",
+    "1-year price return is +31.11% based on the dashboard data.",
+    "Latest available quarterly revenue is +6.8% year-on-year.",
     "Latest available quarterly net income is +26.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.7, below the neutral 50 level."
+    "RSI(14) is 33.7, below the neutral 50 level.",
+    "1-month price return is -0.11% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

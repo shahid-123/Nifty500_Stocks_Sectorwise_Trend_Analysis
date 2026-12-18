@@ -2,29 +2,29 @@
   "symbol": "DELHIVERY",
   "companyName": "Delhivery Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:57+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:35+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "DELHIVERY.NS",
-  "price": 475.4,
+  "price": 472.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.1818,
-    "20 EMA": 461.2036,
-    "50 EMA": 446.8858,
-    "200 EMA": 441.6719,
-    "1M %": 3.8105,
-    "3M %": 11.6093,
-    "6M %": 5.2818,
-    "1Y %": 18.9095,
-    "From 52W High %": -8.6296,
-    "20EMA Slope %": 1.5948,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 59.2506,
+    "20 EMA": 462.2985,
+    "50 EMA": 447.8981,
+    "200 EMA": 441.9806,
+    "1M %": 5.1613,
+    "3M %": 10.4439,
+    "6M %": 2.9399,
+    "1Y %": 17.4848,
+    "From 52W High %": -9.1486,
+    "20EMA Slope %": 1.5583,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 356561223680.0,
-    "Trailing P/E": 196.4463,
-    "Forward P/E": 45.7065,
-    "Price / book": 3.6447,
+    "Market cap": 354536161280.0,
+    "Trailing P/E": 195.3306,
+    "Forward P/E": 45.4469,
+    "Price / book": 3.624,
     "Return on equity (%)": 1.91,
     "Profit margin (%)": 1.58,
     "Operating margin (%)": 0.13999999999999999,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 22940010000.0
+        "period": "2025-09",
+        "value": 25593210000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 406390000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -0.68
+      },
+      {
+        "period": "2025-12",
+        "value": 0.52
+      },
+      {
+        "period": "2026-03",
+        "value": 0.95
+      },
+      {
+        "period": "2026-06",
+        "value": 0.42
+      },
+      {
+        "period": "2026-09",
+        "value": 0.53
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 33.67,
+  "revenueYoYGrowthPct": 19.81,
   "netIncomeYoYGrowthPct": -55.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.2, above the neutral 50 level.",
-    "1-month price return is +3.81% based on the dashboard data.",
-    "3-month price return is +11.61% based on the dashboard data.",
-    "6-month price return is +5.28% based on the dashboard data.",
-    "1-year price return is +18.91% based on the dashboard data.",
-    "Latest available quarterly revenue is +33.7% year-on-year."
+    "RSI(14) is 59.3, above the neutral 50 level.",
+    "1-month price return is +5.16% based on the dashboard data.",
+    "3-month price return is +10.44% based on the dashboard data.",
+    "6-month price return is +2.94% based on the dashboard data.",
+    "1-year price return is +17.48% based on the dashboard data.",
+    "Latest available quarterly revenue is +19.8% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -55.4% year-on-year."

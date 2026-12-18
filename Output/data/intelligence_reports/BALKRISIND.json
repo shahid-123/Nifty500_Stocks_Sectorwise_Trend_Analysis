@@ -2,40 +2,40 @@
   "symbol": "BALKRISIND",
   "companyName": "Balkrishna Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:51:37+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:54+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BALKRISIND.NS",
-  "price": 2369.3999,
+  "price": 2435.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.0395,
-    "20 EMA": 2344.6728,
-    "50 EMA": 2286.8669,
-    "200 EMA": 2263.3409,
-    "1M %": 1.8483,
-    "3M %": 9.3353,
-    "6M %": 5.5722,
-    "1Y %": -0.4487,
-    "From 52W High %": -12.3179,
-    "20EMA Slope %": 1.1037,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 51.2671,
+    "20 EMA": 2353.2754,
+    "50 EMA": 2292.676,
+    "200 EMA": 2265.049,
+    "1M %": 6.4993,
+    "3M %": 7.6751,
+    "6M %": 9.5537,
+    "1Y %": 3.6,
+    "From 52W High %": -9.8903,
+    "20EMA Slope %": 1.3168,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 458045718528.0,
-    "Trailing P/E": 32.1449,
-    "Forward P/E": 23.5923,
-    "Price / book": 3.9287,
+    "Market cap": 470727327744.0,
+    "Trailing P/E": 33.0349,
+    "Forward P/E": 24.2455,
+    "Price / book": 4.0375,
     "Return on equity (%)": 12.889999999999999,
     "Profit margin (%)": 11.31,
     "Operating margin (%)": 16.91,
     "Debt / equity": 51.884,
-    "Dividend yield (%)": 67.0
+    "Dividend yield (%)": 68.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 27600200000.0
+        "period": "2025-09",
+        "value": 23934500000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 2926200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 14.13
+      },
+      {
+        "period": "2025-12",
+        "value": 19.77
+      },
+      {
+        "period": "2026-03",
+        "value": 15.49
+      },
+      {
+        "period": "2026-06",
+        "value": 23.32
+      },
+      {
+        "period": "2026-09",
+        "value": 15.13
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 25.79,
+  "revenueYoYGrowthPct": 45.05,
   "netIncomeYoYGrowthPct": 1.5,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.0, above the neutral 50 level.",
-    "1-month price return is +1.85% based on the dashboard data.",
-    "3-month price return is +9.34% based on the dashboard data.",
-    "6-month price return is +5.57% based on the dashboard data.",
-    "Latest available quarterly revenue is +25.8% year-on-year.",
+    "RSI(14) is 51.3, above the neutral 50 level.",
+    "1-month price return is +6.50% based on the dashboard data.",
+    "3-month price return is +7.68% based on the dashboard data.",
+    "6-month price return is +9.55% based on the dashboard data.",
+    "1-year price return is +3.60% based on the dashboard data.",
+    "Latest available quarterly revenue is +45.0% year-on-year.",
     "Latest available quarterly net income is +1.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -0.45% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

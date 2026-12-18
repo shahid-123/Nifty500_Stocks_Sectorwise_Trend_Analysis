@@ -2,56 +2,56 @@
   "symbol": "NAVINFLUOR",
   "companyName": "Navin Fluorine International Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:48:47+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:29+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "NAVINFLUOR.NS",
-  "price": 11959.0,
+  "price": 12090.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 80.8585,
-    "20 EMA": 10976.3118,
-    "50 EMA": 9997.9101,
-    "200 EMA": 8170.9705,
-    "1M %": 21.8441,
-    "3M %": 45.6192,
-    "6M %": 62.9888,
-    "1Y %": 102.6943,
+    "RSI 14": 83.9968,
+    "20 EMA": 11082.3773,
+    "50 EMA": 10079.9528,
+    "200 EMA": 8209.9658,
+    "1M %": 17.6299,
+    "3M %": 40.8733,
+    "6M %": 65.688,
+    "1Y %": 108.6195,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 4.6822,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 4.8172,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 613874794496.0,
-    "Trailing P/E": 67.4278,
-    "Forward P/E": 54.3359,
-    "Price / book": 13.7487,
+    "Market cap": 620599246848.0,
+    "Trailing P/E": 68.1664,
+    "Forward P/E": 54.9311,
+    "Price / book": 13.8993,
     "Return on equity (%)": 22.58,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.570000000000004,
     "Debt / equity": 27.964,
-    "Dividend yield (%)": 14.000000000000002
+    "Dividend yield (%)": 13.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 7254000000.0
+        "period": "2025-09",
+        "value": 7766300000.0
       },
       {
         "period": "2025-12",
-        "value": 8923700000.0
+        "value": 9079500000.0
       },
       {
         "period": "2026-03",
-        "value": 9377100000.0
+        "value": 9553000000.0
       },
       {
         "period": "2026-06",
-        "value": 10450800000.0
+        "value": 10801700000.0
       },
       {
         "period": "2026-09",
-        "value": 11907400000.0
+        "value": 12063400000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 2692300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 29.02
+      },
+      {
+        "period": "2025-12",
+        "value": 36.13
+      },
+      {
+        "period": "2026-03",
+        "value": 41.43
+      },
+      {
+        "period": "2026-06",
+        "value": 47.39
+      },
+      {
+        "period": "2026-09",
+        "value": 52.41
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 64.15,
+  "revenueYoYGrowthPct": 55.33,
   "netIncomeYoYGrowthPct": 129.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +21.84% based on the dashboard data.",
-    "3-month price return is +45.62% based on the dashboard data.",
-    "6-month price return is +62.99% based on the dashboard data.",
-    "1-year price return is +102.69% based on the dashboard data.",
-    "Latest available quarterly revenue is +64.2% year-on-year.",
+    "1-month price return is +17.63% based on the dashboard data.",
+    "3-month price return is +40.87% based on the dashboard data.",
+    "6-month price return is +65.69% based on the dashboard data.",
+    "1-year price return is +108.62% based on the dashboard data.",
+    "Latest available quarterly revenue is +55.3% year-on-year.",
     "Latest available quarterly net income is +129.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 80.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 84.0, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

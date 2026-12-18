@@ -2,34 +2,34 @@
   "symbol": "INDIANB",
   "companyName": "Indian Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-16T20:02:59+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-18T16:29:34+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "INDIANB.NS",
-  "price": 918.55,
+  "price": 927.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.1015,
-    "20 EMA": 920.5082,
-    "50 EMA": 899.6042,
-    "200 EMA": 853.1561,
-    "1M %": -1.5329,
-    "3M %": 9.7759,
-    "6M %": 8.1156,
-    "1Y %": 19.6808,
-    "From 52W High %": -5.3888,
-    "20EMA Slope %": 0.1386,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 39.6255,
+    "20 EMA": 917.1874,
+    "50 EMA": 900.4483,
+    "200 EMA": 854.7402,
+    "1M %": -1.0299,
+    "3M %": 10.4251,
+    "6M %": 5.8981,
+    "1Y %": 21.7593,
+    "From 52W High %": -4.4824,
+    "20EMA Slope %": -0.4703,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1207149133824.0,
-    "Trailing P/E": 9.1328,
-    "Forward P/E": 7.814,
-    "Price / book": 1.3896,
+    "Market cap": 1249106984960.0,
+    "Trailing P/E": 9.4502,
+    "Forward P/E": 8.0855,
+    "Price / book": 1.4378,
     "Return on equity (%)": 16.14,
     "Profit margin (%)": 36.38,
     "Operating margin (%)": 48.15,
     "Debt / equity": null,
-    "Dividend yield (%)": 199.0
+    "Dividend yield (%)": 204.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 35407100000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 23.07
+      },
+      {
+        "period": "2025-12",
+        "value": 23.36
+      },
+      {
+        "period": "2026-03",
+        "value": 23.56
+      },
+      {
+        "period": "2026-06",
+        "value": 24.92
+      },
+      {
+        "period": "2026-09",
+        "value": 26.29
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -122,15 +143,15 @@
   "netIncomeYoYGrowthPct": 55.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +9.78% based on the dashboard data.",
-    "6-month price return is +8.12% based on the dashboard data.",
-    "1-year price return is +19.68% based on the dashboard data.",
+    "3-month price return is +10.43% based on the dashboard data.",
+    "6-month price return is +5.90% based on the dashboard data.",
+    "1-year price return is +21.76% based on the dashboard data.",
     "Latest available quarterly revenue is +33.0% year-on-year.",
     "Latest available quarterly net income is +55.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.1, below the neutral 50 level.",
-    "1-month price return is -1.53% based on the dashboard data."
+    "RSI(14) is 39.6, below the neutral 50 level.",
+    "1-month price return is -1.03% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

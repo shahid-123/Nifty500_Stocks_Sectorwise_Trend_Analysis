@@ -2,29 +2,29 @@
   "symbol": "SAILIFE",
   "companyName": "Sai Life Sciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:48:40+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:22+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SAILIFE.NS",
-  "price": 2157.0,
+  "price": 2112.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 88.8078,
-    "20 EMA": 1944.371,
-    "50 EMA": 1783.5841,
-    "200 EMA": 1422.6771,
-    "1M %": 23.1516,
-    "3M %": 39.5484,
-    "6M %": 77.7503,
-    "1Y %": 145.0719,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.5886,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 79.9495,
+    "20 EMA": 1960.3643,
+    "50 EMA": 1796.4749,
+    "200 EMA": 1429.5391,
+    "1M %": 18.131,
+    "3M %": 31.9775,
+    "6M %": 75.0331,
+    "1Y %": 140.9788,
+    "From 52W High %": -2.0723,
+    "20EMA Slope %": 4.6175,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 458303668224.0,
-    "Trailing P/E": 122.6962,
-    "Forward P/E": 81.4947,
-    "Price / book": 17.0397,
+    "Market cap": 448806125568.0,
+    "Trailing P/E": 120.1536,
+    "Forward P/E": 80.2989,
+    "Price / book": 16.6865,
     "Return on equity (%)": 15.18,
     "Profit margin (%)": 15.86,
     "Operating margin (%)": 21.77,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 4964190000.0
+        "period": "2025-09",
+        "value": 5374700000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 983170000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.93
+      },
+      {
+        "period": "2025-12",
+        "value": 4.71
+      },
+      {
+        "period": "2026-03",
+        "value": 4.87
+      },
+      {
+        "period": "2026-06",
+        "value": 3.42
+      },
+      {
+        "period": "2026-09",
+        "value": 4.58
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 32.67,
+  "revenueYoYGrowthPct": 22.53,
   "netIncomeYoYGrowthPct": 62.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +23.15% based on the dashboard data.",
-    "3-month price return is +39.55% based on the dashboard data.",
-    "6-month price return is +77.75% based on the dashboard data.",
-    "1-year price return is +145.07% based on the dashboard data.",
-    "Latest available quarterly revenue is +32.7% year-on-year.",
+    "1-month price return is +18.13% based on the dashboard data.",
+    "3-month price return is +31.98% based on the dashboard data.",
+    "6-month price return is +75.03% based on the dashboard data.",
+    "1-year price return is +140.98% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.5% year-on-year.",
     "Latest available quarterly net income is +62.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 88.8, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.9, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

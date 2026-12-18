@@ -2,34 +2,34 @@
   "symbol": "PETRONET",
   "companyName": "Petronet LNG Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-17T16:50:22+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:50+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PETRONET.NS",
-  "price": 335.5,
+  "price": 340.05,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.9074,
-    "20 EMA": 332.8601,
-    "50 EMA": 317.8376,
-    "200 EMA": 290.5713,
-    "1M %": 2.2554,
-    "3M %": 21.0357,
-    "6M %": 17.4917,
-    "1Y %": 29.1769,
-    "From 52W High %": -3.5781,
-    "20EMA Slope %": 0.6848,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.3644,
+    "20 EMA": 333.5448,
+    "50 EMA": 318.7087,
+    "200 EMA": 291.0636,
+    "1M %": 4.47,
+    "3M %": 18.8409,
+    "6M %": 20.6344,
+    "1Y %": 30.8557,
+    "From 52W High %": -2.2704,
+    "20EMA Slope %": 0.475,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 503250059264.0,
-    "Trailing P/E": 10.8576,
-    "Forward P/E": 11.552,
-    "Price / book": 2.0762,
+    "Market cap": 510075011072.0,
+    "Trailing P/E": 11.0049,
+    "Forward P/E": 11.7087,
+    "Price / book": 2.1043,
     "Return on equity (%)": 20.45,
     "Profit margin (%)": 13.889999999999999,
     "Operating margin (%)": 16.76,
     "Debt / equity": 8.733,
-    "Dividend yield (%)": 306.0
+    "Dividend yield (%)": 298.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 12564300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.54
+      },
+      {
+        "period": "2025-12",
+        "value": 5.8
+      },
+      {
+        "period": "2026-03",
+        "value": 9.14
+      },
+      {
+        "period": "2026-06",
+        "value": 7.58
+      },
+      {
+        "period": "2026-09",
+        "value": 8.38
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 51.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.9, above the neutral 50 level.",
-    "1-month price return is +2.26% based on the dashboard data.",
-    "3-month price return is +21.04% based on the dashboard data.",
-    "6-month price return is +17.49% based on the dashboard data.",
-    "1-year price return is +29.18% based on the dashboard data.",
+    "RSI(14) is 53.4, above the neutral 50 level.",
+    "1-month price return is +4.47% based on the dashboard data.",
+    "3-month price return is +18.84% based on the dashboard data.",
+    "6-month price return is +20.63% based on the dashboard data.",
+    "1-year price return is +30.86% based on the dashboard data.",
     "Latest available quarterly net income is +51.3% year-on-year."
   ],
   "risks": [

@@ -2,40 +2,40 @@
   "symbol": "TECHM",
   "companyName": "Tech Mahindra Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:49:58+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:24+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "TECHM.NS",
-  "price": 931.5,
+  "price": 960.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.15,
-    "20 EMA": 929.061,
-    "50 EMA": 890.7276,
-    "200 EMA": 802.6465,
-    "1M %": 5.7321,
-    "3M %": 20.3334,
-    "6M %": 31.7847,
-    "1Y %": 22.0222,
-    "From 52W High %": -3.276,
-    "20EMA Slope %": 1.2553,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 52.2981,
+    "20 EMA": 932.0837,
+    "50 EMA": 893.4756,
+    "200 EMA": 804.2202,
+    "1M %": 9.8057,
+    "3M %": 26.0483,
+    "6M %": 37.3101,
+    "1Y %": 23.8066,
+    "From 52W High %": -0.2336,
+    "20EMA Slope %": 1.1861,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1739180474368.0,
-    "Trailing P/E": 29.9421,
-    "Forward P/E": 20.342,
-    "Price / book": 5.5627,
+    "Market cap": 1793885732864.0,
+    "Trailing P/E": 30.884,
+    "Forward P/E": 20.9818,
+    "Price / book": 5.7377,
     "Return on equity (%)": 19.189999999999998,
     "Profit margin (%)": 9.01,
     "Operating margin (%)": 14.09,
     "Debt / equity": 7.249,
-    "Dividend yield (%)": 270.0
+    "Dividend yield (%)": 274.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 133512000000.0
+        "period": "2025-09",
+        "value": 139949000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 15856000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.73
+      },
+      {
+        "period": "2025-12",
+        "value": 6.32
+      },
+      {
+        "period": "2026-03",
+        "value": 7.62
+      },
+      {
+        "period": "2026-06",
+        "value": 8.25
+      },
+      {
+        "period": "2026-09",
+        "value": 8.92
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 21.19,
+  "revenueYoYGrowthPct": 15.61,
   "netIncomeYoYGrowthPct": 39.01,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.1, above the neutral 50 level.",
-    "1-month price return is +5.73% based on the dashboard data.",
-    "3-month price return is +20.33% based on the dashboard data.",
-    "6-month price return is +31.78% based on the dashboard data.",
-    "1-year price return is +22.02% based on the dashboard data.",
-    "Latest available quarterly revenue is +21.2% year-on-year.",
+    "RSI(14) is 52.3, above the neutral 50 level.",
+    "1-month price return is +9.81% based on the dashboard data.",
+    "3-month price return is +26.05% based on the dashboard data.",
+    "6-month price return is +37.31% based on the dashboard data.",
+    "1-year price return is +23.81% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.6% year-on-year.",
     "Latest available quarterly net income is +39.0% year-on-year."
   ],
   "risks": [

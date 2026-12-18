@@ -2,40 +2,40 @@
   "symbol": "LAURUSLABS",
   "companyName": "Laurus Labs Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:48:39+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:21+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LAURUSLABS.NS",
-  "price": 2745.0,
+  "price": 2719.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.6672,
-    "20 EMA": 2615.0022,
-    "50 EMA": 2400.913,
-    "200 EMA": 1817.3845,
-    "1M %": 17.408,
-    "3M %": 40.9666,
-    "6M %": 100.4797,
-    "1Y %": 172.1688,
-    "From 52W High %": -2.8834,
-    "20EMA Slope %": 3.3346,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 59.4048,
+    "20 EMA": 2624.9734,
+    "50 EMA": 2413.4144,
+    "200 EMA": 1826.3628,
+    "1M %": 17.1023,
+    "3M %": 39.2456,
+    "6M %": 98.777,
+    "1Y %": 168.1998,
+    "From 52W High %": -3.7785,
+    "20EMA Slope %": 2.9791,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1483157012480.0,
-    "Trailing P/E": 110.7748,
-    "Forward P/E": 76.8271,
-    "Price / book": 24.4746,
+    "Market cap": 1469486989312.0,
+    "Trailing P/E": 109.7538,
+    "Forward P/E": 76.119,
+    "Price / book": 24.249,
     "Return on equity (%)": 23.97,
     "Profit margin (%)": 17.130000000000003,
     "Operating margin (%)": 24.14,
     "Debt / equity": 42.471,
-    "Dividend yield (%)": 8.0
+    "Dividend yield (%)": 7.000000000000001
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 15695700000.0
+        "period": "2025-09",
+        "value": 16534700000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 4414800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.61
+      },
+      {
+        "period": "2025-12",
+        "value": 4.65
+      },
+      {
+        "period": "2026-03",
+        "value": 5.17
+      },
+      {
+        "period": "2026-06",
+        "value": 6.8
+      },
+      {
+        "period": "2026-09",
+        "value": 8.16
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 40.57,
+  "revenueYoYGrowthPct": 33.44,
   "netIncomeYoYGrowthPct": 170.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.7, above the neutral 50 level.",
-    "1-month price return is +17.41% based on the dashboard data.",
-    "3-month price return is +40.97% based on the dashboard data.",
-    "6-month price return is +100.48% based on the dashboard data.",
-    "1-year price return is +172.17% based on the dashboard data.",
-    "Latest available quarterly revenue is +40.6% year-on-year.",
+    "RSI(14) is 59.4, above the neutral 50 level.",
+    "1-month price return is +17.10% based on the dashboard data.",
+    "3-month price return is +39.25% based on the dashboard data.",
+    "6-month price return is +98.78% based on the dashboard data.",
+    "1-year price return is +168.20% based on the dashboard data.",
+    "Latest available quarterly revenue is +33.4% year-on-year.",
     "Latest available quarterly net income is +170.8% year-on-year."
   ],
   "risks": [

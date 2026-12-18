@@ -2,40 +2,40 @@
   "symbol": "HCLTECH",
   "companyName": "HCL Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:51:02+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:28+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "HCLTECH.NS",
-  "price": 1433.5,
+  "price": 1446.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.9796,
-    "20 EMA": 1466.3667,
-    "50 EMA": 1409.0995,
-    "200 EMA": 1341.8166,
-    "1M %": 5.7387,
-    "3M %": 14.9377,
-    "6M %": 25.2165,
-    "1Y %": -9.3786,
-    "From 52W High %": -13.9109,
-    "20EMA Slope %": 1.0991,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 51.1729,
+    "20 EMA": 1464.4365,
+    "50 EMA": 1410.5505,
+    "200 EMA": 1342.8543,
+    "1M %": 7.5407,
+    "3M %": 16.7833,
+    "6M %": 26.8608,
+    "1Y %": -8.9342,
+    "From 52W High %": -13.1542,
+    "20EMA Slope %": 0.4012,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3879947730944.0,
-    "Trailing P/E": 21.2088,
-    "Forward P/E": 17.8961,
-    "Price / book": 5.1804,
+    "Market cap": 3914051092480.0,
+    "Trailing P/E": 21.3952,
+    "Forward P/E": 18.0534,
+    "Price / book": 5.226,
     "Return on equity (%)": 24.65,
     "Profit margin (%)": 13.25,
     "Operating margin (%)": 17.54,
     "Debt / equity": 7.905,
-    "Dividend yield (%)": 328.0
+    "Dividend yield (%)": 335.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 303490000000.0
+        "period": "2025-09",
+        "value": 319420000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 51320000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 15.61
+      },
+      {
+        "period": "2025-12",
+        "value": 15.05
+      },
+      {
+        "period": "2026-03",
+        "value": 16.56
+      },
+      {
+        "period": "2026-06",
+        "value": 17.06
+      },
+      {
+        "period": "2026-09",
+        "value": 18.93
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 17.37,
+  "revenueYoYGrowthPct": 11.51,
   "netIncomeYoYGrowthPct": 33.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.0, above the neutral 50 level.",
-    "1-month price return is +5.74% based on the dashboard data.",
-    "3-month price return is +14.94% based on the dashboard data.",
-    "6-month price return is +25.22% based on the dashboard data.",
-    "Latest available quarterly revenue is +17.4% year-on-year.",
+    "RSI(14) is 51.2, above the neutral 50 level.",
+    "1-month price return is +7.54% based on the dashboard data.",
+    "3-month price return is +16.78% based on the dashboard data.",
+    "6-month price return is +26.86% based on the dashboard data.",
+    "Latest available quarterly revenue is +11.5% year-on-year.",
     "Latest available quarterly net income is +33.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -9.38% based on the dashboard data."
+    "1-year price return is -8.93% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

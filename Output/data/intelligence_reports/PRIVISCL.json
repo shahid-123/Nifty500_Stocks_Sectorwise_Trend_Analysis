@@ -2,29 +2,29 @@
   "symbol": "PRIVISCL",
   "companyName": "Privi Speciality Chemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:50:24+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:42+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PRIVISCL.NS",
-  "price": 3908.2,
+  "price": 3983.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.5728,
-    "20 EMA": 3772.0486,
-    "50 EMA": 3620.8679,
-    "200 EMA": 3357.4061,
-    "1M %": 13.9184,
-    "3M %": 12.1285,
-    "6M %": 12.7436,
-    "1Y %": 30.0845,
-    "From 52W High %": -1.2333,
-    "20EMA Slope %": 2.6308,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 79.4105,
+    "20 EMA": 3792.1678,
+    "50 EMA": 3635.0809,
+    "200 EMA": 3363.6339,
+    "1M %": 15.8509,
+    "3M %": 15.8059,
+    "6M %": 15.5039,
+    "1Y %": 32.1418,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.6422,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 152664850432.0,
-    "Trailing P/E": 40.9321,
-    "Forward P/E": 27.8494,
-    "Price / book": 9.6917,
+    "Market cap": 155598471168.0,
+    "Trailing P/E": 41.7187,
+    "Forward P/E": 28.3846,
+    "Price / book": 9.8779,
     "Return on equity (%)": 25.929999999999996,
     "Profit margin (%)": 13.55,
     "Operating margin (%)": 19.52,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 5588124000.0
+        "period": "2025-09",
+        "value": 6787143000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1170267000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 24.04
+      },
+      {
+        "period": "2025-12",
+        "value": 19.97
+      },
+      {
+        "period": "2026-03",
+        "value": 23.99
+      },
+      {
+        "period": "2026-06",
+        "value": 21.56
+      },
+      {
+        "period": "2026-09",
+        "value": 29.96
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 36.08,
+  "revenueYoYGrowthPct": 12.04,
   "netIncomeYoYGrowthPct": 88.96,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.92% based on the dashboard data.",
-    "3-month price return is +12.13% based on the dashboard data.",
-    "6-month price return is +12.74% based on the dashboard data.",
-    "1-year price return is +30.08% based on the dashboard data.",
-    "Latest available quarterly revenue is +36.1% year-on-year.",
+    "1-month price return is +15.85% based on the dashboard data.",
+    "3-month price return is +15.81% based on the dashboard data.",
+    "6-month price return is +15.50% based on the dashboard data.",
+    "1-year price return is +32.14% based on the dashboard data.",
+    "Latest available quarterly revenue is +12.0% year-on-year.",
     "Latest available quarterly net income is +89.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

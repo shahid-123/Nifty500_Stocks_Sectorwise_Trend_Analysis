@@ -2,29 +2,29 @@
   "symbol": "AZAD",
   "companyName": "Azad Engineering Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:49:24+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:07+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "AZAD.NS",
-  "price": 2721.2,
+  "price": 2719.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 82.2699,
-    "20 EMA": 2604.5819,
-    "50 EMA": 2587.2389,
-    "200 EMA": 2350.8871,
-    "1M %": 15.071,
-    "3M %": 4.4486,
-    "6M %": 25.7602,
-    "1Y %": 72.1734,
-    "From 52W High %": -11.1474,
-    "20EMA Slope %": 2.3543,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 80.7144,
+    "20 EMA": 2615.5645,
+    "50 EMA": 2592.4413,
+    "200 EMA": 2354.5589,
+    "1M %": 17.2927,
+    "3M %": -2.523,
+    "6M %": 31.5423,
+    "1Y %": 72.8677,
+    "From 52W High %": -11.1898,
+    "20EMA Slope %": 2.1652,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 175739846656.0,
-    "Trailing P/E": 128.1771,
-    "Forward P/E": 79.0204,
-    "Price / book": 10.99,
+    "Market cap": 175655878656.0,
+    "Trailing P/E": 128.1159,
+    "Forward P/E": 78.9827,
+    "Price / book": 10.9847,
     "Return on equity (%)": 8.95,
     "Profit margin (%)": 20.05,
     "Operating margin (%)": 27.500000000000004,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 1370920000.0
+        "period": "2025-09",
+        "value": 1456250000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 308750000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.05
+      },
+      {
+        "period": "2025-12",
+        "value": 5.34
+      },
+      {
+        "period": "2026-03",
+        "value": 5.57
+      },
+      {
+        "period": "2026-06",
+        "value": 5.53
+      },
+      {
+        "period": "2026-09",
+        "value": 4.79
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 39.28,
+  "revenueYoYGrowthPct": 31.11,
   "netIncomeYoYGrowthPct": 3.9,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +15.07% based on the dashboard data.",
-    "3-month price return is +4.45% based on the dashboard data.",
-    "6-month price return is +25.76% based on the dashboard data.",
-    "1-year price return is +72.17% based on the dashboard data.",
-    "Latest available quarterly revenue is +39.3% year-on-year.",
+    "1-month price return is +17.29% based on the dashboard data.",
+    "6-month price return is +31.54% based on the dashboard data.",
+    "1-year price return is +72.87% based on the dashboard data.",
+    "Latest available quarterly revenue is +31.1% year-on-year.",
     "Latest available quarterly net income is +3.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 82.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 80.7, indicating an extended/overbought momentum reading.",
+    "3-month price return is -2.52% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

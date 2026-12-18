@@ -2,29 +2,29 @@
   "symbol": "JYOTICNC",
   "companyName": "Jyoti CNC Automation Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:49:21+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:03+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "JYOTICNC.NS",
-  "price": 1164.0,
+  "price": 1179.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.6298,
-    "20 EMA": 1127.8915,
-    "50 EMA": 1068.7055,
-    "200 EMA": 946.1464,
-    "1M %": 11.7887,
-    "3M %": 18.6726,
-    "6M %": 64.6626,
-    "1Y %": 24.3856,
-    "From 52W High %": -2.6837,
-    "20EMA Slope %": 2.1425,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 64.5302,
+    "20 EMA": 1132.778,
+    "50 EMA": 1073.0386,
+    "200 EMA": 948.4653,
+    "1M %": 12.3048,
+    "3M %": 12.3369,
+    "6M %": 68.3009,
+    "1Y %": 28.6634,
+    "From 52W High %": -1.4129,
+    "20EMA Slope %": 1.7986,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 264720498688.0,
-    "Trailing P/E": 84.9015,
-    "Forward P/E": 46.8458,
-    "Price / book": 12.3863,
+    "Market cap": 268177309696.0,
+    "Trailing P/E": 86.0102,
+    "Forward P/E": 47.4575,
+    "Price / book": 12.548,
     "Return on equity (%)": 15.559999999999999,
     "Profit margin (%)": 13.51,
     "Operating margin (%)": 21.16,
@@ -35,7 +35,7 @@
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 5079000000.0
+        "value": 5170300000.0
       },
       {
         "period": "2025-12",
@@ -43,15 +43,15 @@
       },
       {
         "period": "2026-03",
-        "value": 5991600000.0
+        "value": 6239600000.0
       },
       {
         "period": "2026-06",
-        "value": 5084700000.0
+        "value": 5124500000.0
       },
       {
         "period": "2026-09",
-        "value": 6020100000.0
+        "value": 6042900000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 725800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.76
+      },
+      {
+        "period": "2025-12",
+        "value": 3.89
+      },
+      {
+        "period": "2026-03",
+        "value": 3.98
+      },
+      {
+        "period": "2026-06",
+        "value": 2.51
+      },
+      {
+        "period": "2026-09",
+        "value": 3.19
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -139,16 +160,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 18.53,
+  "revenueYoYGrowthPct": 16.88,
   "netIncomeYoYGrowthPct": -15.11,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.6, above the neutral 50 level.",
-    "1-month price return is +11.79% based on the dashboard data.",
-    "3-month price return is +18.67% based on the dashboard data.",
-    "6-month price return is +64.66% based on the dashboard data.",
-    "1-year price return is +24.39% based on the dashboard data.",
-    "Latest available quarterly revenue is +18.5% year-on-year."
+    "RSI(14) is 64.5, above the neutral 50 level.",
+    "1-month price return is +12.30% based on the dashboard data.",
+    "3-month price return is +12.34% based on the dashboard data.",
+    "6-month price return is +68.30% based on the dashboard data.",
+    "1-year price return is +28.66% based on the dashboard data.",
+    "Latest available quarterly revenue is +16.9% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -15.1% year-on-year."

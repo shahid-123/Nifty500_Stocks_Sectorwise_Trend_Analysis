@@ -2,34 +2,34 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:36+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:25+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "EIHOTEL.NS",
-  "price": 365.1,
+  "price": 362.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.7944,
-    "20 EMA": 350.6249,
-    "50 EMA": 330.5534,
-    "200 EMA": 322.397,
-    "1M %": 17.6035,
-    "3M %": 21.7406,
-    "6M %": 16.4677,
-    "1Y %": 0.3164,
-    "From 52W High %": -3.1154,
-    "20EMA Slope %": 3.476,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 60.1182,
+    "20 EMA": 351.7892,
+    "50 EMA": 331.8199,
+    "200 EMA": 322.7995,
+    "1M %": 15.7601,
+    "3M %": 14.1397,
+    "6M %": 15.1648,
+    "1Y %": 1.1648,
+    "From 52W High %": -3.6106,
+    "20EMA Slope %": 3.1153,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 228320460800.0,
-    "Trailing P/E": 31.0988,
-    "Forward P/E": 23.0492,
-    "Price / book": 4.2052,
+    "Market cap": 226913386496.0,
+    "Trailing P/E": 30.9072,
+    "Forward P/E": 22.9072,
+    "Price / book": 4.1793,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 23.150000000000002,
     "Operating margin (%)": 31.06,
     "Debt / equity": 5.276,
-    "Dividend yield (%)": 40.0
+    "Dividend yield (%)": 41.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 1364300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.82
+      },
+      {
+        "period": "2025-12",
+        "value": 3.89
+      },
+      {
+        "period": "2026-03",
+        "value": 3.8
+      },
+      {
+        "period": "2026-06",
+        "value": 1.87
+      },
+      {
+        "period": "2026-09",
+        "value": 2.18
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 19.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.8, above the neutral 50 level.",
-    "1-month price return is +17.60% based on the dashboard data.",
-    "3-month price return is +21.74% based on the dashboard data.",
-    "6-month price return is +16.47% based on the dashboard data.",
-    "1-year price return is +0.32% based on the dashboard data.",
+    "RSI(14) is 60.1, above the neutral 50 level.",
+    "1-month price return is +15.76% based on the dashboard data.",
+    "3-month price return is +14.14% based on the dashboard data.",
+    "6-month price return is +15.16% based on the dashboard data.",
+    "1-year price return is +1.16% based on the dashboard data.",
     "Latest available quarterly revenue is +16.1% year-on-year.",
     "Latest available quarterly net income is +19.9% year-on-year."
   ],

@@ -2,29 +2,29 @@
   "symbol": "GLAXO",
   "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:50+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:30+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GLAXO.NS",
-  "price": 2817.6001,
+  "price": 2799.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.0648,
-    "20 EMA": 2825.2956,
-    "50 EMA": 2753.2025,
-    "200 EMA": 2623.1659,
-    "1M %": 4.837,
-    "3M %": 0.6322,
-    "6M %": 28.0844,
-    "1Y %": 11.8765,
-    "From 52W High %": -9.2969,
-    "20EMA Slope %": 0.4827,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 46.9942,
+    "20 EMA": 2822.8389,
+    "50 EMA": 2755.0181,
+    "200 EMA": 2624.9204,
+    "1M %": 6.114,
+    "3M %": -1.3844,
+    "6M %": 23.5328,
+    "1Y %": 12.3938,
+    "From 52W High %": -9.8796,
+    "20EMA Slope %": 0.1474,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 477318447104.0,
-    "Trailing P/E": 41.6312,
-    "Forward P/E": 35.5982,
-    "Price / book": 25.3712,
+    "Market cap": 474252181504.0,
+    "Trailing P/E": 41.3638,
+    "Forward P/E": 35.3696,
+    "Price / book": 25.2082,
     "Return on equity (%)": 63.9,
     "Profit margin (%)": 27.57,
     "Operating margin (%)": 32.71,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 8051700000.0
+        "period": "2025-09",
+        "value": 9799400000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3358800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 15.07
+      },
+      {
+        "period": "2025-12",
+        "value": 17.45
+      },
+      {
+        "period": "2026-03",
+        "value": 16.4
+      },
+      {
+        "period": "2026-06",
+        "value": 14.0
+      },
+      {
+        "period": "2026-09",
+        "value": 19.83
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 47.0,
+  "revenueYoYGrowthPct": 20.78,
   "netIncomeYoYGrowthPct": 63.84,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.1, above the neutral 50 level.",
-    "1-month price return is +4.84% based on the dashboard data.",
-    "3-month price return is +0.63% based on the dashboard data.",
-    "6-month price return is +28.08% based on the dashboard data.",
-    "1-year price return is +11.88% based on the dashboard data.",
-    "Latest available quarterly revenue is +47.0% year-on-year.",
+    "1-month price return is +6.11% based on the dashboard data.",
+    "6-month price return is +23.53% based on the dashboard data.",
+    "1-year price return is +12.39% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.8% year-on-year.",
     "Latest available quarterly net income is +63.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 47.0, below the neutral 50 level.",
+    "3-month price return is -1.38% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

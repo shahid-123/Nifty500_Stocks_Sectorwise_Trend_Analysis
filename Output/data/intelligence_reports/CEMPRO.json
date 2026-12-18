@@ -2,29 +2,29 @@
   "symbol": "CEMPRO",
   "companyName": "Cemindia Projects Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:01+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:18+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CEMPRO.NS",
-  "price": 1310.2,
+  "price": 1392.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 35.4128,
-    "20 EMA": 1298.8569,
-    "50 EMA": 1287.4142,
-    "200 EMA": 1142.9932,
-    "1M %": -3.1132,
-    "3M %": 4.3901,
-    "6M %": 10.6588,
-    "1Y %": 65.1229,
-    "From 52W High %": -20.0903,
-    "20EMA Slope %": 0.083,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 60.9898,
+    "20 EMA": 1307.8038,
+    "50 EMA": 1291.547,
+    "200 EMA": 1145.4788,
+    "1M %": 2.8352,
+    "3M %": 10.2335,
+    "6M %": 16.8064,
+    "1Y %": 76.2975,
+    "From 52W High %": -15.0524,
+    "20EMA Slope %": 1.1233,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 241630953472.0,
-    "Trailing P/E": 36.044,
-    "Forward P/E": 23.6242,
-    "Price / book": 8.5947,
+    "Market cap": 256864305152.0,
+    "Trailing P/E": 38.3164,
+    "Forward P/E": 25.1136,
+    "Price / book": 9.1366,
     "Return on equity (%)": 26.729999999999997,
     "Profit margin (%)": 5.800000000000001,
     "Operating margin (%)": 8.92,
@@ -98,7 +98,28 @@
         "value": 1305900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.27
+      },
+      {
+        "period": "2025-12",
+        "value": 6.45
+      },
+      {
+        "period": "2026-03",
+        "value": 14.1
+      },
+      {
+        "period": "2026-06",
+        "value": 8.2
+      },
+      {
+        "period": "2026-09",
+        "value": 7.6
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,14 +156,14 @@
   "netIncomeYoYGrowthPct": -4.84,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +4.39% based on the dashboard data.",
-    "6-month price return is +10.66% based on the dashboard data.",
-    "1-year price return is +65.12% based on the dashboard data.",
+    "RSI(14) is 61.0, above the neutral 50 level.",
+    "1-month price return is +2.84% based on the dashboard data.",
+    "3-month price return is +10.23% based on the dashboard data.",
+    "6-month price return is +16.81% based on the dashboard data.",
+    "1-year price return is +76.30% based on the dashboard data.",
     "Latest available quarterly revenue is +25.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 35.4, below the neutral 50 level.",
-    "1-month price return is -3.11% based on the dashboard data.",
     "Latest available quarterly net income is -4.8% year-on-year."
   ],
   "dataNotes": [

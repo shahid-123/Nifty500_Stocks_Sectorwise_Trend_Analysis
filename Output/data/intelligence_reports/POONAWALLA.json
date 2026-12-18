@@ -2,29 +2,29 @@
   "symbol": "POONAWALLA",
   "companyName": "Poonawalla Fincorp Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:49:52+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:46+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "POONAWALLA.NS",
-  "price": 536.15,
+  "price": 542.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.2811,
-    "20 EMA": 507.1578,
-    "50 EMA": 488.4758,
-    "200 EMA": 460.1237,
-    "1M %": 9.2734,
-    "3M %": 23.8794,
-    "6M %": 32.3011,
-    "1Y %": 21.3421,
+    "RSI 14": 66.4519,
+    "20 EMA": 510.4952,
+    "50 EMA": 490.5826,
+    "200 EMA": 460.9403,
+    "1M %": 8.148,
+    "3M %": 13.0997,
+    "6M %": 34.042,
+    "1Y %": 22.1171,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.0371,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 2.4912,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 505691176960.0,
-    "Trailing P/E": 41.9195,
-    "Forward P/E": 19.4389,
-    "Price / book": 3.422,
+    "Market cap": 511397462016.0,
+    "Trailing P/E": 42.3925,
+    "Forward P/E": 19.6583,
+    "Price / book": 3.4606,
     "Return on equity (%)": 9.21,
     "Profit margin (%)": 26.740000000000002,
     "Operating margin (%)": 35.58,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 12481600000.0
+        "period": "2025-09",
+        "value": 15423000000.0
       },
       {
         "period": "2025-12",
-        "value": 17753800000.0
+        "value": 18184200000.0
       },
       {
         "period": "2026-03",
-        "value": 20323400000.0
+        "value": 21154900000.0
       },
       {
         "period": "2026-06",
-        "value": 22772100000.0
+        "value": 23302200000.0
       },
       {
         "period": "2026-09",
-        "value": 26230100000.0
+        "value": 26245000000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 3748500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.95
+      },
+      {
+        "period": "2025-12",
+        "value": 1.85
+      },
+      {
+        "period": "2026-03",
+        "value": 3.14
+      },
+      {
+        "period": "2026-06",
+        "value": 3.54
+      },
+      {
+        "period": "2026-09",
+        "value": 4.26
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 110.15,
+  "revenueYoYGrowthPct": 70.17,
   "netIncomeYoYGrowthPct": 498.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.3, above the neutral 50 level.",
-    "1-month price return is +9.27% based on the dashboard data.",
-    "3-month price return is +23.88% based on the dashboard data.",
-    "6-month price return is +32.30% based on the dashboard data.",
-    "1-year price return is +21.34% based on the dashboard data.",
-    "Latest available quarterly revenue is +110.2% year-on-year.",
+    "RSI(14) is 66.5, above the neutral 50 level.",
+    "1-month price return is +8.15% based on the dashboard data.",
+    "3-month price return is +13.10% based on the dashboard data.",
+    "6-month price return is +34.04% based on the dashboard data.",
+    "1-year price return is +22.12% based on the dashboard data.",
+    "Latest available quarterly revenue is +70.2% year-on-year.",
     "Latest available quarterly net income is +498.8% year-on-year."
   ],
   "risks": [

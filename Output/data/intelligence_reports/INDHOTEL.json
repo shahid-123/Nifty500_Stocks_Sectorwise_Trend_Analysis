@@ -2,29 +2,29 @@
   "symbol": "INDHOTEL",
   "companyName": "The Indian Hotels Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:06+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:41+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "INDHOTEL.NS",
-  "price": 892.3,
+  "price": 904.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.669,
-    "20 EMA": 898.6597,
-    "50 EMA": 856.1552,
-    "200 EMA": 763.7341,
-    "1M %": -1.026,
-    "3M %": 22.7964,
-    "6M %": 28.204,
-    "1Y %": 25.6694,
-    "From 52W High %": -3.1162,
-    "20EMA Slope %": 0.7205,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.6262,
+    "20 EMA": 899.235,
+    "50 EMA": 858.0589,
+    "200 EMA": 765.1368,
+    "1M %": 3.3884,
+    "3M %": 23.4664,
+    "6M %": 27.909,
+    "1Y %": 25.8628,
+    "From 52W High %": -1.7698,
+    "20EMA Slope %": 0.4845,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1270128574464.0,
-    "Trailing P/E": 57.4565,
-    "Forward P/E": 46.1423,
-    "Price / book": 9.3116,
+    "Market cap": 1287779123200.0,
+    "Trailing P/E": 58.255,
+    "Forward P/E": 46.7835,
+    "Price / book": 9.441,
     "Return on equity (%)": 16.54,
     "Profit margin (%)": 20.61,
     "Operating margin (%)": 28.58,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 20410800000.0
+        "period": "2025-09",
+        "value": 20408900000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3494900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.0
+      },
+      {
+        "period": "2025-12",
+        "value": 6.35
+      },
+      {
+        "period": "2026-03",
+        "value": 4.21
+      },
+      {
+        "period": "2026-06",
+        "value": 2.51
+      },
+      {
+        "period": "2026-09",
+        "value": 2.46
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 21.72,
+  "revenueYoYGrowthPct": 21.73,
   "netIncomeYoYGrowthPct": 17.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.7, above the neutral 50 level.",
-    "3-month price return is +22.80% based on the dashboard data.",
-    "6-month price return is +28.20% based on the dashboard data.",
-    "1-year price return is +25.67% based on the dashboard data.",
+    "RSI(14) is 53.6, above the neutral 50 level.",
+    "1-month price return is +3.39% based on the dashboard data.",
+    "3-month price return is +23.47% based on the dashboard data.",
+    "6-month price return is +27.91% based on the dashboard data.",
+    "1-year price return is +25.86% based on the dashboard data.",
     "Latest available quarterly revenue is +21.7% year-on-year.",
     "Latest available quarterly net income is +17.9% year-on-year."
   ],
   "risks": [
-    "1-month price return is -1.03% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

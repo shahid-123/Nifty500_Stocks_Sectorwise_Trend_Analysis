@@ -2,29 +2,29 @@
   "symbol": "CUPID",
   "companyName": "Cupid Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:48:34+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:17+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CUPID.NS",
-  "price": 430.95,
+  "price": 442.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 62.8448,
-    "20 EMA": 423.6864,
-    "50 EMA": 379.9544,
-    "200 EMA": 256.1091,
-    "1M %": 17.7942,
-    "3M %": 54.3794,
-    "6M %": 159.3273,
-    "1Y %": 402.0972,
-    "From 52W High %": -8.328,
-    "20EMA Slope %": 3.0879,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 58.0182,
+    "20 EMA": 425.5115,
+    "50 EMA": 382.4209,
+    "200 EMA": 257.9673,
+    "1M %": 21.9301,
+    "3M %": 67.1132,
+    "6M %": 161.7471,
+    "1Y %": 401.6994,
+    "From 52W High %": -5.7966,
+    "20EMA Slope %": 2.2477,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 579481567232.0,
-    "Trailing P/E": 344.76,
+    "Market cap": 595483033600.0,
+    "Trailing P/E": 354.28,
     "Forward P/E": null,
-    "Price / book": 102.9503,
+    "Price / book": 105.7931,
     "Return on equity (%)": 35.9,
     "Profit margin (%)": 30.48,
     "Operating margin (%)": 32.690000000000005,
@@ -33,10 +33,6 @@
   },
   "quarterly": {
     "Revenue": [
-      {
-        "period": "2025-06",
-        "value": 598049000.0
-      },
       {
         "period": "2025-09",
         "value": 844468000.0
@@ -52,6 +48,10 @@
       {
         "period": "2026-06",
         "value": 1547150000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1878619000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 441488000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.18
+      },
+      {
+        "period": "2025-12",
+        "value": 0.244
+      },
+      {
+        "period": "2026-03",
+        "value": 0.26
+      },
+      {
+        "period": "2026-06",
+        "value": 0.32
+      },
+      {
+        "period": "2026-09",
+        "value": 0.42
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 158.7,
+  "revenueYoYGrowthPct": 122.46,
   "netIncomeYoYGrowthPct": 194.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 62.8, above the neutral 50 level.",
-    "1-month price return is +17.79% based on the dashboard data.",
-    "3-month price return is +54.38% based on the dashboard data.",
-    "6-month price return is +159.33% based on the dashboard data.",
-    "1-year price return is +402.10% based on the dashboard data.",
-    "Latest available quarterly revenue is +158.7% year-on-year.",
+    "RSI(14) is 58.0, above the neutral 50 level.",
+    "1-month price return is +21.93% based on the dashboard data.",
+    "3-month price return is +67.11% based on the dashboard data.",
+    "6-month price return is +161.75% based on the dashboard data.",
+    "1-year price return is +401.70% based on the dashboard data.",
+    "Latest available quarterly revenue is +122.5% year-on-year.",
     "Latest available quarterly net income is +194.2% year-on-year."
   ],
   "risks": [

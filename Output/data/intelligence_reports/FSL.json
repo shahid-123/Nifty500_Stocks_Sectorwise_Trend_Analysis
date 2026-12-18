@@ -2,40 +2,40 @@
   "symbol": "FSL",
   "companyName": "Firstsource Solutions Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:51:35+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:50+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "FSL.NS",
-  "price": 293.85,
+  "price": 295.95,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.7452,
-    "20 EMA": 290.7985,
-    "50 EMA": 285.7157,
-    "200 EMA": 277.9041,
-    "1M %": 2.673,
-    "3M %": 7.5979,
-    "6M %": 20.5044,
-    "1Y %": -11.309,
-    "From 52W High %": -15.7155,
-    "20EMA Slope %": 0.8927,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 64.6332,
+    "20 EMA": 291.2892,
+    "50 EMA": 286.117,
+    "200 EMA": 278.0837,
+    "1M %": 8.4066,
+    "3M %": 8.2282,
+    "6M %": 23.3125,
+    "1Y %": -11.6667,
+    "From 52W High %": -15.1132,
+    "20EMA Slope %": 0.8256,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 203310301184.0,
-    "Trailing P/E": 28.5846,
-    "Forward P/E": 17.703,
-    "Price / book": 4.1622,
+    "Market cap": 204763250688.0,
+    "Trailing P/E": 28.7889,
+    "Forward P/E": 17.8295,
+    "Price / book": 4.1919,
     "Return on equity (%)": 15.659999999999998,
     "Profit margin (%)": 6.8500000000000005,
     "Operating margin (%)": 12.24,
     "Debt / equity": 59.879,
-    "Dividend yield (%)": 184.0
+    "Dividend yield (%)": 187.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 22209340000.0
+        "period": "2025-09",
+        "value": 23146950000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 2328230000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.54
+      },
+      {
+        "period": "2025-12",
+        "value": 1.71
+      },
+      {
+        "period": "2026-03",
+        "value": 2.91
+      },
+      {
+        "period": "2026-06",
+        "value": 2.36
+      },
+      {
+        "period": "2026-09",
+        "value": 3.31
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 27.45,
+  "revenueYoYGrowthPct": 22.29,
   "netIncomeYoYGrowthPct": 37.49,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.7, above the neutral 50 level.",
-    "1-month price return is +2.67% based on the dashboard data.",
-    "3-month price return is +7.60% based on the dashboard data.",
-    "6-month price return is +20.50% based on the dashboard data.",
-    "Latest available quarterly revenue is +27.4% year-on-year.",
+    "RSI(14) is 64.6, above the neutral 50 level.",
+    "1-month price return is +8.41% based on the dashboard data.",
+    "3-month price return is +8.23% based on the dashboard data.",
+    "6-month price return is +23.31% based on the dashboard data.",
+    "Latest available quarterly revenue is +22.3% year-on-year.",
     "Latest available quarterly net income is +37.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -11.31% based on the dashboard data."
+    "1-year price return is -11.67% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

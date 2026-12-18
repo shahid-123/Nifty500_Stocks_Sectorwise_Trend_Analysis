@@ -2,29 +2,29 @@
   "symbol": "PVRINOX",
   "companyName": "PVR INOX Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-17T16:48:57+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:45+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PVRINOX.NS",
-  "price": 1740.1,
+  "price": 1712.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.3158,
-    "20 EMA": 1668.6702,
-    "50 EMA": 1565.4622,
-    "200 EMA": 1285.9577,
-    "1M %": 3.7379,
-    "3M %": 36.7251,
-    "6M %": 81.1283,
-    "1Y %": 63.267,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 1.18,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 60.5362,
+    "20 EMA": 1672.8635,
+    "50 EMA": 1571.2363,
+    "200 EMA": 1290.2039,
+    "1M %": -0.0992,
+    "3M %": 29.2897,
+    "6M %": 79.0216,
+    "1Y %": 64.0046,
+    "From 52W High %": -1.5746,
+    "20EMA Slope %": 1.4478,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 167469334528.0,
-    "Trailing P/E": 39.801,
-    "Forward P/E": 25.2002,
-    "Price / book": 2.3099,
+    "Market cap": 164832329728.0,
+    "Trailing P/E": 39.1743,
+    "Forward P/E": 24.8033,
+    "Price / book": 2.2736,
     "Return on equity (%)": 6.0,
     "Profit margin (%)": 8.450000000000001,
     "Operating margin (%)": 15.9,
@@ -98,7 +98,28 @@
         "value": 2631000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 10.73
+      },
+      {
+        "period": "2025-12",
+        "value": 9.7
+      },
+      {
+        "period": "2026-03",
+        "value": 18.95
+      },
+      {
+        "period": "2026-06",
+        "value": 5.73
+      },
+      {
+        "period": "2026-09",
+        "value": 26.74
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,16 +156,15 @@
   "netIncomeYoYGrowthPct": 387.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.3, above the neutral 50 level.",
-    "1-month price return is +3.74% based on the dashboard data.",
-    "3-month price return is +36.73% based on the dashboard data.",
-    "6-month price return is +81.13% based on the dashboard data.",
-    "1-year price return is +63.27% based on the dashboard data.",
+    "RSI(14) is 60.5, above the neutral 50 level.",
+    "3-month price return is +29.29% based on the dashboard data.",
+    "6-month price return is +79.02% based on the dashboard data.",
+    "1-year price return is +64.00% based on the dashboard data.",
     "Latest available quarterly revenue is +17.0% year-on-year.",
     "Latest available quarterly net income is +387.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "1-month price return is -0.10% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

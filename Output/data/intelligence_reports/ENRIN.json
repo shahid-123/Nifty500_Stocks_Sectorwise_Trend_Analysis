@@ -2,29 +2,29 @@
   "symbol": "ENRIN",
   "companyName": "Siemens Energy India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:51:10+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:42+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ENRIN.NS",
-  "price": 3444.0,
+  "price": 3429.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.91,
-    "20 EMA": 3288.0141,
-    "50 EMA": 3184.3321,
-    "200 EMA": 3159.6132,
-    "1M %": 13.9831,
-    "3M %": 10.7716,
-    "6M %": -9.0141,
-    "1Y %": 16.0804,
-    "From 52W High %": -11.056,
-    "20EMA Slope %": 2.539,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 59.1191,
+    "20 EMA": 3301.4413,
+    "50 EMA": 3193.9269,
+    "200 EMA": 3162.2937,
+    "1M %": 15.6453,
+    "3M %": 6.2268,
+    "6M %": -9.3672,
+    "1Y %": 20.9599,
+    "From 52W High %": -11.4434,
+    "20EMA Slope %": 2.3426,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1226479108096.0,
-    "Trailing P/E": 69.115,
-    "Forward P/E": 46.8257,
-    "Price / book": 20.5343,
+    "Market cap": 1221137268736.0,
+    "Trailing P/E": 68.814,
+    "Forward P/E": 46.6218,
+    "Price / book": 20.4449,
     "Return on equity (%)": 34.4,
     "Profit margin (%)": 17.39,
     "Operating margin (%)": 21.66,
@@ -34,12 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 17846000000.0
-      },
-      {
         "period": "2025-09",
-        "value": 26015000000.0
+        "value": 26457000000.0
       },
       {
         "period": "2025-12",
@@ -52,6 +48,10 @@
       {
         "period": "2026-06",
         "value": 24856000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 34526000000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 4409000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 10.1
+      },
+      {
+        "period": "2025-12",
+        "value": 8.79
+      },
+      {
+        "period": "2026-03",
+        "value": 10.52
+      },
+      {
+        "period": "2026-06",
+        "value": 12.38
+      },
+      {
+        "period": "2026-09",
+        "value": 18.33
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -123,19 +144,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 39.28,
+  "revenueYoYGrowthPct": 30.5,
   "netIncomeYoYGrowthPct": 67.83,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.98% based on the dashboard data.",
-    "3-month price return is +10.77% based on the dashboard data.",
-    "1-year price return is +16.08% based on the dashboard data.",
-    "Latest available quarterly revenue is +39.3% year-on-year.",
+    "RSI(14) is 59.1, above the neutral 50 level.",
+    "1-month price return is +15.65% based on the dashboard data.",
+    "3-month price return is +6.23% based on the dashboard data.",
+    "1-year price return is +20.96% based on the dashboard data.",
+    "Latest available quarterly revenue is +30.5% year-on-year.",
     "Latest available quarterly net income is +67.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.9, indicating an extended/overbought momentum reading.",
-    "6-month price return is -9.01% based on the dashboard data."
+    "6-month price return is -9.37% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

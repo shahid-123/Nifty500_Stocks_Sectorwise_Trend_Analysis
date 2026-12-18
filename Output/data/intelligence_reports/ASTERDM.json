@@ -2,40 +2,40 @@
   "symbol": "ASTERDM",
   "companyName": "Aster DM Quality Care Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:54+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:23+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ASTERDM.NS",
-  "price": 860.4,
+  "price": 880.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 73.006,
-    "20 EMA": 791.3152,
-    "50 EMA": 759.495,
-    "200 EMA": 728.0654,
-    "1M %": 16.5933,
-    "3M %": 13.1138,
-    "6M %": 12.3311,
-    "1Y %": 42.0279,
-    "From 52W High %": -1.4264,
-    "20EMA Slope %": 4.6295,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 74.3563,
+    "20 EMA": 799.7614,
+    "50 EMA": 764.2207,
+    "200 EMA": 729.5772,
+    "1M %": 20.383,
+    "3M %": 16.5486,
+    "6M %": 11.6043,
+    "1Y %": 49.2998,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.2526,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 749127532544.0,
-    "Trailing P/E": 109.4656,
-    "Forward P/E": 48.935,
-    "Price / book": 9.0716,
+    "Market cap": 766192713728.0,
+    "Trailing P/E": 111.9593,
+    "Forward P/E": 50.0498,
+    "Price / book": 9.2783,
     "Return on equity (%)": 8.05,
     "Profit margin (%)": 7.23,
     "Operating margin (%)": 15.72,
     "Debt / equity": 64.363,
-    "Dividend yield (%)": 34.0
+    "Dividend yield (%)": 35.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 10778700000.0
+        "period": "2025-09",
+        "value": 11972100000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 2620200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.13
+      },
+      {
+        "period": "2025-12",
+        "value": 1.02
+      },
+      {
+        "period": "2026-03",
+        "value": 2.71
+      },
+      {
+        "period": "2026-06",
+        "value": 0.31
+      },
+      {
+        "period": "2026-09",
+        "value": 3.19
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 162.48,
+  "revenueYoYGrowthPct": 136.32,
   "netIncomeYoYGrowthPct": 206.38,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.59% based on the dashboard data.",
-    "3-month price return is +13.11% based on the dashboard data.",
-    "6-month price return is +12.33% based on the dashboard data.",
-    "1-year price return is +42.03% based on the dashboard data.",
-    "Latest available quarterly revenue is +162.5% year-on-year.",
+    "1-month price return is +20.38% based on the dashboard data.",
+    "3-month price return is +16.55% based on the dashboard data.",
+    "6-month price return is +11.60% based on the dashboard data.",
+    "1-year price return is +49.30% based on the dashboard data.",
+    "Latest available quarterly revenue is +136.3% year-on-year.",
     "Latest available quarterly net income is +206.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.0, indicating an extended/overbought momentum reading."
+    "RSI(14) is 74.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

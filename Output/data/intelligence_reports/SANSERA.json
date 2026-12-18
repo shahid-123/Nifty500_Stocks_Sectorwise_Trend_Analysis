@@ -2,29 +2,29 @@
   "symbol": "SANSERA",
   "companyName": "Sansera Engineering Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:48:37+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:20+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SANSERA.NS",
-  "price": 5247.7998,
+  "price": 5263.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.3874,
-    "20 EMA": 5079.447,
-    "50 EMA": 4715.9486,
-    "200 EMA": 3634.4481,
-    "1M %": 13.7217,
-    "3M %": 30.6235,
-    "6M %": 82.4433,
-    "1Y %": 214.3869,
-    "From 52W High %": -3.0537,
-    "20EMA Slope %": 3.2577,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 71.2507,
+    "20 EMA": 5096.9854,
+    "50 EMA": 4737.4252,
+    "200 EMA": 3650.6585,
+    "1M %": 16.9689,
+    "3M %": 23.5616,
+    "6M %": 82.5172,
+    "1Y %": 209.2082,
+    "From 52W High %": -2.7618,
+    "20EMA Slope %": 2.6506,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 327710572544.0,
-    "Trailing P/E": 82.0353,
-    "Forward P/E": 58.0731,
-    "Price / book": 9.8961,
+    "Market cap": 328697249792.0,
+    "Trailing P/E": 82.2823,
+    "Forward P/E": 58.2479,
+    "Price / book": 9.9259,
     "Return on equity (%)": 12.559999999999999,
     "Profit margin (%)": 9.569999999999999,
     "Operating margin (%)": 13.320000000000002,
@@ -98,7 +98,28 @@
         "value": 1080160000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 11.53
+      },
+      {
+        "period": "2025-12",
+        "value": 11.03
+      },
+      {
+        "period": "2026-03",
+        "value": 19.45
+      },
+      {
+        "period": "2026-06",
+        "value": 13.84
+      },
+      {
+        "period": "2026-09",
+        "value": 17.24
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 50.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.72% based on the dashboard data.",
-    "3-month price return is +30.62% based on the dashboard data.",
-    "6-month price return is +82.44% based on the dashboard data.",
-    "1-year price return is +214.39% based on the dashboard data.",
+    "1-month price return is +16.97% based on the dashboard data.",
+    "3-month price return is +23.56% based on the dashboard data.",
+    "6-month price return is +82.52% based on the dashboard data.",
+    "1-year price return is +209.21% based on the dashboard data.",
     "Latest available quarterly revenue is +32.3% year-on-year.",
     "Latest available quarterly net income is +50.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

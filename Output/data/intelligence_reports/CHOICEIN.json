@@ -2,29 +2,29 @@
   "symbol": "CHOICEIN",
   "companyName": "Choice International Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:51:34+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:07+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CHOICEIN.NS",
-  "price": 773.25,
+  "price": 390.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.1244,
-    "20 EMA": 764.5423,
-    "50 EMA": 754.6137,
-    "200 EMA": 744.7156,
-    "1M %": 6.435,
-    "3M %": 4.7764,
-    "6M %": 8.9468,
-    "1Y %": 0.383,
-    "From 52W High %": -9.0615,
-    "20EMA Slope %": 1.0062,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 55.9972,
+    "20 EMA": 383.0787,
+    "50 EMA": 377.834,
+    "200 EMA": 372.5408,
+    "1M %": 9.3313,
+    "3M %": 2.3107,
+    "6M %": 10.4516,
+    "1Y %": 1.2634,
+    "From 52W High %": -8.0913,
+    "20EMA Slope %": 1.0609,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 172654198784.0,
-    "Trailing P/E": 65.0336,
-    "Forward P/E": 51.4471,
-    "Price / book": 9.201,
+    "Market cap": 174496301056.0,
+    "Trailing P/E": 32.8638,
+    "Forward P/E": 25.998,
+    "Price / book": 4.6496,
     "Return on equity (%)": 15.8,
     "Profit margin (%)": 19.7,
     "Operating margin (%)": 29.270000000000003,
@@ -98,7 +98,28 @@
         "value": 670200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.69
+      },
+      {
+        "period": "2025-12",
+        "value": 3.07
+      },
+      {
+        "period": "2026-03",
+        "value": 3.02
+      },
+      {
+        "period": "2026-06",
+        "value": 2.7
+      },
+      {
+        "period": "2026-09",
+        "value": 3.1
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,11 +156,11 @@
   "netIncomeYoYGrowthPct": 21.4,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.1, above the neutral 50 level.",
-    "1-month price return is +6.43% based on the dashboard data.",
-    "3-month price return is +4.78% based on the dashboard data.",
-    "6-month price return is +8.95% based on the dashboard data.",
-    "1-year price return is +0.38% based on the dashboard data.",
+    "RSI(14) is 56.0, above the neutral 50 level.",
+    "1-month price return is +9.33% based on the dashboard data.",
+    "3-month price return is +2.31% based on the dashboard data.",
+    "6-month price return is +10.45% based on the dashboard data.",
+    "1-year price return is +1.26% based on the dashboard data.",
     "Latest available quarterly revenue is +35.9% year-on-year.",
     "Latest available quarterly net income is +21.4% year-on-year."
   ],

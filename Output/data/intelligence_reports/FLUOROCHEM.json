@@ -2,29 +2,29 @@
   "symbol": "FLUOROCHEM",
   "companyName": "Gujarat Fluorochemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:49:10+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:52+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "FLUOROCHEM.NS",
-  "price": 5548.2002,
+  "price": 5607.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 76.4105,
-    "20 EMA": 5247.3622,
-    "50 EMA": 4926.1898,
-    "200 EMA": 4330.3347,
-    "1M %": 16.7551,
-    "3M %": 24.0709,
-    "6M %": 51.0385,
-    "1Y %": 56.9523,
-    "From 52W High %": -2.1067,
-    "20EMA Slope %": 4.1798,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 75.7393,
+    "20 EMA": 5281.661,
+    "50 EMA": 4952.9079,
+    "200 EMA": 4343.0428,
+    "1M %": 16.3285,
+    "3M %": 22.2556,
+    "6M %": 46.2205,
+    "1Y %": 58.5447,
+    "From 52W High %": -1.0604,
+    "20EMA Slope %": 3.6249,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 609469792256.0,
-    "Trailing P/E": 90.2293,
-    "Forward P/E": 49.2365,
-    "Price / book": 7.2662,
+    "Market cap": 615983874048.0,
+    "Trailing P/E": 91.1937,
+    "Forward P/E": 49.7628,
+    "Price / book": 7.3438,
     "Return on equity (%)": 8.3,
     "Profit margin (%)": 11.88,
     "Operating margin (%)": 17.61,
@@ -98,7 +98,28 @@
         "value": 2430000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 15.38
+      },
+      {
+        "period": "2025-12",
+        "value": 9.29
+      },
+      {
+        "period": "2026-03",
+        "value": 9.92
+      },
+      {
+        "period": "2026-06",
+        "value": 20.17
+      },
+      {
+        "period": "2026-09",
+        "value": 22.11
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 43.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.76% based on the dashboard data.",
-    "3-month price return is +24.07% based on the dashboard data.",
-    "6-month price return is +51.04% based on the dashboard data.",
-    "1-year price return is +56.95% based on the dashboard data.",
+    "1-month price return is +16.33% based on the dashboard data.",
+    "3-month price return is +22.26% based on the dashboard data.",
+    "6-month price return is +46.22% based on the dashboard data.",
+    "1-year price return is +58.54% based on the dashboard data.",
     "Latest available quarterly revenue is +45.5% year-on-year.",
     "Latest available quarterly net income is +43.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 76.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 75.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

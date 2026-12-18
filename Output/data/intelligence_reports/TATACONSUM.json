@@ -2,29 +2,29 @@
   "symbol": "TATACONSUM",
   "companyName": "Tata Consumer Products Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:51:36+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:01+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "TATACONSUM.NS",
-  "price": 1149.0,
+  "price": 1166.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.4709,
-    "20 EMA": 1131.4765,
-    "50 EMA": 1094.123,
-    "200 EMA": 1082.3713,
-    "1M %": 3.2902,
-    "3M %": 13.3471,
-    "6M %": 2.1787,
-    "1Y %": -1.7865,
-    "From 52W High %": -8.8338,
-    "20EMA Slope %": 0.9317,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 65.8265,
+    "20 EMA": 1134.7835,
+    "50 EMA": 1096.9496,
+    "200 EMA": 1083.2055,
+    "1M %": 3.1214,
+    "3M %": 17.0883,
+    "6M %": 4.9307,
+    "1Y %": 0.3899,
+    "From 52W High %": -7.4691,
+    "20EMA Slope %": 1.0115,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1137180147712.0,
-    "Trailing P/E": 66.919,
-    "Forward P/E": 48.5153,
-    "Price / book": 5.1362,
+    "Market cap": 1154203123712.0,
+    "Trailing P/E": 67.9208,
+    "Forward P/E": 49.2415,
+    "Price / book": 5.213,
     "Return on equity (%)": 7.59,
     "Profit margin (%)": 7.89,
     "Operating margin (%)": 10.879999999999999,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 47789100000.0
+        "period": "2025-09",
+        "value": 49659000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 4693000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.09
+      },
+      {
+        "period": "2025-12",
+        "value": 3.88
+      },
+      {
+        "period": "2026-03",
+        "value": 4.24
+      },
+      {
+        "period": "2026-06",
+        "value": 4.31
+      },
+      {
+        "period": "2026-09",
+        "value": 4.74
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 18.46,
+  "revenueYoYGrowthPct": 14.0,
   "netIncomeYoYGrowthPct": 40.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.29% based on the dashboard data.",
-    "3-month price return is +13.35% based on the dashboard data.",
-    "6-month price return is +2.18% based on the dashboard data.",
-    "Latest available quarterly revenue is +18.5% year-on-year.",
+    "RSI(14) is 65.8, above the neutral 50 level.",
+    "1-month price return is +3.12% based on the dashboard data.",
+    "3-month price return is +17.09% based on the dashboard data.",
+    "6-month price return is +4.93% based on the dashboard data.",
+    "1-year price return is +0.39% based on the dashboard data.",
+    "Latest available quarterly revenue is +14.0% year-on-year.",
     "Latest available quarterly net income is +40.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.5, below the neutral 50 level.",
-    "1-year price return is -1.79% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

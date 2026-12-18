@@ -2,29 +2,29 @@
   "symbol": "DIVISLAB",
   "companyName": "Divi's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:48:44+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:27+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "DIVISLAB.NS",
-  "price": 12734.0,
+  "price": 12655.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.695,
-    "20 EMA": 12257.8763,
-    "50 EMA": 11209.8298,
-    "200 EMA": 8850.1587,
-    "1M %": 14.2063,
-    "3M %": 36.5869,
-    "6M %": 91.8888,
-    "1Y %": 103.1863,
-    "From 52W High %": -1.4396,
-    "20EMA Slope %": 2.7814,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 63.3647,
+    "20 EMA": 12295.6976,
+    "50 EMA": 11266.5031,
+    "200 EMA": 8888.0178,
+    "1M %": 14.5353,
+    "3M %": 34.9867,
+    "6M %": 87.7817,
+    "1Y %": 99.1722,
+    "From 52W High %": -2.0511,
+    "20EMA Slope %": 2.4483,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3380476903424.0,
-    "Trailing P/E": 100.4813,
-    "Forward P/E": 72.0996,
-    "Price / book": 18.7673,
+    "Market cap": 3359504859136.0,
+    "Trailing P/E": 99.858,
+    "Forward P/E": 71.6523,
+    "Price / book": 18.6509,
     "Return on equity (%)": 20.13,
     "Profit margin (%)": 27.589999999999996,
     "Operating margin (%)": 33.95,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 24100000000.0
+        "period": "2025-09",
+        "value": 27150000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 11270000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 25.97
+      },
+      {
+        "period": "2025-12",
+        "value": 21.98
+      },
+      {
+        "period": "2026-03",
+        "value": 28.31
+      },
+      {
+        "period": "2026-06",
+        "value": 33.95
+      },
+      {
+        "period": "2026-09",
+        "value": 42.49
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 52.53,
+  "revenueYoYGrowthPct": 35.4,
   "netIncomeYoYGrowthPct": 106.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.21% based on the dashboard data.",
-    "3-month price return is +36.59% based on the dashboard data.",
-    "6-month price return is +91.89% based on the dashboard data.",
-    "1-year price return is +103.19% based on the dashboard data.",
-    "Latest available quarterly revenue is +52.5% year-on-year.",
+    "RSI(14) is 63.4, above the neutral 50 level.",
+    "1-month price return is +14.54% based on the dashboard data.",
+    "3-month price return is +34.99% based on the dashboard data.",
+    "6-month price return is +87.78% based on the dashboard data.",
+    "1-year price return is +99.17% based on the dashboard data.",
+    "Latest available quarterly revenue is +35.4% year-on-year.",
     "Latest available quarterly net income is +106.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.7, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,40 +2,40 @@
   "symbol": "ANANDRATHI",
   "companyName": "Anand Rathi Wealth Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:49:19+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:57+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ANANDRATHI.NS",
-  "price": 2505.0,
+  "price": 2540.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.5492,
-    "20 EMA": 2417.7268,
-    "50 EMA": 2340.8836,
-    "200 EMA": 2039.5386,
-    "1M %": 5.4604,
-    "3M %": 13.6967,
-    "6M %": 40.4366,
-    "1Y %": 68.2275,
+    "RSI 14": 71.4592,
+    "20 EMA": 2429.3719,
+    "50 EMA": 2348.6921,
+    "200 EMA": 2044.5183,
+    "1M %": 6.9429,
+    "3M %": 14.1477,
+    "6M %": 40.9632,
+    "1Y %": 70.5324,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 0.7012,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 1.0295,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 415933366272.0,
-    "Trailing P/E": 92.2992,
-    "Forward P/E": 75.327,
-    "Price / book": 32.2747,
+    "Market cap": 421744803840.0,
+    "Trailing P/E": 93.5888,
+    "Forward P/E": 76.3795,
+    "Price / book": 32.7256,
     "Return on equity (%)": 42.99,
     "Profit margin (%)": 31.35,
     "Operating margin (%)": 42.22,
     "Debt / equity": 5.337,
-    "Dividend yield (%)": 31.0
+    "Dividend yield (%)": 30.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 2740165000.0
+        "period": "2025-09",
+        "value": 2973664000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 889571000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.02
+      },
+      {
+        "period": "2025-12",
+        "value": 6.035
+      },
+      {
+        "period": "2026-03",
+        "value": 6.14
+      },
+      {
+        "period": "2026-06",
+        "value": 9.67
+      },
+      {
+        "period": "2026-09",
+        "value": 5.3
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 25.54,
+  "revenueYoYGrowthPct": 15.68,
   "netIncomeYoYGrowthPct": -4.98,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.46% based on the dashboard data.",
-    "3-month price return is +13.70% based on the dashboard data.",
-    "6-month price return is +40.44% based on the dashboard data.",
-    "1-year price return is +68.23% based on the dashboard data.",
-    "Latest available quarterly revenue is +25.5% year-on-year."
+    "1-month price return is +6.94% based on the dashboard data.",
+    "3-month price return is +14.15% based on the dashboard data.",
+    "6-month price return is +40.96% based on the dashboard data.",
+    "1-year price return is +70.53% based on the dashboard data.",
+    "Latest available quarterly revenue is +15.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.5, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 71.5, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -5.0% year-on-year."
   ],
   "dataNotes": [

@@ -2,34 +2,34 @@
   "symbol": "M&M",
   "companyName": "Mahindra & Mahindra Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:51:19+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:00+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "M&M.NS",
-  "price": 3492.3999,
+  "price": 3462.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.6007,
-    "20 EMA": 3419.0793,
-    "50 EMA": 3292.9022,
-    "200 EMA": 3212.6889,
-    "1M %": 2.7479,
-    "3M %": 13.5186,
-    "6M %": 12.6457,
-    "1Y %": -2.3174,
-    "From 52W High %": -7.1882,
-    "20EMA Slope %": 1.5929,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 45.6936,
+    "20 EMA": 3423.167,
+    "50 EMA": 3299.5335,
+    "200 EMA": 3215.1697,
+    "1M %": 3.0633,
+    "3M %": 13.4338,
+    "6M %": 11.5369,
+    "1Y %": -2.4604,
+    "From 52W High %": -7.9961,
+    "20EMA Slope %": 1.3858,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 4193541947392.0,
-    "Trailing P/E": 20.2282,
-    "Forward P/E": 22.7284,
-    "Price / book": 3.9872,
+    "Market cap": 4157038919680.0,
+    "Trailing P/E": 20.0521,
+    "Forward P/E": 22.5306,
+    "Price / book": 3.9525,
     "Return on equity (%)": 20.07,
     "Profit margin (%)": 8.559999999999999,
     "Operating margin (%)": 16.81,
     "Debt / equity": 133.325,
-    "Dividend yield (%)": 95.0
+    "Dividend yield (%)": 94.0
   },
   "quarterly": {
     "Revenue": [
@@ -38,12 +38,12 @@
         "value": 454358800000.0
       },
       {
-        "period": "2025-12",
-        "value": 515799500000.0
+        "period": "2025-09",
+        "value": 458854000000.0
       },
       {
-        "period": "2026-03",
-        "value": 548915500000.0
+        "period": "2025-12",
+        "value": 515799500000.0
       },
       {
         "period": "2026-06",
@@ -98,7 +98,28 @@
         "value": 45878800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 32.51
+      },
+      {
+        "period": "2025-12",
+        "value": 41.69
+      },
+      {
+        "period": "2026-03",
+        "value": 41.48
+      },
+      {
+        "period": "2026-06",
+        "value": 48.59
+      },
+      {
+        "period": "2026-09",
+        "value": 40.9
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,15 +156,15 @@
   "netIncomeYoYGrowthPct": 12.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.6, above the neutral 50 level.",
-    "1-month price return is +2.75% based on the dashboard data.",
-    "3-month price return is +13.52% based on the dashboard data.",
-    "6-month price return is +12.65% based on the dashboard data.",
+    "1-month price return is +3.06% based on the dashboard data.",
+    "3-month price return is +13.43% based on the dashboard data.",
+    "6-month price return is +11.54% based on the dashboard data.",
     "Latest available quarterly revenue is +26.6% year-on-year.",
     "Latest available quarterly net income is +12.4% year-on-year."
   ],
   "risks": [
-    "1-year price return is -2.32% based on the dashboard data."
+    "RSI(14) is 45.7, below the neutral 50 level.",
+    "1-year price return is -2.46% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

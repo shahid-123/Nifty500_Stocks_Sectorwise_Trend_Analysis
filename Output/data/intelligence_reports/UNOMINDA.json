@@ -2,34 +2,34 @@
   "symbol": "UNOMINDA",
   "companyName": "Uno Minda Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:31+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:26+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "UNOMINDA.NS",
-  "price": 1414.5,
+  "price": 1377.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.3916,
-    "20 EMA": 1395.6625,
-    "50 EMA": 1320.4491,
-    "200 EMA": 1215.6516,
-    "1M %": 1.9019,
-    "3M %": 17.3859,
-    "6M %": 30.0092,
-    "1Y %": 13.5273,
-    "From 52W High %": -2.5558,
-    "20EMA Slope %": 1.7041,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 47.3829,
+    "20 EMA": 1393.8851,
+    "50 EMA": 1322.6668,
+    "200 EMA": 1217.2571,
+    "1M %": 0.5109,
+    "3M %": 7.243,
+    "6M %": 25.4213,
+    "1Y %": 12.5178,
+    "From 52W High %": -5.1392,
+    "20EMA Slope %": 1.1274,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 816827334656.0,
-    "Trailing P/E": 62.0123,
-    "Forward P/E": 43.479,
-    "Price / book": 10.9764,
+    "Market cap": 795172339712.0,
+    "Trailing P/E": 60.3683,
+    "Forward P/E": 42.3263,
+    "Price / book": 10.6854,
     "Return on equity (%)": 19.400000000000002,
     "Profit margin (%)": 5.84,
     "Operating margin (%)": 7.68,
     "Debt / equity": 37.171,
-    "Dividend yield (%)": 18.0
+    "Dividend yield (%)": 19.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 4197200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.27
+      },
+      {
+        "period": "2025-12",
+        "value": 4.79
+      },
+      {
+        "period": "2026-03",
+        "value": 5.64
+      },
+      {
+        "period": "2026-06",
+        "value": 5.11
+      },
+      {
+        "period": "2026-09",
+        "value": 7.26
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,16 +164,15 @@
   "netIncomeYoYGrowthPct": 38.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.4, above the neutral 50 level.",
-    "1-month price return is +1.90% based on the dashboard data.",
-    "3-month price return is +17.39% based on the dashboard data.",
-    "6-month price return is +30.01% based on the dashboard data.",
-    "1-year price return is +13.53% based on the dashboard data.",
+    "1-month price return is +0.51% based on the dashboard data.",
+    "3-month price return is +7.24% based on the dashboard data.",
+    "6-month price return is +25.42% based on the dashboard data.",
+    "1-year price return is +12.52% based on the dashboard data.",
     "Latest available quarterly revenue is +38.2% year-on-year.",
     "Latest available quarterly net income is +38.1% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 47.4, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

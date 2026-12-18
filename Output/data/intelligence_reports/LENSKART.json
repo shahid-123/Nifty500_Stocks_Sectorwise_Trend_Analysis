@@ -2,29 +2,29 @@
   "symbol": "LENSKART",
   "companyName": "Lenskart Solutions Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:16+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:00+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LENSKART.NS",
-  "price": 727.5,
+  "price": 729.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.2556,
-    "20 EMA": 718.7079,
-    "50 EMA": 701.2965,
-    "200 EMA": 607.8051,
-    "1M %": -1.5628,
-    "3M %": 6.9932,
-    "6M %": 44.4455,
-    "1Y %": 79.9406,
-    "From 52W High %": -2.2637,
-    "20EMA Slope %": 0.2558,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 46.6803,
+    "20 EMA": 719.7167,
+    "50 EMA": 702.3947,
+    "200 EMA": 609.014,
+    "1M %": -0.3825,
+    "3M %": 3.125,
+    "6M %": 44.4015,
+    "1Y %": 77.8564,
+    "From 52W High %": -2.0219,
+    "20EMA Slope %": 0.4062,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1260384026624.0,
-    "Trailing P/E": 161.3082,
-    "Forward P/E": 96.3493,
-    "Price / book": 13.5273,
+    "Market cap": 1263562784768.0,
+    "Trailing P/E": 161.7073,
+    "Forward P/E": 96.5877,
+    "Price / book": 13.5608,
     "Return on equity (%)": 10.02,
     "Profit margin (%)": 7.51,
     "Operating margin (%)": 10.54,
@@ -35,7 +35,7 @@
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 20961400000.0
+        "value": 20961450000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 2270800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.5898
+      },
+      {
+        "period": "2025-12",
+        "value": 0.77
+      },
+      {
+        "period": "2026-03",
+        "value": 1.16
+      },
+      {
+        "period": "2026-06",
+        "value": 1.28
+      },
+      {
+        "period": "2026-09",
+        "value": 1.3
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-09",
@@ -158,15 +179,15 @@
   "netIncomeYoYGrowthPct": 122.15,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.3, above the neutral 50 level.",
-    "3-month price return is +6.99% based on the dashboard data.",
-    "6-month price return is +44.45% based on the dashboard data.",
-    "1-year price return is +79.94% based on the dashboard data.",
+    "3-month price return is +3.12% based on the dashboard data.",
+    "6-month price return is +44.40% based on the dashboard data.",
+    "1-year price return is +77.86% based on the dashboard data.",
     "Latest available quarterly revenue is +35.7% year-on-year.",
     "Latest available quarterly net income is +122.2% year-on-year."
   ],
   "risks": [
-    "1-month price return is -1.56% based on the dashboard data."
+    "RSI(14) is 46.7, below the neutral 50 level.",
+    "1-month price return is -0.38% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

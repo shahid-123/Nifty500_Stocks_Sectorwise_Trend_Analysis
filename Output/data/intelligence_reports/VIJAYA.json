@@ -2,29 +2,29 @@
   "symbol": "VIJAYA",
   "companyName": "Vijaya Diagnostic Centre Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:46+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:35+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "VIJAYA.NS",
-  "price": 1565.3,
+  "price": 1573.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.9827,
-    "20 EMA": 1572.0845,
-    "50 EMA": 1523.6175,
-    "200 EMA": 1357.9578,
-    "1M %": 6.6717,
-    "3M %": 3.9307,
-    "6M %": 20.6211,
-    "1Y %": 60.2486,
-    "From 52W High %": -4.5258,
-    "20EMA Slope %": 0.6517,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 49.9354,
+    "20 EMA": 1572.1908,
+    "50 EMA": 1525.5619,
+    "200 EMA": 1360.0995,
+    "1M %": 2.5822,
+    "3M %": 0.9173,
+    "6M %": 20.6635,
+    "1Y %": 58.6887,
+    "From 52W High %": -4.0439,
+    "20EMA Slope %": 0.3544,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 161236205568.0,
-    "Trailing P/E": 79.2557,
-    "Forward P/E": 55.6452,
-    "Price / book": 15.2329,
+    "Market cap": 162049949696.0,
+    "Trailing P/E": 79.6557,
+    "Forward P/E": 55.9261,
+    "Price / book": 15.3098,
     "Return on equity (%)": 21.19,
     "Profit margin (%)": 22.36,
     "Operating margin (%)": 32.07,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 1880531000.0
+        "period": "2025-09",
+        "value": 2015618000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 594735000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.2
+      },
+      {
+        "period": "2025-12",
+        "value": 4.19
+      },
+      {
+        "period": "2026-03",
+        "value": 4.65
+      },
+      {
+        "period": "2026-06",
+        "value": 5.15
+      },
+      {
+        "period": "2026-09",
+        "value": 5.76
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 35.81,
+  "revenueYoYGrowthPct": 26.7,
   "netIncomeYoYGrowthPct": 54.12,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.0, above the neutral 50 level.",
-    "1-month price return is +6.67% based on the dashboard data.",
-    "3-month price return is +3.93% based on the dashboard data.",
-    "6-month price return is +20.62% based on the dashboard data.",
-    "1-year price return is +60.25% based on the dashboard data.",
-    "Latest available quarterly revenue is +35.8% year-on-year.",
+    "1-month price return is +2.58% based on the dashboard data.",
+    "3-month price return is +0.92% based on the dashboard data.",
+    "6-month price return is +20.66% based on the dashboard data.",
+    "1-year price return is +58.69% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.7% year-on-year.",
     "Latest available quarterly net income is +54.1% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 49.9, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

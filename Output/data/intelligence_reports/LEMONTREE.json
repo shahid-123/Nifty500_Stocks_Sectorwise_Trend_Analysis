@@ -2,29 +2,29 @@
   "symbol": "LEMONTREE",
   "companyName": "Lemon Tree Hotels Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:51:46+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:24+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LEMONTREE.NS",
-  "price": 123.02,
+  "price": 122.78,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.0378,
-    "20 EMA": 123.1067,
-    "50 EMA": 119.2516,
-    "200 EMA": 118.8131,
-    "1M %": -0.2352,
-    "3M %": 18.2203,
-    "6M %": 13.4243,
-    "1Y %": -22.4582,
-    "From 52W High %": -24.8503,
-    "20EMA Slope %": 0.1371,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 39.0264,
+    "20 EMA": 123.0756,
+    "50 EMA": 119.39,
+    "200 EMA": 118.8526,
+    "1M %": -0.6554,
+    "3M %": 15.3189,
+    "6M %": 9.7622,
+    "1Y %": -22.7653,
+    "From 52W High %": -24.9969,
+    "20EMA Slope %": 0.0202,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 97413087232.0,
-    "Trailing P/E": 37.8523,
-    "Forward P/E": 25.4198,
-    "Price / book": 6.4939,
+    "Market cap": 97223049216.0,
+    "Trailing P/E": 37.7785,
+    "Forward P/E": 25.3702,
+    "Price / book": 6.4812,
     "Return on equity (%)": 16.33,
     "Profit margin (%)": 16.78,
     "Operating margin (%)": 37.62,
@@ -98,7 +98,28 @@
         "value": 566495000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.44
+      },
+      {
+        "period": "2025-12",
+        "value": 0.79
+      },
+      {
+        "period": "2026-03",
+        "value": 1.16
+      },
+      {
+        "period": "2026-06",
+        "value": 0.58
+      },
+      {
+        "period": "2026-09",
+        "value": 0.72
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 63.72,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +18.22% based on the dashboard data.",
-    "6-month price return is +13.42% based on the dashboard data.",
+    "3-month price return is +15.32% based on the dashboard data.",
+    "6-month price return is +9.76% based on the dashboard data.",
     "Latest available quarterly revenue is +18.0% year-on-year.",
     "Latest available quarterly net income is +63.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.0, below the neutral 50 level.",
-    "1-month price return is -0.24% based on the dashboard data.",
-    "1-year price return is -22.46% based on the dashboard data."
+    "RSI(14) is 39.0, below the neutral 50 level.",
+    "1-month price return is -0.66% based on the dashboard data.",
+    "1-year price return is -22.77% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

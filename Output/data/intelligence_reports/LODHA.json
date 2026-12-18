@@ -2,29 +2,29 @@
   "symbol": "LODHA",
   "companyName": "Lodha Developers Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-17T16:50:25+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:07+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LODHA.NS",
-  "price": 1235.0,
+  "price": 1230.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.8819,
-    "20 EMA": 1217.8507,
-    "50 EMA": 1181.9744,
-    "200 EMA": 1115.0492,
-    "1M %": 2.6515,
-    "3M %": 11.9572,
-    "6M %": 35.4765,
-    "1Y %": 16.5011,
-    "From 52W High %": -5.8504,
-    "20EMA Slope %": 1.2075,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 36.8174,
+    "20 EMA": 1219.0078,
+    "50 EMA": 1183.8577,
+    "200 EMA": 1116.193,
+    "1M %": 2.7483,
+    "3M %": 7.4517,
+    "6M %": 33.5845,
+    "1Y %": 15.4542,
+    "From 52W High %": -6.2315,
+    "20EMA Slope %": 1.2845,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1234074861568.0,
-    "Trailing P/E": 28.4759,
-    "Forward P/E": 24.2676,
-    "Price / book": 4.8791,
+    "Market cap": 1229078528000.0,
+    "Trailing P/E": 28.3606,
+    "Forward P/E": 24.1693,
+    "Price / book": 4.8594,
     "Return on equity (%)": 18.64,
     "Profit margin (%)": 23.080000000000002,
     "Operating margin (%)": 31.869999999999997,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 34917000000.0
+        "period": "2025-09",
+        "value": 37985000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 10130000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 7.87
+      },
+      {
+        "period": "2025-12",
+        "value": 9.56
+      },
+      {
+        "period": "2026-03",
+        "value": 10.07
+      },
+      {
+        "period": "2026-06",
+        "value": 13.7
+      },
+      {
+        "period": "2026-09",
+        "value": 10.12
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 27.94,
+  "revenueYoYGrowthPct": 17.61,
   "netIncomeYoYGrowthPct": 50.14,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.65% based on the dashboard data.",
-    "3-month price return is +11.96% based on the dashboard data.",
-    "6-month price return is +35.48% based on the dashboard data.",
-    "1-year price return is +16.50% based on the dashboard data.",
-    "Latest available quarterly revenue is +27.9% year-on-year.",
+    "1-month price return is +2.75% based on the dashboard data.",
+    "3-month price return is +7.45% based on the dashboard data.",
+    "6-month price return is +33.58% based on the dashboard data.",
+    "1-year price return is +15.45% based on the dashboard data.",
+    "Latest available quarterly revenue is +17.6% year-on-year.",
     "Latest available quarterly net income is +50.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.9, below the neutral 50 level."
+    "RSI(14) is 36.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

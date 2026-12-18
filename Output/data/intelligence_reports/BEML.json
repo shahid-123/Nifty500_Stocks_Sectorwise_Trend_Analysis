@@ -2,40 +2,40 @@
   "symbol": "BEML",
   "companyName": "BEML Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:49:40+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:10+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BEML.NS",
-  "price": 2312.7,
+  "price": 2417.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.6944,
-    "20 EMA": 2293.2899,
-    "50 EMA": 2166.5701,
-    "200 EMA": 1959.1545,
-    "1M %": 12.1309,
-    "3M %": 15.5475,
-    "6M %": 28.6466,
-    "1Y %": 38.4587,
-    "From 52W High %": -6.2736,
-    "20EMA Slope %": 1.1676,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.9894,
+    "20 EMA": 2305.1194,
+    "50 EMA": 2176.4105,
+    "200 EMA": 1963.7152,
+    "1M %": 19.6664,
+    "3M %": 13.8985,
+    "6M %": 37.1227,
+    "1Y %": 46.2872,
+    "From 52W High %": -2.0263,
+    "20EMA Slope %": 1.3184,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 192622460928.0,
-    "Trailing P/E": 33.1998,
-    "Forward P/E": 32.1655,
-    "Price / book": 6.7069,
+    "Market cap": 201351151616.0,
+    "Trailing P/E": 34.7043,
+    "Forward P/E": 33.6231,
+    "Price / book": 7.0108,
     "Return on equity (%)": 5.7700000000000005,
     "Profit margin (%)": 3.35,
     "Operating margin (%)": 5.45,
     "Debt / equity": 21.949,
-    "Dividend yield (%)": 73.0
+    "Dividend yield (%)": 74.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 6339900000.0
+        "period": "2025-09",
+        "value": 8390900000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 333300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.77
+      },
+      {
+        "period": "2025-12",
+        "value": -2.69
+      },
+      {
+        "period": "2026-03",
+        "value": 71.59
+      },
+      {
+        "period": "2026-06",
+        "value": -3.24
+      },
+      {
+        "period": "2026-09",
+        "value": 4.0
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 87.95,
+  "revenueYoYGrowthPct": 42.01,
   "netIncomeYoYGrowthPct": -30.94,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +12.13% based on the dashboard data.",
-    "3-month price return is +15.55% based on the dashboard data.",
-    "6-month price return is +28.65% based on the dashboard data.",
-    "1-year price return is +38.46% based on the dashboard data.",
-    "Latest available quarterly revenue is +88.0% year-on-year."
+    "RSI(14) is 54.0, above the neutral 50 level.",
+    "1-month price return is +19.67% based on the dashboard data.",
+    "3-month price return is +13.90% based on the dashboard data.",
+    "6-month price return is +37.12% based on the dashboard data.",
+    "1-year price return is +46.29% based on the dashboard data.",
+    "Latest available quarterly revenue is +42.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.7, below the neutral 50 level.",
     "Latest available quarterly net income is -30.9% year-on-year."
   ],
   "dataNotes": [

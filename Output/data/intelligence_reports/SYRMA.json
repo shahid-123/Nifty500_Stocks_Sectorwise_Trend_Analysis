@@ -2,29 +2,29 @@
   "symbol": "SYRMA",
   "companyName": "Syrma SGS Technology Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:48:56+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:36+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SYRMA.NS",
-  "price": 1680.0,
+  "price": 1708.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.5392,
-    "20 EMA": 1602.7971,
-    "50 EMA": 1573.9114,
-    "200 EMA": 1346.9618,
-    "1M %": 17.163,
-    "3M %": 3.8511,
-    "6M %": 29.5323,
-    "1Y %": 134.4022,
-    "From 52W High %": -5.7715,
-    "20EMA Slope %": 1.3981,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 64.6635,
+    "20 EMA": 1612.864,
+    "50 EMA": 1579.1894,
+    "200 EMA": 1350.5591,
+    "1M %": 15.8305,
+    "3M %": -1.1799,
+    "6M %": 26.986,
+    "1Y %": 140.9308,
+    "From 52W High %": -4.173,
+    "20EMA Slope %": 1.6869,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 323609952256.0,
-    "Trailing P/E": 76.7825,
-    "Forward P/E": 50.8573,
-    "Price / book": 10.6562,
+    "Market cap": 329099771904.0,
+    "Trailing P/E": 78.085,
+    "Forward P/E": 51.72,
+    "Price / book": 10.837,
     "Return on equity (%)": 14.87,
     "Profit margin (%)": 6.68,
     "Operating margin (%)": 10.14,
@@ -98,7 +98,28 @@
         "value": 1172600000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.43
+      },
+      {
+        "period": "2025-12",
+        "value": 5.33
+      },
+      {
+        "period": "2026-03",
+        "value": 5.28
+      },
+      {
+        "period": "2026-06",
+        "value": 5.19
+      },
+      {
+        "period": "2026-09",
+        "value": 6.08
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 83.05,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +17.16% based on the dashboard data.",
-    "3-month price return is +3.85% based on the dashboard data.",
-    "6-month price return is +29.53% based on the dashboard data.",
-    "1-year price return is +134.40% based on the dashboard data.",
+    "RSI(14) is 64.7, above the neutral 50 level.",
+    "1-month price return is +15.83% based on the dashboard data.",
+    "6-month price return is +26.99% based on the dashboard data.",
+    "1-year price return is +140.93% based on the dashboard data.",
     "Latest available quarterly revenue is +73.1% year-on-year.",
     "Latest available quarterly net income is +83.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.5, indicating an extended/overbought momentum reading."
+    "3-month price return is -1.18% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

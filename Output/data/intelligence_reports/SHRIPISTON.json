@@ -2,29 +2,29 @@
   "symbol": "SHRIPISTON",
   "companyName": "SPR Auto Technologies Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:04+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:45+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SHRIPISTON.NS",
-  "price": 4490.2002,
+  "price": 4586.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.3119,
-    "20 EMA": 4359.3231,
-    "50 EMA": 4345.2468,
-    "200 EMA": 3980.1506,
-    "1M %": 3.8893,
-    "3M %": 2.3898,
-    "6M %": 21.3712,
-    "1Y %": 48.3007,
-    "From 52W High %": -5.4535,
-    "20EMA Slope %": 2.5293,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 64.3407,
+    "20 EMA": 4380.9209,
+    "50 EMA": 4354.692,
+    "200 EMA": 3986.1799,
+    "1M %": 6.9594,
+    "3M %": 0.2076,
+    "6M %": 20.6032,
+    "1Y %": 50.4129,
+    "From 52W High %": -3.4343,
+    "20EMA Slope %": 2.8389,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 208283648000.0,
-    "Trailing P/E": 34.1876,
-    "Forward P/E": 25.1411,
-    "Price / book": 4.8483,
+    "Market cap": 212732084224.0,
+    "Trailing P/E": 34.9178,
+    "Forward P/E": 25.6781,
+    "Price / book": 4.9518,
     "Return on equity (%)": 16.86,
     "Profit margin (%)": 10.39,
     "Operating margin (%)": 14.530000000000001,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 9633000000.0
+        "period": "2025-09",
+        "value": 10165000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1585000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 31.76
+      },
+      {
+        "period": "2025-12",
+        "value": 27.93
+      },
+      {
+        "period": "2026-03",
+        "value": 35.47
+      },
+      {
+        "period": "2026-06",
+        "value": 32.78
+      },
+      {
+        "period": "2026-09",
+        "value": 35.13
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 71.1,
+  "revenueYoYGrowthPct": 62.14,
   "netIncomeYoYGrowthPct": 18.55,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.3, above the neutral 50 level.",
-    "1-month price return is +3.89% based on the dashboard data.",
-    "3-month price return is +2.39% based on the dashboard data.",
-    "6-month price return is +21.37% based on the dashboard data.",
-    "1-year price return is +48.30% based on the dashboard data.",
-    "Latest available quarterly revenue is +71.1% year-on-year.",
+    "RSI(14) is 64.3, above the neutral 50 level.",
+    "1-month price return is +6.96% based on the dashboard data.",
+    "3-month price return is +0.21% based on the dashboard data.",
+    "6-month price return is +20.60% based on the dashboard data.",
+    "1-year price return is +50.41% based on the dashboard data.",
+    "Latest available quarterly revenue is +62.1% year-on-year.",
     "Latest available quarterly net income is +18.6% year-on-year."
   ],
   "risks": [

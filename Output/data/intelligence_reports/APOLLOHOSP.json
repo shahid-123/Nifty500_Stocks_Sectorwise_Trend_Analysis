@@ -2,29 +2,29 @@
   "symbol": "APOLLOHOSP",
   "companyName": "Apollo Hospitals Enterprise Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:18+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:53+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "APOLLOHOSP.NS",
-  "price": 9575.5,
+  "price": 9628.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.4135,
-    "20 EMA": 9243.4836,
-    "50 EMA": 8906.2032,
-    "200 EMA": 8399.5862,
-    "1M %": 9.9053,
-    "3M %": 9.2034,
-    "6M %": 13.7543,
-    "1Y %": 38.6892,
-    "From 52W High %": -0.0104,
-    "20EMA Slope %": 1.9404,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 78.5561,
+    "20 EMA": 9280.1042,
+    "50 EMA": 8934.5089,
+    "200 EMA": 8411.8092,
+    "1M %": 9.1486,
+    "3M %": 7.6416,
+    "6M %": 14.5956,
+    "1Y %": 39.5101,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.0308,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1376809910272.0,
-    "Trailing P/E": 61.2283,
-    "Forward P/E": 43.6123,
-    "Price / book": 12.9813,
+    "Market cap": 1384358608896.0,
+    "Trailing P/E": 61.564,
+    "Forward P/E": 43.8514,
+    "Price / book": 13.0525,
     "Return on equity (%)": 22.53,
     "Profit margin (%)": 8.05,
     "Operating margin (%)": 12.09,
@@ -98,7 +98,28 @@
         "value": 6299000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 33.1879
+      },
+      {
+        "period": "2025-12",
+        "value": 34.94
+      },
+      {
+        "period": "2026-03",
+        "value": 36.76
+      },
+      {
+        "period": "2026-06",
+        "value": 40.37
+      },
+      {
+        "period": "2026-09",
+        "value": 43.7904
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,15 +156,15 @@
   "netIncomeYoYGrowthPct": 45.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.91% based on the dashboard data.",
-    "3-month price return is +9.20% based on the dashboard data.",
-    "6-month price return is +13.75% based on the dashboard data.",
-    "1-year price return is +38.69% based on the dashboard data.",
+    "1-month price return is +9.15% based on the dashboard data.",
+    "3-month price return is +7.64% based on the dashboard data.",
+    "6-month price return is +14.60% based on the dashboard data.",
+    "1-year price return is +39.51% based on the dashboard data.",
     "Latest available quarterly revenue is +23.0% year-on-year.",
     "Latest available quarterly net income is +45.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.4, indicating an extended/overbought momentum reading."
+    "RSI(14) is 78.6, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

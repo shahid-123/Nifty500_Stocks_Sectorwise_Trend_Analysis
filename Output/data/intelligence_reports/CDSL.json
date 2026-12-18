@@ -2,34 +2,34 @@
   "symbol": "CDSL",
   "companyName": "Central Depository Services (India) Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:51:42+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:20+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CDSL.NS",
-  "price": 1416.0,
+  "price": 1416.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.9227,
-    "20 EMA": 1412.8846,
-    "50 EMA": 1381.0611,
-    "200 EMA": 1350.996,
-    "1M %": -1.653,
-    "3M %": 4.9355,
-    "6M %": 10.6915,
-    "1Y %": -3.2751,
-    "From 52W High %": -6.3926,
-    "20EMA Slope %": -0.0824,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 36.9667,
+    "20 EMA": 1413.2099,
+    "50 EMA": 1382.443,
+    "200 EMA": 1351.6458,
+    "1M %": -0.0212,
+    "3M %": 1.8921,
+    "6M %": 5.8367,
+    "1Y %": -4.0535,
+    "From 52W High %": -6.3728,
+    "20EMA Slope %": 0.0946,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 295943995392.0,
-    "Trailing P/E": 58.6093,
-    "Forward P/E": 46.8194,
-    "Price / book": 14.9169,
+    "Market cap": 296006713344.0,
+    "Trailing P/E": 58.6217,
+    "Forward P/E": 46.8293,
+    "Price / book": 14.92,
     "Return on equity (%)": 26.43,
     "Profit margin (%)": 37.22,
     "Operating margin (%)": 49.5,
     "Debt / equity": 0.083,
-    "Dividend yield (%)": 91.0
+    "Dividend yield (%)": 90.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 1738500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.71
+      },
+      {
+        "period": "2025-12",
+        "value": 6.38
+      },
+      {
+        "period": "2026-03",
+        "value": 3.84
+      },
+      {
+        "period": "2026-06",
+        "value": 5.62
+      },
+      {
+        "period": "2026-09",
+        "value": 8.32
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,15 +156,15 @@
   "netIncomeYoYGrowthPct": 23.99,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +4.94% based on the dashboard data.",
-    "6-month price return is +10.69% based on the dashboard data.",
+    "3-month price return is +1.89% based on the dashboard data.",
+    "6-month price return is +5.84% based on the dashboard data.",
     "Latest available quarterly revenue is +23.7% year-on-year.",
     "Latest available quarterly net income is +24.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.9, below the neutral 50 level.",
-    "1-month price return is -1.65% based on the dashboard data.",
-    "1-year price return is -3.28% based on the dashboard data."
+    "RSI(14) is 37.0, below the neutral 50 level.",
+    "1-month price return is -0.02% based on the dashboard data.",
+    "1-year price return is -4.05% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "GRASIM",
   "companyName": "Grasim Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:44+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:15+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GRASIM.NS",
-  "price": 3107.8,
+  "price": 3136.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.5857,
-    "20 EMA": 3117.0798,
-    "50 EMA": 3100.0458,
-    "200 EMA": 3033.2719,
-    "1M %": 1.735,
-    "3M %": -2.0579,
-    "6M %": -1.0449,
-    "1Y %": 11.0768,
-    "From 52W High %": -8.0669,
-    "20EMA Slope %": 0.3136,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 39.6559,
+    "20 EMA": 3118.9579,
+    "50 EMA": 3101.4871,
+    "200 EMA": 3034.3021,
+    "1M %": 2.4428,
+    "3M %": -2.256,
+    "6M %": 0.0468,
+    "1Y %": 12.0734,
+    "From 52W High %": -7.209,
+    "20EMA Slope %": 0.2236,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2107987591168.0,
-    "Trailing P/E": 43.0145,
-    "Forward P/E": 30.0824,
-    "Price / book": 1.9699,
+    "Market cap": 2127658090496.0,
+    "Trailing P/E": 43.4159,
+    "Forward P/E": 30.3631,
+    "Price / book": 1.9883,
     "Return on equity (%)": 6.38,
     "Profit margin (%)": 2.5,
     "Operating margin (%)": 16.8,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 401180800000.0
+        "period": "2025-09",
+        "value": 398995800000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": -2340800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 8.75
+      },
+      {
+        "period": "2025-12",
+        "value": 15.26
+      },
+      {
+        "period": "2026-03",
+        "value": 28.84
+      },
+      {
+        "period": "2026-06",
+        "value": 31.6
+      },
+      {
+        "period": "2026-09",
+        "value": -3.45
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 24.89,
+  "revenueYoYGrowthPct": 25.58,
   "netIncomeYoYGrowthPct": -139.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.74% based on the dashboard data.",
-    "1-year price return is +11.08% based on the dashboard data.",
-    "Latest available quarterly revenue is +24.9% year-on-year."
+    "1-month price return is +2.44% based on the dashboard data.",
+    "6-month price return is +0.05% based on the dashboard data.",
+    "1-year price return is +12.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.6, below the neutral 50 level.",
-    "3-month price return is -2.06% based on the dashboard data.",
-    "6-month price return is -1.04% based on the dashboard data.",
+    "RSI(14) is 39.7, below the neutral 50 level.",
+    "3-month price return is -2.26% based on the dashboard data.",
     "Latest available quarterly net income is -139.4% year-on-year."
   ],
   "dataNotes": [

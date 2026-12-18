@@ -2,29 +2,29 @@
   "symbol": "SUNPHARMA",
   "companyName": "Sun Pharmaceutical Industries Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:39+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:43+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SUNPHARMA.NS",
-  "price": 2075.0,
+  "price": 2170.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.0297,
-    "20 EMA": 1947.8256,
-    "50 EMA": 1894.7904,
-    "200 EMA": 1837.6311,
-    "1M %": 10.9626,
-    "3M %": 11.123,
-    "6M %": 14.2847,
-    "1Y %": 16.7914,
-    "From 52W High %": -0.4462,
-    "20EMA Slope %": 2.8727,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 71.694,
+    "20 EMA": 1969.0613,
+    "50 EMA": 1905.6143,
+    "200 EMA": 1840.9462,
+    "1M %": 15.9925,
+    "3M %": 18.1516,
+    "6M %": 19.2728,
+    "1Y %": 25.4727,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.8189,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 4978619973632.0,
-    "Trailing P/E": 45.4048,
-    "Forward P/E": 33.2985,
-    "Price / book": 5.5682,
+    "Market cap": 5208476221440.0,
+    "Trailing P/E": 47.5011,
+    "Forward P/E": 34.7056,
+    "Price / book": 5.8253,
     "Return on equity (%)": 13.100000000000001,
     "Profit margin (%)": 17.79,
     "Operating margin (%)": 23.26,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 137860700000.0
+        "period": "2025-09",
+        "value": 144783100000.0
       },
       {
         "period": "2025-12",
-        "value": 154690700000.0
+        "value": 155205400000.0
       },
       {
         "period": "2026-03",
-        "value": 145597500000.0
+        "value": 146117900000.0
       },
       {
         "period": "2026-06",
-        "value": 151835500000.0
+        "value": 152998800000.0
       },
       {
         "period": "2026-09",
-        "value": 161000100000.0
+        "value": 161987100000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 19885300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 13.0
+      },
+      {
+        "period": "2025-12",
+        "value": 14.0
+      },
+      {
+        "period": "2026-03",
+        "value": 11.3
+      },
+      {
+        "period": "2026-06",
+        "value": 12.1
+      },
+      {
+        "period": "2026-09",
+        "value": 8.3
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 16.78,
+  "revenueYoYGrowthPct": 11.88,
   "netIncomeYoYGrowthPct": -12.73,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +10.96% based on the dashboard data.",
-    "3-month price return is +11.12% based on the dashboard data.",
-    "6-month price return is +14.28% based on the dashboard data.",
-    "1-year price return is +16.79% based on the dashboard data.",
-    "Latest available quarterly revenue is +16.8% year-on-year."
+    "1-month price return is +15.99% based on the dashboard data.",
+    "3-month price return is +18.15% based on the dashboard data.",
+    "6-month price return is +19.27% based on the dashboard data.",
+    "1-year price return is +25.47% based on the dashboard data.",
+    "Latest available quarterly revenue is +11.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.0, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 71.7, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -12.7% year-on-year."
   ],
   "dataNotes": [

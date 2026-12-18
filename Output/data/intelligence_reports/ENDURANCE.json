@@ -2,29 +2,29 @@
   "symbol": "ENDURANCE",
   "companyName": "Endurance Technologies Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:44+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:20+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ENDURANCE.NS",
-  "price": 2914.3,
+  "price": 2925.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.3075,
-    "20 EMA": 2708.0037,
-    "50 EMA": 2621.1143,
-    "200 EMA": 2602.8245,
-    "1M %": 16.2883,
-    "3M %": 8.3061,
-    "6M %": 13.2206,
-    "1Y %": 11.6525,
-    "From 52W High %": -3.8026,
-    "20EMA Slope %": 5.691,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 70.5749,
+    "20 EMA": 2728.6986,
+    "50 EMA": 2633.0432,
+    "200 EMA": 2606.0332,
+    "1M %": 18.3422,
+    "3M %": 7.0754,
+    "6M %": 11.9714,
+    "1Y %": 12.2624,
+    "From 52W High %": -3.4395,
+    "20EMA Slope %": 5.7299,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 409933742080.0,
-    "Trailing P/E": 40.314,
-    "Forward P/E": 29.8101,
-    "Price / book": 5.6746,
+    "Market cap": 411481047040.0,
+    "Trailing P/E": 40.4662,
+    "Forward P/E": 29.9227,
+    "Price / book": 5.696,
     "Return on equity (%)": 15.09,
     "Profit margin (%)": 6.05,
     "Operating margin (%)": 7.68,
@@ -98,7 +98,28 @@
         "value": 2742900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 16.16
+      },
+      {
+        "period": "2025-12",
+        "value": 15.76
+      },
+      {
+        "period": "2026-03",
+        "value": 19.65
+      },
+      {
+        "period": "2026-06",
+        "value": 17.38
+      },
+      {
+        "period": "2026-09",
+        "value": 19.5
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 20.69,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.29% based on the dashboard data.",
-    "3-month price return is +8.31% based on the dashboard data.",
-    "6-month price return is +13.22% based on the dashboard data.",
-    "1-year price return is +11.65% based on the dashboard data.",
+    "1-month price return is +18.34% based on the dashboard data.",
+    "3-month price return is +7.08% based on the dashboard data.",
+    "6-month price return is +11.97% based on the dashboard data.",
+    "1-year price return is +12.26% based on the dashboard data.",
     "Latest available quarterly revenue is +33.6% year-on-year.",
     "Latest available quarterly net income is +20.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 70.6, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

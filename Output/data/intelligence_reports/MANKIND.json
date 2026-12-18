@@ -2,29 +2,29 @@
   "symbol": "MANKIND",
   "companyName": "Mankind Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:57+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:39+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MANKIND.NS",
-  "price": 2810.7,
+  "price": 2832.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.3031,
-    "20 EMA": 2730.3927,
-    "50 EMA": 2621.6685,
-    "200 EMA": 2455.5775,
-    "1M %": 7.6897,
-    "3M %": 22.2043,
-    "6M %": 18.8909,
-    "1Y %": 33.1328,
-    "From 52W High %": -0.404,
-    "20EMA Slope %": 1.6874,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 69.2742,
+    "20 EMA": 2740.1172,
+    "50 EMA": 2629.9364,
+    "200 EMA": 2459.328,
+    "1M %": 7.9048,
+    "3M %": 23.1147,
+    "6M %": 17.7265,
+    "1Y %": 32.2362,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.8353,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1161053863936.0,
-    "Trailing P/E": 51.8197,
-    "Forward P/E": 39.1638,
-    "Price / book": 6.6011,
+    "Market cap": 1170059034624.0,
+    "Trailing P/E": 52.2216,
+    "Forward P/E": 39.4676,
+    "Price / book": 6.6523,
     "Return on equity (%)": 13.56,
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 21.18,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 35703500000.0
+        "period": "2025-09",
+        "value": 36971600000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 7114800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 12.38
+      },
+      {
+        "period": "2025-12",
+        "value": 9.89
+      },
+      {
+        "period": "2026-03",
+        "value": 13.41
+      },
+      {
+        "period": "2026-06",
+        "value": 13.74
+      },
+      {
+        "period": "2026-09",
+        "value": 17.2
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 21.5,
+  "revenueYoYGrowthPct": 17.33,
   "netIncomeYoYGrowthPct": 62.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.69% based on the dashboard data.",
-    "3-month price return is +22.20% based on the dashboard data.",
-    "6-month price return is +18.89% based on the dashboard data.",
-    "1-year price return is +33.13% based on the dashboard data.",
-    "Latest available quarterly revenue is +21.5% year-on-year.",
+    "RSI(14) is 69.3, above the neutral 50 level.",
+    "1-month price return is +7.90% based on the dashboard data.",
+    "3-month price return is +23.11% based on the dashboard data.",
+    "6-month price return is +17.73% based on the dashboard data.",
+    "1-year price return is +32.24% based on the dashboard data.",
+    "Latest available quarterly revenue is +17.3% year-on-year.",
     "Latest available quarterly net income is +62.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

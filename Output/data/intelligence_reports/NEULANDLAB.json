@@ -2,29 +2,29 @@
   "symbol": "NEULANDLAB",
   "companyName": "Neuland Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:49+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:32+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "NEULANDLAB.NS",
-  "price": 22950.0,
+  "price": 23045.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.474,
-    "20 EMA": 21903.6218,
-    "50 EMA": 21342.3431,
-    "200 EMA": 19264.4473,
-    "1M %": 7.018,
-    "3M %": 1.2574,
-    "6M %": 35.1223,
-    "1Y %": 45.6138,
-    "From 52W High %": -4.3551,
-    "20EMA Slope %": 2.9424,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 70.0534,
+    "20 EMA": 22012.3245,
+    "50 EMA": 21409.114,
+    "200 EMA": 19302.0647,
+    "1M %": 7.4109,
+    "3M %": 0.8975,
+    "6M %": 34.0743,
+    "1Y %": 46.1332,
+    "From 52W High %": -3.9592,
+    "20EMA Slope %": 3.1267,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 294445940736.0,
-    "Trailing P/E": 65.0676,
-    "Forward P/E": 48.5564,
-    "Price / book": 14.5061,
+    "Market cap": 295664779264.0,
+    "Trailing P/E": 65.3351,
+    "Forward P/E": 48.7574,
+    "Price / book": 14.5662,
     "Return on equity (%)": 24.8,
     "Profit margin (%)": 19.61,
     "Operating margin (%)": 26.26,
@@ -98,7 +98,28 @@
         "value": 516250000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 75.49
+      },
+      {
+        "period": "2025-12",
+        "value": 31.62
+      },
+      {
+        "period": "2026-03",
+        "value": 165.76
+      },
+      {
+        "period": "2026-06",
+        "value": 115.1
+      },
+      {
+        "period": "2026-09",
+        "value": 40.24
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,13 +164,13 @@
   "netIncomeYoYGrowthPct": -46.7,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.5, above the neutral 50 level.",
-    "1-month price return is +7.02% based on the dashboard data.",
-    "3-month price return is +1.26% based on the dashboard data.",
-    "6-month price return is +35.12% based on the dashboard data.",
-    "1-year price return is +45.61% based on the dashboard data."
+    "1-month price return is +7.41% based on the dashboard data.",
+    "3-month price return is +0.90% based on the dashboard data.",
+    "6-month price return is +34.07% based on the dashboard data.",
+    "1-year price return is +46.13% based on the dashboard data."
   ],
   "risks": [
+    "RSI(14) is 70.1, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -12.6% year-on-year.",
     "Latest available quarterly net income is -46.7% year-on-year."
   ],

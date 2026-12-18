@@ -2,29 +2,29 @@
   "symbol": "GAIL",
   "companyName": "GAIL (India) Limited",
   "sector": "Utilities",
-  "generatedAt": "2026-12-17T16:51:11+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:43+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GAIL.NS",
-  "price": 187.01,
+  "price": 189.53,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.4748,
-    "20 EMA": 191.3237,
-    "50 EMA": 185.1918,
-    "200 EMA": 174.5771,
-    "1M %": 0.0053,
-    "3M %": 8.7267,
-    "6M %": 7.1548,
-    "1Y %": 14.3899,
-    "From 52W High %": -7.2923,
-    "20EMA Slope %": 0.1833,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 48.5333,
+    "20 EMA": 191.1528,
+    "50 EMA": 185.362,
+    "200 EMA": 174.7259,
+    "1M %": -0.2474,
+    "3M %": 8.9879,
+    "6M %": 7.7309,
+    "1Y %": 16.9831,
+    "From 52W High %": -6.043,
+    "20EMA Slope %": -0.4397,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1229605568512.0,
-    "Trailing P/E": 9.517,
-    "Forward P/E": 10.4503,
-    "Price / book": 1.2708,
+    "Market cap": 1246174773248.0,
+    "Trailing P/E": 9.6453,
+    "Forward P/E": 10.5911,
+    "Price / book": 1.2879,
     "Return on equity (%)": 13.600000000000001,
     "Profit margin (%)": 7.9399999999999995,
     "Operating margin (%)": 9.9,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 353106800000.0
+        "period": "2025-09",
+        "value": 356572300000.0
       },
       {
         "period": "2025-12",
-        "value": 351733700000.0
+        "value": 353027600000.0
       },
       {
         "period": "2026-03",
-        "value": 355765500000.0
+        "value": 357054900000.0
       },
       {
         "period": "2026-06",
-        "value": 411976100000.0
+        "value": 413501800000.0
       },
       {
         "period": "2026-09",
-        "value": 471391300000.0
+        "value": 473010300000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 47196600000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2.67
+      },
+      {
+        "period": "2026-03",
+        "value": 2.26
+      },
+      {
+        "period": "2026-06",
+        "value": 7.1
+      },
+      {
+        "period": "2026-09",
+        "value": 7.18
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 33.5,
+  "revenueYoYGrowthPct": 32.65,
   "netIncomeYoYGrowthPct": 99.21,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.5, above the neutral 50 level.",
-    "1-month price return is +0.01% based on the dashboard data.",
-    "3-month price return is +8.73% based on the dashboard data.",
-    "6-month price return is +7.15% based on the dashboard data.",
-    "1-year price return is +14.39% based on the dashboard data.",
-    "Latest available quarterly revenue is +33.5% year-on-year.",
+    "3-month price return is +8.99% based on the dashboard data.",
+    "6-month price return is +7.73% based on the dashboard data.",
+    "1-year price return is +16.98% based on the dashboard data.",
+    "Latest available quarterly revenue is +32.6% year-on-year.",
     "Latest available quarterly net income is +99.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 48.5, below the neutral 50 level.",
+    "1-month price return is -0.25% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

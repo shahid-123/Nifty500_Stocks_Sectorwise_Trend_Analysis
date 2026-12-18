@@ -2,29 +2,29 @@
   "symbol": "MINDACORP",
   "companyName": "Minda Corporation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:47+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:17+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MINDACORP.NS",
-  "price": 801.3,
+  "price": 829.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.2217,
-    "20 EMA": 738.651,
-    "50 EMA": 710.6084,
-    "200 EMA": 655.4666,
-    "1M %": 13.2179,
-    "3M %": 17.622,
-    "6M %": 24.5654,
-    "1Y %": 34.7228,
-    "From 52W High %": -0.7617,
-    "20EMA Slope %": 4.3085,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 79.419,
+    "20 EMA": 747.2937,
+    "50 EMA": 715.2669,
+    "200 EMA": 657.1972,
+    "1M %": 16.1299,
+    "3M %": 19.9508,
+    "6M %": 27.5669,
+    "1Y %": 42.8995,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.3072,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 194724642816.0,
-    "Trailing P/E": 34.2582,
-    "Forward P/E": 33.2863,
-    "Price / book": 6.3371,
+    "Market cap": 201553248256.0,
+    "Trailing P/E": 35.4596,
+    "Forward P/E": 34.4535,
+    "Price / book": 6.5594,
     "Return on equity (%)": 20.02,
     "Profit margin (%)": 7.66,
     "Operating margin (%)": 8.28,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 13858800000.0
+        "period": "2025-09",
+        "value": 15353600000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1429700000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.54
+      },
+      {
+        "period": "2025-12",
+        "value": 3.58
+      },
+      {
+        "period": "2026-03",
+        "value": 5.21
+      },
+      {
+        "period": "2026-06",
+        "value": 8.62
+      },
+      {
+        "period": "2026-09",
+        "value": 5.99
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 57.97,
+  "revenueYoYGrowthPct": 42.59,
   "netIncomeYoYGrowthPct": 118.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.22% based on the dashboard data.",
-    "3-month price return is +17.62% based on the dashboard data.",
-    "6-month price return is +24.57% based on the dashboard data.",
-    "1-year price return is +34.72% based on the dashboard data.",
-    "Latest available quarterly revenue is +58.0% year-on-year.",
+    "1-month price return is +16.13% based on the dashboard data.",
+    "3-month price return is +19.95% based on the dashboard data.",
+    "6-month price return is +27.57% based on the dashboard data.",
+    "1-year price return is +42.90% based on the dashboard data.",
+    "Latest available quarterly revenue is +42.6% year-on-year.",
     "Latest available quarterly net income is +118.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.2, indicating an extended/overbought momentum reading."
+    "RSI(14) is 79.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "FORCEMOT",
   "companyName": "Force Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:07+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:50+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "FORCEMOT.NS",
-  "price": 25190.0,
+  "price": 25305.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 86.7861,
-    "20 EMA": 23117.1535,
-    "50 EMA": 20880.4149,
-    "200 EMA": 19007.9009,
-    "1M %": 26.2973,
-    "3M %": 42.7195,
-    "6M %": 35.1542,
-    "1Y %": 48.0147,
-    "From 52W High %": -2.1558,
-    "20EMA Slope %": 6.8152,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 84.9196,
+    "20 EMA": 23325.5198,
+    "50 EMA": 21053.928,
+    "200 EMA": 19070.5586,
+    "1M %": 25.9707,
+    "3M %": 44.6992,
+    "6M %": 35.9822,
+    "1Y %": 46.6539,
+    "From 52W High %": -1.7091,
+    "20EMA Slope %": 6.384,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 331910053888.0,
-    "Trailing P/E": 27.7732,
-    "Forward P/E": 24.4684,
-    "Price / book": 7.1568,
+    "Market cap": 333425311744.0,
+    "Trailing P/E": 27.9,
+    "Forward P/E": 24.5801,
+    "Price / book": 7.1895,
     "Return on equity (%)": 29.330000000000002,
     "Profit margin (%)": 11.899999999999999,
     "Operating margin (%)": 12.55,
     "Debt / equity": null,
-    "Dividend yield (%)": 19.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 2938800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 266.14
+      },
+      {
+        "period": "2025-12",
+        "value": 308.22
+      },
+      {
+        "period": "2026-03",
+        "value": 211.37
+      },
+      {
+        "period": "2026-06",
+        "value": 164.36
+      },
+      {
+        "period": "2026-09",
+        "value": 223.03
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,14 +164,14 @@
   "netIncomeYoYGrowthPct": -16.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +26.30% based on the dashboard data.",
-    "3-month price return is +42.72% based on the dashboard data.",
-    "6-month price return is +35.15% based on the dashboard data.",
-    "1-year price return is +48.01% based on the dashboard data.",
+    "1-month price return is +25.97% based on the dashboard data.",
+    "3-month price return is +44.70% based on the dashboard data.",
+    "6-month price return is +35.98% based on the dashboard data.",
+    "1-year price return is +46.65% based on the dashboard data.",
     "Latest available quarterly revenue is +40.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 86.8, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 84.9, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -16.2% year-on-year."
   ],
   "dataNotes": [

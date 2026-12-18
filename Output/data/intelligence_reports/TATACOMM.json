@@ -2,40 +2,40 @@
   "symbol": "TATACOMM",
   "companyName": "Tata Communications Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-17T16:51:51+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:27+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "TATACOMM.NS",
-  "price": 1805.3,
+  "price": 1790.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.7732,
-    "20 EMA": 1772.4581,
-    "50 EMA": 1748.6742,
-    "200 EMA": 1728.3353,
-    "1M %": 0.172,
-    "3M %": 0.7647,
-    "6M %": -4.1101,
-    "1Y %": -0.3274,
-    "From 52W High %": -12.4363,
-    "20EMA Slope %": 1.7547,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 55.3613,
+    "20 EMA": 1774.2049,
+    "50 EMA": 1750.3262,
+    "200 EMA": 1728.9569,
+    "1M %": 1.3297,
+    "3M %": 0.6011,
+    "6M %": -6.9473,
+    "1Y %": 0.8586,
+    "From 52W High %": -13.1396,
+    "20EMA Slope %": 1.8968,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 514797731840.0,
-    "Trailing P/E": 46.6968,
-    "Forward P/E": 23.1512,
-    "Price / book": 15.135,
+    "Market cap": 510662934528.0,
+    "Trailing P/E": 46.3218,
+    "Forward P/E": 22.9653,
+    "Price / book": 15.0134,
     "Return on equity (%)": 33.76,
     "Profit margin (%)": 4.24,
     "Operating margin (%)": 8.459999999999999,
     "Debt / equity": 371.497,
-    "Dividend yield (%)": 95.0
+    "Dividend yield (%)": 97.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 59598500000.0
+        "period": "2025-09",
+        "value": 60997500000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3410300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.41
+      },
+      {
+        "period": "2025-12",
+        "value": 12.8
+      },
+      {
+        "period": "2026-03",
+        "value": 9.22
+      },
+      {
+        "period": "2026-06",
+        "value": 4.7
+      },
+      {
+        "period": "2026-09",
+        "value": 11.94
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 12.22,
+  "revenueYoYGrowthPct": 9.64,
   "netIncomeYoYGrowthPct": 79.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.8, above the neutral 50 level.",
-    "1-month price return is +0.17% based on the dashboard data.",
-    "3-month price return is +0.76% based on the dashboard data.",
-    "Latest available quarterly revenue is +12.2% year-on-year.",
+    "RSI(14) is 55.4, above the neutral 50 level.",
+    "1-month price return is +1.33% based on the dashboard data.",
+    "3-month price return is +0.60% based on the dashboard data.",
+    "1-year price return is +0.86% based on the dashboard data.",
+    "Latest available quarterly revenue is +9.6% year-on-year.",
     "Latest available quarterly net income is +79.5% year-on-year."
   ],
   "risks": [
-    "6-month price return is -4.11% based on the dashboard data.",
-    "1-year price return is -0.33% based on the dashboard data."
+    "6-month price return is -6.95% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "PWL",
   "companyName": "Physicswallah Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:50:42+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:11+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PWL.NS",
-  "price": 141.63,
+  "price": 144.65,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.9875,
-    "20 EMA": 139.6734,
-    "50 EMA": 135.3989,
-    "200 EMA": 128.4382,
-    "1M %": 8.8875,
-    "3M %": 10.8216,
-    "6M %": 24.9162,
-    "1Y %": 5.8441,
-    "From 52W High %": -6.4407,
-    "20EMA Slope %": 1.7006,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 61.7958,
+    "20 EMA": 140.1474,
+    "50 EMA": 135.7617,
+    "200 EMA": 128.5995,
+    "1M %": 12.902,
+    "3M %": 5.8931,
+    "6M %": 25.7607,
+    "1Y %": 10.5211,
+    "From 52W High %": -4.4458,
+    "20EMA Slope %": 1.4518,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 412189982720.0,
-    "Trailing P/E": 488.3793,
-    "Forward P/E": 71.6856,
-    "Price / book": 8.9736,
+    "Market cap": 420979146752.0,
+    "Trailing P/E": 498.7931,
+    "Forward P/E": 73.2142,
+    "Price / book": 9.1649,
     "Return on equity (%)": 2.87,
     "Profit margin (%)": 2.18,
     "Operating margin (%)": 1.58,
@@ -98,7 +98,28 @@
         "value": 1455700000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.2529
+      },
+      {
+        "period": "2025-12",
+        "value": 0.36
+      },
+      {
+        "period": "2026-03",
+        "value": -0.26
+      },
+      {
+        "period": "2026-06",
+        "value": -0.27
+      },
+      {
+        "period": "2026-09",
+        "value": 0.48
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-06",
@@ -178,11 +199,11 @@
   "netIncomeYoYGrowthPct": 101.26,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.0, above the neutral 50 level.",
-    "1-month price return is +8.89% based on the dashboard data.",
-    "3-month price return is +10.82% based on the dashboard data.",
-    "6-month price return is +24.92% based on the dashboard data.",
-    "1-year price return is +5.84% based on the dashboard data.",
+    "RSI(14) is 61.8, above the neutral 50 level.",
+    "1-month price return is +12.90% based on the dashboard data.",
+    "3-month price return is +5.89% based on the dashboard data.",
+    "6-month price return is +25.76% based on the dashboard data.",
+    "1-year price return is +10.52% based on the dashboard data.",
     "Latest available quarterly revenue is +18.2% year-on-year.",
     "Latest available quarterly net income is +101.3% year-on-year."
   ],

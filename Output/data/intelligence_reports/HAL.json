@@ -2,34 +2,34 @@
   "symbol": "HAL",
   "companyName": "Hindustan Aeronautics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:00+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:27+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "HAL.NS",
-  "price": 5426.0,
+  "price": 5561.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 75.0356,
-    "20 EMA": 5316.1023,
-    "50 EMA": 5103.1297,
-    "200 EMA": 4732.1936,
-    "1M %": 14.7874,
-    "3M %": 13.325,
-    "6M %": 21.8921,
-    "1Y %": 29.6511,
-    "From 52W High %": -1.5156,
-    "20EMA Slope %": 1.9984,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 72.5051,
+    "20 EMA": 5339.4735,
+    "50 EMA": 5121.105,
+    "200 EMA": 4740.4454,
+    "1M %": 18.9626,
+    "3M %": 15.8573,
+    "6M %": 26.3237,
+    "1Y %": 31.9186,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.9391,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3628773146624.0,
-    "Trailing P/E": 37.8488,
-    "Forward P/E": 31.2809,
-    "Price / book": 8.2483,
+    "Market cap": 3719392133120.0,
+    "Trailing P/E": 38.7939,
+    "Forward P/E": 32.062,
+    "Price / book": 8.4543,
     "Return on equity (%)": 23.64,
     "Profit margin (%)": 27.58,
     "Operating margin (%)": 20.669999999999998,
     "Debt / equity": 0.023,
-    "Dividend yield (%)": 82.0
+    "Dividend yield (%)": 83.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 19356700000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 24.96
+      },
+      {
+        "period": "2025-12",
+        "value": 27.91
+      },
+      {
+        "period": "2026-03",
+        "value": 62.74
+      },
+      {
+        "period": "2026-06",
+        "value": 23.77
+      },
+      {
+        "period": "2026-09",
+        "value": 28.94
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 15.97,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.79% based on the dashboard data.",
-    "3-month price return is +13.32% based on the dashboard data.",
-    "6-month price return is +21.89% based on the dashboard data.",
-    "1-year price return is +29.65% based on the dashboard data.",
+    "1-month price return is +18.96% based on the dashboard data.",
+    "3-month price return is +15.86% based on the dashboard data.",
+    "6-month price return is +26.32% based on the dashboard data.",
+    "1-year price return is +31.92% based on the dashboard data.",
     "Latest available quarterly revenue is +14.8% year-on-year.",
     "Latest available quarterly net income is +16.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 75.0, indicating an extended/overbought momentum reading."
+    "RSI(14) is 72.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

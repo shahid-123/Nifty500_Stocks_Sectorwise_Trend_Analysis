@@ -2,34 +2,34 @@
   "symbol": "RKFORGE",
   "companyName": "Ramkrishna Forgings Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:48:52+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:31+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "RKFORGE.NS",
-  "price": 925.1,
+  "price": 924.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 84.7548,
-    "20 EMA": 826.8295,
-    "50 EMA": 770.3795,
-    "200 EMA": 674.4208,
-    "1M %": 18.269,
-    "3M %": 31.4991,
-    "6M %": 58.8459,
-    "1Y %": 86.9525,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 5.4172,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 84.479,
+    "20 EMA": 836.1505,
+    "50 EMA": 776.4312,
+    "200 EMA": 676.9111,
+    "1M %": 21.8876,
+    "3M %": 28.0568,
+    "6M %": 57.376,
+    "1Y %": 94.1575,
+    "From 52W High %": -0.0432,
+    "20EMA Slope %": 5.8983,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 171671928832.0,
-    "Trailing P/E": 91.1429,
-    "Forward P/E": 40.9336,
-    "Price / book": 4.6821,
+    "Market cap": 171597709312.0,
+    "Trailing P/E": 91.1035,
+    "Forward P/E": 40.9159,
+    "Price / book": 4.6801,
     "Return on equity (%)": 5.609999999999999,
     "Profit margin (%)": 3.7900000000000005,
     "Operating margin (%)": 10.209999999999999,
     "Debt / equity": 63.959,
-    "Dividend yield (%)": 44.0
+    "Dividend yield (%)": 43.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 705900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -0.53
+      },
+      {
+        "period": "2025-12",
+        "value": 0.75
+      },
+      {
+        "period": "2026-03",
+        "value": 3.07
+      },
+      {
+        "period": "2026-06",
+        "value": 2.53
+      },
+      {
+        "period": "2026-09",
+        "value": 3.8
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 643.05,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +18.27% based on the dashboard data.",
-    "3-month price return is +31.50% based on the dashboard data.",
-    "6-month price return is +58.85% based on the dashboard data.",
-    "1-year price return is +86.95% based on the dashboard data.",
+    "1-month price return is +21.89% based on the dashboard data.",
+    "3-month price return is +28.06% based on the dashboard data.",
+    "6-month price return is +57.38% based on the dashboard data.",
+    "1-year price return is +94.16% based on the dashboard data.",
     "Latest available quarterly revenue is +54.9% year-on-year.",
     "Latest available quarterly net income is +643.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 84.8, indicating an extended/overbought momentum reading."
+    "RSI(14) is 84.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

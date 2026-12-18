@@ -2,40 +2,40 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:49:02+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:42+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CYIENT.NS",
-  "price": 1445.2,
+  "price": 1471.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 75.2143,
-    "20 EMA": 1334.9417,
-    "50 EMA": 1224.7486,
-    "200 EMA": 1077.9665,
-    "1M %": 33.0633,
-    "3M %": 37.2198,
-    "6M %": 66.6403,
-    "1Y %": 28.2068,
-    "From 52W High %": -2.1927,
-    "20EMA Slope %": 5.6464,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 74.0429,
+    "20 EMA": 1347.9282,
+    "50 EMA": 1234.4173,
+    "200 EMA": 1081.8803,
+    "1M %": 35.4289,
+    "3M %": 38.4875,
+    "6M %": 70.1742,
+    "1Y %": 30.2363,
+    "From 52W High %": -0.4264,
+    "20EMA Slope %": 5.2869,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 150669099008.0,
-    "Trailing P/E": 42.5434,
-    "Forward P/E": 20.0304,
-    "Price / book": 2.9821,
+    "Market cap": 153390170112.0,
+    "Trailing P/E": 43.3117,
+    "Forward P/E": 20.3922,
+    "Price / book": 3.0359,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 165.0
+    "Dividend yield (%)": 166.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 17118000000.0
+        "period": "2025-09",
+        "value": 17810000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1214000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 11.48
+      },
+      {
+        "period": "2025-12",
+        "value": 8.26
+      },
+      {
+        "period": "2026-03",
+        "value": 4.93
+      },
+      {
+        "period": "2026-06",
+        "value": 9.37
+      },
+      {
+        "period": "2026-09",
+        "value": 11.47
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 30.56,
+  "revenueYoYGrowthPct": 25.49,
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +33.06% based on the dashboard data.",
-    "3-month price return is +37.22% based on the dashboard data.",
-    "6-month price return is +66.64% based on the dashboard data.",
-    "1-year price return is +28.21% based on the dashboard data.",
-    "Latest available quarterly revenue is +30.6% year-on-year."
+    "1-month price return is +35.43% based on the dashboard data.",
+    "3-month price return is +38.49% based on the dashboard data.",
+    "6-month price return is +70.17% based on the dashboard data.",
+    "1-year price return is +30.24% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 75.2, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 74.0, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

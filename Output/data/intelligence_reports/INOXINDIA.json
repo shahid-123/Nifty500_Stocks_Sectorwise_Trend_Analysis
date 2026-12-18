@@ -2,40 +2,40 @@
   "symbol": "INOXINDIA",
   "companyName": "INOX India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:48:43+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:26+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "INOXINDIA.NS",
-  "price": 2686.3999,
+  "price": 2675.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 83.2665,
-    "20 EMA": 2295.0607,
-    "50 EMA": 2160.2239,
-    "200 EMA": 1849.2772,
-    "1M %": 36.407,
-    "3M %": 33.3333,
-    "6M %": 40.2747,
-    "1Y %": 140.6613,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.6075,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 80.3179,
+    "20 EMA": 2331.2835,
+    "50 EMA": 2180.4269,
+    "200 EMA": 1857.4973,
+    "1M %": 26.0079,
+    "3M %": 27.4728,
+    "6M %": 47.6164,
+    "1Y %": 138.5871,
+    "From 52W High %": -0.4095,
+    "20EMA Slope %": 5.5937,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 244371898368.0,
-    "Trailing P/E": 93.8316,
-    "Forward P/E": 58.4423,
-    "Price / book": 19.8965,
+    "Market cap": 243371261952.0,
+    "Trailing P/E": 93.4474,
+    "Forward P/E": 58.203,
+    "Price / book": 19.815,
     "Return on equity (%)": 23.599999999999998,
     "Profit margin (%)": 15.18,
     "Operating margin (%)": 17.849999999999998,
     "Debt / equity": 2.134,
-    "Dividend yield (%)": 8.0
+    "Dividend yield (%)": 7.000000000000001
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 3396245000.0
+        "period": "2025-09",
+        "value": 3582237000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 665632000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.68
+      },
+      {
+        "period": "2025-12",
+        "value": 6.67
+      },
+      {
+        "period": "2026-03",
+        "value": 8.27
+      },
+      {
+        "period": "2026-06",
+        "value": 6.38
+      },
+      {
+        "period": "2026-09",
+        "value": 7.31
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 34.41,
+  "revenueYoYGrowthPct": 27.43,
   "netIncomeYoYGrowthPct": 8.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +36.41% based on the dashboard data.",
-    "3-month price return is +33.33% based on the dashboard data.",
-    "6-month price return is +40.27% based on the dashboard data.",
-    "1-year price return is +140.66% based on the dashboard data.",
-    "Latest available quarterly revenue is +34.4% year-on-year.",
+    "1-month price return is +26.01% based on the dashboard data.",
+    "3-month price return is +27.47% based on the dashboard data.",
+    "6-month price return is +47.62% based on the dashboard data.",
+    "1-year price return is +138.59% based on the dashboard data.",
+    "Latest available quarterly revenue is +27.4% year-on-year.",
     "Latest available quarterly net income is +8.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 83.3, indicating an extended/overbought momentum reading."
+    "RSI(14) is 80.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

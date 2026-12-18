@@ -2,29 +2,29 @@
   "symbol": "MTARTECH",
   "companyName": "MTAR Technologies Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:48:49+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:30+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MTARTECH.NS",
-  "price": 7114.5,
+  "price": 7177.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 83.4521,
-    "20 EMA": 6756.0639,
-    "50 EMA": 6676.1611,
-    "200 EMA": 6024.5579,
-    "1M %": 24.6081,
-    "3M %": 0.772,
-    "6M %": -14.4789,
-    "1Y %": 206.7256,
-    "From 52W High %": -15.0457,
-    "20EMA Slope %": 2.6078,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 83.3717,
+    "20 EMA": 6796.2007,
+    "50 EMA": 6695.8214,
+    "200 EMA": 6036.0299,
+    "1M %": 21.9626,
+    "3M %": -0.3402,
+    "6M %": -13.5814,
+    "1Y %": 211.2533,
+    "From 52W High %": -14.2934,
+    "20EMA Slope %": 2.426,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 218839121920.0,
-    "Trailing P/E": 115.7582,
-    "Forward P/E": 45.2807,
-    "Price / book": 23.4662,
+    "Market cap": 220776972288.0,
+    "Trailing P/E": 116.7833,
+    "Forward P/E": 45.6816,
+    "Price / book": 23.674,
     "Return on equity (%)": 22.55,
     "Profit margin (%)": 13.99,
     "Operating margin (%)": 20.080000000000002,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 1544100000.0
+        "period": "2025-09",
+        "value": 1355930000.0
       },
       {
         "period": "2025-12",
-        "value": 2737500000.0
+        "value": 2779600000.0
       },
       {
         "period": "2026-03",
-        "value": 3028770000.0
+        "value": 3060690000.0
       },
       {
         "period": "2026-06",
-        "value": 3558920000.0
+        "value": 3607210000.0
       },
       {
         "period": "2026-09",
-        "value": 4016860000.0
+        "value": 4067650000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 598320000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.38
+      },
+      {
+        "period": "2025-12",
+        "value": 11.28
+      },
+      {
+        "period": "2026-03",
+        "value": 14.4
+      },
+      {
+        "period": "2026-06",
+        "value": 16.33
+      },
+      {
+        "period": "2026-09",
+        "value": 19.45
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 160.14,
+  "revenueYoYGrowthPct": 199.99,
   "netIncomeYoYGrowthPct": 453.33,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +24.61% based on the dashboard data.",
-    "3-month price return is +0.77% based on the dashboard data.",
-    "1-year price return is +206.73% based on the dashboard data.",
-    "Latest available quarterly revenue is +160.1% year-on-year.",
+    "1-month price return is +21.96% based on the dashboard data.",
+    "1-year price return is +211.25% based on the dashboard data.",
+    "Latest available quarterly revenue is +200.0% year-on-year.",
     "Latest available quarterly net income is +453.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 83.5, indicating an extended/overbought momentum reading.",
-    "6-month price return is -14.48% based on the dashboard data."
+    "RSI(14) is 83.4, indicating an extended/overbought momentum reading.",
+    "3-month price return is -0.34% based on the dashboard data.",
+    "6-month price return is -13.58% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

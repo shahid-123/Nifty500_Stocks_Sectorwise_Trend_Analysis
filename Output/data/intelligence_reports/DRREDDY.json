@@ -2,34 +2,34 @@
   "symbol": "DRREDDY",
   "companyName": "Dr. Reddy's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:55+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:38+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "DRREDDY.NS",
-  "price": 1395.1,
+  "price": 1385.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.282,
-    "20 EMA": 1387.2401,
-    "50 EMA": 1345.6532,
-    "200 EMA": 1275.7614,
-    "1M %": 0.5115,
-    "3M %": 18.7319,
-    "6M %": 10.6341,
-    "1Y %": 10.3732,
-    "From 52W High %": -3.5734,
-    "20EMA Slope %": -0.3818,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.2616,
+    "20 EMA": 1387.0934,
+    "50 EMA": 1347.2236,
+    "200 EMA": 1276.8553,
+    "1M %": -0.894,
+    "3M %": 16.9367,
+    "6M %": 10.0187,
+    "1Y %": 8.9443,
+    "From 52W High %": -4.2231,
+    "20EMA Slope %": -0.2234,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1163084038144.0,
-    "Trailing P/E": 41.5332,
-    "Forward P/E": 23.5656,
-    "Price / book": 3.0095,
+    "Market cap": 1155247374336.0,
+    "Trailing P/E": 41.2533,
+    "Forward P/E": 23.4068,
+    "Price / book": 2.9893,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 8.48,
     "Operating margin (%)": 9.11,
     "Debt / equity": 18.565,
-    "Dividend yield (%)": 57.99999999999999
+    "Dividend yield (%)": 56.99999999999999
   },
   "quarterly": {
     "Revenue": [
@@ -43,7 +43,7 @@
       },
       {
         "period": "2026-03",
-        "value": 75162000000.0
+        "value": 75464000000.0
       },
       {
         "period": "2026-06",
@@ -98,7 +98,28 @@
         "value": 9250000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 17.25
+      },
+      {
+        "period": "2025-12",
+        "value": 14.52
+      },
+      {
+        "period": "2026-03",
+        "value": 2.65
+      },
+      {
+        "period": "2026-06",
+        "value": 5.32
+      },
+      {
+        "period": "2026-09",
+        "value": 11.1
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-09",
@@ -214,13 +235,13 @@
   "netIncomeYoYGrowthPct": -35.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.3, above the neutral 50 level.",
-    "1-month price return is +0.51% based on the dashboard data.",
-    "3-month price return is +18.73% based on the dashboard data.",
-    "6-month price return is +10.63% based on the dashboard data.",
-    "1-year price return is +10.37% based on the dashboard data."
+    "RSI(14) is 53.3, above the neutral 50 level.",
+    "3-month price return is +16.94% based on the dashboard data.",
+    "6-month price return is +10.02% based on the dashboard data.",
+    "1-year price return is +8.94% based on the dashboard data."
   ],
   "risks": [
+    "1-month price return is -0.89% based on the dashboard data.",
     "Latest available quarterly revenue is -1.5% year-on-year.",
     "Latest available quarterly net income is -35.6% year-on-year."
   ],

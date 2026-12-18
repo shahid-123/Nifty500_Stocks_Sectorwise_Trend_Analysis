@@ -2,34 +2,34 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:08+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:48+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BOSCHLTD.NS",
-  "price": 57950.0,
+  "price": 59100.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 93.7687,
-    "20 EMA": 54684.3473,
-    "50 EMA": 51310.8845,
-    "200 EMA": 44430.4113,
-    "1M %": 18.0605,
-    "3M %": 21.3994,
-    "6M %": 48.6907,
-    "1Y %": 62.1441,
-    "From 52W High %": -0.2582,
-    "20EMA Slope %": 3.8137,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 91.3793,
+    "20 EMA": 55104.8856,
+    "50 EMA": 51616.34,
+    "200 EMA": 44576.3774,
+    "1M %": 20.1952,
+    "3M %": 25.7447,
+    "6M %": 48.5923,
+    "1Y %": 66.5423,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.8191,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 62.0005,
-    "Forward P/E": 51.1765,
-    "Price / book": 22.2926,
+    "Trailing P/E": 63.2309,
+    "Forward P/E": 52.1921,
+    "Price / book": 22.735,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 11.09,
     "Operating margin (%)": 11.700000000000001,
     "Debt / equity": 2.68,
-    "Dividend yield (%)": 46.0
+    "Dividend yield (%)": 47.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 8405000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 240.17
+      },
+      {
+        "period": "2025-12",
+        "value": 180.58
+      },
+      {
+        "period": "2026-03",
+        "value": 193.25
+      },
+      {
+        "period": "2026-06",
+        "value": 239.41
+      },
+      {
+        "period": "2026-09",
+        "value": 284.97
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 18.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +18.06% based on the dashboard data.",
-    "3-month price return is +21.40% based on the dashboard data.",
-    "6-month price return is +48.69% based on the dashboard data.",
-    "1-year price return is +62.14% based on the dashboard data.",
+    "1-month price return is +20.20% based on the dashboard data.",
+    "3-month price return is +25.74% based on the dashboard data.",
+    "6-month price return is +48.59% based on the dashboard data.",
+    "1-year price return is +66.54% based on the dashboard data.",
     "Latest available quarterly revenue is +28.2% year-on-year.",
     "Latest available quarterly net income is +18.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 93.8, indicating an extended/overbought momentum reading."
+    "RSI(14) is 91.4, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

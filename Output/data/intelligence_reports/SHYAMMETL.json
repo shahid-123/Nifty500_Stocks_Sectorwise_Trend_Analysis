@@ -2,34 +2,34 @@
   "symbol": "SHYAMMETL",
   "companyName": "Shyam Metalics and Energy Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:49:23+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:16+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "SHYAMMETL.NS",
-  "price": 1303.2,
+  "price": 1283.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.6009,
-    "20 EMA": 1317.7262,
-    "50 EMA": 1257.1607,
-    "200 EMA": 1073.7129,
-    "1M %": -1.3549,
-    "3M %": 21.0028,
-    "6M %": 36.9829,
-    "1Y %": 62.7327,
-    "From 52W High %": -6.2581,
-    "20EMA Slope %": -0.304,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 43.6215,
+    "20 EMA": 1314.419,
+    "50 EMA": 1258.174,
+    "200 EMA": 1075.7953,
+    "1M %": -2.589,
+    "3M %": 16.6364,
+    "6M %": 32.1558,
+    "1Y %": 60.9104,
+    "From 52W High %": -7.7111,
+    "20EMA Slope %": -0.7584,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 362791796736.0,
-    "Trailing P/E": 26.683,
-    "Forward P/E": 15.6719,
-    "Price / book": 2.8358,
+    "Market cap": 357168447488.0,
+    "Trailing P/E": 26.2695,
+    "Forward P/E": 15.429,
+    "Price / book": 2.7918,
     "Return on equity (%)": 10.94,
     "Profit margin (%)": 6.43,
     "Operating margin (%)": 10.25,
     "Debt / equity": 10.28,
-    "Dividend yield (%)": 34.0
+    "Dividend yield (%)": 35.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 4933500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 9.3271
+      },
+      {
+        "period": "2025-12",
+        "value": 7.0281
+      },
+      {
+        "period": "2026-03",
+        "value": 11.16
+      },
+      {
+        "period": "2026-06",
+        "value": 12.56
+      },
+      {
+        "period": "2026-09",
+        "value": 17.9572
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 88.47,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +21.00% based on the dashboard data.",
-    "6-month price return is +36.98% based on the dashboard data.",
-    "1-year price return is +62.73% based on the dashboard data.",
+    "3-month price return is +16.64% based on the dashboard data.",
+    "6-month price return is +32.16% based on the dashboard data.",
+    "1-year price return is +60.91% based on the dashboard data.",
     "Latest available quarterly revenue is +33.4% year-on-year.",
     "Latest available quarterly net income is +88.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.6, below the neutral 50 level.",
-    "1-month price return is -1.35% based on the dashboard data."
+    "RSI(14) is 43.6, below the neutral 50 level.",
+    "1-month price return is -2.59% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

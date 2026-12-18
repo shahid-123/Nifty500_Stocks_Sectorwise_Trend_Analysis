@@ -2,29 +2,29 @@
   "symbol": "TVSMOTOR",
   "companyName": "TVS Motor Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:47+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:17+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "TVSMOTOR.NS",
-  "price": 4345.0,
+  "price": 4350.2998,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 41.394,
-    "20 EMA": 4406.5427,
-    "50 EMA": 4335.5015,
-    "200 EMA": 3982.1417,
-    "1M %": -2.7137,
-    "3M %": 5.9317,
-    "6M %": 25.9895,
-    "1Y %": 19.8216,
-    "From 52W High %": -5.828,
-    "20EMA Slope %": -0.1018,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 36.4459,
+    "20 EMA": 4401.1863,
+    "50 EMA": 4336.0818,
+    "200 EMA": 3985.8049,
+    "1M %": -0.428,
+    "3M %": 4.2912,
+    "6M %": 25.8185,
+    "1Y %": 21.5273,
+    "From 52W High %": -5.7132,
+    "20EMA Slope %": -0.3715,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 53.9417,
-    "Forward P/E": 30.3298,
-    "Price / book": 18.1929,
+    "Trailing P/E": 54.0074,
+    "Forward P/E": 30.3668,
+    "Price / book": 18.215,
     "Return on equity (%)": 37.230000000000004,
     "Profit margin (%)": 5.82,
     "Operating margin (%)": 12.76,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 122100500000.0
+        "period": "2025-09",
+        "value": 140512200000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 11945100000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 16.74
+      },
+      {
+        "period": "2025-12",
+        "value": 17.71
+      },
+      {
+        "period": "2026-03",
+        "value": 16.24
+      },
+      {
+        "period": "2026-06",
+        "value": 21.46
+      },
+      {
+        "period": "2026-09",
+        "value": 25.14
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 59.5,
+  "revenueYoYGrowthPct": 38.6,
   "netIncomeYoYGrowthPct": 95.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +5.93% based on the dashboard data.",
-    "6-month price return is +25.99% based on the dashboard data.",
-    "1-year price return is +19.82% based on the dashboard data.",
-    "Latest available quarterly revenue is +59.5% year-on-year.",
+    "3-month price return is +4.29% based on the dashboard data.",
+    "6-month price return is +25.82% based on the dashboard data.",
+    "1-year price return is +21.53% based on the dashboard data.",
+    "Latest available quarterly revenue is +38.6% year-on-year.",
     "Latest available quarterly net income is +95.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 41.4, below the neutral 50 level.",
-    "1-month price return is -2.71% based on the dashboard data."
+    "RSI(14) is 36.4, below the neutral 50 level.",
+    "1-month price return is -0.43% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "ACUTAAS",
   "companyName": "Acutaas Chemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:48:48+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:29+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ACUTAAS.NS",
-  "price": 4208.0,
+  "price": 4253.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.7017,
-    "20 EMA": 4141.972,
-    "50 EMA": 3890.0931,
-    "200 EMA": 3185.6765,
-    "1M %": 6.7235,
-    "3M %": 26.9343,
-    "6M %": 40.3763,
-    "1Y %": 153.3936,
-    "From 52W High %": -3.2644,
-    "20EMA Slope %": 1.2994,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 62.8311,
+    "20 EMA": 4152.6032,
+    "50 EMA": 3904.3483,
+    "200 EMA": 3196.3026,
+    "1M %": 6.5718,
+    "3M %": 23.6404,
+    "6M %": 35.7262,
+    "1Y %": 160.9281,
+    "From 52W High %": -2.2161,
+    "20EMA Slope %": 1.1796,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 344513675264.0,
-    "Trailing P/E": 78.772,
-    "Forward P/E": 52.2309,
-    "Price / book": 18.5459,
+    "Market cap": 348246999040.0,
+    "Trailing P/E": 79.6256,
+    "Forward P/E": 52.7969,
+    "Price / book": 18.7469,
     "Return on equity (%)": 26.11,
     "Profit margin (%)": 27.58,
     "Operating margin (%)": 36.53,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 2072372000.0
+        "period": "2025-09",
+        "value": 3061958000.0
       },
       {
         "period": "2025-12",
@@ -43,7 +43,7 @@
       },
       {
         "period": "2026-03",
-        "value": 4223519000.0
+        "value": 4327505000.0
       },
       {
         "period": "2026-06",
@@ -98,7 +98,28 @@
         "value": 1251692000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 8.82
+      },
+      {
+        "period": "2025-12",
+        "value": 13.1
+      },
+      {
+        "period": "2026-03",
+        "value": 16.04
+      },
+      {
+        "period": "2026-06",
+        "value": 9.04
+      },
+      {
+        "period": "2026-09",
+        "value": 15.24
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 110.83,
+  "revenueYoYGrowthPct": 42.69,
   "netIncomeYoYGrowthPct": 73.27,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.7, above the neutral 50 level.",
-    "1-month price return is +6.72% based on the dashboard data.",
-    "3-month price return is +26.93% based on the dashboard data.",
-    "6-month price return is +40.38% based on the dashboard data.",
-    "1-year price return is +153.39% based on the dashboard data.",
-    "Latest available quarterly revenue is +110.8% year-on-year.",
+    "RSI(14) is 62.8, above the neutral 50 level.",
+    "1-month price return is +6.57% based on the dashboard data.",
+    "3-month price return is +23.64% based on the dashboard data.",
+    "6-month price return is +35.73% based on the dashboard data.",
+    "1-year price return is +160.93% based on the dashboard data.",
+    "Latest available quarterly revenue is +42.7% year-on-year.",
     "Latest available quarterly net income is +73.3% year-on-year."
   ],
   "risks": [

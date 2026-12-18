@@ -2,29 +2,29 @@
   "symbol": "GLENMARK",
   "companyName": "Glenmark Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:48:54+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:44+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GLENMARK.NS",
-  "price": 3291.0,
+  "price": 3246.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.8502,
-    "20 EMA": 2932.1058,
-    "50 EMA": 2708.3063,
-    "200 EMA": 2373.8233,
-    "1M %": 25.8124,
-    "3M %": 36.2169,
-    "6M %": 54.183,
-    "1Y %": 69.0759,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.0816,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 75.7917,
+    "20 EMA": 2962.0481,
+    "50 EMA": 2729.4119,
+    "200 EMA": 2382.5066,
+    "1M %": 22.69,
+    "3M %": 32.651,
+    "6M %": 50.8696,
+    "1Y %": 66.0483,
+    "From 52W High %": -1.3522,
+    "20EMA Slope %": 4.4296,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 928801423360.0,
-    "Trailing P/E": 64.0148,
-    "Forward P/E": 34.131,
-    "Price / book": 8.2837,
+    "Market cap": 916242366464.0,
+    "Trailing P/E": 63.1492,
+    "Forward P/E": 33.6695,
+    "Price / book": 8.1717,
     "Return on equity (%)": 13.96,
     "Profit margin (%)": 9.07,
     "Operating margin (%)": 16.91,
@@ -35,23 +35,23 @@
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 60037940000.0
+        "value": 60468700000.0
       },
       {
         "period": "2025-12",
-        "value": 38879990000.0
+        "value": 39006150000.0
       },
       {
         "period": "2026-03",
-        "value": 37602770000.0
+        "value": 37705860000.0
       },
       {
         "period": "2026-06",
-        "value": 39317300000.0
+        "value": 40184830000.0
       },
       {
         "period": "2026-09",
-        "value": 41570910000.0
+        "value": 42473280000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 2637830000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 21.62
+      },
+      {
+        "period": "2025-12",
+        "value": 14.28
+      },
+      {
+        "period": "2026-03",
+        "value": 10.68
+      },
+      {
+        "period": "2026-06",
+        "value": 17.11
+      },
+      {
+        "period": "2026-09",
+        "value": 9.34
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -139,18 +160,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": -30.76,
+  "revenueYoYGrowthPct": -29.76,
   "netIncomeYoYGrowthPct": -56.78,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +25.81% based on the dashboard data.",
-    "3-month price return is +36.22% based on the dashboard data.",
-    "6-month price return is +54.18% based on the dashboard data.",
-    "1-year price return is +69.08% based on the dashboard data."
+    "1-month price return is +22.69% based on the dashboard data.",
+    "3-month price return is +32.65% based on the dashboard data.",
+    "6-month price return is +50.87% based on the dashboard data.",
+    "1-year price return is +66.05% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 74.9, indicating an extended/overbought momentum reading.",
-    "Latest available quarterly revenue is -30.8% year-on-year.",
+    "RSI(14) is 75.8, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly revenue is -29.8% year-on-year.",
     "Latest available quarterly net income is -56.8% year-on-year."
   ],
   "dataNotes": [

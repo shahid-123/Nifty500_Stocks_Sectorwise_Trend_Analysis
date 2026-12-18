@@ -2,34 +2,34 @@
   "symbol": "BANKINDIA",
   "companyName": "Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:37+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:52+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BANKINDIA.NS",
-  "price": 164.82,
+  "price": 171.99,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.2674,
-    "20 EMA": 166.4113,
-    "50 EMA": 156.0357,
-    "200 EMA": 144.3813,
-    "1M %": 3.4782,
-    "3M %": 19.2878,
-    "6M %": 12.0158,
-    "1Y %": 19.8957,
-    "From 52W High %": -9.2251,
-    "20EMA Slope %": 1.4935,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 57.1954,
+    "20 EMA": 166.9426,
+    "50 EMA": 156.6614,
+    "200 EMA": 144.656,
+    "1M %": 8.8544,
+    "3M %": 22.85,
+    "6M %": 16.4692,
+    "1Y %": 24.8125,
+    "From 52W High %": -5.2762,
+    "20EMA Slope %": 0.9301,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 750370684928.0,
-    "Trailing P/E": 5.9978,
-    "Forward P/E": 6.3107,
-    "Price / book": 0.7977,
+    "Market cap": 783013314560.0,
+    "Trailing P/E": 6.2587,
+    "Forward P/E": 6.5852,
+    "Price / book": 0.8324,
     "Return on equity (%)": 14.069999999999999,
     "Profit margin (%)": 35.74,
     "Operating margin (%)": 46.39,
     "Debt / equity": null,
-    "Dividend yield (%)": 285.0
+    "Dividend yield (%)": 282.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 33088200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.66
+      },
+      {
+        "period": "2025-12",
+        "value": 6.18
+      },
+      {
+        "period": "2026-03",
+        "value": 6.78
+      },
+      {
+        "period": "2026-06",
+        "value": 7.25
+      },
+      {
+        "period": "2026-09",
+        "value": 7.27
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -130,11 +151,11 @@
   "netIncomeYoYGrowthPct": 80.85,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.3, above the neutral 50 level.",
-    "1-month price return is +3.48% based on the dashboard data.",
-    "3-month price return is +19.29% based on the dashboard data.",
-    "6-month price return is +12.02% based on the dashboard data.",
-    "1-year price return is +19.90% based on the dashboard data.",
+    "RSI(14) is 57.2, above the neutral 50 level.",
+    "1-month price return is +8.85% based on the dashboard data.",
+    "3-month price return is +22.85% based on the dashboard data.",
+    "6-month price return is +16.47% based on the dashboard data.",
+    "1-year price return is +24.81% based on the dashboard data.",
     "Latest available quarterly revenue is +18.2% year-on-year.",
     "Latest available quarterly net income is +80.8% year-on-year."
   ],

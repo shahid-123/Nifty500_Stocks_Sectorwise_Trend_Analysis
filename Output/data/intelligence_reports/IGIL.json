@@ -2,34 +2,34 @@
   "symbol": "IGIL",
   "companyName": "International Gemological Institute Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:49:15+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:04+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "IGIL.NS",
-  "price": 464.4,
+  "price": 460.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.9677,
-    "20 EMA": 458.5698,
-    "50 EMA": 423.6056,
-    "200 EMA": 371.6459,
-    "1M %": 3.0626,
-    "3M %": 47.4754,
-    "6M %": 31.0102,
-    "1Y %": 48.836,
-    "From 52W High %": -7.1479,
-    "20EMA Slope %": 0.6234,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 46.7051,
+    "20 EMA": 458.7631,
+    "50 EMA": 425.0563,
+    "200 EMA": 372.531,
+    "1M %": 3.7154,
+    "3M %": 39.1751,
+    "6M %": 30.4679,
+    "1Y %": 47.945,
+    "From 52W High %": -7.9076,
+    "20EMA Slope %": 0.2704,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 200694956032.0,
-    "Trailing P/E": 31.1887,
-    "Forward P/E": 24.8121,
-    "Price / book": 11.4627,
+    "Market cap": 199052754944.0,
+    "Trailing P/E": 30.9335,
+    "Forward P/E": 24.609,
+    "Price / book": 11.3689,
     "Return on equity (%)": null,
     "Profit margin (%)": 45.69,
     "Operating margin (%)": 57.879999999999995,
     "Debt / equity": 8.552,
-    "Dividend yield (%)": 113.99999999999999
+    "Dividend yield (%)": 110.00000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 1858440000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.91
+      },
+      {
+        "period": "2025-12",
+        "value": 3.13
+      },
+      {
+        "period": "2026-03",
+        "value": 4.02
+      },
+      {
+        "period": "2026-06",
+        "value": 3.71
+      },
+      {
+        "period": "2026-09",
+        "value": 4.16
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -127,16 +148,15 @@
   "netIncomeYoYGrowthPct": 43.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.0, above the neutral 50 level.",
-    "1-month price return is +3.06% based on the dashboard data.",
-    "3-month price return is +47.48% based on the dashboard data.",
-    "6-month price return is +31.01% based on the dashboard data.",
-    "1-year price return is +48.84% based on the dashboard data.",
+    "1-month price return is +3.72% based on the dashboard data.",
+    "3-month price return is +39.18% based on the dashboard data.",
+    "6-month price return is +30.47% based on the dashboard data.",
+    "1-year price return is +47.95% based on the dashboard data.",
     "Latest available quarterly revenue is +31.0% year-on-year.",
     "Latest available quarterly net income is +43.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 46.7, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

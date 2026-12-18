@@ -2,56 +2,56 @@
   "symbol": "ITCHOTELS",
   "companyName": "ITC Hotels Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:53+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:57+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ITCHOTELS.NS",
-  "price": 204.86,
+  "price": 199.94,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.9233,
-    "20 EMA": 195.1433,
-    "50 EMA": 183.2672,
-    "200 EMA": 174.4868,
-    "1M %": 15.2129,
-    "3M %": 32.7415,
-    "6M %": 29.7568,
-    "1Y %": 7.4143,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.5735,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 56.5617,
+    "20 EMA": 195.6001,
+    "50 EMA": 183.9211,
+    "200 EMA": 174.74,
+    "1M %": 12.8584,
+    "3M %": 25.9068,
+    "6M %": 24.0861,
+    "1Y %": 6.0946,
+    "From 52W High %": -2.4016,
+    "20EMA Slope %": 2.1787,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 426786095104.0,
-    "Trailing P/E": 45.7277,
-    "Forward P/E": 34.0719,
-    "Price / book": 3.6166,
+    "Market cap": 416536231936.0,
+    "Trailing P/E": 44.6295,
+    "Forward P/E": 33.2536,
+    "Price / book": 3.5297,
     "Return on equity (%)": 8.21,
     "Profit margin (%)": 20.830000000000002,
     "Operating margin (%)": 25.590000000000003,
     "Debt / equity": 0.711,
-    "Dividend yield (%)": 50.0
+    "Dividend yield (%)": 49.0
   },
   "quarterly": {
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 8320400000.0
+        "value": 8394800000.0
       },
       {
         "period": "2025-12",
-        "value": 12242700000.0
+        "value": 12306800000.0
       },
       {
         "period": "2026-03",
-        "value": 12438800000.0
+        "value": 12537000000.0
       },
       {
         "period": "2026-06",
-        "value": 9288000000.0
+        "value": 9360200000.0
       },
       {
         "period": "2026-09",
-        "value": 10477200000.0
+        "value": 10541400000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 2010200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.64
+      },
+      {
+        "period": "2025-12",
+        "value": 1.13
+      },
+      {
+        "period": "2026-03",
+        "value": 1.52
+      },
+      {
+        "period": "2026-06",
+        "value": 0.87
+      },
+      {
+        "period": "2026-09",
+        "value": 0.96
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,20 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 25.92,
+  "revenueYoYGrowthPct": 25.57,
   "netIncomeYoYGrowthPct": 51.03,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +15.21% based on the dashboard data.",
-    "3-month price return is +32.74% based on the dashboard data.",
-    "6-month price return is +29.76% based on the dashboard data.",
-    "1-year price return is +7.41% based on the dashboard data.",
-    "Latest available quarterly revenue is +25.9% year-on-year.",
+    "RSI(14) is 56.6, above the neutral 50 level.",
+    "1-month price return is +12.86% based on the dashboard data.",
+    "3-month price return is +25.91% based on the dashboard data.",
+    "6-month price return is +24.09% based on the dashboard data.",
+    "1-year price return is +6.09% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.6% year-on-year.",
     "Latest available quarterly net income is +51.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.9, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "KOTAKBANK",
   "companyName": "Kotak Mahindra Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:03+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:37+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "KOTAKBANK.NS",
-  "price": 518.9,
+  "price": 520.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 62.4506,
-    "20 EMA": 510.8339,
-    "50 EMA": 484.9644,
-    "200 EMA": 433.433,
-    "1M %": 4.354,
-    "3M %": 24.5858,
-    "6M %": 28.5033,
-    "1Y %": 19.5923,
-    "From 52W High %": -2.0851,
-    "20EMA Slope %": 1.0277,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 57.0136,
+    "20 EMA": 511.7878,
+    "50 EMA": 486.3716,
+    "200 EMA": 434.3028,
+    "1M %": 5.2541,
+    "3M %": 26.2667,
+    "6M %": 29.4824,
+    "1Y %": 20.5186,
+    "From 52W High %": -1.7171,
+    "20EMA Slope %": 0.9338,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 5163154145280.0,
-    "Trailing P/E": 24.0454,
-    "Forward P/E": 20.9638,
-    "Price / book": 2.6469,
+    "Market cap": 5182556471296.0,
+    "Trailing P/E": 24.1358,
+    "Forward P/E": 21.0426,
+    "Price / book": 2.6569,
     "Return on equity (%)": 11.83,
     "Profit margin (%)": 28.74,
     "Operating margin (%)": 29.630000000000003,
@@ -77,7 +77,28 @@
         "value": 56453800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.49
+      },
+      {
+        "period": "2025-12",
+        "value": 4.95
+      },
+      {
+        "period": "2026-03",
+        "value": 5.45
+      },
+      {
+        "period": "2026-06",
+        "value": 5.51
+      },
+      {
+        "period": "2026-09",
+        "value": 5.67
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -114,11 +135,11 @@
   "netIncomeYoYGrowthPct": 26.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 62.5, above the neutral 50 level.",
-    "1-month price return is +4.35% based on the dashboard data.",
-    "3-month price return is +24.59% based on the dashboard data.",
-    "6-month price return is +28.50% based on the dashboard data.",
-    "1-year price return is +19.59% based on the dashboard data.",
+    "RSI(14) is 57.0, above the neutral 50 level.",
+    "1-month price return is +5.25% based on the dashboard data.",
+    "3-month price return is +26.27% based on the dashboard data.",
+    "6-month price return is +29.48% based on the dashboard data.",
+    "1-year price return is +20.52% based on the dashboard data.",
     "Latest available quarterly revenue is +15.9% year-on-year.",
     "Latest available quarterly net income is +26.2% year-on-year."
   ],

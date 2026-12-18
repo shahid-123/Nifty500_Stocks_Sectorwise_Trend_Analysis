@@ -2,29 +2,29 @@
   "symbol": "BHARATFORG",
   "companyName": "Bharat Forge Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:49+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:27+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BHARATFORG.NS",
-  "price": 1932.8,
+  "price": 1914.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.082,
-    "20 EMA": 1862.3352,
-    "50 EMA": 1846.1276,
-    "200 EMA": 1834.8823,
-    "1M %": 12.7194,
-    "3M %": 0.7349,
-    "6M %": -4.7105,
-    "1Y %": 37.3297,
-    "From 52W High %": -14.6742,
-    "20EMA Slope %": 2.52,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 58.3181,
+    "20 EMA": 1867.2937,
+    "50 EMA": 1848.805,
+    "200 EMA": 1835.6735,
+    "1M %": 13.648,
+    "3M %": -2.4311,
+    "6M %": -4.9355,
+    "1Y %": 36.5829,
+    "From 52W High %": -15.4865,
+    "20EMA Slope %": 2.3345,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 944502669312.0,
-    "Trailing P/E": 135.3501,
-    "Forward P/E": 42.7627,
-    "Price / book": 8.0314,
+    "Market cap": 935511130112.0,
+    "Trailing P/E": 134.0616,
+    "Forward P/E": 42.3556,
+    "Price / book": 7.9549,
     "Return on equity (%)": 6.68,
     "Profit margin (%)": 3.7199999999999998,
     "Operating margin (%)": 10.66,
@@ -98,7 +98,28 @@
         "value": 2758650000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 6.26
+      },
+      {
+        "period": "2025-12",
+        "value": 5.53
+      },
+      {
+        "period": "2026-03",
+        "value": 4.86
+      },
+      {
+        "period": "2026-06",
+        "value": -1.88
+      },
+      {
+        "period": "2026-09",
+        "value": 5.77
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,14 +164,14 @@
   "netIncomeYoYGrowthPct": -7.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.1, above the neutral 50 level.",
-    "1-month price return is +12.72% based on the dashboard data.",
-    "3-month price return is +0.73% based on the dashboard data.",
-    "1-year price return is +37.33% based on the dashboard data.",
+    "RSI(14) is 58.3, above the neutral 50 level.",
+    "1-month price return is +13.65% based on the dashboard data.",
+    "1-year price return is +36.58% based on the dashboard data.",
     "Latest available quarterly revenue is +20.8% year-on-year."
   ],
   "risks": [
-    "6-month price return is -4.71% based on the dashboard data.",
+    "3-month price return is -2.43% based on the dashboard data.",
+    "6-month price return is -4.94% based on the dashboard data.",
     "Latest available quarterly net income is -7.8% year-on-year."
   ],
   "dataNotes": [

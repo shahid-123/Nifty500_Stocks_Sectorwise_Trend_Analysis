@@ -2,29 +2,29 @@
   "symbol": "BSE",
   "companyName": "BSE Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:13+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:12+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BSE.NS",
-  "price": 3953.0,
+  "price": 4317.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.4663,
-    "20 EMA": 3980.7784,
-    "50 EMA": 3793.1831,
-    "200 EMA": 3457.747,
-    "1M %": 2.2795,
-    "3M %": 21.2949,
-    "6M %": -0.8948,
-    "1Y %": 50.6715,
-    "From 52W High %": -9.9899,
-    "20EMA Slope %": 1.0409,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 61.8684,
+    "20 EMA": 4012.809,
+    "50 EMA": 3813.7288,
+    "200 EMA": 3466.2977,
+    "1M %": 14.9479,
+    "3M %": 32.1669,
+    "6M %": 7.821,
+    "1Y %": 61.3356,
+    "From 52W High %": -1.6993,
+    "20EMA Slope %": 1.4976,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1605428314112.0,
-    "Trailing P/E": 52.8335,
-    "Forward P/E": 40.783,
-    "Price / book": 17.6339,
+    "Market cap": 1753299943424.0,
+    "Trailing P/E": 57.6998,
+    "Forward P/E": 44.5394,
+    "Price / book": 19.2581,
     "Return on equity (%)": 38.67,
     "Profit margin (%)": 49.75,
     "Operating margin (%)": 78.53,
@@ -98,7 +98,28 @@
         "value": 8091500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 13.56
+      },
+      {
+        "period": "2025-12",
+        "value": 14.61
+      },
+      {
+        "period": "2026-03",
+        "value": 19.35
+      },
+      {
+        "period": "2026-06",
+        "value": 21.22
+      },
+      {
+        "period": "2026-09",
+        "value": 19.64
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,16 @@
   "netIncomeYoYGrowthPct": 44.9,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.5, above the neutral 50 level.",
-    "1-month price return is +2.28% based on the dashboard data.",
-    "3-month price return is +21.29% based on the dashboard data.",
-    "1-year price return is +50.67% based on the dashboard data.",
+    "RSI(14) is 61.9, above the neutral 50 level.",
+    "1-month price return is +14.95% based on the dashboard data.",
+    "3-month price return is +32.17% based on the dashboard data.",
+    "6-month price return is +7.82% based on the dashboard data.",
+    "1-year price return is +61.34% based on the dashboard data.",
     "Latest available quarterly revenue is +34.1% year-on-year.",
     "Latest available quarterly net income is +44.9% year-on-year."
   ],
   "risks": [
-    "6-month price return is -0.89% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

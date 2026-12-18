@@ -2,29 +2,29 @@
   "symbol": "AETHER",
   "companyName": "Aether Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:48:46+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:24+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "AETHER.NS",
-  "price": 1993.9,
+  "price": 2015.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.6279,
-    "20 EMA": 1852.1271,
-    "50 EMA": 1744.9089,
-    "200 EMA": 1462.291,
-    "1M %": 19.9194,
-    "3M %": 22.83,
-    "6M %": 69.0749,
-    "1Y %": 131.1768,
+    "RSI 14": 71.313,
+    "20 EMA": 1867.6959,
+    "50 EMA": 1755.5242,
+    "200 EMA": 1467.7966,
+    "1M %": 22.3652,
+    "3M %": 23.6564,
+    "6M %": 74.5864,
+    "1Y %": 138.9426,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 2.8895,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 3.0684,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 264712568832.0,
-    "Trailing P/E": 106.2846,
-    "Forward P/E": 69.2019,
-    "Price / book": 10.2033,
+    "Market cap": 267593482240.0,
+    "Trailing P/E": 107.4414,
+    "Forward P/E": 69.955,
+    "Price / book": 10.3144,
     "Return on equity (%)": 10.13,
     "Profit margin (%)": 19.13,
     "Operating margin (%)": 25.28,
@@ -98,7 +98,28 @@
         "value": 679960000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.07
+      },
+      {
+        "period": "2025-12",
+        "value": 4.86
+      },
+      {
+        "period": "2026-03",
+        "value": 4.07
+      },
+      {
+        "period": "2026-06",
+        "value": 4.76
+      },
+      {
+        "period": "2026-09",
+        "value": 5.11
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -158,15 +179,15 @@
   "netIncomeYoYGrowthPct": 26.02,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +19.92% based on the dashboard data.",
-    "3-month price return is +22.83% based on the dashboard data.",
-    "6-month price return is +69.07% based on the dashboard data.",
-    "1-year price return is +131.18% based on the dashboard data.",
+    "1-month price return is +22.37% based on the dashboard data.",
+    "3-month price return is +23.66% based on the dashboard data.",
+    "6-month price return is +74.59% based on the dashboard data.",
+    "1-year price return is +138.94% based on the dashboard data.",
     "Latest available quarterly revenue is +24.0% year-on-year.",
     "Latest available quarterly net income is +26.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "CEATLTD",
   "companyName": "CEAT Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:51:47+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:23+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CEATLTD.NS",
-  "price": 3565.7,
+  "price": 3554.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.9853,
-    "20 EMA": 3567.3481,
-    "50 EMA": 3486.5272,
-    "200 EMA": 3459.4786,
-    "1M %": 0.7687,
-    "3M %": 3.9229,
-    "6M %": 3.3007,
-    "1Y %": -3.1721,
-    "From 52W High %": -11.4006,
-    "20EMA Slope %": 1.6856,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 50.8887,
+    "20 EMA": 3566.1531,
+    "50 EMA": 3489.2046,
+    "200 EMA": 3460.4271,
+    "1M %": 1.5976,
+    "3M %": 2.4763,
+    "6M %": 2.9938,
+    "1Y %": -4.0664,
+    "From 52W High %": -11.6715,
+    "20EMA Slope %": 1.0827,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 143740010496.0,
-    "Trailing P/E": 27.881,
-    "Forward P/E": 15.9911,
-    "Price / book": 2.8967,
+    "Market cap": 143300608000.0,
+    "Trailing P/E": 27.7958,
+    "Forward P/E": 15.9422,
+    "Price / book": 2.8879,
     "Return on equity (%)": 10.79,
     "Profit margin (%)": 2.96,
     "Operating margin (%)": 7.13,
     "Debt / equity": 81.807,
-    "Dividend yield (%)": 96.0
+    "Dividend yield (%)": 98.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 1120000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 45.98
+      },
+      {
+        "period": "2025-12",
+        "value": 38.59
+      },
+      {
+        "period": "2026-03",
+        "value": 60.45
+      },
+      {
+        "period": "2026-06",
+        "value": 1.07
+      },
+      {
+        "period": "2026-09",
+        "value": 27.79
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -135,14 +156,14 @@
   "netIncomeYoYGrowthPct": -39.78,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.0, above the neutral 50 level.",
-    "1-month price return is +0.77% based on the dashboard data.",
-    "3-month price return is +3.92% based on the dashboard data.",
-    "6-month price return is +3.30% based on the dashboard data.",
+    "RSI(14) is 50.9, above the neutral 50 level.",
+    "1-month price return is +1.60% based on the dashboard data.",
+    "3-month price return is +2.48% based on the dashboard data.",
+    "6-month price return is +2.99% based on the dashboard data.",
     "Latest available quarterly revenue is +26.2% year-on-year."
   ],
   "risks": [
-    "1-year price return is -3.17% based on the dashboard data.",
+    "1-year price return is -4.07% based on the dashboard data.",
     "Latest available quarterly net income is -39.8% year-on-year."
   ],
   "dataNotes": [

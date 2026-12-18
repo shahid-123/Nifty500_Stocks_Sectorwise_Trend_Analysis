@@ -2,29 +2,29 @@
   "symbol": "NH",
   "companyName": "Narayana Hrudayalaya Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:52+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:18+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "NH.NS",
-  "price": 2076.6001,
+  "price": 2115.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.1409,
-    "20 EMA": 2018.2759,
-    "50 EMA": 1938.9152,
-    "200 EMA": 1869.6211,
-    "1M %": 8.8593,
-    "3M %": 11.1313,
-    "6M %": 12.9186,
-    "1Y %": 11.0212,
-    "From 52W High %": -1.2741,
-    "20EMA Slope %": 1.9066,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 70.5043,
+    "20 EMA": 2027.5734,
+    "50 EMA": 1945.8558,
+    "200 EMA": 1872.0716,
+    "1M %": 11.8754,
+    "3M %": 9.7174,
+    "6M %": 13.4612,
+    "1Y %": 15.4376,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.7746,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 421757157376.0,
-    "Trailing P/E": 48.6551,
-    "Forward P/E": 29.3877,
-    "Price / book": 8.4311,
+    "Market cap": 429738917888.0,
+    "Trailing P/E": 49.5759,
+    "Forward P/E": 29.9439,
+    "Price / book": 8.5907,
     "Return on equity (%)": 19.07,
     "Profit margin (%)": 8.36,
     "Operating margin (%)": 12.709999999999999,
@@ -98,7 +98,28 @@
         "value": 3010270000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 12.72
+      },
+      {
+        "period": "2025-12",
+        "value": 6.24
+      },
+      {
+        "period": "2026-03",
+        "value": 11.02
+      },
+      {
+        "period": "2026-06",
+        "value": 10.2
+      },
+      {
+        "period": "2026-09",
+        "value": 14.82
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,15 @@
   "netIncomeYoYGrowthPct": 16.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.86% based on the dashboard data.",
-    "3-month price return is +11.13% based on the dashboard data.",
-    "6-month price return is +12.92% based on the dashboard data.",
-    "1-year price return is +11.02% based on the dashboard data.",
+    "1-month price return is +11.88% based on the dashboard data.",
+    "3-month price return is +9.72% based on the dashboard data.",
+    "6-month price return is +13.46% based on the dashboard data.",
+    "1-year price return is +15.44% based on the dashboard data.",
     "Latest available quarterly revenue is +73.0% year-on-year.",
     "Latest available quarterly net income is +16.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 70.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

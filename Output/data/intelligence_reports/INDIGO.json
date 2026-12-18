@@ -2,29 +2,29 @@
   "symbol": "INDIGO",
   "companyName": "InterGlobe Aviation Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:50:41+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:36+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "INDIGO.NS",
-  "price": 5710.0,
+  "price": 5582.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 53.1281,
-    "20 EMA": 5623.9541,
-    "50 EMA": 5401.794,
-    "200 EMA": 5111.1617,
-    "1M %": 1.7644,
-    "3M %": 17.8535,
-    "6M %": 17.0466,
-    "1Y %": 14.6471,
-    "From 52W High %": -1.89,
-    "20EMA Slope %": 1.7117,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 46.618,
+    "20 EMA": 5619.9584,
+    "50 EMA": 5408.8609,
+    "200 EMA": 5115.8466,
+    "1M %": 1.5038,
+    "3M %": 13.4553,
+    "6M %": 11.3772,
+    "1Y %": 9.1193,
+    "From 52W High %": -4.0893,
+    "20EMA Slope %": 1.1331,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2207871926272.0,
+    "Market cap": 2158378483712.0,
     "Trailing P/E": null,
-    "Forward P/E": 26.391,
-    "Price / book": 44.2029,
+    "Forward P/E": 25.7994,
+    "Price / book": 43.212,
     "Return on equity (%)": -60.12,
     "Profit margin (%)": -4.37,
     "Operating margin (%)": 7.57,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 204963000000.0
+        "period": "2025-09",
+        "value": 185553000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": -18786000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -66.79
+      },
+      {
+        "period": "2025-12",
+        "value": 14.2
+      },
+      {
+        "period": "2026-03",
+        "value": -65.62
+      },
+      {
+        "period": "2026-06",
+        "value": -6.15
+      },
+      {
+        "period": "2026-09",
+        "value": -48.58
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 13.99,
+  "revenueYoYGrowthPct": 25.91,
   "netIncomeYoYGrowthPct": -186.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 53.1, above the neutral 50 level.",
-    "1-month price return is +1.76% based on the dashboard data.",
-    "3-month price return is +17.85% based on the dashboard data.",
-    "6-month price return is +17.05% based on the dashboard data.",
-    "1-year price return is +14.65% based on the dashboard data.",
-    "Latest available quarterly revenue is +14.0% year-on-year."
+    "1-month price return is +1.50% based on the dashboard data.",
+    "3-month price return is +13.46% based on the dashboard data.",
+    "6-month price return is +11.38% based on the dashboard data.",
+    "1-year price return is +9.12% based on the dashboard data.",
+    "Latest available quarterly revenue is +25.9% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 46.6, below the neutral 50 level.",
     "Latest available quarterly net income is -186.3% year-on-year."
   ],
   "dataNotes": [

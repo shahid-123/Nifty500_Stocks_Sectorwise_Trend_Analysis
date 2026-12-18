@@ -2,29 +2,29 @@
   "symbol": "OBEROIRLTY",
   "companyName": "Oberoi Realty Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-17T16:51:07+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:58+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "OBEROIRLTY.NS",
-  "price": 1852.0,
+  "price": 1840.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.2136,
-    "20 EMA": 1869.7532,
-    "50 EMA": 1825.1993,
-    "200 EMA": 1755.0065,
-    "1M %": 1.775,
-    "3M %": 6.5251,
-    "6M %": 9.5284,
-    "1Y %": 15.6033,
-    "From 52W High %": -6.7425,
-    "20EMA Slope %": 0.0316,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 26.0211,
+    "20 EMA": 1866.9482,
+    "50 EMA": 1825.7914,
+    "200 EMA": 1755.8552,
+    "1M %": 2.2389,
+    "3M %": 3.2251,
+    "6M %": 8.875,
+    "1Y %": 11.527,
+    "From 52W High %": -7.3317,
+    "20EMA Slope %": -0.2143,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 673391378432.0,
-    "Trailing P/E": 25.6013,
-    "Forward P/E": 17.3594,
-    "Price / book": 3.527,
+    "Market cap": 669137240064.0,
+    "Trailing P/E": 25.4396,
+    "Forward P/E": 17.2497,
+    "Price / book": 3.5047,
     "Return on equity (%)": 14.69,
     "Profit margin (%)": 42.34,
     "Operating margin (%)": 55.300000000000004,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 9875500000.0
+        "period": "2025-09",
+        "value": 17790400000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 7616500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 20.91
+      },
+      {
+        "period": "2025-12",
+        "value": 17.12
+      },
+      {
+        "period": "2026-03",
+        "value": 19.34
+      },
+      {
+        "period": "2026-06",
+        "value": 14.94
+      },
+      {
+        "period": "2026-09",
+        "value": 20.94
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 69.2,
+  "revenueYoYGrowthPct": -6.08,
   "netIncomeYoYGrowthPct": 80.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.77% based on the dashboard data.",
-    "3-month price return is +6.53% based on the dashboard data.",
-    "6-month price return is +9.53% based on the dashboard data.",
-    "1-year price return is +15.60% based on the dashboard data.",
-    "Latest available quarterly revenue is +69.2% year-on-year.",
+    "1-month price return is +2.24% based on the dashboard data.",
+    "3-month price return is +3.23% based on the dashboard data.",
+    "6-month price return is +8.88% based on the dashboard data.",
+    "1-year price return is +11.53% based on the dashboard data.",
     "Latest available quarterly net income is +80.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.2, below the neutral 50 level."
+    "RSI(14) is 26.0, below the neutral 50 level.",
+    "Latest available quarterly revenue is -6.1% year-on-year."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

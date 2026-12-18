@@ -2,29 +2,29 @@
   "symbol": "DEEPAKFERT",
   "companyName": "Deepak Fertilisers And Petrochemicals Corporation Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:41+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:11+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "DEEPAKFERT.NS",
-  "price": 1407.5,
+  "price": 1420.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.0307,
-    "20 EMA": 1430.0077,
-    "50 EMA": 1388.1079,
-    "200 EMA": 1356.494,
-    "1M %": -2.5074,
-    "3M %": 6.2585,
-    "6M %": -8.6037,
-    "1Y %": 16.6434,
-    "From 52W High %": -14.8531,
-    "20EMA Slope %": -0.395,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 35.2755,
+    "20 EMA": 1429.1213,
+    "50 EMA": 1389.386,
+    "200 EMA": 1357.1329,
+    "1M %": -4.0392,
+    "3M %": 5.7698,
+    "6M %": -6.2469,
+    "1Y %": 19.7079,
+    "From 52W High %": -14.0545,
+    "20EMA Slope %": -0.6158,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 177859198976.0,
-    "Trailing P/E": 15.2558,
-    "Forward P/E": 11.3386,
-    "Price / book": 2.3437,
+    "Market cap": 179527221248.0,
+    "Trailing P/E": 15.3989,
+    "Forward P/E": 11.445,
+    "Price / book": 2.3657,
     "Return on equity (%)": 15.17,
     "Profit margin (%)": 9.370000000000001,
     "Operating margin (%)": 15.299999999999999,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 26587500000.0
+        "period": "2025-09",
+        "value": 30058300000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3937600000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 16.89
+      },
+      {
+        "period": "2025-12",
+        "value": 11.21
+      },
+      {
+        "period": "2026-03",
+        "value": 11.04
+      },
+      {
+        "period": "2026-06",
+        "value": 38.82
+      },
+      {
+        "period": "2026-09",
+        "value": 31.19
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 25.4,
+  "revenueYoYGrowthPct": 10.92,
   "netIncomeYoYGrowthPct": 61.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +6.26% based on the dashboard data.",
-    "1-year price return is +16.64% based on the dashboard data.",
-    "Latest available quarterly revenue is +25.4% year-on-year.",
+    "3-month price return is +5.77% based on the dashboard data.",
+    "1-year price return is +19.71% based on the dashboard data.",
+    "Latest available quarterly revenue is +10.9% year-on-year.",
     "Latest available quarterly net income is +61.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.0, below the neutral 50 level.",
-    "1-month price return is -2.51% based on the dashboard data.",
-    "6-month price return is -8.60% based on the dashboard data."
+    "RSI(14) is 35.3, below the neutral 50 level.",
+    "1-month price return is -4.04% based on the dashboard data.",
+    "6-month price return is -6.25% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

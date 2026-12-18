@@ -2,29 +2,29 @@
   "symbol": "WELSPUNLIV",
   "companyName": "Welspun Living Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:48:41+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:25+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "WELSPUNLIV.NS",
-  "price": 292.3,
+  "price": 290.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.1369,
-    "20 EMA": 280.2592,
-    "50 EMA": 257.996,
-    "200 EMA": 198.7499,
-    "1M %": 10.0444,
-    "3M %": 37.715,
-    "6M %": 99.4379,
-    "1Y %": 118.657,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 1.8076,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.7198,
+    "20 EMA": 281.2726,
+    "50 EMA": 259.2864,
+    "200 EMA": 199.6668,
+    "1M %": 13.6461,
+    "3M %": 35.5166,
+    "6M %": 78.5735,
+    "1Y %": 118.7546,
+    "From 52W High %": -0.479,
+    "20EMA Slope %": 1.8861,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 275184353280.0,
-    "Trailing P/E": 63.5435,
-    "Forward P/E": 30.3941,
-    "Price / book": 5.4204,
+    "Market cap": 273866342400.0,
+    "Trailing P/E": 63.2391,
+    "Forward P/E": 30.2485,
+    "Price / book": 5.3944,
     "Return on equity (%)": 8.85,
     "Profit margin (%)": 4.2,
     "Operating margin (%)": 6.72,
@@ -98,7 +98,28 @@
         "value": 1691000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.13
+      },
+      {
+        "period": "2025-12",
+        "value": 0.01
+      },
+      {
+        "period": "2026-03",
+        "value": 1.08
+      },
+      {
+        "period": "2026-06",
+        "value": 1.68
+      },
+      {
+        "period": "2026-09",
+        "value": 1.8
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 1202.77,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.1, above the neutral 50 level.",
-    "1-month price return is +10.04% based on the dashboard data.",
-    "3-month price return is +37.72% based on the dashboard data.",
-    "6-month price return is +99.44% based on the dashboard data.",
-    "1-year price return is +118.66% based on the dashboard data.",
+    "RSI(14) is 53.7, above the neutral 50 level.",
+    "1-month price return is +13.65% based on the dashboard data.",
+    "3-month price return is +35.52% based on the dashboard data.",
+    "6-month price return is +78.57% based on the dashboard data.",
+    "1-year price return is +118.75% based on the dashboard data.",
     "Latest available quarterly revenue is +16.3% year-on-year.",
     "Latest available quarterly net income is +1202.8% year-on-year."
   ],

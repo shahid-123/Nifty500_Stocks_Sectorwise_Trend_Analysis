@@ -2,34 +2,34 @@
   "symbol": "ICICIBANK",
   "companyName": "ICICI Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:05+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:58+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ICICIBANK.NS",
-  "price": 1659.5,
+  "price": 1636.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.6743,
-    "20 EMA": 1633.5002,
-    "50 EMA": 1555.3274,
-    "200 EMA": 1427.8607,
-    "1M %": 3.8031,
-    "3M %": 23.1449,
-    "6M %": 25.1863,
-    "1Y %": 23.7423,
-    "From 52W High %": -1.5192,
-    "20EMA Slope %": 1.1089,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 38.63,
+    "20 EMA": 1633.7668,
+    "50 EMA": 1558.5028,
+    "200 EMA": 1429.9348,
+    "1M %": 2.1857,
+    "3M %": 22.2123,
+    "6M %": 22.9304,
+    "1Y %": 21.6167,
+    "From 52W High %": -2.896,
+    "20EMA Slope %": 0.7783,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 11927165075456.0,
-    "Trailing P/E": 20.3795,
-    "Forward P/E": 16.8922,
-    "Price / book": 3.0495,
+    "Market cap": 11760422617088.0,
+    "Trailing P/E": 20.0946,
+    "Forward P/E": 16.656,
+    "Price / book": 3.0069,
     "Return on equity (%)": 16.49,
     "Profit margin (%)": 27.839999999999996,
     "Operating margin (%)": 29.95,
     "Debt / equity": null,
-    "Dividend yield (%)": 73.0
+    "Dividend yield (%)": 72.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 163331800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 18.42
+      },
+      {
+        "period": "2025-12",
+        "value": 17.29
+      },
+      {
+        "period": "2026-03",
+        "value": 20.36
+      },
+      {
+        "period": "2026-06",
+        "value": 21.29
+      },
+      {
+        "period": "2026-09",
+        "value": 22.49
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -130,16 +151,15 @@
   "netIncomeYoYGrowthPct": 22.28,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.7, above the neutral 50 level.",
-    "1-month price return is +3.80% based on the dashboard data.",
-    "3-month price return is +23.14% based on the dashboard data.",
-    "6-month price return is +25.19% based on the dashboard data.",
-    "1-year price return is +23.74% based on the dashboard data.",
+    "1-month price return is +2.19% based on the dashboard data.",
+    "3-month price return is +22.21% based on the dashboard data.",
+    "6-month price return is +22.93% based on the dashboard data.",
+    "1-year price return is +21.62% based on the dashboard data.",
     "Latest available quarterly revenue is +16.0% year-on-year.",
     "Latest available quarterly net income is +22.3% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 38.6, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

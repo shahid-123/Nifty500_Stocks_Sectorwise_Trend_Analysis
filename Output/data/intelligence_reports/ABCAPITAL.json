@@ -2,29 +2,29 @@
   "symbol": "ABCAPITAL",
   "companyName": "Aditya Birla Capital Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:51:15+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:49+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ABCAPITAL.NS",
-  "price": 406.7,
+  "price": 409.35,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.3412,
-    "20 EMA": 410.4936,
-    "50 EMA": 402.5409,
-    "200 EMA": 376.8205,
-    "1M %": -1.1665,
-    "3M %": 4.2821,
-    "6M %": 9.1959,
-    "1Y %": 17.2722,
-    "From 52W High %": -4.7875,
-    "20EMA Slope %": 0.004,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 33.3645,
+    "20 EMA": 410.3847,
+    "50 EMA": 402.8079,
+    "200 EMA": 377.1442,
+    "1M %": -0.7396,
+    "3M %": -0.1707,
+    "6M %": 10.456,
+    "1Y %": 18.9107,
+    "From 52W High %": -4.1672,
+    "20EMA Slope %": -0.1042,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1114220396544.0,
-    "Trailing P/E": 24.0509,
-    "Forward P/E": 15.466,
-    "Price / book": 2.6047,
+    "Market cap": 1121480474624.0,
+    "Trailing P/E": 24.2076,
+    "Forward P/E": 15.5667,
+    "Price / book": 2.6217,
     "Return on equity (%)": 11.42,
     "Profit margin (%)": 12.030000000000001,
     "Operating margin (%)": 15.9,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 90730400000.0
+        "period": "2025-09",
+        "value": 105949600000.0
       },
       {
         "period": "2025-12",
-        "value": 115004900000.0
+        "value": 119520900000.0
       },
       {
         "period": "2026-03",
-        "value": 130775400000.0
+        "value": 134592500000.0
       },
       {
         "period": "2026-06",
-        "value": 117485400000.0
+        "value": 121795400000.0
       },
       {
         "period": "2026-09",
-        "value": 136029500000.0
+        "value": 140032100000.0
       }
     ],
     "Operating income": [],
@@ -77,7 +77,28 @@
         "value": 12876800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.54
+      },
+      {
+        "period": "2025-12",
+        "value": 3.57
+      },
+      {
+        "period": "2026-03",
+        "value": 4.26
+      },
+      {
+        "period": "2026-06",
+        "value": 4.41
+      },
+      {
+        "period": "2026-09",
+        "value": 4.65
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -110,19 +131,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 49.93,
+  "revenueYoYGrowthPct": 32.17,
   "netIncomeYoYGrowthPct": 37.94,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +4.28% based on the dashboard data.",
-    "6-month price return is +9.20% based on the dashboard data.",
-    "1-year price return is +17.27% based on the dashboard data.",
-    "Latest available quarterly revenue is +49.9% year-on-year.",
+    "6-month price return is +10.46% based on the dashboard data.",
+    "1-year price return is +18.91% based on the dashboard data.",
+    "Latest available quarterly revenue is +32.2% year-on-year.",
     "Latest available quarterly net income is +37.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.3, below the neutral 50 level.",
-    "1-month price return is -1.17% based on the dashboard data."
+    "RSI(14) is 33.4, below the neutral 50 level.",
+    "1-month price return is -0.74% based on the dashboard data.",
+    "3-month price return is -0.17% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

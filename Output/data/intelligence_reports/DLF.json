@@ -2,40 +2,40 @@
   "symbol": "DLF",
   "companyName": "DLF Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-17T16:49:55+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:55+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "DLF.NS",
-  "price": 807.05,
+  "price": 793.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.6694,
-    "20 EMA": 789.0711,
-    "50 EMA": 751.7083,
-    "200 EMA": 686.1011,
-    "1M %": 5.3659,
-    "3M %": 26.1016,
-    "6M %": 31.0532,
-    "1Y %": 19.6285,
-    "From 52W High %": -0.3949,
-    "20EMA Slope %": 1.1468,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 43.4108,
+    "20 EMA": 789.4453,
+    "50 EMA": 753.3276,
+    "200 EMA": 687.1648,
+    "1M %": 3.7551,
+    "3M %": 23.0698,
+    "6M %": 25.3248,
+    "1Y %": 18.247,
+    "From 52W High %": -2.129,
+    "20EMA Slope %": 0.9646,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1997700202496.0,
-    "Trailing P/E": 43.7663,
-    "Forward P/E": 32.0172,
-    "Price / book": 4.3882,
+    "Market cap": 1962922082304.0,
+    "Trailing P/E": 43.0043,
+    "Forward P/E": 31.4598,
+    "Price / book": 4.3118,
     "Return on equity (%)": 10.31,
     "Profit margin (%)": 71.64,
     "Operating margin (%)": 13.07,
     "Debt / equity": 0.69,
-    "Dividend yield (%)": 100.0
+    "Dividend yield (%)": 99.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 27167000000.0
+        "period": "2025-09",
+        "value": 16430400000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 13013500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.77
+      },
+      {
+        "period": "2025-12",
+        "value": 4.86
+      },
+      {
+        "period": "2026-03",
+        "value": 5.12
+      },
+      {
+        "period": "2026-06",
+        "value": 3.21
+      },
+      {
+        "period": "2026-09",
+        "value": 5.25
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": -53.6,
+  "revenueYoYGrowthPct": -23.28,
   "netIncomeYoYGrowthPct": 70.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.7, above the neutral 50 level.",
-    "1-month price return is +5.37% based on the dashboard data.",
-    "3-month price return is +26.10% based on the dashboard data.",
-    "6-month price return is +31.05% based on the dashboard data.",
-    "1-year price return is +19.63% based on the dashboard data.",
+    "1-month price return is +3.76% based on the dashboard data.",
+    "3-month price return is +23.07% based on the dashboard data.",
+    "6-month price return is +25.32% based on the dashboard data.",
+    "1-year price return is +18.25% based on the dashboard data.",
     "Latest available quarterly net income is +70.6% year-on-year."
   ],
   "risks": [
-    "Latest available quarterly revenue is -53.6% year-on-year."
+    "RSI(14) is 43.4, below the neutral 50 level.",
+    "Latest available quarterly revenue is -23.3% year-on-year."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

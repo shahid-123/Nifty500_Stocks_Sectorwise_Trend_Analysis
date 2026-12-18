@@ -2,29 +2,29 @@
   "symbol": "MEDANTA",
   "companyName": "Global Health Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:50:20+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:34+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MEDANTA.NS",
-  "price": 1533.5,
+  "price": 1596.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.506,
-    "20 EMA": 1483.0779,
-    "50 EMA": 1435.9021,
-    "200 EMA": 1339.5211,
-    "1M %": 6.1834,
-    "3M %": 7.6896,
-    "6M %": 22.293,
-    "1Y %": 34.2473,
-    "From 52W High %": -0.4479,
-    "20EMA Slope %": 1.5443,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 75.6522,
+    "20 EMA": 1493.8514,
+    "50 EMA": 1442.1883,
+    "200 EMA": 1342.0752,
+    "1M %": 11.1096,
+    "3M %": 6.4559,
+    "6M %": 26.9088,
+    "1Y %": 38.536,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.1416,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 412319481856.0,
-    "Trailing P/E": 66.7319,
-    "Forward P/E": 43.6113,
-    "Price / book": 9.5337,
+    "Market cap": 429177929728.0,
+    "Trailing P/E": 69.4604,
+    "Forward P/E": 45.3945,
+    "Price / book": 9.9235,
     "Return on equity (%)": 15.229999999999999,
     "Profit margin (%)": 12.24,
     "Operating margin (%)": 16.93,
@@ -98,7 +98,28 @@
         "value": 2206720000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.89
+      },
+      {
+        "period": "2025-12",
+        "value": 3.54
+      },
+      {
+        "period": "2026-03",
+        "value": 5.35
+      },
+      {
+        "period": "2026-06",
+        "value": 5.9
+      },
+      {
+        "period": "2026-09",
+        "value": 8.2
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,16 +164,15 @@
   "netIncomeYoYGrowthPct": 39.28,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.5, above the neutral 50 level.",
-    "1-month price return is +6.18% based on the dashboard data.",
-    "3-month price return is +7.69% based on the dashboard data.",
-    "6-month price return is +22.29% based on the dashboard data.",
-    "1-year price return is +34.25% based on the dashboard data.",
+    "1-month price return is +11.11% based on the dashboard data.",
+    "3-month price return is +6.46% based on the dashboard data.",
+    "6-month price return is +26.91% based on the dashboard data.",
+    "1-year price return is +38.54% based on the dashboard data.",
     "Latest available quarterly revenue is +33.6% year-on-year.",
     "Latest available quarterly net income is +39.3% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 75.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

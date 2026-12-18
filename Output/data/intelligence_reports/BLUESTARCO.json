@@ -2,40 +2,40 @@
   "symbol": "BLUESTARCO",
   "companyName": "Blue Star Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:51:29+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:55+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BLUESTARCO.NS",
-  "price": 1754.4,
+  "price": 1780.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.2358,
-    "20 EMA": 1732.1007,
-    "50 EMA": 1673.6969,
-    "200 EMA": 1657.9962,
-    "1M %": 9.1045,
-    "3M %": 12.9684,
-    "6M %": 3.9752,
-    "1Y %": -3.4922,
-    "From 52W High %": -12.5798,
-    "20EMA Slope %": 0.3672,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 55.1754,
+    "20 EMA": 1736.6816,
+    "50 EMA": 1677.8735,
+    "200 EMA": 1659.2122,
+    "1M %": 9.7669,
+    "3M %": 16.2162,
+    "6M %": 4.8427,
+    "1Y %": -3.5409,
+    "From 52W High %": -11.2942,
+    "20EMA Slope %": 0.4705,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 360691728384.0,
-    "Trailing P/E": 67.5289,
-    "Forward P/E": 46.023,
-    "Price / book": 10.3386,
+    "Market cap": 365997948928.0,
+    "Trailing P/E": 68.5219,
+    "Forward P/E": 46.6998,
+    "Price / book": 10.4906,
     "Return on equity (%)": 16.18,
     "Profit margin (%)": 4.01,
     "Operating margin (%)": 5.25,
     "Debt / equity": 22.339,
-    "Dividend yield (%)": 49.0
+    "Dividend yield (%)": 48.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 29822500000.0
+        "period": "2025-09",
+        "value": 24223700000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1239200000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 4.8
+      },
+      {
+        "period": "2025-12",
+        "value": 3.92
+      },
+      {
+        "period": "2026-03",
+        "value": 11.05
+      },
+      {
+        "period": "2026-06",
+        "value": 4.99
+      },
+      {
+        "period": "2026-09",
+        "value": 6.03
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": -1.72,
+  "revenueYoYGrowthPct": 21.0,
   "netIncomeYoYGrowthPct": 2.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.2, above the neutral 50 level.",
-    "1-month price return is +9.10% based on the dashboard data.",
-    "3-month price return is +12.97% based on the dashboard data.",
-    "6-month price return is +3.98% based on the dashboard data.",
+    "RSI(14) is 55.2, above the neutral 50 level.",
+    "1-month price return is +9.77% based on the dashboard data.",
+    "3-month price return is +16.22% based on the dashboard data.",
+    "6-month price return is +4.84% based on the dashboard data.",
+    "Latest available quarterly revenue is +21.0% year-on-year.",
     "Latest available quarterly net income is +2.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -3.49% based on the dashboard data.",
-    "Latest available quarterly revenue is -1.7% year-on-year."
+    "1-year price return is -3.54% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

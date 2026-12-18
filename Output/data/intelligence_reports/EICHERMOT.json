@@ -2,56 +2,56 @@
   "symbol": "EICHERMOT",
   "companyName": "Eicher Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:46+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:15+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "EICHERMOT.NS",
-  "price": 8356.0,
+  "price": 8411.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 73.8659,
-    "20 EMA": 8156.5603,
-    "50 EMA": 7873.1187,
-    "200 EMA": 7444.5292,
-    "1M %": 6.745,
-    "3M %": 11.51,
-    "6M %": 12.4451,
-    "1Y %": 18.3475,
-    "From 52W High %": -1.2293,
-    "20EMA Slope %": 1.8018,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 73.4525,
+    "20 EMA": 8180.7926,
+    "50 EMA": 7894.2121,
+    "200 EMA": 7454.1458,
+    "1M %": 9.2338,
+    "3M %": 11.9079,
+    "6M %": 11.8153,
+    "1Y %": 19.5958,
+    "From 52W High %": -0.5792,
+    "20EMA Slope %": 1.7549,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2294119923712.0,
-    "Trailing P/E": 38.4272,
-    "Forward P/E": 30.2858,
-    "Price / book": 8.8432,
+    "Market cap": 2309219942400.0,
+    "Trailing P/E": 38.6802,
+    "Forward P/E": 30.4852,
+    "Price / book": 8.9014,
     "Return on equity (%)": 24.89,
     "Profit margin (%)": 22.88,
     "Operating margin (%)": 20.419999999999998,
     "Debt / equity": 1.984,
-    "Dividend yield (%)": 97.0
+    "Dividend yield (%)": 98.0
   },
   "quarterly": {
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 60711900000.0
+        "value": 61715900000.0
       },
       {
         "period": "2025-12",
-        "value": 59998300000.0
+        "value": 61140400000.0
       },
       {
         "period": "2026-03",
-        "value": 59609300000.0
+        "value": 60800900000.0
       },
       {
         "period": "2026-06",
-        "value": 64887400000.0
+        "value": 66324200000.0
       },
       {
         "period": "2026-09",
-        "value": 72621300000.0
+        "value": 74217200000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 15733700000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 49.85
+      },
+      {
+        "period": "2025-12",
+        "value": 51.7
+      },
+      {
+        "period": "2026-03",
+        "value": 55.3
+      },
+      {
+        "period": "2026-06",
+        "value": 53.3
+      },
+      {
+        "period": "2026-09",
+        "value": 57.23
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -139,19 +160,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 19.62,
+  "revenueYoYGrowthPct": 20.26,
   "netIncomeYoYGrowthPct": 14.89,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.75% based on the dashboard data.",
-    "3-month price return is +11.51% based on the dashboard data.",
-    "6-month price return is +12.45% based on the dashboard data.",
-    "1-year price return is +18.35% based on the dashboard data.",
-    "Latest available quarterly revenue is +19.6% year-on-year.",
+    "1-month price return is +9.23% based on the dashboard data.",
+    "3-month price return is +11.91% based on the dashboard data.",
+    "6-month price return is +11.82% based on the dashboard data.",
+    "1-year price return is +19.60% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.3% year-on-year.",
     "Latest available quarterly net income is +14.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 73.5, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

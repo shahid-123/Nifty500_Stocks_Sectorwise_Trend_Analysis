@@ -2,29 +2,29 @@
   "symbol": "BEL",
   "companyName": "Bharat Electronics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-17T16:51:26+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:08+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BEL.NS",
-  "price": 423.0,
+  "price": 419.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.3773,
-    "20 EMA": 414.5531,
-    "50 EMA": 404.2732,
-    "200 EMA": 402.7958,
-    "1M %": 5.8691,
-    "3M %": 6.9667,
-    "6M %": 0.887,
-    "1Y %": 10.3157,
-    "From 52W High %": -9.5796,
-    "20EMA Slope %": 1.4606,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 57.289,
+    "20 EMA": 414.9957,
+    "50 EMA": 404.8586,
+    "200 EMA": 402.959,
+    "1M %": 5.9121,
+    "3M %": 6.5853,
+    "6M %": -2.0604,
+    "1Y %": 9.9377,
+    "From 52W High %": -10.3919,
+    "20EMA Slope %": 1.2758,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3092036452352.0,
-    "Trailing P/E": 48.3429,
-    "Forward P/E": 37.8504,
-    "Price / book": 11.7585,
+    "Market cap": 3064259411968.0,
+    "Trailing P/E": 47.9086,
+    "Forward P/E": 37.5104,
+    "Price / book": 11.6529,
     "Return on equity (%)": 26.75,
     "Profit margin (%)": 21.15,
     "Operating margin (%)": 26.27,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 44397400000.0
+        "period": "2025-09",
+        "value": 57920900000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 15401900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.76
+      },
+      {
+        "period": "2025-12",
+        "value": 2.16
+      },
+      {
+        "period": "2026-03",
+        "value": 3.04
+      },
+      {
+        "period": "2026-06",
+        "value": 1.44
+      },
+      {
+        "period": "2026-09",
+        "value": 2.11
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 65.05,
+  "revenueYoYGrowthPct": 26.51,
   "netIncomeYoYGrowthPct": 58.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.4, above the neutral 50 level.",
-    "1-month price return is +5.87% based on the dashboard data.",
-    "3-month price return is +6.97% based on the dashboard data.",
-    "6-month price return is +0.89% based on the dashboard data.",
-    "1-year price return is +10.32% based on the dashboard data.",
-    "Latest available quarterly revenue is +65.0% year-on-year.",
+    "RSI(14) is 57.3, above the neutral 50 level.",
+    "1-month price return is +5.91% based on the dashboard data.",
+    "3-month price return is +6.59% based on the dashboard data.",
+    "1-year price return is +9.94% based on the dashboard data.",
+    "Latest available quarterly revenue is +26.5% year-on-year.",
     "Latest available quarterly net income is +58.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "6-month price return is -2.06% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

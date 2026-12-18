@@ -2,34 +2,34 @@
   "symbol": "CANBK",
   "companyName": "Canara Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-16T20:03:41+00:00",
-  "dataAsOf": "2026-12-15",
+  "generatedAt": "2026-12-18T16:30:29+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CANBK.NS",
-  "price": 129.74,
+  "price": 129.55,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.1618,
-    "20 EMA": 131.8292,
-    "50 EMA": 128.7803,
-    "200 EMA": 127.4742,
-    "1M %": -0.8937,
-    "3M %": 6.0227,
-    "6M %": -1.8608,
-    "1Y %": -9.6231,
-    "From 52W High %": -15.6737,
-    "20EMA Slope %": 0.7719,
-    "Latest local close date": "2026-12-15"
+    "RSI 14": 42.7117,
+    "20 EMA": 130.6045,
+    "50 EMA": 128.5828,
+    "200 EMA": 127.4601,
+    "1M %": -2.8861,
+    "3M %": 4.6615,
+    "6M %": -4.0157,
+    "1Y %": -10.6831,
+    "From 52W High %": -15.7972,
+    "20EMA Slope %": -1.1664,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1142992797696.0,
-    "Trailing P/E": 5.6507,
-    "Forward P/E": 5.2678,
-    "Price / book": 0.8933,
+    "Market cap": 1175102947328.0,
+    "Trailing P/E": 5.8094,
+    "Forward P/E": 5.4158,
+    "Price / book": 0.9184,
     "Return on equity (%)": 15.120000000000001,
     "Profit margin (%)": 46.550000000000004,
     "Operating margin (%)": 41.120000000000005,
     "Debt / equity": null,
-    "Dividend yield (%)": 324.0
+    "Dividend yield (%)": 335.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 53815900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.35
+      },
+      {
+        "period": "2025-12",
+        "value": 5.79
+      },
+      {
+        "period": "2026-03",
+        "value": 5.04
+      },
+      {
+        "period": "2026-06",
+        "value": 5.71
+      },
+      {
+        "period": "2026-09",
+        "value": 5.93
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -130,14 +151,14 @@
   "netIncomeYoYGrowthPct": 68.44,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +6.02% based on the dashboard data.",
+    "3-month price return is +4.66% based on the dashboard data.",
     "Latest available quarterly net income is +68.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.2, below the neutral 50 level.",
-    "1-month price return is -0.89% based on the dashboard data.",
-    "6-month price return is -1.86% based on the dashboard data.",
-    "1-year price return is -9.62% based on the dashboard data.",
+    "RSI(14) is 42.7, below the neutral 50 level.",
+    "1-month price return is -2.89% based on the dashboard data.",
+    "6-month price return is -4.02% based on the dashboard data.",
+    "1-year price return is -10.68% based on the dashboard data.",
     "Latest available quarterly revenue is -13.7% year-on-year."
   ],
   "dataNotes": [

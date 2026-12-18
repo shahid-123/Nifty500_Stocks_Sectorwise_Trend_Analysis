@@ -2,29 +2,29 @@
   "symbol": "ANURAS",
   "companyName": "Anupam Rasayan India Ltd",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:50:48+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:23+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ANURAS.NS",
-  "price": 1423.8,
+  "price": 1431.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 90.9458,
-    "20 EMA": 1372.6054,
-    "50 EMA": 1300.3056,
-    "200 EMA": 1243.3528,
-    "1M %": 8.0683,
-    "3M %": 20.6815,
-    "6M %": 10.1283,
-    "1Y %": 7.707,
-    "From 52W High %": -0.1403,
-    "20EMA Slope %": 2.5214,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 88.7887,
+    "20 EMA": 1378.2525,
+    "50 EMA": 1305.4662,
+    "200 EMA": 1245.2289,
+    "1M %": 8.387,
+    "3M %": 18.5642,
+    "6M %": 11.3742,
+    "1Y %": 8.5905,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.3132,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 162099412992.0,
-    "Trailing P/E": 77.931,
-    "Forward P/E": 28.7927,
-    "Price / book": 2.0723,
+    "Market cap": 163021586432.0,
+    "Trailing P/E": 78.3744,
+    "Forward P/E": 28.9565,
+    "Price / book": 2.0841,
     "Return on equity (%)": 4.37,
     "Profit margin (%)": 6.909999999999999,
     "Operating margin (%)": 16.42,
@@ -34,24 +34,24 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 4858270000.0
+        "period": "2025-09",
+        "value": 7391900000.0
       },
       {
         "period": "2025-12",
-        "value": 5124470000.0
+        "value": 5145470000.0
       },
       {
         "period": "2026-03",
-        "value": 6357830000.0
+        "value": 6391520000.0
       },
       {
         "period": "2026-06",
-        "value": 6549800000.0
+        "value": 6675450000.0
       },
       {
         "period": "2026-09",
-        "value": 8059350000.0
+        "value": 8211730000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 500340000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.93
+      },
+      {
+        "period": "2025-12",
+        "value": 4.31
+      },
+      {
+        "period": "2026-03",
+        "value": 3.75
+      },
+      {
+        "period": "2026-06",
+        "value": 3.39
+      },
+      {
+        "period": "2026-09",
+        "value": 6.81
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 65.89,
+  "revenueYoYGrowthPct": 11.09,
   "netIncomeYoYGrowthPct": 47.0,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +8.07% based on the dashboard data.",
-    "3-month price return is +20.68% based on the dashboard data.",
-    "6-month price return is +10.13% based on the dashboard data.",
-    "1-year price return is +7.71% based on the dashboard data.",
-    "Latest available quarterly revenue is +65.9% year-on-year.",
+    "1-month price return is +8.39% based on the dashboard data.",
+    "3-month price return is +18.56% based on the dashboard data.",
+    "6-month price return is +11.37% based on the dashboard data.",
+    "1-year price return is +8.59% based on the dashboard data.",
+    "Latest available quarterly revenue is +11.1% year-on-year.",
     "Latest available quarterly net income is +47.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 90.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 88.8, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

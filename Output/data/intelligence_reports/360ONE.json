@@ -2,56 +2,56 @@
   "symbol": "360ONE",
   "companyName": "360 One Wam Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:43+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:22+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "360ONE.NS",
-  "price": 1263.0,
+  "price": 1265.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.4403,
-    "20 EMA": 1229.363,
-    "50 EMA": 1174.3111,
-    "200 EMA": 1115.9123,
-    "1M %": 5.0006,
-    "3M %": 19.8636,
-    "6M %": 11.8931,
-    "1Y %": 13.622,
-    "From 52W High %": -1.7121,
-    "20EMA Slope %": 1.8175,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 53.1486,
+    "20 EMA": 1232.757,
+    "50 EMA": 1177.8676,
+    "200 EMA": 1117.3958,
+    "1M %": 4.4548,
+    "3M %": 18.7333,
+    "6M %": 11.6382,
+    "1Y %": 12.0997,
+    "From 52W High %": -1.5564,
+    "20EMA Slope %": 1.6769,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 548062298112.0,
-    "Trailing P/E": 42.6689,
-    "Forward P/E": 31.1432,
-    "Price / book": 4.964,
+    "Market cap": 548930158592.0,
+    "Trailing P/E": 42.7365,
+    "Forward P/E": 31.146,
+    "Price / book": 4.9719,
     "Return on equity (%)": 12.65,
     "Profit margin (%)": 25.35,
     "Operating margin (%)": 59.38,
     "Debt / equity": 167.375,
-    "Dividend yield (%)": 109.00000000000001
+    "Dividend yield (%)": 107.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 6627800000.0
+        "period": "2025-09",
+        "value": 10980600000.0
       },
       {
         "period": "2025-12",
-        "value": 8071300000.0
+        "value": 11814800000.0
       },
       {
         "period": "2026-03",
-        "value": 8106800000.0
+        "value": 11154700000.0
       },
       {
         "period": "2026-06",
-        "value": 8983200000.0
+        "value": 12260900000.0
       },
       {
         "period": "2026-09",
-        "value": 9441800000.0
+        "value": 11438300000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 3001100000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 7.56
+      },
+      {
+        "period": "2025-12",
+        "value": 7.82
+      },
+      {
+        "period": "2026-03",
+        "value": 6.85
+      },
+      {
+        "period": "2026-06",
+        "value": 7.84
+      },
+      {
+        "period": "2026-09",
+        "value": 7.09
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 42.46,
+  "revenueYoYGrowthPct": 4.17,
   "netIncomeYoYGrowthPct": 5.42,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.4, above the neutral 50 level.",
-    "1-month price return is +5.00% based on the dashboard data.",
-    "3-month price return is +19.86% based on the dashboard data.",
-    "6-month price return is +11.89% based on the dashboard data.",
-    "1-year price return is +13.62% based on the dashboard data.",
-    "Latest available quarterly revenue is +42.5% year-on-year.",
+    "RSI(14) is 53.1, above the neutral 50 level.",
+    "1-month price return is +4.45% based on the dashboard data.",
+    "3-month price return is +18.73% based on the dashboard data.",
+    "6-month price return is +11.64% based on the dashboard data.",
+    "1-year price return is +12.10% based on the dashboard data.",
+    "Latest available quarterly revenue is +4.2% year-on-year.",
     "Latest available quarterly net income is +5.4% year-on-year."
   ],
   "risks": [

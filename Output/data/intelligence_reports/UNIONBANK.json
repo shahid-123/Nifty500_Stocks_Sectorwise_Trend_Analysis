@@ -2,34 +2,34 @@
   "symbol": "UNIONBANK",
   "companyName": "Union Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:35+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:48+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "UNIONBANK.NS",
-  "price": 198.94,
+  "price": 206.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 37.7568,
-    "20 EMA": 205.6941,
-    "50 EMA": 198.3676,
-    "200 EMA": 179.2094,
-    "1M %": -4.3098,
-    "3M %": 11.7076,
-    "6M %": 17.8783,
-    "1Y %": 33.8301,
-    "From 52W High %": -9.0976,
-    "20EMA Slope %": -0.9918,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 43.2532,
+    "20 EMA": 205.7709,
+    "50 EMA": 198.6865,
+    "200 EMA": 179.4809,
+    "1M %": -0.6638,
+    "3M %": 16.9574,
+    "6M %": 20.7114,
+    "1Y %": 37.9156,
+    "From 52W High %": -5.6431,
+    "20EMA Slope %": -1.2078,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1518629552128.0,
-    "Trailing P/E": 6.9028,
-    "Forward P/E": 6.8781,
-    "Price / book": 1.0643,
+    "Market cap": 1576339505152.0,
+    "Trailing P/E": 7.1652,
+    "Forward P/E": 7.1395,
+    "Price / book": 1.1048,
     "Return on equity (%)": 16.29,
     "Profit margin (%)": 41.46,
     "Operating margin (%)": 42.54,
     "Debt / equity": null,
-    "Dividend yield (%)": 256.0
+    "Dividend yield (%)": 250.99999999999997
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 57810000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.8
+      },
+      {
+        "period": "2025-12",
+        "value": 6.65
+      },
+      {
+        "period": "2026-03",
+        "value": 7.21
+      },
+      {
+        "period": "2026-06",
+        "value": 7.39
+      },
+      {
+        "period": "2026-09",
+        "value": 7.57
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -130,15 +151,15 @@
   "netIncomeYoYGrowthPct": 30.56,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +11.71% based on the dashboard data.",
-    "6-month price return is +17.88% based on the dashboard data.",
-    "1-year price return is +33.83% based on the dashboard data.",
+    "3-month price return is +16.96% based on the dashboard data.",
+    "6-month price return is +20.71% based on the dashboard data.",
+    "1-year price return is +37.92% based on the dashboard data.",
     "Latest available quarterly revenue is +12.4% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 37.8, below the neutral 50 level.",
-    "1-month price return is -4.31% based on the dashboard data."
+    "RSI(14) is 43.3, below the neutral 50 level.",
+    "1-month price return is -0.66% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

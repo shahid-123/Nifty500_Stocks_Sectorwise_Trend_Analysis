@@ -2,34 +2,34 @@
   "symbol": "BANKBARODA",
   "companyName": "Bank of Baroda Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:50:58+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:12+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BANKBARODA.NS",
-  "price": 291.15,
+  "price": 303.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.4409,
-    "20 EMA": 284.8219,
-    "50 EMA": 269.3708,
-    "200 EMA": 258.0825,
-    "1M %": 5.9151,
-    "3M %": 25.3336,
-    "6M %": 3.2996,
-    "1Y %": 4.5087,
-    "From 52W High %": -7.3611,
-    "20EMA Slope %": 2.0165,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 65.5763,
+    "20 EMA": 286.5531,
+    "50 EMA": 270.6896,
+    "200 EMA": 258.5295,
+    "1M %": 10.3825,
+    "3M %": 28.9691,
+    "6M %": 7.0671,
+    "1Y %": 8.5735,
+    "From 52W High %": -3.5906,
+    "20EMA Slope %": 1.8873,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1505642151936.0,
-    "Trailing P/E": 7.6157,
-    "Forward P/E": 6.5688,
-    "Price / book": 0.8613,
+    "Market cap": 1566922768384.0,
+    "Trailing P/E": 7.9257,
+    "Forward P/E": 6.8361,
+    "Price / book": 0.8964,
     "Return on equity (%)": 11.88,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 43.46,
     "Debt / equity": null,
-    "Dividend yield (%)": 296.0
+    "Dividend yield (%)": 292.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 67372800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 9.93
+      },
+      {
+        "period": "2025-12",
+        "value": 10.53
+      },
+      {
+        "period": "2026-03",
+        "value": 11.22
+      },
+      {
+        "period": "2026-06",
+        "value": 3.45
+      },
+      {
+        "period": "2026-09",
+        "value": 13.03
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -130,11 +151,11 @@
   "netIncomeYoYGrowthPct": 94.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.4, above the neutral 50 level.",
-    "1-month price return is +5.92% based on the dashboard data.",
-    "3-month price return is +25.33% based on the dashboard data.",
-    "6-month price return is +3.30% based on the dashboard data.",
-    "1-year price return is +4.51% based on the dashboard data.",
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +10.38% based on the dashboard data.",
+    "3-month price return is +28.97% based on the dashboard data.",
+    "6-month price return is +7.07% based on the dashboard data.",
+    "1-year price return is +8.57% based on the dashboard data.",
     "Latest available quarterly revenue is +27.8% year-on-year.",
     "Latest available quarterly net income is +94.2% year-on-year."
   ],

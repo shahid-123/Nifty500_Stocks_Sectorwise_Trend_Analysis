@@ -2,29 +2,29 @@
   "symbol": "ETERNAL",
   "companyName": "Eternal Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:13+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:53+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ETERNAL.NS",
-  "price": 412.35,
+  "price": 410.25,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 79.5686,
-    "20 EMA": 387.6455,
-    "50 EMA": 364.5953,
-    "200 EMA": 316.9457,
-    "1M %": 9.9453,
-    "3M %": 27.92,
-    "6M %": 59.5782,
-    "1Y %": 44.964,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.6125,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 71.3109,
+    "20 EMA": 389.7983,
+    "50 EMA": 366.3857,
+    "200 EMA": 317.8741,
+    "1M %": 12.0902,
+    "3M %": 25.5163,
+    "6M %": 58.6734,
+    "1Y %": 44.0737,
+    "From 52W High %": -0.5093,
+    "20EMA Slope %": 3.2973,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 3798887563264.0,
-    "Trailing P/E": 778.0189,
-    "Forward P/E": 132.6912,
-    "Price / book": 11.772,
+    "Market cap": 3779540811776.0,
+    "Trailing P/E": 774.0566,
+    "Forward P/E": 131.8034,
+    "Price / book": 11.7121,
     "Return on equity (%)": 1.59,
     "Profit margin (%)": 0.63,
     "Operating margin (%)": 0.16,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 71670000000.0
+        "period": "2025-09",
+        "value": 135900000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 1250000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.07
+      },
+      {
+        "period": "2025-12",
+        "value": 0.11
+      },
+      {
+        "period": "2026-03",
+        "value": 0.19
+      },
+      {
+        "period": "2026-06",
+        "value": 0.1
+      },
+      {
+        "period": "2026-09",
+        "value": 0.13
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 236.79,
+  "revenueYoYGrowthPct": 77.62,
   "netIncomeYoYGrowthPct": 400.0,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.95% based on the dashboard data.",
-    "3-month price return is +27.92% based on the dashboard data.",
-    "6-month price return is +59.58% based on the dashboard data.",
-    "1-year price return is +44.96% based on the dashboard data.",
-    "Latest available quarterly revenue is +236.8% year-on-year.",
+    "1-month price return is +12.09% based on the dashboard data.",
+    "3-month price return is +25.52% based on the dashboard data.",
+    "6-month price return is +58.67% based on the dashboard data.",
+    "1-year price return is +44.07% based on the dashboard data.",
+    "Latest available quarterly revenue is +77.6% year-on-year.",
     "Latest available quarterly net income is +400.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 79.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 71.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

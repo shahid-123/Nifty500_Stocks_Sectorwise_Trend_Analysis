@@ -2,29 +2,29 @@
   "symbol": "GLAND",
   "companyName": "Gland Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:48:59+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:42+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GLAND.NS",
-  "price": 3353.1001,
+  "price": 3349.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.2998,
-    "20 EMA": 3355.3469,
-    "50 EMA": 3227.9145,
-    "200 EMA": 2675.8614,
-    "1M %": 3.2231,
-    "3M %": 15.314,
-    "6M %": 53.7328,
-    "1Y %": 104.4066,
-    "From 52W High %": -4.3829,
-    "20EMA Slope %": -0.2854,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 38.7939,
+    "20 EMA": 3354.7901,
+    "50 EMA": 3232.6826,
+    "200 EMA": 2682.5643,
+    "1M %": 3.6836,
+    "3M %": 13.0862,
+    "6M %": 53.247,
+    "1Y %": 102.5329,
+    "From 52W High %": -4.4856,
+    "20EMA Slope %": -0.1763,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 553310420992.0,
-    "Trailing P/E": 44.7378,
-    "Forward P/E": 34.0341,
-    "Price / book": 5.1781,
+    "Market cap": 552716402688.0,
+    "Trailing P/E": 45.0262,
+    "Forward P/E": 33.9975,
+    "Price / book": 5.1725,
     "Return on equity (%)": 12.21,
     "Profit margin (%)": 17.47,
     "Operating margin (%)": 20.69,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 15056220000.0
+        "period": "2025-09",
+        "value": 14868750000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 2907560000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 11.15
+      },
+      {
+        "period": "2025-12",
+        "value": 15.87
+      },
+      {
+        "period": "2026-03",
+        "value": 22.23
+      },
+      {
+        "period": "2026-06",
+        "value": 19.22
+      },
+      {
+        "period": "2026-09",
+        "value": 17.62
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,19 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 21.78,
+  "revenueYoYGrowthPct": 23.32,
   "netIncomeYoYGrowthPct": 34.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.22% based on the dashboard data.",
-    "3-month price return is +15.31% based on the dashboard data.",
-    "6-month price return is +53.73% based on the dashboard data.",
-    "1-year price return is +104.41% based on the dashboard data.",
-    "Latest available quarterly revenue is +21.8% year-on-year.",
+    "1-month price return is +3.68% based on the dashboard data.",
+    "3-month price return is +13.09% based on the dashboard data.",
+    "6-month price return is +53.25% based on the dashboard data.",
+    "1-year price return is +102.53% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.3% year-on-year.",
     "Latest available quarterly net income is +34.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.3, below the neutral 50 level."
+    "RSI(14) is 38.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

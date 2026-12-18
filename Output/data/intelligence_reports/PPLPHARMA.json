@@ -2,29 +2,29 @@
   "symbol": "PPLPHARMA",
   "companyName": "Piramal Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:03+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:39+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PPLPHARMA.NS",
-  "price": 266.0,
+  "price": 273.77,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 77.0982,
-    "20 EMA": 253.3799,
-    "50 EMA": 237.4472,
-    "200 EMA": 205.3053,
-    "1M %": 10.511,
-    "3M %": 29.9399,
-    "6M %": 62.8405,
-    "1Y %": 58.4276,
-    "From 52W High %": -2.4784,
-    "20EMA Slope %": 3.5738,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 76.6793,
+    "20 EMA": 255.3218,
+    "50 EMA": 238.8716,
+    "200 EMA": 205.9866,
+    "1M %": 14.5721,
+    "3M %": 31.519,
+    "6M %": 70.8926,
+    "1Y %": 64.4067,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 3.7543,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 352738476032.0,
+    "Market cap": 363042144256.0,
     "Trailing P/E": null,
-    "Forward P/E": 64.7309,
-    "Price / book": 4.5574,
+    "Forward P/E": 66.6217,
+    "Price / book": 4.6905,
     "Return on equity (%)": -2.58,
     "Profit margin (%)": -2.1399999999999997,
     "Operating margin (%)": 3.25,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 19337100000.0
+        "period": "2025-09",
+        "value": 20437200000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 55800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -0.75
+      },
+      {
+        "period": "2025-12",
+        "value": -1.03
+      },
+      {
+        "period": "2026-03",
+        "value": -0.07
+      },
+      {
+        "period": "2026-06",
+        "value": -0.52
+      },
+      {
+        "period": "2026-09",
+        "value": 0.04
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 35.34,
+  "revenueYoYGrowthPct": 28.05,
   "netIncomeYoYGrowthPct": -93.17,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +10.51% based on the dashboard data.",
-    "3-month price return is +29.94% based on the dashboard data.",
-    "6-month price return is +62.84% based on the dashboard data.",
-    "1-year price return is +58.43% based on the dashboard data.",
-    "Latest available quarterly revenue is +35.3% year-on-year."
+    "1-month price return is +14.57% based on the dashboard data.",
+    "3-month price return is +31.52% based on the dashboard data.",
+    "6-month price return is +70.89% based on the dashboard data.",
+    "1-year price return is +64.41% based on the dashboard data.",
+    "Latest available quarterly revenue is +28.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 77.1, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 76.7, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -93.2% year-on-year."
   ],
   "dataNotes": [

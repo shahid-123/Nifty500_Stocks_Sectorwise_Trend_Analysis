@@ -2,40 +2,40 @@
   "symbol": "PERSISTENT",
   "companyName": "Persistent Systems Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:50:54+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:05+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PERSISTENT.NS",
-  "price": 6195.0,
+  "price": 6429.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.5652,
-    "20 EMA": 6246.719,
-    "50 EMA": 6045.7181,
-    "200 EMA": 5622.5564,
-    "1M %": 4.8046,
-    "3M %": 13.192,
-    "6M %": 23.2213,
-    "1Y %": -0.6953,
-    "From 52W High %": -4.9468,
-    "20EMA Slope %": 0.7399,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 49.505,
+    "20 EMA": 6264.0791,
+    "50 EMA": 6060.7488,
+    "200 EMA": 5630.5807,
+    "1M %": 9.7661,
+    "3M %": 18.7038,
+    "6M %": 30.5805,
+    "1Y %": 2.4685,
+    "From 52W High %": -1.3564,
+    "20EMA Slope %": 0.772,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1019652407296.0,
-    "Trailing P/E": 54.19,
-    "Forward P/E": 35.2493,
-    "Price / book": 11.3775,
+    "Market cap": 1058167128064.0,
+    "Trailing P/E": 56.2369,
+    "Forward P/E": 36.5808,
+    "Price / book": 11.8072,
     "Return on equity (%)": 22.919999999999998,
     "Profit margin (%)": 10.73,
     "Operating margin (%)": 14.829999999999998,
     "Debt / equity": 6.696,
-    "Dividend yield (%)": 56.99999999999999
+    "Dividend yield (%)": 57.99999999999999
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 33335870000.0
+        "period": "2025-09",
+        "value": 35807200000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3515140000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 30.15
+      },
+      {
+        "period": "2025-12",
+        "value": 27.94
+      },
+      {
+        "period": "2026-03",
+        "value": 33.55
+      },
+      {
+        "period": "2026-06",
+        "value": 30.51
+      },
+      {
+        "period": "2026-09",
+        "value": 22.22
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,18 +152,18 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 39.91,
+  "revenueYoYGrowthPct": 30.25,
   "netIncomeYoYGrowthPct": -17.28,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.80% based on the dashboard data.",
-    "3-month price return is +13.19% based on the dashboard data.",
-    "6-month price return is +23.22% based on the dashboard data.",
-    "Latest available quarterly revenue is +39.9% year-on-year."
+    "1-month price return is +9.77% based on the dashboard data.",
+    "3-month price return is +18.70% based on the dashboard data.",
+    "6-month price return is +30.58% based on the dashboard data.",
+    "1-year price return is +2.47% based on the dashboard data.",
+    "Latest available quarterly revenue is +30.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.6, below the neutral 50 level.",
-    "1-year price return is -0.70% based on the dashboard data.",
+    "RSI(14) is 49.5, below the neutral 50 level.",
     "Latest available quarterly net income is -17.3% year-on-year."
   ],
   "dataNotes": [

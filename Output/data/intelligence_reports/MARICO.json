@@ -2,29 +2,29 @@
   "symbol": "MARICO",
   "companyName": "Marico Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:50:19+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:44+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MARICO.NS",
-  "price": 957.35,
+  "price": 972.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.4222,
-    "20 EMA": 931.0939,
-    "50 EMA": 893.117,
-    "200 EMA": 829.5145,
-    "1M %": 3.6093,
-    "3M %": 17.1787,
-    "6M %": 19.4693,
-    "1Y %": 30.2889,
+    "RSI 14": 65.9762,
+    "20 EMA": 934.9897,
+    "50 EMA": 896.2104,
+    "200 EMA": 830.9322,
+    "1M %": 7.2788,
+    "3M %": 20.9106,
+    "6M %": 18.9698,
+    "1Y %": 31.5166,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 1.4404,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 1.497,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1242724171776.0,
-    "Trailing P/E": 61.4474,
-    "Forward P/E": 48.4048,
-    "Price / book": 26.2266,
+    "Market cap": 1261741277184.0,
+    "Trailing P/E": 62.3877,
+    "Forward P/E": 49.1455,
+    "Price / book": 26.6279,
     "Return on equity (%)": 44.85,
     "Profit margin (%)": 13.639999999999999,
     "Operating margin (%)": 16.33,
@@ -98,7 +98,28 @@
         "value": 5500000000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 3.24
+      },
+      {
+        "period": "2025-12",
+        "value": 3.44
+      },
+      {
+        "period": "2026-03",
+        "value": 3.03
+      },
+      {
+        "period": "2026-06",
+        "value": 4.85
+      },
+      {
+        "period": "2026-09",
+        "value": 4.24
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 30.95,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.4, above the neutral 50 level.",
-    "1-month price return is +3.61% based on the dashboard data.",
-    "3-month price return is +17.18% based on the dashboard data.",
-    "6-month price return is +19.47% based on the dashboard data.",
-    "1-year price return is +30.29% based on the dashboard data.",
+    "RSI(14) is 66.0, above the neutral 50 level.",
+    "1-month price return is +7.28% based on the dashboard data.",
+    "3-month price return is +20.91% based on the dashboard data.",
+    "6-month price return is +18.97% based on the dashboard data.",
+    "1-year price return is +31.52% based on the dashboard data.",
     "Latest available quarterly revenue is +13.0% year-on-year.",
     "Latest available quarterly net income is +30.9% year-on-year."
   ],

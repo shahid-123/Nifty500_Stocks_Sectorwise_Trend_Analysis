@@ -2,40 +2,40 @@
   "symbol": "HDFCAMC",
   "companyName": "HDFC Asset Management Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:51:31+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:12+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "HDFCAMC.NS",
-  "price": 2701.0,
+  "price": 2700.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.4694,
-    "20 EMA": 2657.601,
-    "50 EMA": 2583.378,
-    "200 EMA": 2540.0409,
-    "1M %": 0.0741,
-    "3M %": 13.1214,
-    "6M %": -0.3725,
-    "1Y %": 8.6131,
-    "From 52W High %": -3.6151,
-    "20EMA Slope %": 1.2768,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 65.0209,
+    "20 EMA": 2661.639,
+    "50 EMA": 2587.9514,
+    "200 EMA": 2541.6326,
+    "1M %": 1.9214,
+    "3M %": 11.3402,
+    "6M %": -1.0336,
+    "1Y %": 1.3278,
+    "From 52W High %": -3.6508,
+    "20EMA Slope %": 1.2161,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1159419396096.0,
-    "Trailing P/E": 39.0092,
-    "Forward P/E": 31.3149,
-    "Price / book": 13.4402,
+    "Market cap": 1158990135296.0,
+    "Trailing P/E": 38.9948,
+    "Forward P/E": 31.3034,
+    "Price / book": 13.4352,
     "Return on equity (%)": 36.41,
     "Profit margin (%)": 60.760000000000005,
     "Operating margin (%)": 80.14,
     "Debt / equity": null,
-    "Dividend yield (%)": 200.99999999999997
+    "Dividend yield (%)": 200.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 9681500000.0
+        "period": "2025-09",
+        "value": 10274000000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 7487300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 33.42
+      },
+      {
+        "period": "2025-12",
+        "value": 17.89
+      },
+      {
+        "period": "2026-03",
+        "value": 14.48
+      },
+      {
+        "period": "2026-06",
+        "value": 19.46
+      },
+      {
+        "period": "2026-09",
+        "value": 17.4
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -118,19 +139,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 20.87,
+  "revenueYoYGrowthPct": 13.9,
   "netIncomeYoYGrowthPct": 0.16,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.07% based on the dashboard data.",
-    "3-month price return is +13.12% based on the dashboard data.",
-    "1-year price return is +8.61% based on the dashboard data.",
-    "Latest available quarterly revenue is +20.9% year-on-year.",
+    "RSI(14) is 65.0, above the neutral 50 level.",
+    "1-month price return is +1.92% based on the dashboard data.",
+    "3-month price return is +11.34% based on the dashboard data.",
+    "1-year price return is +1.33% based on the dashboard data.",
+    "Latest available quarterly revenue is +13.9% year-on-year.",
     "Latest available quarterly net income is +0.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.5, below the neutral 50 level.",
-    "6-month price return is -0.37% based on the dashboard data."
+    "6-month price return is -1.03% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

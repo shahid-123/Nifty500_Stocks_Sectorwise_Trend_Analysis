@@ -2,29 +2,29 @@
   "symbol": "LGEINDIA",
   "companyName": "LG Electronics India Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-17T16:51:00+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:31+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "LGEINDIA.NS",
-  "price": 1778.0,
+  "price": 1785.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.6114,
-    "20 EMA": 1754.4387,
-    "50 EMA": 1730.1874,
-    "200 EMA": 1650.4695,
-    "1M %": 3.294,
-    "3M %": 7.5685,
-    "6M %": 12.6172,
-    "1Y %": 14.6505,
-    "From 52W High %": -2.2217,
-    "20EMA Slope %": 0.5863,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 55.7904,
+    "20 EMA": 1757.416,
+    "50 EMA": 1732.3643,
+    "200 EMA": 1651.8151,
+    "1M %": 6.3107,
+    "3M %": 5.2331,
+    "6M %": 11.0786,
+    "1Y %": 17.3028,
+    "From 52W High %": -1.7983,
+    "20EMA Slope %": 0.685,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1206857367552.0,
-    "Trailing P/E": 63.682,
-    "Forward P/E": 44.5266,
-    "Price / book": 13.6988,
+    "Market cap": 1212083863552.0,
+    "Trailing P/E": 63.9577,
+    "Forward P/E": 44.7194,
+    "Price / book": 13.7582,
     "Return on equity (%)": 24.55,
     "Profit margin (%)": 7.19,
     "Operating margin (%)": 9.24,
@@ -98,7 +98,28 @@
         "value": 4893480000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.7373
+      },
+      {
+        "period": "2025-12",
+        "value": 1.32
+      },
+      {
+        "period": "2026-03",
+        "value": 10.21
+      },
+      {
+        "period": "2026-06",
+        "value": 9.62
+      },
+      {
+        "period": "2026-09",
+        "value": 7.2106
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-09",
@@ -158,11 +179,11 @@
   "netIncomeYoYGrowthPct": 25.66,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.6, above the neutral 50 level.",
-    "1-month price return is +3.29% based on the dashboard data.",
-    "3-month price return is +7.57% based on the dashboard data.",
-    "6-month price return is +12.62% based on the dashboard data.",
-    "1-year price return is +14.65% based on the dashboard data.",
+    "RSI(14) is 55.8, above the neutral 50 level.",
+    "1-month price return is +6.31% based on the dashboard data.",
+    "3-month price return is +5.23% based on the dashboard data.",
+    "6-month price return is +11.08% based on the dashboard data.",
+    "1-year price return is +17.30% based on the dashboard data.",
     "Latest available quarterly revenue is +19.5% year-on-year.",
     "Latest available quarterly net income is +25.7% year-on-year."
   ],

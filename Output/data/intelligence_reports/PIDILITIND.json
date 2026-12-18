@@ -2,40 +2,40 @@
   "symbol": "PIDILITIND",
   "companyName": "Pidilite Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:33+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:09+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PIDILITIND.NS",
-  "price": 1600.7,
+  "price": 1602.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.1573,
-    "20 EMA": 1592.475,
-    "50 EMA": 1567.9636,
-    "200 EMA": 1532.4323,
-    "1M %": 4.3073,
-    "3M %": 3.1711,
-    "6M %": 2.156,
-    "1Y %": 11.1343,
-    "From 52W High %": -5.9242,
-    "20EMA Slope %": 1.4538,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 56.242,
+    "20 EMA": 1593.4108,
+    "50 EMA": 1569.3102,
+    "200 EMA": 1533.1275,
+    "1M %": 4.7118,
+    "3M %": 1.921,
+    "6M %": 2.0706,
+    "1Y %": 11.1765,
+    "From 52W High %": -5.8301,
+    "20EMA Slope %": 1.0942,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1630405787648.0,
-    "Trailing P/E": 60.4951,
-    "Forward P/E": 50.5825,
-    "Price / book": 14.5255,
+    "Market cap": 1632035536896.0,
+    "Trailing P/E": 60.5556,
+    "Forward P/E": 50.633,
+    "Price / book": 14.5401,
     "Return on equity (%)": 25.66,
     "Profit margin (%)": 16.63,
     "Operating margin (%)": 21.21,
     "Debt / equity": 3.069,
-    "Dividend yield (%)": 71.0
+    "Dividend yield (%)": 72.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 37531000000.0
+        "period": "2025-09",
+        "value": 35544400000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 6145300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.68
+      },
+      {
+        "period": "2025-12",
+        "value": 6.07
+      },
+      {
+        "period": "2026-03",
+        "value": 5.68
+      },
+      {
+        "period": "2026-06",
+        "value": 8.55
+      },
+      {
+        "period": "2026-09",
+        "value": 6.03
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 14.51,
+  "revenueYoYGrowthPct": 20.91,
   "netIncomeYoYGrowthPct": -8.61,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.2, above the neutral 50 level.",
-    "1-month price return is +4.31% based on the dashboard data.",
-    "3-month price return is +3.17% based on the dashboard data.",
-    "6-month price return is +2.16% based on the dashboard data.",
-    "1-year price return is +11.13% based on the dashboard data.",
-    "Latest available quarterly revenue is +14.5% year-on-year."
+    "RSI(14) is 56.2, above the neutral 50 level.",
+    "1-month price return is +4.71% based on the dashboard data.",
+    "3-month price return is +1.92% based on the dashboard data.",
+    "6-month price return is +2.07% based on the dashboard data.",
+    "1-year price return is +11.18% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.9% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -8.6% year-on-year."

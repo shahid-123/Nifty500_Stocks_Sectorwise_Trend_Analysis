@@ -2,29 +2,29 @@
   "symbol": "PHOENIXLTD",
   "companyName": "The Phoenix Mills Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-17T16:49:59+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:10+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "PHOENIXLTD.NS",
-  "price": 2306.0,
+  "price": 2201.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.1604,
-    "20 EMA": 2254.6382,
-    "50 EMA": 2154.3124,
-    "200 EMA": 1948.2808,
-    "1M %": 3.4545,
-    "3M %": 23.1706,
-    "6M %": 23.5383,
-    "1Y %": 29.6129,
-    "From 52W High %": -1.098,
-    "20EMA Slope %": 1.4438,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 36.1548,
+    "20 EMA": 2249.5679,
+    "50 EMA": 2156.159,
+    "200 EMA": 1950.7993,
+    "1M %": -0.1452,
+    "3M %": 17.2267,
+    "6M %": 18.9144,
+    "1Y %": 22.5982,
+    "From 52W High %": -5.5842,
+    "20EMA Slope %": 0.899,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 824860540928.0,
-    "Trailing P/E": 63.1781,
-    "Forward P/E": 45.3828,
-    "Price / book": 9.0608,
+    "Market cap": 787444924416.0,
+    "Trailing P/E": 60.3123,
+    "Forward P/E": 43.3242,
+    "Price / book": 8.6498,
     "Return on equity (%)": 12.94,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 52.61,
@@ -34,8 +34,8 @@
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 9529853000.0
+        "period": "2025-09",
+        "value": 11154272000.0
       },
       {
         "period": "2025-12",
@@ -98,7 +98,28 @@
         "value": 3257120000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 8.5
+      },
+      {
+        "period": "2025-12",
+        "value": 7.71
+      },
+      {
+        "period": "2026-03",
+        "value": 11.39
+      },
+      {
+        "period": "2026-06",
+        "value": 8.3
+      },
+      {
+        "period": "2026-09",
+        "value": 9.1
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 20.97,
+  "revenueYoYGrowthPct": 3.35,
   "netIncomeYoYGrowthPct": 35.33,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.2, above the neutral 50 level.",
-    "1-month price return is +3.45% based on the dashboard data.",
-    "3-month price return is +23.17% based on the dashboard data.",
-    "6-month price return is +23.54% based on the dashboard data.",
-    "1-year price return is +29.61% based on the dashboard data.",
-    "Latest available quarterly revenue is +21.0% year-on-year.",
+    "3-month price return is +17.23% based on the dashboard data.",
+    "6-month price return is +18.91% based on the dashboard data.",
+    "1-year price return is +22.60% based on the dashboard data.",
+    "Latest available quarterly revenue is +3.4% year-on-year.",
     "Latest available quarterly net income is +35.3% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 36.2, below the neutral 50 level.",
+    "1-month price return is -0.15% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

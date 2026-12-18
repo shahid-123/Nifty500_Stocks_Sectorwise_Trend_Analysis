@@ -2,56 +2,56 @@
   "symbol": "AUROPHARMA",
   "companyName": "Aurobindo Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-17T16:49:25+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:13+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "AUROPHARMA.NS",
-  "price": 1916.1,
+  "price": 1929.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.7565,
-    "20 EMA": 1862.9755,
-    "50 EMA": 1791.3819,
-    "200 EMA": 1584.4645,
-    "1M %": 6.8001,
-    "3M %": 13.8081,
-    "6M %": 35.2191,
-    "1Y %": 61.2202,
-    "From 52W High %": -0.0522,
-    "20EMA Slope %": 1.4341,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 61.2264,
+    "20 EMA": 1869.3017,
+    "50 EMA": 1796.7944,
+    "200 EMA": 1587.8967,
+    "1M %": 7.4097,
+    "3M %": 11.6901,
+    "6M %": 34.1489,
+    "1Y %": 60.1511,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.439,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1102481588224.0,
-    "Trailing P/E": 27.5025,
-    "Forward P/E": 20.0555,
-    "Price / book": 2.7983,
+    "Market cap": 1110134226944.0,
+    "Trailing P/E": 27.6934,
+    "Forward P/E": 20.1948,
+    "Price / book": 2.8178,
     "Return on equity (%)": 10.71,
     "Profit margin (%)": 10.81,
     "Operating margin (%)": 15.509999999999998,
     "Debt / equity": 21.904,
-    "Dividend yield (%)": 74.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 77917700000.0
+        "period": "2025-09",
+        "value": 82857000000.0
       },
       {
         "period": "2025-12",
-        "value": 86045100000.0
+        "value": 86459000000.0
       },
       {
         "period": "2026-03",
-        "value": 87515000000.0
+        "value": 88533400000.0
       },
       {
         "period": "2026-06",
-        "value": 91058200000.0
+        "value": 91503500000.0
       },
       {
         "period": "2026-09",
-        "value": 102272800000.0
+        "value": 102632900000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 11260800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 14.61
+      },
+      {
+        "period": "2025-12",
+        "value": 15.67
+      },
+      {
+        "period": "2026-03",
+        "value": 15.86
+      },
+      {
+        "period": "2026-06",
+        "value": 17.86
+      },
+      {
+        "period": "2026-09",
+        "value": 19.57
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 31.26,
+  "revenueYoYGrowthPct": 23.87,
   "netIncomeYoYGrowthPct": 36.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.8, above the neutral 50 level.",
-    "1-month price return is +6.80% based on the dashboard data.",
-    "3-month price return is +13.81% based on the dashboard data.",
-    "6-month price return is +35.22% based on the dashboard data.",
-    "1-year price return is +61.22% based on the dashboard data.",
-    "Latest available quarterly revenue is +31.3% year-on-year.",
+    "RSI(14) is 61.2, above the neutral 50 level.",
+    "1-month price return is +7.41% based on the dashboard data.",
+    "3-month price return is +11.69% based on the dashboard data.",
+    "6-month price return is +34.15% based on the dashboard data.",
+    "1-year price return is +60.15% based on the dashboard data.",
+    "Latest available quarterly revenue is +23.9% year-on-year.",
     "Latest available quarterly net income is +36.5% year-on-year."
   ],
   "risks": [

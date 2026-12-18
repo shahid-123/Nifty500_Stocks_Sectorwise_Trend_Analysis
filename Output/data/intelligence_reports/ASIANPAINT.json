@@ -2,56 +2,56 @@
   "symbol": "ASIANPAINT",
   "companyName": "Asian Paints Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-17T16:51:54+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:30:28+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ASIANPAINT.NS",
-  "price": 2559.3999,
+  "price": 2536.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 54.2948,
-    "20 EMA": 2570.383,
-    "50 EMA": 2528.2164,
-    "200 EMA": 2525.0084,
-    "1M %": -2.4991,
-    "3M %": 4.5416,
-    "6M %": -5.4891,
-    "1Y %": -7.1074,
-    "From 52W High %": -10.6577,
-    "20EMA Slope %": 0.6661,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 48.5367,
+    "20 EMA": 2567.1751,
+    "50 EMA": 2528.5491,
+    "200 EMA": 2525.1247,
+    "1M %": -1.6897,
+    "3M %": 3.7285,
+    "6M %": -6.9053,
+    "1Y %": -7.0639,
+    "From 52W High %": -11.4501,
+    "20EMA Slope %": 0.304,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2453094268928.0,
-    "Trailing P/E": 50.7214,
-    "Forward P/E": 42.3323,
-    "Price / book": 11.2855,
+    "Market cap": 2431337103360.0,
+    "Trailing P/E": 50.2715,
+    "Forward P/E": 41.9568,
+    "Price / book": 11.1854,
     "Return on equity (%)": 23.02,
     "Profit margin (%)": 12.53,
     "Operating margin (%)": 15.709999999999999,
     "Debt / equity": 20.508,
-    "Dividend yield (%)": 111.00000000000001
+    "Dividend yield (%)": 112.00000000000001
   },
   "quarterly": {
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 85137000000.0
+        "value": 85312700000.0
       },
       {
         "period": "2025-12",
-        "value": 88497200000.0
+        "value": 88670200000.0
       },
       {
         "period": "2026-03",
-        "value": 92284600000.0
+        "value": 92467000000.0
       },
       {
         "period": "2026-06",
-        "value": 105214400000.0
+        "value": 105419400000.0
       },
       {
         "period": "2026-09",
-        "value": 99538900000.0
+        "value": 99765100000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 10676300000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 10.36
+      },
+      {
+        "period": "2025-12",
+        "value": 11.05
+      },
+      {
+        "period": "2026-03",
+        "value": 12.22
+      },
+      {
+        "period": "2026-06",
+        "value": 16.05
+      },
+      {
+        "period": "2026-09",
+        "value": 11.14
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -139,19 +160,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 16.92,
+  "revenueYoYGrowthPct": 16.94,
   "netIncomeYoYGrowthPct": 7.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 54.3, above the neutral 50 level.",
-    "3-month price return is +4.54% based on the dashboard data.",
+    "3-month price return is +3.73% based on the dashboard data.",
     "Latest available quarterly revenue is +16.9% year-on-year.",
     "Latest available quarterly net income is +7.5% year-on-year."
   ],
   "risks": [
-    "1-month price return is -2.50% based on the dashboard data.",
-    "6-month price return is -5.49% based on the dashboard data.",
-    "1-year price return is -7.11% based on the dashboard data."
+    "RSI(14) is 48.5, below the neutral 50 level.",
+    "1-month price return is -1.69% based on the dashboard data.",
+    "6-month price return is -6.91% based on the dashboard data.",
+    "1-year price return is -7.06% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

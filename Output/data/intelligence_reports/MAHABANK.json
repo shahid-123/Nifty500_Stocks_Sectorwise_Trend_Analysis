@@ -2,34 +2,34 @@
   "symbol": "MAHABANK",
   "companyName": "Bank of Maharashtra",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:49:50+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:33+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MAHABANK.NS",
-  "price": 93.56,
+  "price": 94.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.6502,
-    "20 EMA": 98.3739,
-    "50 EMA": 92.8009,
-    "200 EMA": 81.3858,
-    "1M %": -2.5315,
-    "3M %": 15.7921,
-    "6M %": 3.7941,
-    "1Y %": 69.9521,
-    "From 52W High %": -12.6913,
-    "20EMA Slope %": 1.1068,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 41.7397,
+    "20 EMA": 97.9574,
+    "50 EMA": 92.8479,
+    "200 EMA": 81.5113,
+    "1M %": -2.0833,
+    "3M %": 12.5209,
+    "6M %": 5.0279,
+    "1Y %": 71.8416,
+    "From 52W High %": -12.2807,
+    "20EMA Slope %": -0.284,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 719621849088.0,
-    "Trailing P/E": 8.9962,
-    "Forward P/E": 6.9304,
-    "Price / book": 1.9251,
+    "Market cap": 723006128128.0,
+    "Trailing P/E": 9.0385,
+    "Forward P/E": 6.963,
+    "Price / book": 1.9342,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 52.65,
     "Operating margin (%)": 55.85,
     "Debt / equity": null,
-    "Dividend yield (%)": 231.99999999999997
+    "Dividend yield (%)": 235.0
   },
   "quarterly": {
     "Revenue": [
@@ -77,7 +77,28 @@
         "value": 21364800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.1698
+      },
+      {
+        "period": "2025-12",
+        "value": 2.3291
+      },
+      {
+        "period": "2026-03",
+        "value": 2.66
+      },
+      {
+        "period": "2026-06",
+        "value": 2.63
+      },
+      {
+        "period": "2026-09",
+        "value": 2.7771
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -122,15 +143,15 @@
   "netIncomeYoYGrowthPct": 42.02,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +15.79% based on the dashboard data.",
-    "6-month price return is +3.79% based on the dashboard data.",
-    "1-year price return is +69.95% based on the dashboard data.",
+    "3-month price return is +12.52% based on the dashboard data.",
+    "6-month price return is +5.03% based on the dashboard data.",
+    "1-year price return is +71.84% based on the dashboard data.",
     "Latest available quarterly revenue is +23.5% year-on-year.",
     "Latest available quarterly net income is +42.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.7, below the neutral 50 level.",
-    "1-month price return is -2.53% based on the dashboard data."
+    "RSI(14) is 41.7, below the neutral 50 level.",
+    "1-month price return is -2.08% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

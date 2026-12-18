@@ -2,29 +2,29 @@
   "symbol": "GROWW",
   "companyName": "Billionbrains Garage Ventures Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:49:30+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:58+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "GROWW.NS",
-  "price": 236.02,
+  "price": 246.12,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.8454,
-    "20 EMA": 229.6884,
-    "50 EMA": 217.9221,
-    "200 EMA": 195.4179,
-    "1M %": 3.7314,
-    "3M %": 25.9176,
-    "6M %": 18.6209,
-    "1Y %": 65.1413,
-    "From 52W High %": -2.1029,
-    "20EMA Slope %": 1.5915,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 75.5902,
+    "20 EMA": 231.2534,
+    "50 EMA": 219.0279,
+    "200 EMA": 195.9224,
+    "1M %": 10.1109,
+    "3M %": 28.3479,
+    "6M %": 22.7286,
+    "1Y %": 70.7862,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.8538,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1461336014848.0,
-    "Trailing P/E": 55.1449,
-    "Forward P/E": 38.0569,
-    "Price / book": 12.6539,
+    "Market cap": 1523870859264.0,
+    "Trailing P/E": 57.5047,
+    "Forward P/E": 39.6855,
+    "Price / book": 13.1954,
     "Return on equity (%)": 28.33,
     "Profit margin (%)": 46.0,
     "Operating margin (%)": 62.470000000000006,
@@ -98,7 +98,28 @@
         "value": 7256500000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.7635
+      },
+      {
+        "period": "2025-12",
+        "value": 0.87
+      },
+      {
+        "period": "2026-03",
+        "value": 1.09
+      },
+      {
+        "period": "2026-06",
+        "value": 1.17
+      },
+      {
+        "period": "2026-09",
+        "value": 1.15
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-09",
@@ -158,16 +179,15 @@
   "netIncomeYoYGrowthPct": 53.95,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.8, above the neutral 50 level.",
-    "1-month price return is +3.73% based on the dashboard data.",
-    "3-month price return is +25.92% based on the dashboard data.",
-    "6-month price return is +18.62% based on the dashboard data.",
-    "1-year price return is +65.14% based on the dashboard data.",
+    "1-month price return is +10.11% based on the dashboard data.",
+    "3-month price return is +28.35% based on the dashboard data.",
+    "6-month price return is +22.73% based on the dashboard data.",
+    "1-year price return is +70.79% based on the dashboard data.",
     "Latest available quarterly revenue is +47.4% year-on-year.",
     "Latest available quarterly net income is +54.0% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 75.6, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

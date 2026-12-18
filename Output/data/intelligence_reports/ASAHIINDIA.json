@@ -2,56 +2,56 @@
   "symbol": "ASAHIINDIA",
   "companyName": "Asahi India Glass Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:10+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:28:47+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "ASAHIINDIA.NS",
-  "price": 1170.2,
+  "price": 1167.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.2455,
-    "20 EMA": 1177.8072,
-    "50 EMA": 1101.6599,
-    "200 EMA": 971.682,
-    "1M %": 0.3172,
-    "3M %": 23.0882,
-    "6M %": 32.6623,
-    "1Y %": 18.0037,
-    "From 52W High %": -5.6062,
-    "20EMA Slope %": 1.5886,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 47.0612,
+    "20 EMA": 1176.797,
+    "50 EMA": 1104.2301,
+    "200 EMA": 973.6274,
+    "1M %": 0.8554,
+    "3M %": 21.4505,
+    "6M %": 35.7943,
+    "1Y %": 19.0914,
+    "From 52W High %": -5.8482,
+    "20EMA Slope %": 0.9812,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 298315808768.0,
-    "Trailing P/E": 54.4026,
-    "Forward P/E": 38.4934,
-    "Price / book": 7.1085,
+    "Market cap": 297551003648.0,
+    "Trailing P/E": 54.2631,
+    "Forward P/E": 38.3947,
+    "Price / book": 7.0903,
     "Return on equity (%)": 13.88,
     "Profit margin (%)": 9.790000000000001,
     "Operating margin (%)": 16.71,
     "Debt / equity": 54.403,
-    "Dividend yield (%)": 16.0
+    "Dividend yield (%)": 17.0
   },
   "quarterly": {
     "Revenue": [
       {
-        "period": "2025-06",
-        "value": 12185800000.0
+        "period": "2025-09",
+        "value": 11512200000.0
       },
       {
         "period": "2025-12",
-        "value": 12203600000.0
+        "value": 12559100000.0
       },
       {
         "period": "2026-03",
-        "value": 13254700000.0
+        "value": 13540600000.0
       },
       {
         "period": "2026-06",
-        "value": 13920700000.0
+        "value": 14133900000.0
       },
       {
         "period": "2026-09",
-        "value": 15737800000.0
+        "value": 15858000000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 1672800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.22
+      },
+      {
+        "period": "2025-12",
+        "value": 3.9
+      },
+      {
+        "period": "2026-03",
+        "value": 5.2
+      },
+      {
+        "period": "2026-06",
+        "value": 5.85
+      },
+      {
+        "period": "2026-09",
+        "value": 6.56
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,20 +152,19 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 29.15,
+  "revenueYoYGrowthPct": 37.75,
   "netIncomeYoYGrowthPct": 197.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.2, above the neutral 50 level.",
-    "1-month price return is +0.32% based on the dashboard data.",
-    "3-month price return is +23.09% based on the dashboard data.",
-    "6-month price return is +32.66% based on the dashboard data.",
-    "1-year price return is +18.00% based on the dashboard data.",
-    "Latest available quarterly revenue is +29.1% year-on-year.",
+    "1-month price return is +0.86% based on the dashboard data.",
+    "3-month price return is +21.45% based on the dashboard data.",
+    "6-month price return is +35.79% based on the dashboard data.",
+    "1-year price return is +19.09% based on the dashboard data.",
+    "Latest available quarterly revenue is +37.8% year-on-year.",
     "Latest available quarterly net income is +197.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 47.1, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

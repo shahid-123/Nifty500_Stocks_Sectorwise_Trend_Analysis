@@ -2,34 +2,34 @@
   "symbol": "HONASA",
   "companyName": "Honasa Consumer Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-17T16:48:53+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:34+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "HONASA.NS",
-  "price": 558.85,
+  "price": 572.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.1604,
-    "20 EMA": 529.9402,
-    "50 EMA": 506.0719,
-    "200 EMA": 435.8155,
-    "1M %": 7.9278,
-    "3M %": 21.4627,
-    "6M %": 40.0746,
-    "1Y %": 118.5926,
+    "RSI 14": 63.7602,
+    "20 EMA": 533.9744,
+    "50 EMA": 508.6691,
+    "200 EMA": 437.1736,
+    "1M %": 9.1134,
+    "3M %": 19.341,
+    "6M %": 41.6638,
+    "1Y %": 122.6849,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 0.6082,
-    "Latest local close date": "2026-12-17"
+    "20EMA Slope %": 1.3812,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 182341681152.0,
-    "Trailing P/E": 65.5927,
-    "Forward P/E": 49.9519,
-    "Price / book": 12.2724,
+    "Market cap": 186730151936.0,
+    "Trailing P/E": 67.1714,
+    "Forward P/E": 51.1541,
+    "Price / book": 12.5678,
     "Return on equity (%)": 20.560000000000002,
     "Profit margin (%)": 10.299999999999999,
     "Operating margin (%)": 11.020000000000001,
     "Debt / equity": 8.662,
-    "Dividend yield (%)": 56.99999999999999
+    "Dividend yield (%)": 54.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 730980000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.2
+      },
+      {
+        "period": "2025-12",
+        "value": 1.54
+      },
+      {
+        "period": "2026-03",
+        "value": 2.12
+      },
+      {
+        "period": "2026-06",
+        "value": 2.76
+      },
+      {
+        "period": "2026-09",
+        "value": 2.23
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,11 +164,11 @@
   "netIncomeYoYGrowthPct": 86.35,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.2, above the neutral 50 level.",
-    "1-month price return is +7.93% based on the dashboard data.",
-    "3-month price return is +21.46% based on the dashboard data.",
-    "6-month price return is +40.07% based on the dashboard data.",
-    "1-year price return is +118.59% based on the dashboard data.",
+    "RSI(14) is 63.8, above the neutral 50 level.",
+    "1-month price return is +9.11% based on the dashboard data.",
+    "3-month price return is +19.34% based on the dashboard data.",
+    "6-month price return is +41.66% based on the dashboard data.",
+    "1-year price return is +122.68% based on the dashboard data.",
     "Latest available quarterly revenue is +35.9% year-on-year.",
     "Latest available quarterly net income is +86.3% year-on-year."
   ],

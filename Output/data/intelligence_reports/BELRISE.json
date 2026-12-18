@@ -2,34 +2,34 @@
   "symbol": "BELRISE",
   "companyName": "Belrise Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:50:34+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:06+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "BELRISE.NS",
-  "price": 240.44,
+  "price": 242.23,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.1082,
-    "20 EMA": 237.4082,
-    "50 EMA": 233.423,
-    "200 EMA": 217.847,
-    "1M %": 2.0283,
-    "3M %": 4.8263,
-    "6M %": 0.9091,
-    "1Y %": 53.0295,
-    "From 52W High %": -7.7783,
-    "20EMA Slope %": 0.6855,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 43.6657,
+    "20 EMA": 237.8674,
+    "50 EMA": 233.7683,
+    "200 EMA": 218.0897,
+    "1M %": 3.3052,
+    "3M %": 0.8535,
+    "6M %": 1.4946,
+    "1Y %": 55.6711,
+    "From 52W High %": -7.0917,
+    "20EMA Slope %": 0.9309,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 232542011392.0,
-    "Trailing P/E": 39.3519,
-    "Forward P/E": 26.6356,
-    "Price / book": 3.2628,
+    "Market cap": 234273210368.0,
+    "Trailing P/E": 39.6448,
+    "Forward P/E": 26.8339,
+    "Price / book": 3.2871,
     "Return on equity (%)": 8.93,
     "Profit margin (%)": 5.3,
     "Operating margin (%)": 8.0,
     "Debt / equity": 20.305,
-    "Dividend yield (%)": 22.0
+    "Dividend yield (%)": 23.0
   },
   "quarterly": {
     "Revenue": [
@@ -98,7 +98,28 @@
         "value": 1665470000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 1.63
+      },
+      {
+        "period": "2025-12",
+        "value": 1.45
+      },
+      {
+        "period": "2026-03",
+        "value": 1.53
+      },
+      {
+        "period": "2026-06",
+        "value": 1.37
+      },
+      {
+        "period": "2026-09",
+        "value": 1.75
+      }
+    ],
     "Operating cash flow": [
       {
         "period": "2025-03",
@@ -158,15 +179,15 @@
   "netIncomeYoYGrowthPct": 25.24,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.03% based on the dashboard data.",
-    "3-month price return is +4.83% based on the dashboard data.",
-    "6-month price return is +0.91% based on the dashboard data.",
-    "1-year price return is +53.03% based on the dashboard data.",
+    "1-month price return is +3.31% based on the dashboard data.",
+    "3-month price return is +0.85% based on the dashboard data.",
+    "6-month price return is +1.49% based on the dashboard data.",
+    "1-year price return is +55.67% based on the dashboard data.",
     "Latest available quarterly revenue is +16.7% year-on-year.",
     "Latest available quarterly net income is +25.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.1, below the neutral 50 level."
+    "RSI(14) is 43.7, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

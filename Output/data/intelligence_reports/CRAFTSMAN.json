@@ -2,29 +2,29 @@
   "symbol": "CRAFTSMAN",
   "companyName": "Craftsman Automation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-17T16:49:00+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:46+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "CRAFTSMAN.NS",
-  "price": 13433.0,
+  "price": 13348.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.7679,
-    "20 EMA": 12484.3483,
-    "50 EMA": 11729.3009,
-    "200 EMA": 9981.4088,
-    "1M %": 19.9911,
-    "3M %": 22.8216,
-    "6M %": 41.5949,
-    "1Y %": 91.737,
-    "From 52W High %": -1.2715,
-    "20EMA Slope %": 4.4282,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 67.7324,
+    "20 EMA": 12566.6009,
+    "50 EMA": 11792.7793,
+    "200 EMA": 10014.9072,
+    "1M %": 17.6554,
+    "3M %": 19.842,
+    "6M %": 40.6767,
+    "1Y %": 88.988,
+    "From 52W High %": -1.8962,
+    "20EMA Slope %": 3.7516,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 351332499456.0,
-    "Trailing P/E": 62.6715,
-    "Forward P/E": 39.5612,
-    "Price / book": 6.3751,
+    "Market cap": 349109354496.0,
+    "Trailing P/E": 62.272,
+    "Forward P/E": 39.3109,
+    "Price / book": 6.3348,
     "Return on equity (%)": 12.35,
     "Profit margin (%)": 5.46,
     "Operating margin (%)": 10.040000000000001,
@@ -98,7 +98,28 @@
         "value": 1531800000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 38.09
+      },
+      {
+        "period": "2025-12",
+        "value": 44.9
+      },
+      {
+        "period": "2026-03",
+        "value": 48.8
+      },
+      {
+        "period": "2026-06",
+        "value": 62.25
+      },
+      {
+        "period": "2026-09",
+        "value": 58.57
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -143,15 +164,16 @@
   "netIncomeYoYGrowthPct": 68.59,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +19.99% based on the dashboard data.",
-    "3-month price return is +22.82% based on the dashboard data.",
-    "6-month price return is +41.59% based on the dashboard data.",
-    "1-year price return is +91.74% based on the dashboard data.",
+    "RSI(14) is 67.7, above the neutral 50 level.",
+    "1-month price return is +17.66% based on the dashboard data.",
+    "3-month price return is +19.84% based on the dashboard data.",
+    "6-month price return is +40.68% based on the dashboard data.",
+    "1-year price return is +88.99% based on the dashboard data.",
     "Latest available quarterly revenue is +47.1% year-on-year.",
     "Latest available quarterly net income is +68.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 70.8, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

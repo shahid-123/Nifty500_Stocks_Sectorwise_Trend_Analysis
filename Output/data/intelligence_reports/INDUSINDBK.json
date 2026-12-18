@@ -2,29 +2,29 @@
   "symbol": "INDUSINDBK",
   "companyName": "IndusInd Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:51:08+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:29:24+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "INDUSINDBK.NS",
-  "price": 985.7,
+  "price": 1015.45,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.2491,
-    "20 EMA": 954.5731,
-    "50 EMA": 936.5351,
-    "200 EMA": 925.5841,
-    "1M %": 5.8754,
-    "3M %": 2.87,
-    "6M %": 5.4579,
-    "1Y %": 18.4022,
-    "From 52W High %": -7.8182,
-    "20EMA Slope %": 1.6744,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 65.6094,
+    "20 EMA": 960.3709,
+    "50 EMA": 939.6298,
+    "200 EMA": 926.4783,
+    "1M %": 11.3615,
+    "3M %": 5.0864,
+    "6M %": 8.3456,
+    "1Y %": 21.8223,
+    "From 52W High %": -5.036,
+    "20EMA Slope %": 1.9208,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 768002949120.0,
-    "Trailing P/E": 25.4835,
-    "Forward P/E": 11.7795,
-    "Price / book": 1.1306,
+    "Market cap": 791182508032.0,
+    "Trailing P/E": 26.2526,
+    "Forward P/E": 12.1351,
+    "Price / book": 1.1647,
     "Return on equity (%)": 4.51,
     "Profit margin (%)": 15.68,
     "Operating margin (%)": 19.37,
@@ -77,7 +77,28 @@
         "value": 12417900000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": -5.61
+      },
+      {
+        "period": "2025-12",
+        "value": 1.59
+      },
+      {
+        "period": "2026-03",
+        "value": 7.62
+      },
+      {
+        "period": "2026-06",
+        "value": 13.31
+      },
+      {
+        "period": "2026-09",
+        "value": 15.93
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -114,11 +135,11 @@
   "netIncomeYoYGrowthPct": 105.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.2, above the neutral 50 level.",
-    "1-month price return is +5.88% based on the dashboard data.",
-    "3-month price return is +2.87% based on the dashboard data.",
-    "6-month price return is +5.46% based on the dashboard data.",
-    "1-year price return is +18.40% based on the dashboard data.",
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +11.36% based on the dashboard data.",
+    "3-month price return is +5.09% based on the dashboard data.",
+    "6-month price return is +8.35% based on the dashboard data.",
+    "1-year price return is +21.82% based on the dashboard data.",
     "Latest available quarterly revenue is +0.3% year-on-year.",
     "Latest available quarterly net income is +105.6% year-on-year."
   ],

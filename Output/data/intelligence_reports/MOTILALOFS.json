@@ -2,56 +2,56 @@
   "symbol": "MOTILALOFS",
   "companyName": "Motilal Oswal Financial Services Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-17T16:49:20+00:00",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:59+00:00",
+  "dataAsOf": "2026-12-18",
   "yahooTicker": "MOTILALOFS.NS",
-  "price": 1286.7,
+  "price": 1316.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.6961,
-    "20 EMA": 1241.726,
-    "50 EMA": 1161.9979,
-    "200 EMA": 997.6292,
-    "1M %": 3.7452,
-    "3M %": 30.1406,
-    "6M %": 36.4692,
-    "1Y %": 55.5538,
-    "From 52W High %": -1.7411,
-    "20EMA Slope %": 2.5516,
-    "Latest local close date": "2026-12-17"
+    "RSI 14": 68.5573,
+    "20 EMA": 1248.8664,
+    "50 EMA": 1168.0646,
+    "200 EMA": 1000.804,
+    "1M %": 7.1402,
+    "3M %": 30.3663,
+    "6M %": 38.8704,
+    "1Y %": 52.9708,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.4598,
+    "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 776574599168.0,
-    "Trailing P/E": 29.2365,
-    "Forward P/E": 21.1107,
-    "Price / book": 4.9877,
+    "Market cap": 794680819712.0,
+    "Trailing P/E": 29.9182,
+    "Forward P/E": 21.603,
+    "Price / book": 5.104,
     "Return on equity (%)": 18.93,
     "Profit margin (%)": 27.96,
     "Operating margin (%)": 35.11,
     "Debt / equity": 172.269,
-    "Dividend yield (%)": 48.0
+    "Dividend yield (%)": 47.0
   },
   "quarterly": {
     "Revenue": [
       {
         "period": "2025-09",
-        "value": 18295400000.0
+        "value": 18498600000.0
       },
       {
         "period": "2025-12",
-        "value": 18944000000.0
+        "value": 21116600000.0
       },
       {
         "period": "2026-03",
-        "value": 33659400000.0
+        "value": 26762000000.0
       },
       {
         "period": "2026-06",
-        "value": 23107600000.0
+        "value": 34257600000.0
       },
       {
         "period": "2026-09",
-        "value": 21955000000.0
+        "value": 30416700000.0
       }
     ],
     "Operating income": [
@@ -98,7 +98,28 @@
         "value": 10807400000.0
       }
     ],
-    "Diluted EPS": [],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.97
+      },
+      {
+        "period": "2025-12",
+        "value": 9.21
+      },
+      {
+        "period": "2026-03",
+        "value": -3.69
+      },
+      {
+        "period": "2026-06",
+        "value": 20.77
+      },
+      {
+        "period": "2026-09",
+        "value": 17.68
+      }
+    ],
     "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
@@ -131,16 +152,16 @@
       }
     ]
   },
-  "revenueYoYGrowthPct": 20.0,
+  "revenueYoYGrowthPct": 64.43,
   "netIncomeYoYGrowthPct": -7.0,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.7, above the neutral 50 level.",
-    "1-month price return is +3.75% based on the dashboard data.",
-    "3-month price return is +30.14% based on the dashboard data.",
-    "6-month price return is +36.47% based on the dashboard data.",
-    "1-year price return is +55.55% based on the dashboard data.",
-    "Latest available quarterly revenue is +20.0% year-on-year."
+    "RSI(14) is 68.6, above the neutral 50 level.",
+    "1-month price return is +7.14% based on the dashboard data.",
+    "3-month price return is +30.37% based on the dashboard data.",
+    "6-month price return is +38.87% based on the dashboard data.",
+    "1-year price return is +52.97% based on the dashboard data.",
+    "Latest available quarterly revenue is +64.4% year-on-year."
   ],
   "risks": [
     "Latest available quarterly net income is -7.0% year-on-year."

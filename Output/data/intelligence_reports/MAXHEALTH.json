@@ -1,0 +1,199 @@
+{
+  "symbol": "MAXHEALTH",
+  "companyName": "Max Healthcare Institute Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-18T16:29:39+00:00",
+  "dataAsOf": "2026-12-18",
+  "yahooTicker": "MAXHEALTH.NS",
+  "price": 1142.9,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 67.0108,
+    "20 EMA": 1073.8723,
+    "50 EMA": 1024.1019,
+    "200 EMA": 1021.6665,
+    "1M %": 11.7368,
+    "3M %": 8.9202,
+    "6M %": 4.9962,
+    "1Y %": 9.1971,
+    "From 52W High %": -0.9104,
+    "20EMA Slope %": 2.6145,
+    "Latest local close date": "2026-12-18"
+  },
+  "valuation": {
+    "Market cap": 1112857509888.0,
+    "Trailing P/E": 80.8846,
+    "Forward P/E": 49.8221,
+    "Price / book": 9.8237,
+    "Return on equity (%)": 12.790000000000001,
+    "Profit margin (%)": 15.1,
+    "Operating margin (%)": 21.36,
+    "Debt / equity": 32.905,
+    "Dividend yield (%)": 18.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 21354700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 20675200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 21428900000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 23661700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 25692100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 4670500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4270700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4834100000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4667900000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5738600000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 4913000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3009200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 3422200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3229600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4149400000.0
+      }
+    ],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 5.02
+      },
+      {
+        "period": "2025-12",
+        "value": 3.09
+      },
+      {
+        "period": "2026-03",
+        "value": 3.5
+      },
+      {
+        "period": "2026-06",
+        "value": 3.3
+      },
+      {
+        "period": "2026-09",
+        "value": 4.24
+      }
+    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 30102900000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 32750200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 34783600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 37950300000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 6615800000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 4780600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 6658000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5567100000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 20.31,
+  "netIncomeYoYGrowthPct": -15.54,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 67.0, above the neutral 50 level.",
+    "1-month price return is +11.74% based on the dashboard data.",
+    "3-month price return is +8.92% based on the dashboard data.",
+    "6-month price return is +5.00% based on the dashboard data.",
+    "1-year price return is +9.20% based on the dashboard data.",
+    "Latest available quarterly revenue is +20.3% year-on-year."
+  ],
+  "risks": [
+    "Latest available quarterly net income is -15.5% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "MAXHEALTH company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "MAXHEALTH concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=MAXHEALTH+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "MAXHEALTH financials on Screener",
+      "url": "https://www.screener.in/company/MAXHEALTH/"
+    }
+  ]
+}
