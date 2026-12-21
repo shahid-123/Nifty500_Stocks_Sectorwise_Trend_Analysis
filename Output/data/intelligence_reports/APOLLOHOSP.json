@@ -2,7 +2,7 @@
   "symbol": "APOLLOHOSP",
   "companyName": "Apollo Hospitals Enterprise Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-18T16:28:53+00:00",
+  "generatedAt": "2026-12-21T19:56:07+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "APOLLOHOSP.NS",
   "price": 9628.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1384358608896.0,
-    "Trailing P/E": 61.564,
-    "Forward P/E": 43.8514,
-    "Price / book": 13.0525,
+    "Market cap": 1379757588480.0,
+    "Trailing P/E": 61.2928,
+    "Forward P/E": 43.7057,
+    "Price / book": 13.0091,
     "Return on equity (%)": 22.53,
     "Profit margin (%)": 8.05,
     "Operating margin (%)": 12.09,

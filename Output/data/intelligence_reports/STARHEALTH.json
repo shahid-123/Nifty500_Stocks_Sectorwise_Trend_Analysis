@@ -2,7 +2,7 @@
   "symbol": "STARHEALTH",
   "companyName": "Star Health and Allied Insurance Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:51+00:00",
+  "generatedAt": "2026-12-21T19:56:05+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "STARHEALTH.NS",
   "price": 628.4,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 369752801280.0,
-    "Trailing P/E": 35.5229,
-    "Forward P/E": 20.193,
-    "Price / book": 4.3777,
+    "Market cap": 371988725760.0,
+    "Trailing P/E": 35.3579,
+    "Forward P/E": 20.4261,
+    "Price / book": 3.5649,
     "Return on equity (%)": 11.48,
     "Profit margin (%)": 5.029999999999999,
     "Operating margin (%)": 7.13,

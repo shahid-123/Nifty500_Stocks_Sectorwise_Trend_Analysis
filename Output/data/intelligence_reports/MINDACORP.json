@@ -2,7 +2,7 @@
   "symbol": "MINDACORP",
   "companyName": "Minda Corporation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-18T16:28:17+00:00",
+  "generatedAt": "2026-12-21T19:55:39+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "MINDACORP.NS",
   "price": 829.4,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 201553248256.0,
-    "Trailing P/E": 35.4596,
-    "Forward P/E": 34.4535,
-    "Price / book": 6.5594,
+    "Market cap": 199293239296.0,
+    "Trailing P/E": 35.062,
+    "Forward P/E": 34.0672,
+    "Price / book": 6.4858,
     "Return on equity (%)": 20.02,
     "Profit margin (%)": 7.66,
     "Operating margin (%)": 8.28,

@@ -2,7 +2,7 @@
   "symbol": "AXISBANK",
   "companyName": "Axis Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:29:45+00:00",
+  "generatedAt": "2026-12-21T19:56:46+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "AXISBANK.NS",
   "price": 1405.4,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 4379488026624.0,
-    "Trailing P/E": 14.6656,
-    "Forward P/E": 12.0267,
-    "Price / book": 1.8918,
+    "Market cap": 4339289030656.0,
+    "Trailing P/E": 14.5309,
+    "Forward P/E": 11.9028,
+    "Price / book": 1.8744,
     "Return on equity (%)": 13.889999999999999,
     "Profit margin (%)": 37.019999999999996,
     "Operating margin (%)": 45.93,

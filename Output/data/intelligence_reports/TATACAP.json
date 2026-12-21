@@ -2,7 +2,7 @@
   "symbol": "TATACAP",
   "companyName": "Tata Capital Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:30:19+00:00",
+  "generatedAt": "2026-12-21T19:57:11+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "TATACAP.NS",
   "price": 343.45,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1448223178752.0,
-    "Trailing P/E": 24.2549,
-    "Forward P/E": 16.1605,
-    "Price / book": 2.9767,
+    "Market cap": 1420603817984.0,
+    "Trailing P/E": 23.7421,
+    "Forward P/E": 15.8021,
+    "Price / book": 2.9199,
     "Return on equity (%)": 14.06,
     "Profit margin (%)": 40.739999999999995,
     "Operating margin (%)": 56.18,

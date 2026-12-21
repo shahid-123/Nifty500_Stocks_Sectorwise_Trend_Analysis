@@ -2,7 +2,7 @@
   "symbol": "IOC",
   "companyName": "Indian Oil Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-18T16:30:26+00:00",
+  "generatedAt": "2026-12-21T19:57:17+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "IOC.NS",
   "price": 145.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": null,
-    "Trailing P/E": 4.15,
-    "Forward P/E": 7.5444,
-    "Price / book": 0.8564,
+    "Market cap": 2033458348032.0,
+    "Trailing P/E": 4.1214,
+    "Forward P/E": 7.4924,
+    "Price / book": 0.8505,
     "Return on equity (%)": 22.62,
     "Profit margin (%)": 5.06,
     "Operating margin (%)": 8.09,

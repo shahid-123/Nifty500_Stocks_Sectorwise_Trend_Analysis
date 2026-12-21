@@ -2,7 +2,7 @@
   "symbol": "UNIONBANK",
   "companyName": "Union Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:48+00:00",
+  "generatedAt": "2026-12-21T19:56:03+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "UNIONBANK.NS",
   "price": 206.5,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1576339505152.0,
-    "Trailing P/E": 7.1652,
-    "Forward P/E": 7.1395,
-    "Price / book": 1.1048,
+    "Market cap": 1489392762880.0,
+    "Trailing P/E": 6.77,
+    "Forward P/E": 6.7823,
+    "Price / book": 1.0438,
     "Return on equity (%)": 16.29,
     "Profit margin (%)": 41.46,
     "Operating margin (%)": 42.54,

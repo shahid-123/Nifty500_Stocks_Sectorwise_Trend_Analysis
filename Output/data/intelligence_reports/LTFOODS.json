@@ -2,7 +2,7 @@
   "symbol": "LTFOODS",
   "companyName": "LT Foods Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-18T16:29:44+00:00",
+  "generatedAt": "2026-12-21T19:56:45+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "LTFOODS.NS",
   "price": 438.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 152166236160.0,
-    "Trailing P/E": 23.1729,
-    "Forward P/E": 14.462,
-    "Price / book": 3.1045,
+    "Market cap": 149353480192.0,
+    "Trailing P/E": 22.5065,
+    "Forward P/E": 14.1947,
+    "Price / book": 3.0471,
     "Return on equity (%)": 14.45,
     "Profit margin (%)": 5.42,
     "Operating margin (%)": 8.28,

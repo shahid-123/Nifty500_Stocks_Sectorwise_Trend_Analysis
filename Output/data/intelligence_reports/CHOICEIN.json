@@ -2,7 +2,7 @@
   "symbol": "CHOICEIN",
   "companyName": "Choice International Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:30:07+00:00",
+  "generatedAt": "2026-12-21T19:57:03+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "CHOICEIN.NS",
   "price": 390.75,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 174496301056.0,
-    "Trailing P/E": 32.8638,
-    "Forward P/E": 25.998,
-    "Price / book": 4.6496,
+    "Market cap": 175411757056.0,
+    "Trailing P/E": 33.0362,
+    "Forward P/E": 26.1344,
+    "Price / book": 4.674,
     "Return on equity (%)": 15.8,
     "Profit margin (%)": 19.7,
     "Operating margin (%)": 29.270000000000003,
@@ -101,23 +101,23 @@
     "Diluted EPS": [
       {
         "period": "2025-09",
-        "value": 2.69
+        "value": 1.345
       },
       {
         "period": "2025-12",
-        "value": 3.07
+        "value": 1.535
       },
       {
         "period": "2026-03",
-        "value": 3.02
+        "value": 1.51
       },
       {
         "period": "2026-06",
-        "value": 2.7
+        "value": 1.35
       },
       {
         "period": "2026-09",
-        "value": 3.1
+        "value": 1.55
       }
     ],
     "Operating cash flow": [],

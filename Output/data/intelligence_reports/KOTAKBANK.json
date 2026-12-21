@@ -2,7 +2,7 @@
   "symbol": "KOTAKBANK",
   "companyName": "Kotak Mahindra Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:37+00:00",
+  "generatedAt": "2026-12-21T19:55:54+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "KOTAKBANK.NS",
   "price": 520.85,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 5182556471296.0,
-    "Trailing P/E": 24.1358,
-    "Forward P/E": 21.0426,
-    "Price / book": 2.6569,
+    "Market cap": 5193999581184.0,
+    "Trailing P/E": 24.0997,
+    "Forward P/E": 21.0891,
+    "Price / book": 2.6627,
     "Return on equity (%)": 11.83,
     "Profit margin (%)": 28.74,
     "Operating margin (%)": 29.630000000000003,

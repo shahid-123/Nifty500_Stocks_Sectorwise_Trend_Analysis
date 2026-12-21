@@ -2,7 +2,7 @@
   "symbol": "ICICIBANK",
   "companyName": "ICICI Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:58+00:00",
+  "generatedAt": "2026-12-21T19:56:11+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "ICICIBANK.NS",
   "price": 1636.3,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 11760422617088.0,
-    "Trailing P/E": 20.0946,
-    "Forward P/E": 16.656,
-    "Price / book": 3.0069,
+    "Market cap": 11674955284480.0,
+    "Trailing P/E": 19.9484,
+    "Forward P/E": 16.5349,
+    "Price / book": 2.985,
     "Return on equity (%)": 16.49,
     "Profit margin (%)": 27.839999999999996,
     "Operating margin (%)": 29.95,

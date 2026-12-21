@@ -2,7 +2,7 @@
   "symbol": "LICHSGFIN",
   "companyName": "LIC Housing Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:30:14+00:00",
+  "generatedAt": "2026-12-21T19:57:08+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "LICHSGFIN.NS",
   "price": 569.9,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 313480904704.0,
-    "Trailing P/E": 5.3167,
-    "Forward P/E": 5.1164,
-    "Price / book": 0.7143,
+    "Market cap": 302259601408.0,
+    "Trailing P/E": 5.0128,
+    "Forward P/E": 4.9333,
+    "Price / book": 0.6888,
     "Return on equity (%)": 14.31,
     "Profit margin (%)": 65.83,
     "Operating margin (%)": 82.91,

@@ -2,7 +2,7 @@
   "symbol": "EICHERMOT",
   "companyName": "Eicher Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-18T16:29:15+00:00",
+  "generatedAt": "2026-12-21T19:56:24+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "EICHERMOT.NS",
   "price": 8411.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2309219942400.0,
-    "Trailing P/E": 38.6802,
-    "Forward P/E": 30.4852,
-    "Price / book": 8.9014,
+    "Market cap": 2296041701376.0,
+    "Trailing P/E": 38.2082,
+    "Forward P/E": 30.3112,
+    "Price / book": 8.8506,
     "Return on equity (%)": 24.89,
     "Profit margin (%)": 22.88,
     "Operating margin (%)": 20.419999999999998,

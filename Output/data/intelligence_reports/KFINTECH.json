@@ -2,7 +2,7 @@
   "symbol": "KFINTECH",
   "companyName": "KFin Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-18T16:29:53+00:00",
+  "generatedAt": "2026-12-21T19:56:52+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "KFINTECH.NS",
   "price": 1015.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 175524380672.0,
-    "Trailing P/E": 50.5226,
-    "Forward P/E": 36.3591,
-    "Price / book": 10.811,
+    "Market cap": 173622149120.0,
+    "Trailing P/E": 49.9751,
+    "Forward P/E": 35.965,
+    "Price / book": 10.6938,
     "Return on equity (%)": 22.59,
     "Profit margin (%)": 23.36,
     "Operating margin (%)": 31.7,

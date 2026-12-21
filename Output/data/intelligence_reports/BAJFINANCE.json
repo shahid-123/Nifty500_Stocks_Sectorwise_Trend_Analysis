@@ -2,7 +2,7 @@
   "symbol": "BAJFINANCE",
   "companyName": "Bajaj Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:29:52+00:00",
+  "generatedAt": "2026-12-21T19:56:51+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "BAJFINANCE.NS",
   "price": 1088.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 6895798583296.0,
-    "Trailing P/E": 31.2823,
-    "Forward P/E": 21.5252,
-    "Price / book": 5.4962,
+    "Market cap": 6876784230400.0,
+    "Trailing P/E": 31.1961,
+    "Forward P/E": 21.5006,
+    "Price / book": 5.4811,
     "Return on equity (%)": 19.03,
     "Profit margin (%)": 43.75,
     "Operating margin (%)": 60.07,

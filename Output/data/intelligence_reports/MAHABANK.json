@@ -2,7 +2,7 @@
   "symbol": "MAHABANK",
   "companyName": "Bank of Maharashtra",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:33+00:00",
+  "generatedAt": "2026-12-21T19:55:51+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "MAHABANK.NS",
   "price": 94.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 723006128128.0,
-    "Trailing P/E": 9.0385,
-    "Forward P/E": 6.963,
-    "Price / book": 1.9342,
+    "Market cap": 675626156032.0,
+    "Trailing P/E": 8.4057,
+    "Forward P/E": 6.5067,
+    "Price / book": 1.8074,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 52.65,
     "Operating margin (%)": 55.85,

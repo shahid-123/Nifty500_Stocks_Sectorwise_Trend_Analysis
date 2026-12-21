@@ -2,7 +2,7 @@
   "symbol": "PNB",
   "companyName": "Punjab National Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:29+00:00",
+  "generatedAt": "2026-12-21T19:55:48+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "PNB.NS",
   "price": 148.7,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1709000622080.0,
-    "Trailing P/E": 7.4912,
-    "Forward P/E": 8.0416,
-    "Price / book": 1.0621,
+    "Market cap": 1623033380864.0,
+    "Trailing P/E": 6.8821,
+    "Forward P/E": 7.6371,
+    "Price / book": 1.0086,
     "Return on equity (%)": 15.06,
     "Profit margin (%)": 38.78,
     "Operating margin (%)": 47.79,

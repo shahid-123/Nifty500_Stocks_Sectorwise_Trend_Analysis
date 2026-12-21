@@ -2,7 +2,7 @@
   "symbol": "ZENTEC",
   "companyName": "Zen Technologies Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-18T16:29:13+00:00",
+  "generatedAt": "2026-12-21T19:56:23+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "ZENTEC.NS",
   "price": 1860.1,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 167314096128.0,
-    "Trailing P/E": 79.4915,
-    "Forward P/E": 33.9063,
-    "Price / book": 8.4047,
+    "Market cap": 172405211136.0,
+    "Trailing P/E": 81.8054,
+    "Forward P/E": 34.938,
+    "Price / book": 8.6605,
     "Return on equity (%)": 12.15,
     "Profit margin (%)": 24.959999999999997,
     "Operating margin (%)": 30.81,

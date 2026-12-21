@@ -2,7 +2,7 @@
   "symbol": "BANKINDIA",
   "companyName": "Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:28:52+00:00",
+  "generatedAt": "2026-12-21T19:56:06+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "BANKINDIA.NS",
   "price": 171.99,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 783013314560.0,
-    "Trailing P/E": 6.2587,
-    "Forward P/E": 6.5852,
-    "Price / book": 0.8324,
+    "Market cap": 732068970496.0,
+    "Trailing P/E": 5.6067,
+    "Forward P/E": 6.1568,
+    "Price / book": 0.7782,
     "Return on equity (%)": 14.069999999999999,
     "Profit margin (%)": 35.74,
     "Operating margin (%)": 46.39,

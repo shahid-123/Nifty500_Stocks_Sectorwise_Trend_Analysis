@@ -2,7 +2,7 @@
   "symbol": "GRASIM",
   "companyName": "Grasim Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-18T16:30:15+00:00",
+  "generatedAt": "2026-12-21T19:57:09+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "GRASIM.NS",
   "price": 3136.8,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 2127658090496.0,
-    "Trailing P/E": 43.4159,
-    "Forward P/E": 30.3631,
-    "Price / book": 1.9883,
+    "Market cap": 2109344186368.0,
+    "Trailing P/E": 42.6467,
+    "Forward P/E": 30.1018,
+    "Price / book": 1.9712,
     "Return on equity (%)": 6.38,
     "Profit margin (%)": 2.5,
     "Operating margin (%)": 16.8,

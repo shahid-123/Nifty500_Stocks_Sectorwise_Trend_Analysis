@@ -2,7 +2,7 @@
   "symbol": "HDFCBANK",
   "companyName": "HDFC Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:29:48+00:00",
+  "generatedAt": "2026-12-21T19:56:49+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "HDFCBANK.NS",
   "price": 876.45,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 13529054707712.0,
-    "Trailing P/E": 19.1574,
-    "Forward P/E": 14.2995,
-    "Price / book": 2.2198,
+    "Market cap": 13405564960768.0,
+    "Trailing P/E": 19.0033,
+    "Forward P/E": 14.1454,
+    "Price / book": 2.1995,
     "Return on equity (%)": 11.0,
     "Profit margin (%)": 26.529999999999998,
     "Operating margin (%)": 36.6,

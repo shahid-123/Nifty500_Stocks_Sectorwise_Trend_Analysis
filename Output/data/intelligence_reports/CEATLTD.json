@@ -2,7 +2,7 @@
   "symbol": "CEATLTD",
   "companyName": "CEAT Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-18T16:30:23+00:00",
+  "generatedAt": "2026-12-21T19:57:14+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "CEATLTD.NS",
   "price": 3554.8,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 143300608000.0,
-    "Trailing P/E": 27.7958,
-    "Forward P/E": 15.9422,
-    "Price / book": 2.8879,
+    "Market cap": 140462653440.0,
+    "Trailing P/E": 27.3286,
+    "Forward P/E": 15.6265,
+    "Price / book": 2.8307,
     "Return on equity (%)": 10.79,
     "Profit margin (%)": 2.96,
     "Operating margin (%)": 7.13,

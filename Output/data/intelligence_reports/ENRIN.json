@@ -2,7 +2,7 @@
   "symbol": "ENRIN",
   "companyName": "Siemens Energy India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-18T16:29:42+00:00",
+  "generatedAt": "2026-12-21T19:56:44+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "ENRIN.NS",
   "price": 3429.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1221137268736.0,
-    "Trailing P/E": 68.814,
-    "Forward P/E": 46.6218,
-    "Price / book": 20.4449,
+    "Market cap": 1232782360576.0,
+    "Trailing P/E": 69.2202,
+    "Forward P/E": 47.0664,
+    "Price / book": 20.6399,
     "Return on equity (%)": 34.4,
     "Profit margin (%)": 17.39,
     "Operating margin (%)": 21.66,

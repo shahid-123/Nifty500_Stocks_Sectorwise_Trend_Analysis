@@ -2,7 +2,7 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-18T16:29:25+00:00",
+  "generatedAt": "2026-12-21T19:56:31+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "EIHOTEL.NS",
   "price": 362.85,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 226913386496.0,
-    "Trailing P/E": 30.9072,
-    "Forward P/E": 22.9072,
-    "Price / book": 4.1793,
+    "Market cap": 226037891072.0,
+    "Trailing P/E": 30.5795,
+    "Forward P/E": 22.8188,
+    "Price / book": 4.1632,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 23.150000000000002,
     "Operating margin (%)": 31.06,

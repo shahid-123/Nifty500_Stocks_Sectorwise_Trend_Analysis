@@ -2,7 +2,7 @@
   "symbol": "DRREDDY",
   "companyName": "Dr. Reddy's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-18T16:29:38+00:00",
+  "generatedAt": "2026-12-21T19:56:40+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "DRREDDY.NS",
   "price": 1385.7,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1155247374336.0,
-    "Trailing P/E": 41.2533,
-    "Forward P/E": 23.4068,
-    "Price / book": 2.9893,
+    "Market cap": 1106309677056.0,
+    "Trailing P/E": 39.5058,
+    "Forward P/E": 22.4153,
+    "Price / book": 2.8626,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 8.48,
     "Operating margin (%)": 9.11,

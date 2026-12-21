@@ -2,7 +2,7 @@
   "symbol": "CANBK",
   "companyName": "Canara Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-18T16:30:29+00:00",
+  "generatedAt": "2026-12-21T19:57:19+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "CANBK.NS",
   "price": 129.55,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 1175102947328.0,
-    "Trailing P/E": 5.8094,
-    "Forward P/E": 5.4158,
-    "Price / book": 0.9184,
+    "Market cap": 1126302744576.0,
+    "Trailing P/E": 5.3498,
+    "Forward P/E": 5.1909,
+    "Price / book": 0.8802,
     "Return on equity (%)": 15.120000000000001,
     "Profit margin (%)": 46.550000000000004,
     "Operating margin (%)": 41.120000000000005,

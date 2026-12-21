@@ -2,7 +2,7 @@
   "symbol": "GLAXO",
   "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-18T16:29:30+00:00",
+  "generatedAt": "2026-12-21T19:56:35+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "GLAXO.NS",
   "price": 2799.5,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": 474252181504.0,
-    "Trailing P/E": 41.3638,
-    "Forward P/E": 35.3696,
-    "Price / book": 25.2082,
+    "Market cap": 469542699008.0,
+    "Trailing P/E": 40.953,
+    "Forward P/E": 35.0183,
+    "Price / book": 24.9579,
     "Return on equity (%)": 63.9,
     "Profit margin (%)": 27.57,
     "Operating margin (%)": 32.71,

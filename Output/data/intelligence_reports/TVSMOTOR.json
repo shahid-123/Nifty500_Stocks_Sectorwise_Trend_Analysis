@@ -2,7 +2,7 @@
   "symbol": "TVSMOTOR",
   "companyName": "TVS Motor Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-18T16:29:17+00:00",
+  "generatedAt": "2026-12-21T19:56:25+00:00",
   "dataAsOf": "2026-12-18",
   "yahooTicker": "TVSMOTOR.NS",
   "price": 4350.2998,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-18"
   },
   "valuation": {
-    "Market cap": null,
-    "Trailing P/E": 54.0074,
-    "Forward P/E": 30.3668,
-    "Price / book": 18.215,
+    "Market cap": 2023513391104.0,
+    "Trailing P/E": 52.8616,
+    "Forward P/E": 29.7225,
+    "Price / book": 17.8286,
     "Return on equity (%)": 37.230000000000004,
     "Profit margin (%)": 5.82,
     "Operating margin (%)": 12.76,
