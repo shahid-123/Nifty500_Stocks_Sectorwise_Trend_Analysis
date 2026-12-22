@@ -1,0 +1,198 @@
+{
+  "symbol": "CLEANMAX",
+  "companyName": "Clean Max Enviro Energy Solutions Limited",
+  "sector": "Utilities",
+  "generatedAt": "2026-12-22T17:41:24+00:00",
+  "dataAsOf": "2026-12-22",
+  "yahooTicker": "CLEANMAX.NS",
+  "price": 1339.8,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 66.2371,
+    "20 EMA": 1285.0993,
+    "50 EMA": 1281.3005,
+    "200 EMA": 1205.0786,
+    "1M %": 9.2466,
+    "3M %": -2.0256,
+    "6M %": -10.3213,
+    "1Y %": null,
+    "From 52W High %": -10.3213,
+    "20EMA Slope %": 0.8454,
+    "Latest local close date": "2026-12-22"
+  },
+  "valuation": {
+    "Market cap": 157567909888.0,
+    "Trailing P/E": 86.6063,
+    "Forward P/E": 43.8952,
+    "Price / book": 3.2477,
+    "Return on equity (%)": 3.9899999999999998,
+    "Profit margin (%)": 7.03,
+    "Operating margin (%)": 42.870000000000005,
+    "Debt / equity": 297.715,
+    "Dividend yield (%)": 0.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5306140000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 4224570000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5574630000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 8321560000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 7276540000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2466570000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1521630000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1709380000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 3062820000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 3851780000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 252620000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 276490000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 554200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 485170000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 470460000.0
+      }
+    ],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.1577
+      },
+      {
+        "period": "2025-12",
+        "value": 2.3616
+      },
+      {
+        "period": "2026-03",
+        "value": 5.02
+      },
+      {
+        "period": "2026-06",
+        "value": 4.11
+      },
+      {
+        "period": "2026-09",
+        "value": 3.98
+      }
+    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 80871950000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 103078090000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 128077220000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 175737170000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 3285850000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 2163220000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 12019600000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 8922530000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 37.13,
+  "netIncomeYoYGrowthPct": 86.23,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 66.2, above the neutral 50 level.",
+    "1-month price return is +9.25% based on the dashboard data.",
+    "Latest available quarterly revenue is +37.1% year-on-year.",
+    "Latest available quarterly net income is +86.2% year-on-year."
+  ],
+  "risks": [
+    "3-month price return is -2.03% based on the dashboard data.",
+    "6-month price return is -10.32% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CLEANMAX company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CLEANMAX concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CLEANMAX+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CLEANMAX financials on Screener",
+      "url": "https://www.screener.in/company/CLEANMAX/"
+    }
+  ]
+}
