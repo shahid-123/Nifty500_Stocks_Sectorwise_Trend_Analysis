@@ -2,34 +2,34 @@
   "symbol": "NAVINFLUOR",
   "companyName": "Navin Fluorine International Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-22T17:39:06+00:00",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T17:30:51+00:00",
+  "dataAsOf": "2026-12-23",
   "yahooTicker": "NAVINFLUOR.NS",
-  "price": 11636.0,
+  "price": 11778.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.9137,
-    "20 EMA": 11191.4245,
-    "50 EMA": 10203.3705,
-    "200 EMA": 8278.7915,
-    "1M %": 15.4709,
-    "3M %": 38.0257,
-    "6M %": 53.8115,
-    "1Y %": 98.1918,
-    "From 52W High %": -3.7552,
-    "20EMA Slope %": 3.7495,
-    "Latest local close date": "2026-12-22"
+    "RSI 14": 70.257,
+    "20 EMA": 11247.2889,
+    "50 EMA": 10265.1207,
+    "200 EMA": 8313.6095,
+    "1M %": 15.9937,
+    "3M %": 39.3879,
+    "6M %": 57.1727,
+    "1Y %": 94.6552,
+    "From 52W High %": -2.5806,
+    "20EMA Slope %": 3.4436,
+    "Latest local close date": "2026-12-23"
   },
   "valuation": {
-    "Market cap": 597294710784.0,
-    "Trailing P/E": 65.6067,
-    "Forward P/E": 52.8683,
-    "Price / book": 13.3774,
+    "Market cap": 604583755776.0,
+    "Trailing P/E": 66.4073,
+    "Forward P/E": 53.5135,
+    "Price / book": 13.5406,
     "Return on equity (%)": 22.58,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.570000000000004,
     "Debt / equity": 27.964,
-    "Dividend yield (%)": 13.0
+    "Dividend yield (%)": 14.000000000000002
   },
   "quarterly": {
     "Revenue": [
@@ -156,16 +156,15 @@
   "netIncomeYoYGrowthPct": 129.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.9, above the neutral 50 level.",
-    "1-month price return is +15.47% based on the dashboard data.",
-    "3-month price return is +38.03% based on the dashboard data.",
-    "6-month price return is +53.81% based on the dashboard data.",
-    "1-year price return is +98.19% based on the dashboard data.",
+    "1-month price return is +15.99% based on the dashboard data.",
+    "3-month price return is +39.39% based on the dashboard data.",
+    "6-month price return is +57.17% based on the dashboard data.",
+    "1-year price return is +94.66% based on the dashboard data.",
     "Latest available quarterly revenue is +55.3% year-on-year.",
     "Latest available quarterly net income is +129.8% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 70.3, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

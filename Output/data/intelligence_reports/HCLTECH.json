@@ -2,34 +2,34 @@
   "symbol": "HCLTECH",
   "companyName": "HCL Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-22T17:40:39+00:00",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T17:32:33+00:00",
+  "dataAsOf": "2026-12-23",
   "yahooTicker": "HCLTECH.NS",
-  "price": 1443.1,
+  "price": 1425.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.273,
-    "20 EMA": 1461.307,
-    "50 EMA": 1413.3774,
-    "200 EMA": 1344.924,
-    "1M %": 7.3416,
-    "3M %": 14.6054,
-    "6M %": 30.1027,
-    "1Y %": -9.6074,
-    "From 52W High %": -13.3343,
-    "20EMA Slope %": -0.6353,
-    "Latest local close date": "2026-12-22"
+    "RSI 14": 55.0797,
+    "20 EMA": 1457.8492,
+    "50 EMA": 1413.8332,
+    "200 EMA": 1345.7208,
+    "1M %": 4.4492,
+    "3M %": 14.4016,
+    "6M %": 30.9025,
+    "1Y %": -11.2512,
+    "From 52W High %": -14.4213,
+    "20EMA Slope %": -0.8149,
+    "Latest local close date": "2026-12-23"
   },
   "valuation": {
-    "Market cap": 3905931182080.0,
-    "Trailing P/E": 21.3508,
-    "Forward P/E": 18.0159,
-    "Price / book": 5.2151,
+    "Market cap": 3856941449216.0,
+    "Trailing P/E": 21.083,
+    "Forward P/E": 17.79,
+    "Price / book": 5.1497,
     "Return on equity (%)": 24.65,
     "Profit margin (%)": 13.25,
     "Operating margin (%)": 17.54,
     "Debt / equity": 7.905,
-    "Dividend yield (%)": 335.0
+    "Dividend yield (%)": 333.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 33.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.3, above the neutral 50 level.",
-    "1-month price return is +7.34% based on the dashboard data.",
-    "3-month price return is +14.61% based on the dashboard data.",
-    "6-month price return is +30.10% based on the dashboard data.",
+    "RSI(14) is 55.1, above the neutral 50 level.",
+    "1-month price return is +4.45% based on the dashboard data.",
+    "3-month price return is +14.40% based on the dashboard data.",
+    "6-month price return is +30.90% based on the dashboard data.",
     "Latest available quarterly revenue is +11.5% year-on-year.",
     "Latest available quarterly net income is +33.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -9.61% based on the dashboard data."
+    "1-year price return is -11.25% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

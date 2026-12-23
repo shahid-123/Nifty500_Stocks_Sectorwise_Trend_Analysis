@@ -1,0 +1,199 @@
+{
+  "symbol": "BIOCON",
+  "companyName": "Biocon Limited",
+  "sector": "Healthcare",
+  "generatedAt": "2026-12-23T17:32:35+00:00",
+  "dataAsOf": "2026-12-23",
+  "yahooTicker": "BIOCON.NS",
+  "price": 427.5,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 86.1813,
+    "20 EMA": 405.1317,
+    "50 EMA": 387.2698,
+    "200 EMA": 386.2648,
+    "1M %": 19.8486,
+    "3M %": 8.2278,
+    "6M %": 1.1369,
+    "1Y %": 6.5898,
+    "From 52W High %": -2.9952,
+    "20EMA Slope %": 4.4523,
+    "Latest local close date": "2026-12-23"
+  },
+  "valuation": {
+    "Market cap": 700139831296.0,
+    "Trailing P/E": 143.4564,
+    "Forward P/E": 44.8449,
+    "Price / book": 2.0269,
+    "Return on equity (%)": 0.97,
+    "Profit margin (%)": 2.6,
+    "Operating margin (%)": 9.120000000000001,
+    "Debt / equity": 42.248,
+    "Dividend yield (%)": 12.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 42955000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 41730000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 45166000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 43360000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 43889000000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 3624000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3182000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 5069000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 2998000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2671000000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 845000000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1438000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1259000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1411000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 413000000.0
+      }
+    ],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 0.65
+      },
+      {
+        "period": "2025-12",
+        "value": 1.07
+      },
+      {
+        "period": "2026-03",
+        "value": 0.79
+      },
+      {
+        "period": "2026-06",
+        "value": 0.87
+      },
+      {
+        "period": "2026-09",
+        "value": 0.25
+      }
+    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 183620000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 165355000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 154341000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 156978000000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 32267000000.0
+      },
+      {
+        "period": "2025-09",
+        "value": 42747000000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 24160000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 22039000000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 2.17,
+  "netIncomeYoYGrowthPct": -51.12,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "1-month price return is +19.85% based on the dashboard data.",
+    "3-month price return is +8.23% based on the dashboard data.",
+    "6-month price return is +1.14% based on the dashboard data.",
+    "1-year price return is +6.59% based on the dashboard data.",
+    "Latest available quarterly revenue is +2.2% year-on-year."
+  ],
+  "risks": [
+    "RSI(14) is 86.2, indicating an extended/overbought momentum reading.",
+    "Latest available quarterly net income is -51.1% year-on-year."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "BIOCON company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "BIOCON concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=BIOCON+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "BIOCON financials on Screener",
+      "url": "https://www.screener.in/company/BIOCON/"
+    }
+  ]
+}

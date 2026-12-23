@@ -2,34 +2,34 @@
   "symbol": "AEGISLOG",
   "companyName": "Aegis Logistics Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-22T17:39:14+00:00",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T17:30:49+00:00",
+  "dataAsOf": "2026-12-23",
   "yahooTicker": "AEGISLOG.NS",
-  "price": 1481.9,
+  "price": 1574.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.6314,
-    "20 EMA": 1372.8788,
-    "50 EMA": 1322.9868,
-    "200 EMA": 1145.1259,
-    "1M %": 25.076,
-    "3M %": 4.0295,
-    "6M %": 39.2724,
-    "1Y %": 102.157,
-    "From 52W High %": -0.4835,
-    "20EMA Slope %": 3.3743,
-    "Latest local close date": "2026-12-22"
+    "RSI 14": 76.4351,
+    "20 EMA": 1392.0427,
+    "50 EMA": 1332.8344,
+    "200 EMA": 1149.3943,
+    "1M %": 35.8622,
+    "3M %": 12.0755,
+    "6M %": 49.8994,
+    "1Y %": 115.4657,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 4.6542,
+    "Latest local close date": "2026-12-23"
   },
   "valuation": {
-    "Market cap": 563011780608.0,
-    "Trailing P/E": 37.3463,
-    "Forward P/E": 36.6293,
-    "Price / book": 7.8176,
+    "Market cap": 598040903680.0,
+    "Trailing P/E": 39.6699,
+    "Forward P/E": 38.9083,
+    "Price / book": 8.304,
     "Return on equity (%)": 17.27,
     "Profit margin (%)": 14.99,
     "Operating margin (%)": 21.25,
     "Debt / equity": 51.01,
-    "Dividend yield (%)": 96.0
+    "Dividend yield (%)": 90.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,14 +164,14 @@
   "netIncomeYoYGrowthPct": 45.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +25.08% based on the dashboard data.",
-    "3-month price return is +4.03% based on the dashboard data.",
-    "6-month price return is +39.27% based on the dashboard data.",
-    "1-year price return is +102.16% based on the dashboard data.",
+    "1-month price return is +35.86% based on the dashboard data.",
+    "3-month price return is +12.08% based on the dashboard data.",
+    "6-month price return is +49.90% based on the dashboard data.",
+    "1-year price return is +115.47% based on the dashboard data.",
     "Latest available quarterly net income is +45.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.6, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 76.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -3.5% year-on-year."
   ],
   "dataNotes": [

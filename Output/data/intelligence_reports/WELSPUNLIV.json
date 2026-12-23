@@ -2,34 +2,34 @@
   "symbol": "WELSPUNLIV",
   "companyName": "Welspun Living Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-22T17:39:16+00:00",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T17:30:52+00:00",
+  "dataAsOf": "2026-12-23",
   "yahooTicker": "WELSPUNLIV.NS",
-  "price": 261.2,
+  "price": 272.65,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 31.767,
-    "20 EMA": 278.8506,
-    "50 EMA": 259.9667,
-    "200 EMA": 201.0247,
-    "1M %": -2.8201,
-    "3M %": 17.9179,
-    "6M %": 61.5808,
-    "1Y %": 91.6247,
-    "From 52W High %": -10.6397,
-    "20EMA Slope %": 0.222,
-    "Latest local close date": "2026-12-22"
+    "RSI 14": 39.1381,
+    "20 EMA": 278.2601,
+    "50 EMA": 260.4641,
+    "200 EMA": 201.7373,
+    "1M %": 0.698,
+    "3M %": 21.8439,
+    "6M %": 68.7369,
+    "1Y %": 99.2069,
+    "From 52W High %": -6.7225,
+    "20EMA Slope %": -0.2623,
+    "Latest local close date": "2026-12-23"
   },
   "valuation": {
-    "Market cap": 245905440768.0,
-    "Trailing P/E": 56.7826,
-    "Forward P/E": 27.1602,
-    "Price / book": 4.8437,
+    "Market cap": 256684965888.0,
+    "Trailing P/E": 59.2717,
+    "Forward P/E": 28.3508,
+    "Price / book": 5.056,
     "Return on equity (%)": 8.85,
     "Profit margin (%)": 4.2,
     "Operating margin (%)": 6.72,
     "Debt / equity": 47.296,
-    "Dividend yield (%)": 3.0
+    "Dividend yield (%)": 4.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,15 @@
   "netIncomeYoYGrowthPct": 1202.77,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +17.92% based on the dashboard data.",
-    "6-month price return is +61.58% based on the dashboard data.",
-    "1-year price return is +91.62% based on the dashboard data.",
+    "1-month price return is +0.70% based on the dashboard data.",
+    "3-month price return is +21.84% based on the dashboard data.",
+    "6-month price return is +68.74% based on the dashboard data.",
+    "1-year price return is +99.21% based on the dashboard data.",
     "Latest available quarterly revenue is +16.3% year-on-year.",
     "Latest available quarterly net income is +1202.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 31.8, below the neutral 50 level.",
-    "1-month price return is -2.82% based on the dashboard data."
+    "RSI(14) is 39.1, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

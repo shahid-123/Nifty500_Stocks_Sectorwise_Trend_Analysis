@@ -2,34 +2,34 @@
   "symbol": "SIEMENS",
   "companyName": "Siemens Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-22T17:41:09+00:00",
-  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-23T17:32:47+00:00",
+  "dataAsOf": "2026-12-23",
   "yahooTicker": "SIEMENS.NS",
-  "price": 3707.5,
+  "price": 3777.3999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.3312,
-    "20 EMA": 3697.6019,
-    "50 EMA": 3668.6456,
-    "200 EMA": 3602.2644,
-    "1M %": 3.4863,
-    "3M %": -3.901,
-    "6M %": -1.1169,
-    "1Y %": 18.6535,
-    "From 52W High %": -9.8809,
-    "20EMA Slope %": 1.1918,
-    "Latest local close date": "2026-12-22"
+    "RSI 14": 50.9891,
+    "20 EMA": 3705.2017,
+    "50 EMA": 3672.9105,
+    "200 EMA": 3604.0071,
+    "1M %": 5.57,
+    "3M %": -2.7946,
+    "6M %": 2.986,
+    "1Y %": 21.1142,
+    "From 52W High %": -8.1818,
+    "20EMA Slope %": 1.1074,
+    "Latest local close date": "2026-12-23"
   },
   "valuation": {
-    "Market cap": 1320316829696.0,
-    "Trailing P/E": 89.7048,
-    "Forward P/E": 55.5126,
-    "Price / book": 8.3452,
+    "Market cap": 1345209630720.0,
+    "Trailing P/E": 91.3961,
+    "Forward P/E": 56.5592,
+    "Price / book": 8.5025,
     "Return on equity (%)": null,
     "Profit margin (%)": 18.25,
     "Operating margin (%)": 8.68,
     "Debt / equity": 2.436,
-    "Dividend yield (%)": 47.0
+    "Dividend yield (%)": 49.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 3.86,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.49% based on the dashboard data.",
-    "1-year price return is +18.65% based on the dashboard data.",
+    "RSI(14) is 51.0, above the neutral 50 level.",
+    "1-month price return is +5.57% based on the dashboard data.",
+    "6-month price return is +2.99% based on the dashboard data.",
+    "1-year price return is +21.11% based on the dashboard data.",
     "Latest available quarterly revenue is +10.9% year-on-year.",
     "Latest available quarterly net income is +3.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.3, below the neutral 50 level.",
-    "3-month price return is -3.90% based on the dashboard data.",
-    "6-month price return is -1.12% based on the dashboard data."
+    "3-month price return is -2.79% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
