@@ -2,34 +2,34 @@
   "symbol": "POLYMED",
   "companyName": "Poly Medicure Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-23T17:31:56+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:26:11+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "POLYMED.NS",
-  "price": 2001.3,
+  "price": 1970.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 84.8587,
-    "20 EMA": 1720.39,
-    "50 EMA": 1661.0052,
-    "200 EMA": 1652.7173,
-    "1M %": 22.8998,
-    "3M %": 15.9099,
-    "6M %": 21.5393,
-    "1Y %": 11.4234,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 6.7991,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 80.661,
+    "20 EMA": 1744.191,
+    "50 EMA": 1673.1344,
+    "200 EMA": 1655.8774,
+    "1M %": 20.9961,
+    "3M %": 14.8194,
+    "6M %": 19.5914,
+    "1Y %": 10.638,
+    "From 52W High %": -1.549,
+    "20EMA Slope %": 7.4973,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 202854694912.0,
-    "Trailing P/E": 63.7966,
-    "Forward P/E": 42.3748,
-    "Price / book": 6.2158,
+    "Market cap": 199712489472.0,
+    "Trailing P/E": 62.8084,
+    "Forward P/E": 41.7184,
+    "Price / book": 6.1195,
     "Return on equity (%)": 10.14,
     "Profit margin (%)": 14.92,
     "Operating margin (%)": 16.32,
     "Debt / equity": 12.452,
-    "Dividend yield (%)": 18.0
+    "Dividend yield (%)": 17.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,15 @@
   "netIncomeYoYGrowthPct": 3.59,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +22.90% based on the dashboard data.",
-    "3-month price return is +15.91% based on the dashboard data.",
-    "6-month price return is +21.54% based on the dashboard data.",
-    "1-year price return is +11.42% based on the dashboard data.",
+    "1-month price return is +21.00% based on the dashboard data.",
+    "3-month price return is +14.82% based on the dashboard data.",
+    "6-month price return is +19.59% based on the dashboard data.",
+    "1-year price return is +10.64% based on the dashboard data.",
     "Latest available quarterly revenue is +44.0% year-on-year.",
     "Latest available quarterly net income is +3.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 84.9, indicating an extended/overbought momentum reading."
+    "RSI(14) is 80.7, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

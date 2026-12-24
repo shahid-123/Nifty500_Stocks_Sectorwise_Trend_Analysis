@@ -2,34 +2,34 @@
   "symbol": "ENGINERSIN",
   "companyName": "Engineers India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-23T17:31:25+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:33+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "ENGINERSIN.NS",
-  "price": 324.7,
+  "price": 333.65,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.2801,
-    "20 EMA": 308.5274,
-    "50 EMA": 297.409,
-    "200 EMA": 259.3762,
-    "1M %": 8.8137,
-    "3M %": 7.4505,
-    "6M %": 26.4269,
-    "1Y %": 65.8278,
-    "From 52W High %": -0.9155,
-    "20EMA Slope %": 1.9334,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 70.6938,
+    "20 EMA": 310.9201,
+    "50 EMA": 298.8302,
+    "200 EMA": 260.1153,
+    "1M %": 11.813,
+    "3M %": 13.0362,
+    "6M %": 33.2659,
+    "1Y %": 69.3228,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 2.8477,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 182495166464.0,
-    "Trailing P/E": 20.3446,
-    "Forward P/E": 22.2397,
-    "Price / book": 5.4612,
+    "Market cap": 187525431296.0,
+    "Trailing P/E": 20.9054,
+    "Forward P/E": 22.8527,
+    "Price / book": 5.6117,
     "Return on equity (%)": 29.68,
     "Profit margin (%)": 23.73,
     "Operating margin (%)": 20.8,
     "Debt / equity": 0.468,
-    "Dividend yield (%)": 168.0
+    "Dividend yield (%)": 169.0
   },
   "quarterly": {
     "Revenue": [
@@ -57,7 +57,11 @@
     "Operating income": [
       {
         "period": "2025-03",
-        "value": 2987327000.0
+        "value": 2900733000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1410125000.0
       },
       {
         "period": "2026-06",
@@ -156,14 +160,14 @@
   "netIncomeYoYGrowthPct": 135.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.3, above the neutral 50 level.",
-    "1-month price return is +8.81% based on the dashboard data.",
-    "3-month price return is +7.45% based on the dashboard data.",
-    "6-month price return is +26.43% based on the dashboard data.",
-    "1-year price return is +65.83% based on the dashboard data.",
+    "1-month price return is +11.81% based on the dashboard data.",
+    "3-month price return is +13.04% based on the dashboard data.",
+    "6-month price return is +33.27% based on the dashboard data.",
+    "1-year price return is +69.32% based on the dashboard data.",
     "Latest available quarterly net income is +135.6% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 70.7, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -10.5% year-on-year."
   ],
   "dataNotes": [

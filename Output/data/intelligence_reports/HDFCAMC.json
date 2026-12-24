@@ -2,34 +2,34 @@
   "symbol": "HDFCAMC",
   "companyName": "HDFC Asset Management Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-23T17:33:08+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:27:04+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "HDFCAMC.NS",
-  "price": 2670.8999,
+  "price": 2620.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.6989,
-    "20 EMA": 2668.6707,
-    "50 EMA": 2599.4802,
-    "200 EMA": 2546.0315,
-    "1M %": -0.4139,
-    "3M %": 9.092,
-    "6M %": -0.3396,
-    "1Y %": 0.7389,
-    "From 52W High %": -4.6893,
-    "20EMA Slope %": 0.5894,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 51.0045,
+    "20 EMA": 2664.0354,
+    "50 EMA": 2600.2849,
+    "200 EMA": 2546.7675,
+    "1M %": -2.3117,
+    "3M %": 10.0702,
+    "6M %": -0.1943,
+    "1Y %": 0.7983,
+    "From 52W High %": -6.5056,
+    "20EMA Slope %": 0.2421,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1146498842624.0,
-    "Trailing P/E": 38.5912,
-    "Forward P/E": 30.966,
-    "Price / book": 13.2904,
+    "Market cap": 1124649664512.0,
+    "Trailing P/E": 37.8394,
+    "Forward P/E": 30.3935,
+    "Price / book": 13.0372,
     "Return on equity (%)": 36.41,
     "Profit margin (%)": 60.760000000000005,
     "Operating margin (%)": 80.14,
     "Debt / equity": null,
-    "Dividend yield (%)": 200.0
+    "Dividend yield (%)": 202.0
   },
   "quarterly": {
     "Revenue": [
@@ -143,15 +143,15 @@
   "netIncomeYoYGrowthPct": 0.16,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 57.7, above the neutral 50 level.",
-    "3-month price return is +9.09% based on the dashboard data.",
-    "1-year price return is +0.74% based on the dashboard data.",
+    "RSI(14) is 51.0, above the neutral 50 level.",
+    "3-month price return is +10.07% based on the dashboard data.",
+    "1-year price return is +0.80% based on the dashboard data.",
     "Latest available quarterly revenue is +13.9% year-on-year.",
     "Latest available quarterly net income is +0.2% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.41% based on the dashboard data.",
-    "6-month price return is -0.34% based on the dashboard data."
+    "1-month price return is -2.31% based on the dashboard data.",
+    "6-month price return is -0.19% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "BELRISE",
   "companyName": "Belrise Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-23T17:31:17+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:27+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "BELRISE.NS",
-  "price": 284.75,
+  "price": 294.64,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 81.0942,
-    "20 EMA": 249.1219,
-    "50 EMA": 239.1275,
-    "200 EMA": 219.952,
-    "1M %": 19.6177,
-    "3M %": 14.0003,
-    "6M %": 17.9157,
-    "1Y %": 69.6716,
+    "RSI 14": 83.1632,
+    "20 EMA": 253.457,
+    "50 EMA": 241.3044,
+    "200 EMA": 220.6952,
+    "1M %": 23.7723,
+    "3M %": 20.9375,
+    "6M %": 20.7442,
+    "1Y %": 70.8919,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 5.0753,
-    "Latest local close date": "2026-12-23"
+    "20EMA Slope %": 6.76,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 275396526080.0,
-    "Trailing P/E": 46.6039,
-    "Forward P/E": 31.5442,
-    "Price / book": 3.8641,
+    "Market cap": 284961669120.0,
+    "Trailing P/E": 48.2226,
+    "Forward P/E": 32.6397,
+    "Price / book": 3.9983,
     "Return on equity (%)": 8.93,
     "Profit margin (%)": 5.3,
     "Operating margin (%)": 8.0,
     "Debt / equity": 20.305,
-    "Dividend yield (%)": 20.0
+    "Dividend yield (%)": 19.0
   },
   "quarterly": {
     "Revenue": [
@@ -179,15 +179,15 @@
   "netIncomeYoYGrowthPct": 25.24,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +19.62% based on the dashboard data.",
-    "3-month price return is +14.00% based on the dashboard data.",
-    "6-month price return is +17.92% based on the dashboard data.",
-    "1-year price return is +69.67% based on the dashboard data.",
+    "1-month price return is +23.77% based on the dashboard data.",
+    "3-month price return is +20.94% based on the dashboard data.",
+    "6-month price return is +20.74% based on the dashboard data.",
+    "1-year price return is +70.89% based on the dashboard data.",
     "Latest available quarterly revenue is +16.7% year-on-year.",
     "Latest available quarterly net income is +25.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 81.1, indicating an extended/overbought momentum reading."
+    "RSI(14) is 83.2, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

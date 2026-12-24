@@ -2,34 +2,34 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-23T17:30:48+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:23+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "BOSCHLTD.NS",
-  "price": 3270.0,
+  "price": 2900.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.2999,
-    "20 EMA": 2808.5031,
-    "50 EMA": 2622.7395,
-    "200 EMA": 2250.0461,
-    "1M %": 34.0164,
-    "3M %": 36.3779,
-    "6M %": 63.7979,
-    "1Y %": 81.3259,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 3.3667,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 57.1531,
+    "20 EMA": 2817.2171,
+    "50 EMA": 2633.6124,
+    "200 EMA": 2256.5133,
+    "1M %": 18.8525,
+    "3M %": 21.466,
+    "6M %": 44.6344,
+    "1Y %": 61.2976,
+    "From 52W High %": -11.315,
+    "20EMA Slope %": 3.0356,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1929044951040.0,
-    "Trailing P/E": 3.4985,
-    "Forward P/E": 2.8878,
-    "Price / book": 1.2579,
+    "Market cap": 1710773764096.0,
+    "Trailing P/E": 3.1026,
+    "Forward P/E": 2.561,
+    "Price / book": 1.1156,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 11.09,
     "Operating margin (%)": 11.700000000000001,
     "Debt / equity": 2.68,
-    "Dividend yield (%)": 49.0
+    "Dividend yield (%)": 41.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,16 @@
   "netIncomeYoYGrowthPct": 18.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +34.02% based on the dashboard data.",
-    "3-month price return is +36.38% based on the dashboard data.",
-    "6-month price return is +63.80% based on the dashboard data.",
-    "1-year price return is +81.33% based on the dashboard data.",
+    "RSI(14) is 57.2, above the neutral 50 level.",
+    "1-month price return is +18.85% based on the dashboard data.",
+    "3-month price return is +21.47% based on the dashboard data.",
+    "6-month price return is +44.63% based on the dashboard data.",
+    "1-year price return is +61.30% based on the dashboard data.",
     "Latest available quarterly revenue is +28.2% year-on-year.",
     "Latest available quarterly net income is +18.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.3, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -1,0 +1,236 @@
+{
+  "symbol": "CMPDI",
+  "companyName": "Central Mine Planning & Design Institute Limited",
+  "sector": "Basic Materials",
+  "generatedAt": "2026-12-24T17:26:59+00:00",
+  "dataAsOf": "2026-12-24",
+  "yahooTicker": "CMPDI.NS",
+  "price": 216.89,
+  "technical": {
+    "Trend": "Uptrend",
+    "RSI 14": 57.6092,
+    "20 EMA": 206.2103,
+    "50 EMA": 201.9834,
+    "200 EMA": 201.9528,
+    "1M %": 17.907,
+    "3M %": 5.5213,
+    "6M %": -14.8786,
+    "1Y %": null,
+    "From 52W High %": -20.7343,
+    "20EMA Slope %": 3.624,
+    "Latest local close date": "2026-12-24"
+  },
+  "valuation": {
+    "Market cap": null,
+    "Trailing P/E": 23.0489,
+    "Forward P/E": 20.8548,
+    "Price / book": 6.3344,
+    "Return on equity (%)": null,
+    "Profit margin (%)": 27.639999999999997,
+    "Operating margin (%)": 33.47,
+    "Debt / equity": 0.049,
+    "Dividend yield (%)": 98.0
+  },
+  "quarterly": {
+    "Revenue": [
+      {
+        "period": "2025-09",
+        "value": 5518700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 5285300000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 8268800000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 4813700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 5933100000.0
+      }
+    ],
+    "Operating income": [
+      {
+        "period": "2025-09",
+        "value": 2215800000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2121100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2285000000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1375100000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 2358600000.0
+      }
+    ],
+    "Net income": [
+      {
+        "period": "2025-09",
+        "value": 1771300000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 1726700000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 1878200000.0
+      },
+      {
+        "period": "2026-06",
+        "value": 1162700000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 1948400000.0
+      }
+    ],
+    "Diluted EPS": [
+      {
+        "period": "2025-09",
+        "value": 2.4808
+      },
+      {
+        "period": "2025-12",
+        "value": 2.4183
+      },
+      {
+        "period": "2026-03",
+        "value": 2.63
+      },
+      {
+        "period": "2026-06",
+        "value": 1.63
+      },
+      {
+        "period": "2026-09",
+        "value": 2.73
+      }
+    ],
+    "Operating cash flow": [
+      {
+        "period": "2025-03",
+        "value": 227500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2167200000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2930100000.0
+      }
+    ],
+    "Capital expenditure": [
+      {
+        "period": "2025-03",
+        "value": -135400000.0
+      },
+      {
+        "period": "2025-12",
+        "value": -150100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": -267000000.0
+      }
+    ],
+    "Free cash flow (calculated)": [
+      {
+        "period": "2025-03",
+        "value": 92100000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 2017100000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 2663100000.0
+      }
+    ],
+    "Total debt": [
+      {
+        "period": "2025-03",
+        "value": 11500000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 9600000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 14500000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 11900000.0
+      }
+    ],
+    "Cash and equivalents": [
+      {
+        "period": "2025-03",
+        "value": 2792700000.0
+      },
+      {
+        "period": "2025-12",
+        "value": 3289400000.0
+      },
+      {
+        "period": "2026-03",
+        "value": 4591000000.0
+      },
+      {
+        "period": "2026-09",
+        "value": 4640800000.0
+      }
+    ]
+  },
+  "revenueYoYGrowthPct": 7.51,
+  "netIncomeYoYGrowthPct": 10.0,
+  "findings": [
+    "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
+    "RSI(14) is 57.6, above the neutral 50 level.",
+    "1-month price return is +17.91% based on the dashboard data.",
+    "3-month price return is +5.52% based on the dashboard data.",
+    "Latest available quarterly revenue is +7.5% year-on-year.",
+    "Latest available quarterly net income is +10.0% year-on-year."
+  ],
+  "risks": [
+    "6-month price return is -14.88% based on the dashboard data."
+  ],
+  "dataNotes": [
+    "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
+    "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
+    "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
+    "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
+    "This is an automated screening report, not a buy/sell recommendation."
+  ],
+  "concallAndDisclosureSources": [
+    {
+      "label": "CMPDI company announcements on NSE",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "label": "CMPDI concall transcripts and summaries search",
+      "url": "https://www.google.com/search?q=CMPDI+concall+transcript+investor+presentation"
+    },
+    {
+      "label": "CMPDI financials on Screener",
+      "url": "https://www.screener.in/company/CMPDI/"
+    }
+  ]
+}

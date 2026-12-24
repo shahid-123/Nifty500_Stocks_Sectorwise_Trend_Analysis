@@ -2,34 +2,34 @@
   "symbol": "GESHIP",
   "companyName": "The Great Eastern Shipping Company Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-23T17:31:52+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:26:19+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "GESHIP.NS",
-  "price": 1604.2,
+  "price": 1555.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.3281,
-    "20 EMA": 1586.8704,
-    "50 EMA": 1551.6042,
-    "200 EMA": 1417.26,
-    "1M %": 4.2839,
-    "3M %": 9.1991,
-    "6M %": 11.3874,
-    "1Y %": 49.7749,
-    "From 52W High %": -7.0514,
-    "20EMA Slope %": -0.5504,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 39.2497,
+    "20 EMA": 1583.9209,
+    "50 EMA": 1551.7727,
+    "200 EMA": 1418.6395,
+    "1M %": 1.1441,
+    "3M %": 5.997,
+    "6M %": 6.0926,
+    "1Y %": 45.1869,
+    "From 52W High %": -9.8499,
+    "20EMA Slope %": -0.3847,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 212965965824.0,
-    "Trailing P/E": 5.1715,
-    "Forward P/E": 6.7488,
-    "Price / book": 1.2069,
+    "Market cap": 206553890816.0,
+    "Trailing P/E": 5.0158,
+    "Forward P/E": 6.5456,
+    "Price / book": 1.1705,
     "Return on equity (%)": 25.97,
     "Profit margin (%)": 65.25999999999999,
     "Operating margin (%)": 44.93,
     "Debt / equity": 4.399,
-    "Dividend yield (%)": 364.0
+    "Dividend yield (%)": 359.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,15 @@
   "netIncomeYoYGrowthPct": 118.3,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.28% based on the dashboard data.",
-    "3-month price return is +9.20% based on the dashboard data.",
-    "6-month price return is +11.39% based on the dashboard data.",
-    "1-year price return is +49.77% based on the dashboard data.",
+    "1-month price return is +1.14% based on the dashboard data.",
+    "3-month price return is +6.00% based on the dashboard data.",
+    "6-month price return is +6.09% based on the dashboard data.",
+    "1-year price return is +45.19% based on the dashboard data.",
     "Latest available quarterly revenue is +46.9% year-on-year.",
     "Latest available quarterly net income is +118.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.3, below the neutral 50 level."
+    "RSI(14) is 39.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

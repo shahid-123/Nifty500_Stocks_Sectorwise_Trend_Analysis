@@ -2,34 +2,34 @@
   "symbol": "NEULANDLAB",
   "companyName": "Neuland Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-23T17:31:24+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:38+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "NEULANDLAB.NS",
-  "price": 23865.0,
+  "price": 23675.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.3318,
-    "20 EMA": 22315.8756,
-    "50 EMA": 21607.3444,
-    "200 EMA": 19415.8398,
-    "1M %": 16.1314,
-    "3M %": 6.1138,
-    "6M %": 32.0799,
-    "1Y %": 55.9934,
-    "From 52W High %": -0.5418,
-    "20EMA Slope %": 2.397,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 67.104,
+    "20 EMA": 22445.316,
+    "50 EMA": 21688.4289,
+    "200 EMA": 19458.2195,
+    "1M %": 15.2068,
+    "3M %": 8.0803,
+    "6M %": 31.2459,
+    "1Y %": 57.2236,
+    "From 52W High %": -1.3336,
+    "20EMA Slope %": 2.4731,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 306185306112.0,
-    "Trailing P/E": 68.0477,
-    "Forward P/E": 50.4923,
-    "Price / book": 15.0845,
+    "Market cap": 303747629056.0,
+    "Trailing P/E": 67.1212,
+    "Forward P/E": 50.0903,
+    "Price / book": 14.9644,
     "Return on equity (%)": 24.8,
     "Profit margin (%)": 19.61,
     "Operating margin (%)": 26.26,
     "Debt / equity": 16.865,
-    "Dividend yield (%)": 15.0
+    "Dividend yield (%)": 14.000000000000002
   },
   "quarterly": {
     "Revenue": [
@@ -164,13 +164,13 @@
   "netIncomeYoYGrowthPct": -46.7,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.13% based on the dashboard data.",
-    "3-month price return is +6.11% based on the dashboard data.",
-    "6-month price return is +32.08% based on the dashboard data.",
-    "1-year price return is +55.99% based on the dashboard data."
+    "RSI(14) is 67.1, above the neutral 50 level.",
+    "1-month price return is +15.21% based on the dashboard data.",
+    "3-month price return is +8.08% based on the dashboard data.",
+    "6-month price return is +31.25% based on the dashboard data.",
+    "1-year price return is +57.22% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 70.3, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -12.6% year-on-year.",
     "Latest available quarterly net income is -46.7% year-on-year."
   ],

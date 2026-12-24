@@ -2,34 +2,34 @@
   "symbol": "COFORGE",
   "companyName": "Coforge Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-23T17:31:19+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:48+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "COFORGE.NS",
-  "price": 2288.0,
+  "price": 2180.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.7009,
-    "20 EMA": 2222.3695,
-    "50 EMA": 2103.0467,
-    "200 EMA": 1807.9551,
-    "1M %": 6.8011,
-    "3M %": 28.3662,
-    "6M %": 54.8292,
-    "1Y %": 29.1321,
-    "From 52W High %": -1.8026,
-    "20EMA Slope %": 2.3079,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 55.7723,
+    "20 EMA": 2218.3343,
+    "50 EMA": 2106.0644,
+    "200 EMA": 1811.6571,
+    "1M %": 1.7598,
+    "3M %": 22.0673,
+    "6M %": 45.8761,
+    "1Y %": 26.0459,
+    "From 52W High %": -6.4378,
+    "20EMA Slope %": 1.7396,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1014219603968.0,
-    "Trailing P/E": 44.8892,
-    "Forward P/E": 30.4444,
-    "Price / book": 4.5345,
+    "Market cap": 966345555968.0,
+    "Trailing P/E": 42.7703,
+    "Forward P/E": 29.0232,
+    "Price / book": 4.3205,
     "Return on equity (%)": 13.350000000000001,
     "Profit margin (%)": 9.66,
     "Operating margin (%)": 15.73,
     "Debt / equity": 26.74,
-    "Dividend yield (%)": 69.0
+    "Dividend yield (%)": 70.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,16 @@
   "netIncomeYoYGrowthPct": 85.29,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.80% based on the dashboard data.",
-    "3-month price return is +28.37% based on the dashboard data.",
-    "6-month price return is +54.83% based on the dashboard data.",
-    "1-year price return is +29.13% based on the dashboard data.",
+    "RSI(14) is 55.8, above the neutral 50 level.",
+    "1-month price return is +1.76% based on the dashboard data.",
+    "3-month price return is +22.07% based on the dashboard data.",
+    "6-month price return is +45.88% based on the dashboard data.",
+    "1-year price return is +26.05% based on the dashboard data.",
     "Latest available quarterly revenue is +53.6% year-on-year.",
     "Latest available quarterly net income is +85.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.7, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

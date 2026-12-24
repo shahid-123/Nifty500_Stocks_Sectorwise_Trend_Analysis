@@ -2,34 +2,34 @@
   "symbol": "TATACONSUM",
   "companyName": "Tata Consumer Products Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-23T17:32:57+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:26:53+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "TATACONSUM.NS",
-  "price": 1159.7,
+  "price": 1140.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.8604,
-    "20 EMA": 1138.6659,
-    "50 EMA": 1102.9079,
-    "200 EMA": 1085.1672,
-    "1M %": 2.3566,
-    "3M %": 16.6348,
-    "6M %": 5.0643,
-    "1Y %": -1.3569,
-    "From 52W High %": -7.9848,
-    "20EMA Slope %": 0.7997,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 56.0457,
+    "20 EMA": 1138.7929,
+    "50 EMA": 1104.3625,
+    "200 EMA": 1085.7128,
+    "1M %": 0.6178,
+    "3M %": 15.5835,
+    "6M %": 3.8157,
+    "1Y %": -2.5062,
+    "From 52W High %": -9.5479,
+    "20EMA Slope %": 0.6466,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1147769978880.0,
-    "Trailing P/E": 67.5422,
-    "Forward P/E": 48.9671,
-    "Price / book": 5.184,
+    "Market cap": 1128272756736.0,
+    "Trailing P/E": 66.3949,
+    "Forward P/E": 48.0673,
+    "Price / book": 5.0959,
     "Return on equity (%)": 7.59,
     "Profit margin (%)": 7.89,
     "Operating margin (%)": 10.879999999999999,
     "Debt / equity": 10.772,
-    "Dividend yield (%)": 88.0
+    "Dividend yield (%)": 86.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 40.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.9, above the neutral 50 level.",
-    "1-month price return is +2.36% based on the dashboard data.",
-    "3-month price return is +16.63% based on the dashboard data.",
-    "6-month price return is +5.06% based on the dashboard data.",
+    "RSI(14) is 56.0, above the neutral 50 level.",
+    "1-month price return is +0.62% based on the dashboard data.",
+    "3-month price return is +15.58% based on the dashboard data.",
+    "6-month price return is +3.82% based on the dashboard data.",
     "Latest available quarterly revenue is +14.0% year-on-year.",
     "Latest available quarterly net income is +40.5% year-on-year."
   ],
   "risks": [
-    "1-year price return is -1.36% based on the dashboard data."
+    "1-year price return is -2.51% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

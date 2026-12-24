@@ -2,34 +2,34 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-23T17:30:54+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:25:16+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "CYIENT.NS",
-  "price": 1523.1,
+  "price": 1474.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 71.5043,
-    "20 EMA": 1386.3783,
-    "50 EMA": 1263.8887,
-    "200 EMA": 1094.073,
-    "1M %": 31.2452,
-    "3M %": 43.5103,
-    "6M %": 73.631,
-    "1Y %": 34.421,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 4.7639,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 63.9725,
+    "20 EMA": 1394.7423,
+    "50 EMA": 1272.1362,
+    "200 EMA": 1097.8554,
+    "1M %": 27.0314,
+    "3M %": 40.7937,
+    "6M %": 66.5995,
+    "1Y %": 32.785,
+    "From 52W High %": -3.2106,
+    "20EMA Slope %": 4.4796,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 158790549504.0,
-    "Trailing P/E": 44.8234,
-    "Forward P/E": 20.9987,
-    "Price / book": 3.1428,
+    "Market cap": 153692487680.0,
+    "Trailing P/E": 43.3843,
+    "Forward P/E": 20.3327,
+    "Price / book": 3.0419,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 161.0
+    "Dividend yield (%)": 158.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,14 +156,14 @@
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +31.25% based on the dashboard data.",
-    "3-month price return is +43.51% based on the dashboard data.",
-    "6-month price return is +73.63% based on the dashboard data.",
-    "1-year price return is +34.42% based on the dashboard data.",
+    "RSI(14) is 64.0, above the neutral 50 level.",
+    "1-month price return is +27.03% based on the dashboard data.",
+    "3-month price return is +40.79% based on the dashboard data.",
+    "6-month price return is +66.60% based on the dashboard data.",
+    "1-year price return is +32.78% based on the dashboard data.",
     "Latest available quarterly revenue is +25.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 71.5, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

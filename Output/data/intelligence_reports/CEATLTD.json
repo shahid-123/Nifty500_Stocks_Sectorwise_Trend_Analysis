@@ -2,34 +2,34 @@
   "symbol": "CEATLTD",
   "companyName": "CEAT Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-23T17:33:17+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:27:09+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "CEATLTD.NS",
-  "price": 3492.2,
+  "price": 3527.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.6084,
-    "20 EMA": 3538.8674,
-    "50 EMA": 3485.983,
-    "200 EMA": 3460.433,
-    "1M %": -0.0057,
-    "3M %": 1.7481,
-    "6M %": 0.7927,
-    "1Y %": -9.6166,
-    "From 52W High %": -13.227,
-    "20EMA Slope %": -0.8032,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 54.2988,
+    "20 EMA": 3537.8228,
+    "50 EMA": 3487.6268,
+    "200 EMA": 3461.1043,
+    "1M %": 1.0165,
+    "3M %": 5.1911,
+    "6M %": 3.2778,
+    "1Y %": -8.0993,
+    "From 52W High %": -12.3399,
+    "20EMA Slope %": -0.8277,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 140777095168.0,
-    "Trailing P/E": 27.3063,
-    "Forward P/E": 15.6615,
-    "Price / book": 2.837,
+    "Market cap": 142216216576.0,
+    "Trailing P/E": 27.5854,
+    "Forward P/E": 15.8216,
+    "Price / book": 2.866,
     "Return on equity (%)": 10.79,
     "Profit margin (%)": 2.96,
     "Operating margin (%)": 7.13,
     "Debt / equity": 81.807,
-    "Dividend yield (%)": 103.0
+    "Dividend yield (%)": 100.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,14 +156,14 @@
   "netIncomeYoYGrowthPct": -39.78,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +1.75% based on the dashboard data.",
-    "6-month price return is +0.79% based on the dashboard data.",
+    "RSI(14) is 54.3, above the neutral 50 level.",
+    "1-month price return is +1.02% based on the dashboard data.",
+    "3-month price return is +5.19% based on the dashboard data.",
+    "6-month price return is +3.28% based on the dashboard data.",
     "Latest available quarterly revenue is +26.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.6, below the neutral 50 level.",
-    "1-month price return is -0.01% based on the dashboard data.",
-    "1-year price return is -9.62% based on the dashboard data.",
+    "1-year price return is -8.10% based on the dashboard data.",
     "Latest available quarterly net income is -39.8% year-on-year."
   ],
   "dataNotes": [

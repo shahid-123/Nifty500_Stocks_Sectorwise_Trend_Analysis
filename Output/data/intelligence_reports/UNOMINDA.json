@@ -2,34 +2,34 @@
   "symbol": "UNOMINDA",
   "companyName": "Uno Minda Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-23T17:32:38+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:26:38+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "UNOMINDA.NS",
-  "price": 1341.2,
+  "price": 1335.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 32.8439,
-    "20 EMA": 1380.1333,
-    "50 EMA": 1324.7206,
-    "200 EMA": 1220.9086,
-    "1M %": -1.1571,
-    "3M %": 9.6558,
-    "6M %": 19.932,
-    "1Y %": 3.6999,
-    "From 52W High %": -7.6054,
-    "20EMA Slope %": -0.972,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 34.8361,
+    "20 EMA": 1375.8349,
+    "50 EMA": 1325.1237,
+    "200 EMA": 1222.0438,
+    "1M %": -1.614,
+    "3M %": 9.033,
+    "6M %": 20.9787,
+    "1Y %": 3.54,
+    "From 52W High %": -8.0325,
+    "20EMA Slope %": -1.4207,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 774499008512.0,
-    "Trailing P/E": 58.7988,
-    "Forward P/E": 41.2259,
-    "Price / book": 10.4076,
+    "Market cap": 770904883200.0,
+    "Trailing P/E": 58.527,
+    "Forward P/E": 41.0353,
+    "Price / book": 10.3595,
     "Return on equity (%)": 19.400000000000002,
     "Profit margin (%)": 5.84,
     "Operating margin (%)": 7.68,
     "Debt / equity": 37.171,
-    "Dividend yield (%)": 19.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,15 @@
   "netIncomeYoYGrowthPct": 38.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +9.66% based on the dashboard data.",
-    "6-month price return is +19.93% based on the dashboard data.",
-    "1-year price return is +3.70% based on the dashboard data.",
+    "3-month price return is +9.03% based on the dashboard data.",
+    "6-month price return is +20.98% based on the dashboard data.",
+    "1-year price return is +3.54% based on the dashboard data.",
     "Latest available quarterly revenue is +38.2% year-on-year.",
     "Latest available quarterly net income is +38.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 32.8, below the neutral 50 level.",
-    "1-month price return is -1.16% based on the dashboard data."
+    "RSI(14) is 34.8, below the neutral 50 level.",
+    "1-month price return is -1.61% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

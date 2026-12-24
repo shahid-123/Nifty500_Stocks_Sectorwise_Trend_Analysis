@@ -2,34 +2,34 @@
   "symbol": "GRANULES",
   "companyName": "Granules India Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-23T17:32:19+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-24T17:26:26+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "GRANULES.NS",
-  "price": 862.3,
+  "price": 844.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.2588,
-    "20 EMA": 844.924,
-    "50 EMA": 835.45,
-    "200 EMA": 778.4354,
-    "1M %": 2.9305,
-    "3M %": 0.2383,
-    "6M %": 9.6569,
-    "1Y %": 40.5492,
-    "From 52W High %": -5.1688,
-    "20EMA Slope %": 1.2172,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 56.5393,
+    "20 EMA": 844.8931,
+    "50 EMA": 835.8088,
+    "200 EMA": 779.0937,
+    "1M %": 0.8177,
+    "3M %": -0.9848,
+    "6M %": 9.7956,
+    "1Y %": 38.2037,
+    "From 52W High %": -7.1154,
+    "20EMA Slope %": 1.0407,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 235218059264.0,
-    "Trailing P/E": 30.4484,
-    "Forward P/E": 22.4808,
-    "Price / book": 3.3072,
+    "Market cap": 230389841920.0,
+    "Trailing P/E": 29.5625,
+    "Forward P/E": 22.0194,
+    "Price / book": 3.2393,
     "Return on equity (%)": 13.530000000000001,
     "Profit margin (%)": 12.1,
     "Operating margin (%)": 17.32,
     "Debt / equity": 16.761,
-    "Dividend yield (%)": 21.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,16 +164,15 @@
   "netIncomeYoYGrowthPct": 39.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.3, above the neutral 50 level.",
-    "1-month price return is +2.93% based on the dashboard data.",
-    "3-month price return is +0.24% based on the dashboard data.",
-    "6-month price return is +9.66% based on the dashboard data.",
-    "1-year price return is +40.55% based on the dashboard data.",
+    "RSI(14) is 56.5, above the neutral 50 level.",
+    "1-month price return is +0.82% based on the dashboard data.",
+    "6-month price return is +9.80% based on the dashboard data.",
+    "1-year price return is +38.20% based on the dashboard data.",
     "Latest available quarterly revenue is +20.3% year-on-year.",
     "Latest available quarterly net income is +39.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "3-month price return is -0.98% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

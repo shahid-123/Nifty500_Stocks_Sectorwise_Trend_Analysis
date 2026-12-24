@@ -2,34 +2,34 @@
   "symbol": "LICHSGFIN",
   "companyName": "LIC Housing Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-21T19:57:08+00:00",
-  "dataAsOf": "2026-12-18",
+  "generatedAt": "2026-12-24T17:27:03+00:00",
+  "dataAsOf": "2026-12-24",
   "yahooTicker": "LICHSGFIN.NS",
-  "price": 569.9,
+  "price": 572.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.4238,
-    "20 EMA": 578.381,
-    "50 EMA": 567.056,
-    "200 EMA": 544.8324,
-    "1M %": -6.5738,
-    "3M %": 3.9679,
-    "6M %": 5.6698,
-    "1Y %": 10.0819,
-    "From 52W High %": -8.4498,
-    "20EMA Slope %": -1.5344,
-    "Latest local close date": "2026-12-18"
+    "RSI 14": 39.9244,
+    "20 EMA": 568.6846,
+    "50 EMA": 564.29,
+    "200 EMA": 544.9585,
+    "1M %": -5.6106,
+    "3M %": 1.3735,
+    "6M %": 5.9822,
+    "1Y %": 8.1629,
+    "From 52W High %": -8.1124,
+    "20EMA Slope %": -1.828,
+    "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 302259601408.0,
-    "Trailing P/E": 5.0128,
-    "Forward P/E": 4.9333,
-    "Price / book": 0.6888,
+    "Market cap": 314636009472.0,
+    "Trailing P/E": 5.3363,
+    "Forward P/E": 5.1353,
+    "Price / book": 0.717,
     "Return on equity (%)": 14.31,
     "Profit margin (%)": 65.83,
     "Operating margin (%)": 82.91,
     "Debt / equity": 626.752,
-    "Dividend yield (%)": 179.0
+    "Dividend yield (%)": 185.0
   },
   "quarterly": {
     "Revenue": [
@@ -135,15 +135,15 @@
   "netIncomeYoYGrowthPct": 10.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +3.97% based on the dashboard data.",
-    "6-month price return is +5.67% based on the dashboard data.",
-    "1-year price return is +10.08% based on the dashboard data.",
+    "3-month price return is +1.37% based on the dashboard data.",
+    "6-month price return is +5.98% based on the dashboard data.",
+    "1-year price return is +8.16% based on the dashboard data.",
     "Latest available quarterly revenue is +1.5% year-on-year.",
     "Latest available quarterly net income is +10.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.4, below the neutral 50 level.",
-    "1-month price return is -6.57% based on the dashboard data."
+    "RSI(14) is 39.9, below the neutral 50 level.",
+    "1-month price return is -5.61% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
