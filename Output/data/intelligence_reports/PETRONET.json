@@ -2,7 +2,7 @@
   "symbol": "PETRONET",
   "companyName": "Petronet LNG Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-24T17:26:04+00:00",
+  "generatedAt": "2026-12-25T17:20:43+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "PETRONET.NS",
   "price": 339.9,
@@ -23,13 +23,13 @@
   "valuation": {
     "Market cap": 509850025984.0,
     "Trailing P/E": 11.0,
-    "Forward P/E": 11.7035,
+    "Forward P/E": 11.7083,
     "Price / book": 2.1034,
     "Return on equity (%)": 20.45,
     "Profit margin (%)": 13.889999999999999,
     "Operating margin (%)": 16.76,
     "Debt / equity": 8.733,
-    "Dividend yield (%)": 295.0
+    "Dividend yield (%)": 294.0
   },
   "quarterly": {
     "Revenue": [

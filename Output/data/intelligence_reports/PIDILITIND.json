@@ -2,7 +2,7 @@
   "symbol": "PIDILITIND",
   "companyName": "Pidilite Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-24T17:26:55+00:00",
+  "generatedAt": "2026-12-25T17:21:38+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "PIDILITIND.NS",
   "price": 1581.0,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 1610340237312.0,
-    "Trailing P/E": 60.0456,
-    "Forward P/E": 50.0419,
+    "Trailing P/E": 59.7506,
+    "Forward P/E": 49.9599,
     "Price / book": 14.3468,
     "Return on equity (%)": 25.66,
     "Profit margin (%)": 16.63,
     "Operating margin (%)": 21.21,
     "Debt / equity": 3.069,
-    "Dividend yield (%)": 72.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [

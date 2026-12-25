@@ -2,7 +2,7 @@
   "symbol": "GLAND",
   "companyName": "Gland Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:25:15+00:00",
+  "generatedAt": "2026-12-25T17:19:49+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "GLAND.NS",
   "price": 3362.1001,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 554795597824.0,
-    "Trailing P/E": 44.8579,
+    "Trailing P/E": 43.972,
     "Forward P/E": 34.1254,
     "Price / book": 5.192,
     "Return on equity (%)": 12.21,
     "Profit margin (%)": 17.47,
     "Operating margin (%)": 20.69,
     "Debt / equity": 2.351,
-    "Dividend yield (%)": 60.0
+    "Dividend yield (%)": 59.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "LICHSGFIN",
   "companyName": "LIC Housing Finance Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:27:03+00:00",
+  "generatedAt": "2026-12-25T17:21:46+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "LICHSGFIN.NS",
   "price": 572.0,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 65.83,
     "Operating margin (%)": 82.91,
     "Debt / equity": 626.752,
-    "Dividend yield (%)": 185.0
+    "Dividend yield (%)": 175.0
   },
   "quarterly": {
     "Revenue": [

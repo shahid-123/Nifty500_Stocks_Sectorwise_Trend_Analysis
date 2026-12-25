@@ -2,7 +2,7 @@
   "symbol": "COFORGE",
   "companyName": "Coforge Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-24T17:25:48+00:00",
+  "generatedAt": "2026-12-25T17:20:26+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "COFORGE.NS",
   "price": 2180.0,
@@ -23,13 +23,13 @@
   "valuation": {
     "Market cap": 966345555968.0,
     "Trailing P/E": 42.7703,
-    "Forward P/E": 29.0232,
+    "Forward P/E": 29.0073,
     "Price / book": 4.3205,
     "Return on equity (%)": 13.350000000000001,
     "Profit margin (%)": 9.66,
     "Operating margin (%)": 15.73,
     "Debt / equity": 26.74,
-    "Dividend yield (%)": 70.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [

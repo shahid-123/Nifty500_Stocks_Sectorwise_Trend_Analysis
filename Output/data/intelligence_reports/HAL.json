@@ -2,7 +2,7 @@
   "symbol": "HAL",
   "companyName": "Hindustan Aeronautics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:25:46+00:00",
+  "generatedAt": "2026-12-25T17:20:24+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "HAL.NS",
   "price": 5678.0,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 3797304213504.0,
-    "Trailing P/E": 39.6066,
+    "Trailing P/E": 39.9493,
     "Forward P/E": 32.6621,
     "Price / book": 8.6314,
     "Return on equity (%)": 23.64,

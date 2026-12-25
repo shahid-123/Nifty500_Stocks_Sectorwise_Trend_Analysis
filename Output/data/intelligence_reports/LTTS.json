@@ -2,7 +2,7 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-24T17:25:55+00:00",
+  "generatedAt": "2026-12-25T17:20:33+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "LTTS.NS",
   "price": 4543.7998,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 13.239999999999998,
     "Operating margin (%)": 15.5,
     "Debt / equity": 7.863,
-    "Dividend yield (%)": 128.0
+    "Dividend yield (%)": 132.0
   },
   "quarterly": {
     "Revenue": [

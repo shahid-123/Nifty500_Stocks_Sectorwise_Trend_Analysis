@@ -2,7 +2,7 @@
   "symbol": "MARICO",
   "companyName": "Marico Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-24T17:26:13+00:00",
+  "generatedAt": "2026-12-25T17:20:53+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "MARICO.NS",
   "price": 950.0,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 1233183309824.0,
-    "Trailing P/E": 61.054,
+    "Trailing P/E": 60.9756,
     "Forward P/E": 48.0332,
     "Price / book": 26.0253,
     "Return on equity (%)": 44.85,

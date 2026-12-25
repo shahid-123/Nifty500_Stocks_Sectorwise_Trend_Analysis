@@ -2,7 +2,7 @@
   "symbol": "RKFORGE",
   "companyName": "Ramkrishna Forgings Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:25:18+00:00",
+  "generatedAt": "2026-12-25T17:19:53+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "RKFORGE.NS",
   "price": 878.45,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 3.7900000000000005,
     "Operating margin (%)": 10.209999999999999,
     "Debt / equity": 63.959,
-    "Dividend yield (%)": 45.0
+    "Dividend yield (%)": 46.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "POLYMED",
   "companyName": "Poly Medicure Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:26:11+00:00",
+  "generatedAt": "2026-12-25T17:20:50+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "POLYMED.NS",
   "price": 1970.3,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 14.92,
     "Operating margin (%)": 16.32,
     "Debt / equity": 12.452,
-    "Dividend yield (%)": 17.0
+    "Dividend yield (%)": 18.0
   },
   "quarterly": {
     "Revenue": [

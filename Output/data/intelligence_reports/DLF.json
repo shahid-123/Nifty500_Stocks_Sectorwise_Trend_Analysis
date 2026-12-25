@@ -2,7 +2,7 @@
   "symbol": "DLF",
   "companyName": "DLF Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-24T17:26:21+00:00",
+  "generatedAt": "2026-12-25T17:21:01+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "DLF.NS",
   "price": 779.2,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 71.64,
     "Operating margin (%)": 13.07,
     "Debt / equity": 0.69,
-    "Dividend yield (%)": 101.0
+    "Dividend yield (%)": 103.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "CEATLTD",
   "companyName": "CEAT Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:27:09+00:00",
+  "generatedAt": "2026-12-25T17:21:53+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "CEATLTD.NS",
   "price": 3527.8999,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 2.96,
     "Operating margin (%)": 7.13,
     "Debt / equity": 81.807,
-    "Dividend yield (%)": 100.0
+    "Dividend yield (%)": 99.0
   },
   "quarterly": {
     "Revenue": [

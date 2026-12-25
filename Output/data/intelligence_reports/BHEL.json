@@ -2,7 +2,7 @@
   "symbol": "BHEL",
   "companyName": "Bharat Heavy Electricals Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:25:50+00:00",
+  "generatedAt": "2026-12-25T17:20:28+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BHEL.NS",
   "price": 451.6,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 1572499881984.0,
-    "Trailing P/E": 54.7394,
+    "Trailing P/E": 54.607,
     "Forward P/E": 27.9854,
     "Price / book": 5.872,
     "Return on equity (%)": 11.25,

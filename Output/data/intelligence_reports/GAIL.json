@@ -2,7 +2,7 @@
   "symbol": "GAIL",
   "companyName": "GAIL (India) Limited",
   "sector": "Utilities",
-  "generatedAt": "2026-12-24T17:26:45+00:00",
+  "generatedAt": "2026-12-25T17:21:27+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "GAIL.NS",
   "price": 180.61,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 7.9399999999999995,
     "Operating margin (%)": 9.9,
     "Debt / equity": 24.939,
-    "Dividend yield (%)": 301.0
+    "Dividend yield (%)": 305.0
   },
   "quarterly": {
     "Revenue": [

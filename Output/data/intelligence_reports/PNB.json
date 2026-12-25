@@ -2,7 +2,7 @@
   "symbol": "PNB",
   "companyName": "Punjab National Bank",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:26:06+00:00",
+  "generatedAt": "2026-12-25T17:20:45+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "PNB.NS",
   "price": 142.49,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 38.78,
     "Operating margin (%)": 47.79,
     "Debt / equity": null,
-    "Dividend yield (%)": 210.0
+    "Dividend yield (%)": 211.0
   },
   "quarterly": {
     "Revenue": [

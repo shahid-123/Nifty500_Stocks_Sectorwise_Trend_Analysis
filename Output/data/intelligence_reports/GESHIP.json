@@ -2,7 +2,7 @@
   "symbol": "GESHIP",
   "companyName": "The Great Eastern Shipping Company Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:26:19+00:00",
+  "generatedAt": "2026-12-25T17:20:59+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "GESHIP.NS",
   "price": 1555.9,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 65.25999999999999,
     "Operating margin (%)": 44.93,
     "Debt / equity": 4.399,
-    "Dividend yield (%)": 359.0
+    "Dividend yield (%)": 370.0
   },
   "quarterly": {
     "Revenue": [

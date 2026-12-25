@@ -2,7 +2,7 @@
   "symbol": "ASTERDM",
   "companyName": "Aster DM Quality Care Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:25:59+00:00",
+  "generatedAt": "2026-12-25T17:20:38+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ASTERDM.NS",
   "price": 875.05,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 7.23,
     "Operating margin (%)": 15.72,
     "Debt / equity": 64.363,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [

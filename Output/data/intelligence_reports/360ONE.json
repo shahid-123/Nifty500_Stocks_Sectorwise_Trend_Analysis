@@ -2,7 +2,7 @@
   "symbol": "360ONE",
   "companyName": "360 One Wam Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:26:32+00:00",
+  "generatedAt": "2026-12-25T17:21:14+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "360ONE.NS",
   "price": 1233.7,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 25.35,
     "Operating margin (%)": 59.38,
     "Debt / equity": 167.375,
-    "Dividend yield (%)": 107.0
+    "Dividend yield (%)": 109.00000000000001
   },
   "quarterly": {
     "Revenue": [

@@ -1,6 +1,6 @@
 {
   "dataAsOf": "2026-12-24",
-  "generatedAt": "2026-12-24T17:27:11+00:00",
+  "generatedAt": "2026-12-25T17:21:55+00:00",
   "methodology": {
     "technicalMax": 65,
     "technicalWeights": {
@@ -125,7 +125,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 57.4683378887,
-      "trailingPE": 67.5293,
+      "trailingPE": 65.3807,
       "revenueYoYGrowthPct": 35.89,
       "netIncomeYoYGrowthPct": 86.35,
       "roePct": 20.560000000000002,
@@ -139,7 +139,7 @@
         "ROE 20.6%"
       ],
       "risks": [
-        "High P/E (67.5)"
+        "High P/E (65.4)"
       ],
       "focusRank": 4
     },
@@ -421,7 +421,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 72.2245318432,
-      "trailingPE": 111.1301,
+      "trailingPE": 114.9917,
       "revenueYoYGrowthPct": 23.96,
       "netIncomeYoYGrowthPct": 26.02,
       "roePct": 10.13,
@@ -436,7 +436,7 @@
       ],
       "risks": [
         "RSI elevated",
-        "High P/E (111.1)"
+        "High P/E (115.0)"
       ],
       "focusRank": 14
     },
@@ -513,7 +513,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 82.1821914985,
-      "trailingPE": 128.9742,
+      "trailingPE": 128.0205,
       "revenueYoYGrowthPct": 22.53,
       "netIncomeYoYGrowthPct": 62.63,
       "roePct": 15.18,
@@ -528,7 +528,7 @@
       ],
       "risks": [
         "RSI overbought",
-        "High P/E (129.0)"
+        "High P/E (128.0)"
       ],
       "focusRank": 17
     },
@@ -572,7 +572,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 65.9154929577,
-      "trailingPE": 39.6066,
+      "trailingPE": 39.9493,
       "revenueYoYGrowthPct": 14.85,
       "netIncomeYoYGrowthPct": 15.97,
       "roePct": 23.64,
@@ -686,7 +686,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 52.153754558,
-      "trailingPE": 38.794,
+      "trailingPE": 37.6001,
       "revenueYoYGrowthPct": 24.26,
       "netIncomeYoYGrowthPct": 33.72,
       "roePct": 21.37,
@@ -714,7 +714,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 63.5471349013,
-      "trailingPE": 329.6053,
+      "trailingPE": 335.4911,
       "revenueYoYGrowthPct": 28.14,
       "netIncomeYoYGrowthPct": 192.8,
       "roePct": 20.77,
@@ -728,7 +728,7 @@
         "ROE 20.8%"
       ],
       "risks": [
-        "High P/E (329.6)"
+        "High P/E (335.5)"
       ],
       "focusRank": 24
     },
@@ -744,7 +744,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 66.7688534641,
-      "trailingPE": 61.8521,
+      "trailingPE": 61.8492,
       "revenueYoYGrowthPct": 47.14,
       "netIncomeYoYGrowthPct": 68.59,
       "roePct": 12.35,
@@ -758,7 +758,7 @@
         "ROE 12.3%"
       ],
       "risks": [
-        "High P/E (61.9)"
+        "High P/E (61.8)"
       ],
       "focusRank": 25
     },
@@ -774,7 +774,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 56.5301495075,
-      "trailingPE": 61.054,
+      "trailingPE": 60.9756,
       "revenueYoYGrowthPct": 12.96,
       "netIncomeYoYGrowthPct": 30.95,
       "roePct": 44.85,
@@ -788,7 +788,7 @@
         "ROE 44.9%"
       ],
       "risks": [
-        "High P/E (61.1)"
+        "High P/E (61.0)"
       ],
       "focusRank": 26
     },
@@ -922,7 +922,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 59.6536534023,
-      "trailingPE": 76.9196,
+      "trailingPE": 76.2228,
       "revenueYoYGrowthPct": 73.11,
       "netIncomeYoYGrowthPct": 83.05,
       "roePct": 14.87,
@@ -936,7 +936,7 @@
         "ROE 14.9%"
       ],
       "risks": [
-        "High P/E (76.9)"
+        "High P/E (76.2)"
       ],
       "focusRank": 31
     },
@@ -952,7 +952,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 60.1634135089,
-      "trailingPE": 73.7834,
+      "trailingPE": 73.6239,
       "revenueYoYGrowthPct": 22.2,
       "netIncomeYoYGrowthPct": 30.6,
       "roePct": 20.94,
@@ -967,7 +967,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (73.8)",
+        "High P/E (73.6)",
         "High debt/equity"
       ],
       "focusRank": 32
@@ -1040,7 +1040,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 57.8236076527,
-      "trailingPE": 90.1163,
+      "trailingPE": 91.378,
       "revenueYoYGrowthPct": 15.68,
       "netIncomeYoYGrowthPct": -4.98,
       "roePct": 42.99,
@@ -1054,7 +1054,7 @@
         "ROE 43.0%"
       ],
       "risks": [
-        "High P/E (90.1)",
+        "High P/E (91.4)",
         "Net income declining YoY"
       ],
       "focusRank": 35
@@ -1071,7 +1071,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 60.82949676,
-      "trailingPE": 54.7394,
+      "trailingPE": 54.607,
       "revenueYoYGrowthPct": 23.81,
       "netIncomeYoYGrowthPct": 80.23,
       "roePct": 11.25,
@@ -1180,7 +1180,7 @@
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
       "price": 9457.5,
-      "strength": 12.8006193913,
+      "strength": 12.8006171356,
       "strengthRank": 91,
       "qualityScore": 82.86,
       "technicalScore": 51.86,
@@ -1188,7 +1188,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 61.9337390128,
-      "trailingPE": 60.4081,
+      "trailingPE": 60.4738,
       "revenueYoYGrowthPct": 23.04,
       "netIncomeYoYGrowthPct": 45.54,
       "roePct": 22.53,
@@ -1202,7 +1202,7 @@
         "ROE 22.5%"
       ],
       "risks": [
-        "High P/E (60.4)"
+        "High P/E (60.5)"
       ],
       "focusRank": 40
     },
@@ -1240,7 +1240,7 @@
       "symbol": "PRIVISCL",
       "sector": "Chemicals",
       "price": 4116.5,
-      "strength": 16.9872551516,
+      "strength": 16.9872570977,
       "strengthRank": 73,
       "qualityScore": 82.49,
       "technicalScore": 51.49,
@@ -1278,7 +1278,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 74.8108832471,
-      "trailingPE": 41.5332,
+      "trailingPE": 39.7329,
       "revenueYoYGrowthPct": -3.52,
       "netIncomeYoYGrowthPct": 45.07,
       "roePct": 17.27,
@@ -1368,7 +1368,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 81.0225303293,
-      "trailingPE": 29.2454,
+      "trailingPE": 29.2457,
       "revenueYoYGrowthPct": 40.51,
       "netIncomeYoYGrowthPct": -16.19,
       "roePct": 29.330000000000002,
@@ -1391,7 +1391,7 @@
       "symbol": "MINDACORP",
       "sector": "Automobile and Auto Components",
       "price": 815.9000244141,
-      "strength": 23.3769064971,
+      "strength": 23.3769028729,
       "strengthRank": 55,
       "qualityScore": 81.12,
       "technicalScore": 50.12,
@@ -1429,7 +1429,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 39.6090262277,
-      "trailingPE": 343.517,
+      "trailingPE": 324.28,
       "revenueYoYGrowthPct": 122.46,
       "netIncomeYoYGrowthPct": 194.18,
       "roePct": 35.9,
@@ -1444,7 +1444,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (343.5)"
+        "High P/E (324.3)"
       ],
       "focusRank": 48
     },
@@ -1518,7 +1518,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 72.3404157801,
-      "trailingPE": 768.2076,
+      "trailingPE": 740.2727,
       "revenueYoYGrowthPct": 77.62,
       "netIncomeYoYGrowthPct": 400.0,
       "roePct": 1.59,
@@ -1533,7 +1533,7 @@
       ],
       "risks": [
         "RSI elevated",
-        "High P/E (768.2)"
+        "High P/E (740.3)"
       ],
       "focusRank": 51
     },
@@ -1577,7 +1577,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 42.4019328971,
-      "trailingPE": 44.8579,
+      "trailingPE": 43.972,
       "revenueYoYGrowthPct": 23.32,
       "netIncomeYoYGrowthPct": 34.93,
       "roePct": 12.21,
@@ -1663,7 +1663,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 59.5080198916,
-      "trailingPE": 29.2713,
+      "trailingPE": 29.2979,
       "revenueYoYGrowthPct": 64.43,
       "netIncomeYoYGrowthPct": -7.0,
       "roePct": 18.93,
@@ -1725,7 +1725,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 67.1040299906,
-      "trailingPE": 67.1212,
+      "trailingPE": 67.1231,
       "revenueYoYGrowthPct": -12.56,
       "netIncomeYoYGrowthPct": -46.7,
       "roePct": 24.8,
@@ -1757,7 +1757,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 54.2307692308,
-      "trailingPE": 7.7034,
+      "trailingPE": 7.6973,
       "revenueYoYGrowthPct": 27.77,
       "netIncomeYoYGrowthPct": 94.2,
       "roePct": 11.88,
@@ -1785,7 +1785,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 74.4578313253,
-      "trailingPE": 35.7802,
+      "trailingPE": 36.1645,
       "revenueYoYGrowthPct": null,
       "netIncomeYoYGrowthPct": 232.76,
       "roePct": 11.48,
@@ -1998,7 +1998,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 55.1795562644,
-      "trailingPE": 91.3214,
+      "trailingPE": 90.1282,
       "revenueYoYGrowthPct": 10.88,
       "netIncomeYoYGrowthPct": 3.86,
       "roePct": null,
@@ -2012,7 +2012,7 @@
         "Revenue YoY +10.9%"
       ],
       "risks": [
-        "High P/E (91.3)"
+        "High P/E (90.1)"
       ],
       "focusRank": 67
     },
@@ -2120,7 +2120,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 78.9298524871,
-      "trailingPE": 31.2473,
+      "trailingPE": 31.307,
       "revenueYoYGrowthPct": 29.17,
       "netIncomeYoYGrowthPct": -26.6,
       "roePct": 14.719999999999999,
@@ -2203,7 +2203,7 @@
       "symbol": "ANGELONE",
       "sector": "Financial Services",
       "price": 375.6499938965,
-      "strength": 26.2254408094,
+      "strength": 26.2254384495,
       "strengthRank": 47,
       "qualityScore": 73.28,
       "technicalScore": 48.28,
@@ -2272,7 +2272,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 56.1979254418,
-      "trailingPE": 4.2767,
+      "trailingPE": 4.1983,
       "revenueYoYGrowthPct": 29.83,
       "netIncomeYoYGrowthPct": 214.19,
       "roePct": 22.62,
@@ -2390,7 +2390,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 77.0762896196,
-      "trailingPE": 118.2798,
+      "trailingPE": 121.7237,
       "revenueYoYGrowthPct": -56.66,
       "netIncomeYoYGrowthPct": -55.64,
       "roePct": 14.75,
@@ -2405,7 +2405,7 @@
       ],
       "risks": [
         "RSI elevated",
-        "High P/E (118.3)",
+        "High P/E (121.7)",
         "Revenue declining YoY",
         "Net income declining YoY"
       ],
@@ -2453,7 +2453,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 46.245723835,
-      "trailingPE": 66.3907,
+      "trailingPE": 66.6305,
       "revenueYoYGrowthPct": 30.5,
       "netIncomeYoYGrowthPct": 67.83,
       "roePct": 34.4,
@@ -2468,7 +2468,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (66.4)"
+        "High P/E (66.6)"
       ],
       "focusRank": 82
     },
@@ -2575,7 +2575,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 73.28152042,
-      "trailingPE": 25.6299,
+      "trailingPE": 26.2461,
       "revenueYoYGrowthPct": 0.3,
       "netIncomeYoYGrowthPct": 105.57,
       "roePct": 4.51,
@@ -2697,7 +2697,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 51.5425661777,
-      "trailingPE": 11.2588,
+      "trailingPE": 11.2058,
       "revenueYoYGrowthPct": 20.67,
       "netIncomeYoYGrowthPct": 141.71,
       "roePct": 31.929999999999996,
@@ -2727,7 +2727,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 57.6092007242,
-      "trailingPE": 23.0489,
+      "trailingPE": 21.9747,
       "revenueYoYGrowthPct": 7.51,
       "netIncomeYoYGrowthPct": 10.0,
       "roePct": null,
@@ -2815,7 +2815,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 45.725352833,
-      "trailingPE": 48.0015,
+      "trailingPE": 47.0874,
       "revenueYoYGrowthPct": 29.93,
       "netIncomeYoYGrowthPct": 29.88,
       "roePct": 22.59,
@@ -2845,7 +2845,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 56.6002734283,
-      "trailingPE": 20.111,
+      "trailingPE": 19.9363,
       "revenueYoYGrowthPct": 26.58,
       "netIncomeYoYGrowthPct": 12.36,
       "roePct": 20.07,
@@ -2968,7 +2968,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 81.9826390958,
-      "trailingPE": 46.8345,
+      "trailingPE": 46.6193,
       "revenueYoYGrowthPct": 11.88,
       "netIncomeYoYGrowthPct": -12.73,
       "roePct": 13.100000000000001,
@@ -3029,7 +3029,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 44.3915927263,
-      "trailingPE": 43.3208,
+      "trailingPE": 43.7076,
       "revenueYoYGrowthPct": 25.57,
       "netIncomeYoYGrowthPct": 51.03,
       "roePct": 8.21,
@@ -3181,7 +3181,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 51.0045198488,
-      "trailingPE": 37.8394,
+      "trailingPE": 37.8558,
       "revenueYoYGrowthPct": 13.9,
       "netIncomeYoYGrowthPct": 0.16,
       "roePct": 36.41,
@@ -3211,7 +3211,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 72.9966383384,
-      "trailingPE": 32.6234,
+      "trailingPE": 33.232,
       "revenueYoYGrowthPct": 21.25,
       "netIncomeYoYGrowthPct": 66.41,
       "roePct": 7.340000000000001,
@@ -3271,7 +3271,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 55.3478179412,
-      "trailingPE": 60.0456,
+      "trailingPE": 59.7506,
       "revenueYoYGrowthPct": 20.91,
       "netIncomeYoYGrowthPct": -8.61,
       "roePct": 25.66,
@@ -3286,7 +3286,6 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (60.0)",
         "Net income declining YoY"
       ],
       "focusRank": 109
@@ -3397,7 +3396,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 39.7959093953,
-      "trailingPE": 58.6593,
+      "trailingPE": 58.0217,
       "revenueYoYGrowthPct": 16.27,
       "netIncomeYoYGrowthPct": 1202.77,
       "roePct": 8.85,
@@ -3487,7 +3486,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 47.3954610996,
-      "trailingPE": 29.4162,
+      "trailingPE": 29.6167,
       "revenueYoYGrowthPct": 16.1,
       "netIncomeYoYGrowthPct": 19.92,
       "roePct": 14.719999999999999,
@@ -3517,7 +3516,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 46.3663762454,
-      "trailingPE": 16.0953,
+      "trailingPE": 16.0717,
       "revenueYoYGrowthPct": 11.53,
       "netIncomeYoYGrowthPct": 4.51,
       "roePct": 17.150000000000002,
@@ -3578,7 +3577,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 60.1648321962,
-      "trailingPE": 42.8739,
+      "trailingPE": 43.6534,
       "revenueYoYGrowthPct": -2.44,
       "netIncomeYoYGrowthPct": -32.37,
       "roePct": 8.33,
@@ -3609,7 +3608,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 41.2157217038,
-      "trailingPE": 94.5304,
+      "trailingPE": 85.8947,
       "revenueYoYGrowthPct": 23.91,
       "netIncomeYoYGrowthPct": -12.22,
       "roePct": 7.8100000000000005,
@@ -3624,7 +3623,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (94.5)",
+        "High P/E (85.9)",
         "Net income declining YoY"
       ],
       "focusRank": 120
@@ -3701,7 +3700,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 36.732513882,
-      "trailingPE": 14.5393,
+      "trailingPE": 14.7909,
       "revenueYoYGrowthPct": 7.13,
       "netIncomeYoYGrowthPct": 23.4,
       "roePct": 13.889999999999999,
@@ -3794,7 +3793,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 36.9318267202,
-      "trailingPE": 72.9879,
+      "trailingPE": 72.8681,
       "revenueYoYGrowthPct": 11.09,
       "netIncomeYoYGrowthPct": 47.0,
       "roePct": 4.37,
@@ -3809,7 +3808,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (73.0)"
+        "High P/E (72.9)"
       ],
       "focusRank": 126
     },
@@ -3855,7 +3854,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 35.0174216028,
-      "trailingPE": 34.1631,
+      "trailingPE": 34.5843,
       "revenueYoYGrowthPct": 11.03,
       "netIncomeYoYGrowthPct": 9.19,
       "roePct": 39.92,
@@ -3872,6 +3871,37 @@
         "Below 20 EMA"
       ],
       "focusRank": 128
+    },
+    {
+      "symbol": "NH",
+      "sector": "Healthcare",
+      "price": 1967.1999511719,
+      "strength": 2.540340791,
+      "strengthRank": 128,
+      "qualityScore": 51.46,
+      "technicalScore": 28.46,
+      "fundamentalCoveragePct": 100.0,
+      "scoreType": "Technical + fundamentals",
+      "dataAsOf": "2026-12-24",
+      "rsi": 40.9947985805,
+      "trailingPE": 46.0918,
+      "revenueYoYGrowthPct": 73.01,
+      "netIncomeYoYGrowthPct": 16.51,
+      "roePct": 19.07,
+      "debtEquity": 121.375,
+      "reasons": [
+        "Strength score 2.54 (rank #128 of 138).",
+        "Price and key EMAs show a positive alignment.",
+        "RSI(14) is 41.0.",
+        "Positive returns: 3M, 6M, 1Y.",
+        "ROE 19.1%",
+        "Revenue YoY +73.0%"
+      ],
+      "risks": [
+        "Below 20 EMA",
+        "High debt/equity"
+      ],
+      "focusRank": 129
     },
     {
       "symbol": "HINDPETRO",
@@ -3902,37 +3932,6 @@
         "Net income declining YoY",
         "High debt/equity"
       ],
-      "focusRank": 129
-    },
-    {
-      "symbol": "NH",
-      "sector": "Healthcare",
-      "price": 1967.1999511719,
-      "strength": 2.540340791,
-      "strengthRank": 129,
-      "qualityScore": 51.31,
-      "technicalScore": 28.31,
-      "fundamentalCoveragePct": 100.0,
-      "scoreType": "Technical + fundamentals",
-      "dataAsOf": "2026-12-24",
-      "rsi": 40.9947985805,
-      "trailingPE": 45.3899,
-      "revenueYoYGrowthPct": 73.01,
-      "netIncomeYoYGrowthPct": 16.51,
-      "roePct": 19.07,
-      "debtEquity": 121.375,
-      "reasons": [
-        "Strength score 2.54 (rank #129 of 138).",
-        "Price and key EMAs show a positive alignment.",
-        "RSI(14) is 41.0.",
-        "Positive returns: 3M, 6M, 1Y.",
-        "ROE 19.1%",
-        "Revenue YoY +73.0%"
-      ],
-      "risks": [
-        "Below 20 EMA",
-        "High debt/equity"
-      ],
       "focusRank": 130
     },
     {
@@ -3947,7 +3946,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 34.017395358,
-      "trailingPE": 91.0405,
+      "trailingPE": 90.6038,
       "revenueYoYGrowthPct": 21.91,
       "netIncomeYoYGrowthPct": 23.06,
       "roePct": 27.060000000000002,
@@ -3962,7 +3961,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (91.0)"
+        "High P/E (90.6)"
       ],
       "focusRank": 131
     },
@@ -3971,9 +3970,9 @@
       "sector": "Financial Services",
       "price": 572.0,
       "strength": 2.4770029153,
-      "strengthRank": 130,
-      "qualityScore": 48.17,
-      "technicalScore": 28.17,
+      "strengthRank": 129,
+      "qualityScore": 48.31,
+      "technicalScore": 28.31,
       "fundamentalCoveragePct": 100.0,
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
@@ -3984,7 +3983,7 @@
       "roePct": 14.31,
       "debtEquity": 626.752,
       "reasons": [
-        "Strength score 2.48 (rank #130 of 138).",
+        "Strength score 2.48 (rank #129 of 138).",
         "Price and key EMAs show a positive alignment.",
         "RSI(14) is 39.9.",
         "Positive returns: 3M, 6M, 1Y.",
@@ -4070,7 +4069,7 @@
       "scoreType": "Technical + fundamentals",
       "dataAsOf": "2026-12-24",
       "rsi": 49.4023841411,
-      "trailingPE": 188.9506,
+      "trailingPE": 189.7314,
       "revenueYoYGrowthPct": 19.81,
       "netIncomeYoYGrowthPct": -55.36,
       "roePct": 1.91,
@@ -4085,7 +4084,7 @@
       ],
       "risks": [
         "Below 20 EMA",
-        "High P/E (189.0)",
+        "High P/E (189.7)",
         "Net income declining YoY"
       ],
       "focusRank": 135
@@ -4155,24 +4154,24 @@
     {
       "symbol": "EMBASSY",
       "sector": "Realty",
-      "price": 427.950012207,
-      "strength": 2.7480214406,
-      "strengthRank": 128,
-      "qualityScore": 37.46,
-      "technicalScore": 37.46,
+      "price": 426.6900024414,
+      "strength": 2.4455053427,
+      "strengthRank": 130,
+      "qualityScore": 35.17,
+      "technicalScore": 35.17,
       "fundamentalCoveragePct": 45.7,
       "scoreType": "Technical only · limited fundamentals",
       "dataAsOf": "2026-12-24",
-      "rsi": 56.4297228765,
-      "trailingPE": 35.8797,
+      "rsi": 54.6305798737,
+      "trailingPE": 36.0898,
       "revenueYoYGrowthPct": 15.85,
       "netIncomeYoYGrowthPct": 257.92,
       "roePct": null,
       "debtEquity": null,
       "reasons": [
-        "Strength score 2.75 (rank #128 of 138).",
+        "Strength score 2.45 (rank #130 of 138).",
         "Price and key EMAs show a positive alignment.",
-        "RSI(14) is 56.4.",
+        "RSI(14) is 54.6.",
         "Positive returns: 1M, 6M, 1Y.",
         "Revenue YoY +15.8%",
         "Net income YoY +257.9%"

@@ -2,7 +2,7 @@
   "symbol": "NH",
   "companyName": "Narayana Hrudayalaya Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:27:02+00:00",
+  "generatedAt": "2026-12-25T17:21:45+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "NH.NS",
   "price": 1967.2,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 399537995776.0,
-    "Trailing P/E": 45.3899,
+    "Trailing P/E": 46.0918,
     "Forward P/E": 27.8395,
     "Price / book": 7.9869,
     "Return on equity (%)": 19.07,

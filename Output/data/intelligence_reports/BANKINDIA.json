@@ -2,7 +2,7 @@
   "symbol": "BANKINDIA",
   "companyName": "Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:26:24+00:00",
+  "generatedAt": "2026-12-25T17:21:04+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BANKINDIA.NS",
   "price": 162.2,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 35.74,
     "Operating margin (%)": 46.39,
     "Debt / equity": null,
-    "Dividend yield (%)": 282.0
+    "Dividend yield (%)": 287.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "ASAHIINDIA",
   "companyName": "Asahi India Glass Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:26:09+00:00",
+  "generatedAt": "2026-12-25T17:20:48+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ASAHIINDIA.NS",
   "price": 1143.0,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 9.790000000000001,
     "Operating margin (%)": 16.71,
     "Debt / equity": 54.403,
-    "Dividend yield (%)": 17.0
+    "Dividend yield (%)": 18.0
   },
   "quarterly": {
     "Revenue": [

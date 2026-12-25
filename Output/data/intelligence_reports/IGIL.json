@@ -2,7 +2,7 @@
   "symbol": "IGIL",
   "companyName": "International Gemological Institute Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-24T17:25:33+00:00",
+  "generatedAt": "2026-12-25T17:20:09+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "IGIL.NS",
   "price": 465.05,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 45.69,
     "Operating margin (%)": 57.879999999999995,
     "Debt / equity": 8.552,
-    "Dividend yield (%)": 107.0
+    "Dividend yield (%)": 110.00000000000001
   },
   "quarterly": {
     "Revenue": [

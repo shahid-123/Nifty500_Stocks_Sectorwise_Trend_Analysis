@@ -2,7 +2,7 @@
   "symbol": "KPRMILL",
   "companyName": "K.P.R. Mill Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:26:27+00:00",
+  "generatedAt": "2026-12-25T17:21:08+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "KPRMILL.NS",
   "price": 1231.8,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 18.47,
     "Debt / equity": 5.474,
-    "Dividend yield (%)": 40.0
+    "Dividend yield (%)": 41.0
   },
   "quarterly": {
     "Revenue": [

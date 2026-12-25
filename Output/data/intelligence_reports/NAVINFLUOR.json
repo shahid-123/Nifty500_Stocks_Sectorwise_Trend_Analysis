@@ -2,7 +2,7 @@
   "symbol": "NAVINFLUOR",
   "companyName": "Navin Fluorine International Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-24T17:25:07+00:00",
+  "generatedAt": "2026-12-25T17:19:41+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "NAVINFLUOR.NS",
   "price": 12005.0,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.570000000000004,
     "Debt / equity": 27.964,
-    "Dividend yield (%)": 14.000000000000002
+    "Dividend yield (%)": 13.0
   },
   "quarterly": {
     "Revenue": [

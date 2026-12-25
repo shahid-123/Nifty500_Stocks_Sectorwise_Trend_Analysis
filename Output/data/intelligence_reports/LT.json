@@ -2,7 +2,7 @@
   "symbol": "LT",
   "companyName": "Larsen & Toubro Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:26:52+00:00",
+  "generatedAt": "2026-12-25T17:21:35+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "LT.NS",
   "price": 4220.0,
@@ -21,7 +21,7 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 5806244233216.0,
+    "Market cap": 5806365868032.0,
     "Trailing P/E": 32.5065,
     "Forward P/E": 23.397,
     "Price / book": 5.1368,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 5.79,
     "Operating margin (%)": 10.5,
     "Debt / equity": 105.287,
-    "Dividend yield (%)": 89.0
+    "Dividend yield (%)": 90.0
   },
   "quarterly": {
     "Revenue": [

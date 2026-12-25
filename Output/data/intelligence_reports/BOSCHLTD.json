@@ -2,7 +2,7 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:25:23+00:00",
+  "generatedAt": "2026-12-25T17:19:58+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BOSCHLTD.NS",
   "price": 2900.0,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 11.09,
     "Operating margin (%)": 11.700000000000001,
     "Debt / equity": 2.68,
-    "Dividend yield (%)": 41.0
+    "Dividend yield (%)": 47.0
   },
   "quarterly": {
     "Revenue": [

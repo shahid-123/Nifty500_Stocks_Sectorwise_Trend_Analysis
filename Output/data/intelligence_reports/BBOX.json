@@ -2,7 +2,7 @@
   "symbol": "BBOX",
   "companyName": "Black Box Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-24T17:25:26+00:00",
+  "generatedAt": "2026-12-25T17:20:01+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BBOX.NS",
   "price": 1021.9,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 181488631808.0,
-    "Trailing P/E": 73.7834,
+    "Trailing P/E": 73.6239,
     "Forward P/E": 34.5236,
     "Price / book": 12.8114,
     "Return on equity (%)": 20.94,
     "Profit margin (%)": 3.47,
     "Operating margin (%)": 7.28,
     "Debt / equity": 109.552,
-    "Dividend yield (%)": 9.0
+    "Dividend yield (%)": 10.0
   },
   "quarterly": {
     "Revenue": [

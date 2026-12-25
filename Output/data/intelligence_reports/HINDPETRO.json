@@ -2,7 +2,7 @@
   "symbol": "HINDPETRO",
   "companyName": "Hindustan Petroleum Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-24T17:27:08+00:00",
+  "generatedAt": "2026-12-25T17:21:52+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "HINDPETRO.NS",
   "price": 393.2,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 0.29,
     "Operating margin (%)": 0.72,
     "Debt / equity": 140.204,
-    "Dividend yield (%)": 492.0
+    "Dividend yield (%)": 490.00000000000006
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "AUROPHARMA",
   "companyName": "Aurobindo Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:25:38+00:00",
+  "generatedAt": "2026-12-25T17:20:15+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "AUROPHARMA.NS",
   "price": 1928.5,
@@ -23,13 +23,13 @@
   "valuation": {
     "Market cap": 1109616361472.0,
     "Trailing P/E": 27.929,
-    "Forward P/E": 20.1184,
+    "Forward P/E": 20.0194,
     "Price / book": 2.8165,
     "Return on equity (%)": 10.71,
     "Profit margin (%)": 10.81,
     "Operating margin (%)": 15.509999999999998,
     "Debt / equity": 21.904,
-    "Dividend yield (%)": 72.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [

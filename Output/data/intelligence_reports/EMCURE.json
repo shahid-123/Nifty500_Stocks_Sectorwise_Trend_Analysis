@@ -2,7 +2,7 @@
   "symbol": "EMCURE",
   "companyName": "Emcure Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-24T17:25:51+00:00",
+  "generatedAt": "2026-12-25T17:20:29+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "EMCURE.NS",
   "price": 2235.7,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 424207187968.0,
-    "Trailing P/E": 38.794,
+    "Trailing P/E": 37.6001,
     "Forward P/E": 27.0757,
     "Price / book": 7.9371,
     "Return on equity (%)": 21.37,

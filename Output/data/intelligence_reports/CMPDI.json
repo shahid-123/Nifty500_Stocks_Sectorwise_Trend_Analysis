@@ -2,7 +2,7 @@
   "symbol": "CMPDI",
   "companyName": "Central Mine Planning & Design Institute Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-24T17:26:59+00:00",
+  "generatedAt": "2026-12-25T17:21:43+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "CMPDI.NS",
   "price": 216.89,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": null,
-    "Trailing P/E": 23.0489,
+    "Trailing P/E": 21.9747,
     "Forward P/E": 20.8548,
     "Price / book": 6.3344,
     "Return on equity (%)": null,
     "Profit margin (%)": 27.639999999999997,
     "Operating margin (%)": 33.47,
     "Debt / equity": 0.049,
-    "Dividend yield (%)": 98.0
+    "Dividend yield (%)": 97.0
   },
   "quarterly": {
     "Revenue": [

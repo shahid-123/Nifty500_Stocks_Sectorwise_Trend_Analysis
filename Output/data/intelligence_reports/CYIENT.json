@@ -2,7 +2,7 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:25:16+00:00",
+  "generatedAt": "2026-12-25T17:19:50+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "CYIENT.NS",
   "price": 1474.2,
@@ -23,13 +23,13 @@
   "valuation": {
     "Market cap": 153692487680.0,
     "Trailing P/E": 43.3843,
-    "Forward P/E": 20.3327,
+    "Forward P/E": 20.3245,
     "Price / book": 3.0419,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 158.0
+    "Dividend yield (%)": 163.0
   },
   "quarterly": {
     "Revenue": [

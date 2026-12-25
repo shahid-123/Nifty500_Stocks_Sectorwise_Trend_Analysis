@@ -2,7 +2,7 @@
   "symbol": "TATACONSUM",
   "companyName": "Tata Consumer Products Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-24T17:26:53+00:00",
+  "generatedAt": "2026-12-25T17:21:36+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "TATACONSUM.NS",
   "price": 1140.0,
@@ -23,13 +23,13 @@
   "valuation": {
     "Market cap": 1128272756736.0,
     "Trailing P/E": 66.3949,
-    "Forward P/E": 48.0673,
+    "Forward P/E": 48.1353,
     "Price / book": 5.0959,
     "Return on equity (%)": 7.59,
     "Profit margin (%)": 7.89,
     "Operating margin (%)": 10.879999999999999,
     "Debt / equity": 10.772,
-    "Dividend yield (%)": 86.0
+    "Dividend yield (%)": 88.0
   },
   "quarterly": {
     "Revenue": [

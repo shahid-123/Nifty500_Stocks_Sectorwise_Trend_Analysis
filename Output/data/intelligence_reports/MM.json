@@ -2,7 +2,7 @@
   "symbol": "M&M",
   "companyName": "Mahindra & Mahindra Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:26:48+00:00",
+  "generatedAt": "2026-12-25T17:21:31+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "M&M.NS",
   "price": 3442.0,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 4133023645696.0,
-    "Trailing P/E": 20.111,
-    "Forward P/E": 22.3828,
+    "Trailing P/E": 19.9363,
+    "Forward P/E": 22.4004,
     "Price / book": 3.9297,
     "Return on equity (%)": 20.07,
     "Profit margin (%)": 8.559999999999999,
     "Operating margin (%)": 16.81,
     "Debt / equity": 133.325,
-    "Dividend yield (%)": 94.0
+    "Dividend yield (%)": 96.0
   },
   "quarterly": {
     "Revenue": [

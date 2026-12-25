@@ -2,7 +2,7 @@
   "symbol": "HDFCAMC",
   "companyName": "HDFC Asset Management Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:27:04+00:00",
+  "generatedAt": "2026-12-25T17:21:48+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "HDFCAMC.NS",
   "price": 2620.0,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 1124649664512.0,
-    "Trailing P/E": 37.8394,
-    "Forward P/E": 30.3935,
+    "Trailing P/E": 37.8558,
+    "Forward P/E": 30.3758,
     "Price / book": 13.0372,
     "Return on equity (%)": 36.41,
     "Profit margin (%)": 60.760000000000005,
     "Operating margin (%)": 80.14,
     "Debt / equity": null,
-    "Dividend yield (%)": 202.0
+    "Dividend yield (%)": 206.0
   },
   "quarterly": {
     "Revenue": [

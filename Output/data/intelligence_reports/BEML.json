@@ -2,7 +2,7 @@
   "symbol": "BEML",
   "companyName": "BEML Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-24T17:25:43+00:00",
+  "generatedAt": "2026-12-25T17:20:20+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BEML.NS",
   "price": 2383.5,
@@ -29,7 +29,7 @@
     "Profit margin (%)": 3.35,
     "Operating margin (%)": 5.45,
     "Debt / equity": 21.949,
-    "Dividend yield (%)": 70.0
+    "Dividend yield (%)": 72.0
   },
   "quarterly": {
     "Revenue": [

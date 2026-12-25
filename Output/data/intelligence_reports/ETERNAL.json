@@ -2,7 +2,7 @@
   "symbol": "ETERNAL",
   "companyName": "Eternal Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-24T17:25:28+00:00",
+  "generatedAt": "2026-12-25T17:20:04+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ETERNAL.NS",
   "price": 407.15,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 3750981009408.0,
-    "Trailing P/E": 768.2076,
+    "Trailing P/E": 740.2727,
     "Forward P/E": 130.8075,
     "Price / book": 11.6236,
     "Return on equity (%)": 1.59,

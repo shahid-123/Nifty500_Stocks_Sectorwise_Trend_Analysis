@@ -2,7 +2,7 @@
   "symbol": "AEGISLOG",
   "companyName": "Aegis Logistics Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-24T17:25:08+00:00",
+  "generatedAt": "2026-12-25T17:19:42+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "AEGISLOG.NS",
   "price": 1576.6,
@@ -22,7 +22,7 @@
   },
   "valuation": {
     "Market cap": 598990716928.0,
-    "Trailing P/E": 41.5332,
+    "Trailing P/E": 39.7329,
     "Forward P/E": 38.97,
     "Price / book": 8.3172,
     "Return on equity (%)": 17.27,

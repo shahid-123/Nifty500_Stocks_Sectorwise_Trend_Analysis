@@ -2,7 +2,7 @@
   "symbol": "ANGELONE",
   "companyName": "Angel One Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-24T17:25:41+00:00",
+  "generatedAt": "2026-12-25T17:20:18+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ANGELONE.NS",
   "price": 375.65,
@@ -15,7 +15,7 @@
     "1M %": 11.4688,
     "3M %": 29.8425,
     "6M %": 11.1462,
-    "1Y %": 52.4442,
+    "1Y %": 52.4441,
     "From 52W High %": -7.4754,
     "20EMA Slope %": 0.6644,
     "Latest local close date": "2026-12-24"
@@ -29,7 +29,7 @@
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.869999999999997,
     "Debt / equity": 113.707,
-    "Dividend yield (%)": 170.0
+    "Dividend yield (%)": 172.0
   },
   "quarterly": {
     "Revenue": [

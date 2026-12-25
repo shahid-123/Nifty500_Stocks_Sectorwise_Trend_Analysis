@@ -2,7 +2,7 @@
   "symbol": "ZENSARTECH",
   "companyName": "Zensar Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-24T17:26:35+00:00",
+  "generatedAt": "2026-12-25T17:21:16+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ZENSARTECH.NS",
   "price": 548.85,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 124664078336.0,
-    "Trailing P/E": 16.0953,
+    "Trailing P/E": 16.0717,
     "Forward P/E": 14.3473,
     "Price / book": 2.5735,
     "Return on equity (%)": 17.150000000000002,
     "Profit margin (%)": 13.13,
     "Operating margin (%)": 14.000000000000002,
     "Debt / equity": 1.325,
-    "Dividend yield (%)": 274.0
+    "Dividend yield (%)": 273.0
   },
   "quarterly": {
     "Revenue": [
