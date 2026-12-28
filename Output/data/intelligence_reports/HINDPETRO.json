@@ -2,7 +2,7 @@
   "symbol": "HINDPETRO",
   "companyName": "Hindustan Petroleum Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-25T17:21:52+00:00",
+  "generatedAt": "2026-12-28T21:02:05+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "HINDPETRO.NS",
   "price": 393.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 836659838976.0,
-    "Trailing P/E": 58.2519,
-    "Forward P/E": 6.6591,
-    "Price / book": 1.5877,
+    "Market cap": 838255706112.0,
+    "Trailing P/E": 58.363,
+    "Forward P/E": 6.6718,
+    "Price / book": 1.5907,
     "Return on equity (%)": 2.62,
     "Profit margin (%)": 0.29,
     "Operating margin (%)": 0.72,

@@ -2,7 +2,7 @@
   "symbol": "CUPID",
   "companyName": "Cupid Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-25T17:19:28+00:00",
+  "generatedAt": "2026-12-28T20:59:39+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "CUPID.NS",
   "price": 405.35,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 545058226176.0,
-    "Trailing P/E": 324.28,
+    "Market cap": 502432464896.0,
+    "Trailing P/E": 298.92,
     "Forward P/E": null,
-    "Price / book": 96.8347,
+    "Price / book": 89.2618,
     "Return on equity (%)": 35.9,
     "Profit margin (%)": 30.48,
     "Operating margin (%)": 32.690000000000005,

@@ -2,7 +2,7 @@
   "symbol": "BELRISE",
   "companyName": "Belrise Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-25T17:20:02+00:00",
+  "generatedAt": "2026-12-28T21:00:14+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BELRISE.NS",
   "price": 294.64,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 284961669120.0,
-    "Trailing P/E": 48.2226,
-    "Forward P/E": 32.6397,
-    "Price / book": 3.9983,
+    "Market cap": 280048500736.0,
+    "Trailing P/E": 47.3912,
+    "Forward P/E": 32.077,
+    "Price / book": 3.9293,
     "Return on equity (%)": 8.93,
     "Profit margin (%)": 5.3,
     "Operating margin (%)": 8.0,

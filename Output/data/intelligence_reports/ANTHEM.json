@@ -2,7 +2,7 @@
   "symbol": "ANTHEM",
   "companyName": "Anthem Biosciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:20:07+00:00",
+  "generatedAt": "2026-12-28T21:00:18+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ANTHEM.NS",
   "price": 1068.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 602196672512.0,
-    "Trailing P/E": 98.7246,
-    "Forward P/E": 66.8025,
-    "Price / book": 18.359,
+    "Market cap": 602027589632.0,
+    "Trailing P/E": 98.6969,
+    "Forward P/E": 66.7838,
+    "Price / book": 18.3538,
     "Return on equity (%)": 20.349999999999998,
     "Profit margin (%)": 29.95,
     "Operating margin (%)": 35.08,

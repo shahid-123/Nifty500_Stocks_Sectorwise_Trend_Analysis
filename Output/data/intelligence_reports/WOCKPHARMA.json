@@ -2,7 +2,7 @@
   "symbol": "WOCKPHARMA",
   "companyName": "Wockhardt Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:20:41+00:00",
+  "generatedAt": "2026-12-28T21:00:52+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "WOCKPHARMA.NS",
   "price": 2284.8,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 371307839488.0,
-    "Trailing P/E": 85.8947,
+    "Market cap": 369390190592.0,
+    "Trailing P/E": 85.4511,
     "Forward P/E": null,
-    "Price / book": 7.2153,
+    "Price / book": 7.178,
     "Return on equity (%)": 7.8100000000000005,
     "Profit margin (%)": 10.68,
     "Operating margin (%)": 15.160000000000002,

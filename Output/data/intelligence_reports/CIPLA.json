@@ -2,7 +2,7 @@
   "symbol": "CIPLA",
   "companyName": "Cipla Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:21:23+00:00",
+  "generatedAt": "2026-12-28T21:01:36+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "CIPLA.NS",
   "price": 1536.6,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1241406767104.0,
-    "Trailing P/E": 43.6534,
-    "Forward P/E": 24.7233,
-    "Price / book": 3.5072,
+    "Market cap": 1243264974848.0,
+    "Trailing P/E": 42.9381,
+    "Forward P/E": 24.7603,
+    "Price / book": 3.5124,
     "Return on equity (%)": 8.33,
     "Profit margin (%)": 10.35,
     "Operating margin (%)": 13.04,

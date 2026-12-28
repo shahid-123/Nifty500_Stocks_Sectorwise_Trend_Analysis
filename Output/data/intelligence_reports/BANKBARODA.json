@@ -2,7 +2,7 @@
   "symbol": "BANKBARODA",
   "companyName": "Bank of Baroda Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-25T17:21:10+00:00",
+  "generatedAt": "2026-12-28T21:01:22+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BANKBARODA.NS",
   "price": 294.5,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1522966200320.0,
-    "Trailing P/E": 7.6973,
-    "Forward P/E": 6.6443,
-    "Price / book": 0.8712,
+    "Market cap": 1525551857664.0,
+    "Trailing P/E": 7.7165,
+    "Forward P/E": 6.6556,
+    "Price / book": 0.8727,
     "Return on equity (%)": 11.88,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 43.46,

@@ -2,7 +2,7 @@
   "symbol": "ACUTAAS",
   "companyName": "Acutaas Chemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-25T17:19:34+00:00",
+  "generatedAt": "2026-12-28T20:59:45+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ACUTAAS.NS",
   "price": 4540.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 371694895104.0,
-    "Trailing P/E": 84.9869,
-    "Forward P/E": 56.3518,
-    "Price / book": 20.0092,
+    "Market cap": 367617703936.0,
+    "Trailing P/E": 84.0547,
+    "Forward P/E": 55.7336,
+    "Price / book": 19.7897,
     "Return on equity (%)": 26.11,
     "Profit margin (%)": 27.58,
     "Operating margin (%)": 36.53,

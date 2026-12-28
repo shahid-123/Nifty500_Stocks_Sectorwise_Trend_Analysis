@@ -2,7 +2,7 @@
   "symbol": "ABBOTINDIA",
   "companyName": "Abbott India Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:21:50+00:00",
+  "generatedAt": "2026-12-28T21:02:03+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ABBOTINDIA.NS",
   "price": 26900.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 571606237184.0,
-    "Trailing P/E": 34.5843,
-    "Forward P/E": 29.4751,
-    "Price / book": 13.3863,
+    "Market cap": 568206360576.0,
+    "Trailing P/E": 34.3786,
+    "Forward P/E": 29.2998,
+    "Price / book": 13.3066,
     "Return on equity (%)": 39.92,
     "Profit margin (%)": 22.96,
     "Operating margin (%)": 27.200000000000003,

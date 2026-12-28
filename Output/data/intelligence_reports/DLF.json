@@ -2,7 +2,7 @@
   "symbol": "DLF",
   "companyName": "DLF Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-25T17:21:01+00:00",
+  "generatedAt": "2026-12-28T21:01:13+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "DLF.NS",
   "price": 779.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1928762884096.0,
-    "Trailing P/E": 42.256,
-    "Forward P/E": 30.9123,
-    "Price / book": 4.2368,
+    "Market cap": 1930743119872.0,
+    "Trailing P/E": 42.2993,
+    "Forward P/E": 30.9441,
+    "Price / book": 4.2412,
     "Return on equity (%)": 10.31,
     "Profit margin (%)": 71.64,
     "Operating margin (%)": 13.07,

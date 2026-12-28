@@ -2,7 +2,7 @@
   "symbol": "INDUSINDBK",
   "companyName": "IndusInd Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-25T17:21:09+00:00",
+  "generatedAt": "2026-12-28T21:01:21+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "INDUSINDBK.NS",
   "price": 1015.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 790987735040.0,
-    "Trailing P/E": 26.2461,
-    "Forward P/E": 12.1321,
-    "Price / book": 1.1644,
+    "Market cap": 786936168448.0,
+    "Trailing P/E": 26.1117,
+    "Forward P/E": 12.0699,
+    "Price / book": 1.1584,
     "Return on equity (%)": 4.51,
     "Profit margin (%)": 15.68,
     "Operating margin (%)": 19.37,

@@ -2,7 +2,7 @@
   "symbol": "GESHIP",
   "companyName": "The Great Eastern Shipping Company Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-25T17:20:59+00:00",
+  "generatedAt": "2026-12-28T21:01:11+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "GESHIP.NS",
   "price": 1555.9,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 206553890816.0,
-    "Trailing P/E": 5.0158,
-    "Forward P/E": 6.5456,
-    "Price / book": 1.1705,
+    "Market cap": 209633804288.0,
+    "Trailing P/E": 5.0906,
+    "Forward P/E": 6.6432,
+    "Price / book": 1.188,
     "Return on equity (%)": 25.97,
     "Profit margin (%)": 65.25999999999999,
     "Operating margin (%)": 44.93,

@@ -2,7 +2,7 @@
   "symbol": "ANGELONE",
   "companyName": "Angel One Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-25T17:20:18+00:00",
+  "generatedAt": "2026-12-28T21:00:29+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "ANGELONE.NS",
   "price": 375.65,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 343853105152.0,
-    "Trailing P/E": 30.3924,
-    "Forward P/E": 21.313,
-    "Price / book": 5.1424,
+    "Market cap": 347834908672.0,
+    "Trailing P/E": 30.7443,
+    "Forward P/E": 21.5598,
+    "Price / book": 5.2019,
     "Return on equity (%)": 18.42,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.869999999999997,

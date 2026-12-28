@@ -2,7 +2,7 @@
   "symbol": "GAIL",
   "companyName": "GAIL (India) Limited",
   "sector": "Utilities",
-  "generatedAt": "2026-12-25T17:21:27+00:00",
+  "generatedAt": "2026-12-28T21:01:40+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "GAIL.NS",
   "price": 180.61,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1187525033984.0,
-    "Trailing P/E": 9.4068,
-    "Forward P/E": 10.0927,
-    "Price / book": 1.2273,
+    "Market cap": 1191009845248.0,
+    "Trailing P/E": 9.4344,
+    "Forward P/E": 10.1223,
+    "Price / book": 1.2309,
     "Return on equity (%)": 13.600000000000001,
     "Profit margin (%)": 7.9399999999999995,
     "Operating margin (%)": 9.9,

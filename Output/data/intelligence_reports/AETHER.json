@@ -2,7 +2,7 @@
   "symbol": "AETHER",
   "companyName": "Aether Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-25T17:19:35+00:00",
+  "generatedAt": "2026-12-28T20:59:46+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "AETHER.NS",
   "price": 2084.8,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 276780580864.0,
-    "Trailing P/E": 114.9917,
-    "Forward P/E": 72.3567,
-    "Price / book": 10.6685,
+    "Market cap": 270872707072.0,
+    "Trailing P/E": 112.5372,
+    "Forward P/E": 70.8123,
+    "Price / book": 10.4407,
     "Return on equity (%)": 10.13,
     "Profit margin (%)": 19.13,
     "Operating margin (%)": 25.28,

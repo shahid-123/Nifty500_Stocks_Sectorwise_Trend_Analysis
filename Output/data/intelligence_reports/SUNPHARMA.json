@@ -2,7 +2,7 @@
   "symbol": "SUNPHARMA",
   "companyName": "Sun Pharmaceutical Industries Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:20:47+00:00",
+  "generatedAt": "2026-12-28T21:00:59+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "SUNPHARMA.NS",
   "price": 2130.5,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 5111782834176.0,
-    "Trailing P/E": 46.6193,
-    "Forward P/E": 25.109,
-    "Price / book": 5.7172,
+    "Market cap": 5156170629120.0,
+    "Trailing P/E": 47.0241,
+    "Forward P/E": 25.327,
+    "Price / book": 5.7668,
     "Return on equity (%)": 13.100000000000001,
     "Profit margin (%)": 17.79,
     "Operating margin (%)": 23.26,

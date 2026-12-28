@@ -2,7 +2,7 @@
   "symbol": "PPLPHARMA",
   "companyName": "Piramal Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-25T17:19:55+00:00",
+  "generatedAt": "2026-12-28T21:00:06+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "PPLPHARMA.NS",
   "price": 271.21,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 359647346688.0,
+    "Market cap": 358082576384.0,
     "Trailing P/E": null,
-    "Forward P/E": 65.9988,
-    "Price / book": 4.6466,
+    "Forward P/E": 65.7116,
+    "Price / book": 4.6264,
     "Return on equity (%)": -2.58,
     "Profit margin (%)": -2.1399999999999997,
     "Operating margin (%)": 3.25,

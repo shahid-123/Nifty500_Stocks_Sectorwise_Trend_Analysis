@@ -2,7 +2,7 @@
   "symbol": "BOSCHLTD",
   "companyName": "Bosch Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-25T17:19:58+00:00",
+  "generatedAt": "2026-12-28T21:00:09+00:00",
   "dataAsOf": "2026-12-24",
   "yahooTicker": "BOSCHLTD.NS",
   "price": 2900.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-24"
   },
   "valuation": {
-    "Market cap": 1710773764096.0,
-    "Trailing P/E": 3.1026,
-    "Forward P/E": 2.561,
-    "Price / book": 1.1156,
+    "Market cap": 1631134285824.0,
+    "Trailing P/E": 59.1697,
+    "Forward P/E": 48.8362,
+    "Price / book": 21.2732,
     "Return on equity (%)": 23.29,
     "Profit margin (%)": 11.09,
     "Operating margin (%)": 11.700000000000001,
