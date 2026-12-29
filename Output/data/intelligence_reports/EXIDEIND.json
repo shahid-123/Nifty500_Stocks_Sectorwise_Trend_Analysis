@@ -2,34 +2,34 @@
   "symbol": "EXIDEIND",
   "companyName": "Exide Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-28T21:01:52+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:56+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "EXIDEIND.NS",
-  "price": 409.75,
+  "price": 409.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.9966,
-    "20 EMA": 393.4142,
-    "50 EMA": 390.3524,
-    "200 EMA": 390.0697,
-    "1M %": 1.9659,
-    "3M %": -3.9386,
-    "6M %": 3.0572,
-    "1Y %": 12.1377,
-    "From 52W High %": -16.4883,
-    "20EMA Slope %": 1.6458,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 75.5671,
+    "20 EMA": 396.7216,
+    "50 EMA": 391.9957,
+    "200 EMA": 390.4992,
+    "1M %": 2.5307,
+    "3M %": 0.5405,
+    "6M %": 6.3668,
+    "1Y %": 13.6118,
+    "From 52W High %": -16.6004,
+    "20EMA Slope %": 1.8162,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 352197509120.0,
-    "Trailing P/E": 33.605,
-    "Forward P/E": 21.7438,
-    "Price / book": 2.5402,
+    "Market cap": 347819999232.0,
+    "Trailing P/E": 33.2413,
+    "Forward P/E": 21.5018,
+    "Price / book": 2.5086,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 5.29,
     "Operating margin (%)": 7.88,
     "Debt / equity": 11.652,
-    "Dividend yield (%)": 49.0
+    "Dividend yield (%)": 48.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,15 +164,15 @@
   "netIncomeYoYGrowthPct": 66.41,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.97% based on the dashboard data.",
-    "6-month price return is +3.06% based on the dashboard data.",
-    "1-year price return is +12.14% based on the dashboard data.",
+    "1-month price return is +2.53% based on the dashboard data.",
+    "3-month price return is +0.54% based on the dashboard data.",
+    "6-month price return is +6.37% based on the dashboard data.",
+    "1-year price return is +13.61% based on the dashboard data.",
     "Latest available quarterly revenue is +21.2% year-on-year.",
     "Latest available quarterly net income is +66.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 73.0, indicating an extended/overbought momentum reading.",
-    "3-month price return is -3.94% based on the dashboard data."
+    "RSI(14) is 75.6, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

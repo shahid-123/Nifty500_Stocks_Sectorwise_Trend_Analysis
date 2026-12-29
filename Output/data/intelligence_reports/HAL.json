@@ -2,34 +2,34 @@
   "symbol": "HAL",
   "companyName": "Hindustan Aeronautics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-28T21:00:34+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:14+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "HAL.NS",
-  "price": 5678.0,
+  "price": 5452.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 65.9155,
-    "20 EMA": 5466.9504,
-    "50 EMA": 5210.8471,
-    "200 EMA": 4779.2087,
-    "1M %": 18.7866,
-    "3M %": 18.9309,
-    "6M %": 30.2274,
-    "1Y %": 29.7532,
-    "From 52W High %": -1.4664,
-    "20EMA Slope %": 2.8376,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 46.9505,
+    "20 EMA": 5480.8687,
+    "50 EMA": 5236.662,
+    "200 EMA": 4794.4322,
+    "1M %": 7.4497,
+    "3M %": 19.8426,
+    "6M %": 25.7955,
+    "1Y %": 25.9273,
+    "From 52W High %": -5.3883,
+    "20EMA Slope %": 1.8794,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 3775234834432.0,
-    "Trailing P/E": 39.3764,
-    "Forward P/E": 32.4723,
-    "Price / book": 8.5812,
+    "Market cap": 3646161158144.0,
+    "Trailing P/E": 38.0301,
+    "Forward P/E": 31.3621,
+    "Price / book": 8.2878,
     "Return on equity (%)": 23.64,
     "Profit margin (%)": 27.58,
     "Operating margin (%)": 20.669999999999998,
     "Debt / equity": 0.023,
-    "Dividend yield (%)": 79.0
+    "Dividend yield (%)": 80.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,16 +164,15 @@
   "netIncomeYoYGrowthPct": 15.97,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 65.9, above the neutral 50 level.",
-    "1-month price return is +18.79% based on the dashboard data.",
-    "3-month price return is +18.93% based on the dashboard data.",
-    "6-month price return is +30.23% based on the dashboard data.",
-    "1-year price return is +29.75% based on the dashboard data.",
+    "1-month price return is +7.45% based on the dashboard data.",
+    "3-month price return is +19.84% based on the dashboard data.",
+    "6-month price return is +25.80% based on the dashboard data.",
+    "1-year price return is +25.93% based on the dashboard data.",
     "Latest available quarterly revenue is +14.8% year-on-year.",
     "Latest available quarterly net income is +16.0% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 47.0, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

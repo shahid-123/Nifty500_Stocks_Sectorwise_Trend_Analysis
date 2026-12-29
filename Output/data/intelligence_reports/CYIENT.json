@@ -2,34 +2,34 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-28T21:00:02+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:14:38+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "CYIENT.NS",
-  "price": 1474.2,
+  "price": 1392.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.9725,
-    "20 EMA": 1394.7423,
-    "50 EMA": 1272.1362,
-    "200 EMA": 1097.8554,
-    "1M %": 27.0314,
-    "3M %": 40.7937,
-    "6M %": 66.5995,
-    "1Y %": 32.785,
-    "From 52W High %": -3.2106,
-    "20EMA Slope %": 4.4796,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 47.1269,
+    "20 EMA": 1394.9809,
+    "50 EMA": 1281.6739,
+    "200 EMA": 1103.7636,
+    "1M %": 20.3561,
+    "3M %": 33.2964,
+    "6M %": 59.5687,
+    "1Y %": 27.3011,
+    "From 52W High %": -8.5812,
+    "20EMA Slope %": 2.6432,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 145967202304.0,
-    "Trailing P/E": 41.2036,
-    "Forward P/E": 19.3029,
-    "Price / book": 2.889,
+    "Market cap": 145164451840.0,
+    "Trailing P/E": 40.977,
+    "Forward P/E": 19.2045,
+    "Price / book": 2.8731,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 163.0
+    "Dividend yield (%)": 171.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,14 +156,14 @@
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.0, above the neutral 50 level.",
-    "1-month price return is +27.03% based on the dashboard data.",
-    "3-month price return is +40.79% based on the dashboard data.",
-    "6-month price return is +66.60% based on the dashboard data.",
-    "1-year price return is +32.78% based on the dashboard data.",
+    "1-month price return is +20.36% based on the dashboard data.",
+    "3-month price return is +33.30% based on the dashboard data.",
+    "6-month price return is +59.57% based on the dashboard data.",
+    "1-year price return is +27.30% based on the dashboard data.",
     "Latest available quarterly revenue is +25.5% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 47.1, below the neutral 50 level.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

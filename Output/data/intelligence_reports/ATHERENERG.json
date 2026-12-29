@@ -2,23 +2,23 @@
   "symbol": "ATHERENERG",
   "companyName": "Ather Energy Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-28T20:59:40+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:14:15+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "ATHERENERG.NS",
-  "price": 2160.6001,
+  "price": 2160.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 75.0704,
-    "20 EMA": 2059.9161,
-    "50 EMA": 1896.7695,
-    "200 EMA": 1414.3802,
-    "1M %": 9.1653,
-    "3M %": 44.1361,
-    "6M %": 118.2204,
-    "1Y %": 199.3557,
-    "From 52W High %": -2.0136,
-    "20EMA Slope %": 3.754,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 69.8532,
+    "20 EMA": 2078.0719,
+    "50 EMA": 1917.0102,
+    "200 EMA": 1429.1446,
+    "1M %": 14.3825,
+    "3M %": 53.5181,
+    "6M %": 99.308,
+    "1Y %": 201.1712,
+    "From 52W High %": -2.0408,
+    "20EMA Slope %": 2.6309,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
     "Market cap": 858325188608.0,
@@ -179,14 +179,14 @@
   "netIncomeYoYGrowthPct": -99.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +9.17% based on the dashboard data.",
-    "3-month price return is +44.14% based on the dashboard data.",
-    "6-month price return is +118.22% based on the dashboard data.",
-    "1-year price return is +199.36% based on the dashboard data.",
+    "RSI(14) is 69.9, above the neutral 50 level.",
+    "1-month price return is +14.38% based on the dashboard data.",
+    "3-month price return is +53.52% based on the dashboard data.",
+    "6-month price return is +99.31% based on the dashboard data.",
+    "1-year price return is +201.17% based on the dashboard data.",
     "Latest available quarterly revenue is +62.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 75.1, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -99.2% year-on-year."
   ],
   "dataNotes": [

@@ -2,34 +2,34 @@
   "symbol": "GLAXO",
   "companyName": "GlaxoSmithKline Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-21T19:56:35+00:00",
-  "dataAsOf": "2026-12-18",
+  "generatedAt": "2026-12-29T18:15:37+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "GLAXO.NS",
-  "price": 2799.5,
+  "price": 2895.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.9942,
-    "20 EMA": 2822.8389,
-    "50 EMA": 2755.0181,
-    "200 EMA": 2624.9204,
-    "1M %": 6.114,
-    "3M %": -1.3844,
-    "6M %": 23.5328,
-    "1Y %": 12.3938,
-    "From 52W High %": -9.8796,
-    "20EMA Slope %": 0.1474,
-    "Latest local close date": "2026-12-18"
+    "RSI 14": 43.0256,
+    "20 EMA": 2809.345,
+    "50 EMA": 2762.1717,
+    "200 EMA": 2634.3271,
+    "1M %": 4.5084,
+    "3M %": 4.0053,
+    "6M %": 22.974,
+    "1Y %": 19.8434,
+    "From 52W High %": -6.7956,
+    "20EMA Slope %": -0.306,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 469542699008.0,
-    "Trailing P/E": 40.953,
-    "Forward P/E": 35.0183,
-    "Price / book": 24.9579,
+    "Market cap": 490481287168.0,
+    "Trailing P/E": 42.7793,
+    "Forward P/E": 36.5799,
+    "Price / book": 26.0709,
     "Return on equity (%)": 63.9,
     "Profit margin (%)": 27.57,
     "Operating margin (%)": 32.71,
     "Debt / equity": 2.087,
-    "Dividend yield (%)": 202.0
+    "Dividend yield (%)": 202.99999999999997
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 63.84,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.11% based on the dashboard data.",
-    "6-month price return is +23.53% based on the dashboard data.",
-    "1-year price return is +12.39% based on the dashboard data.",
+    "1-month price return is +4.51% based on the dashboard data.",
+    "3-month price return is +4.01% based on the dashboard data.",
+    "6-month price return is +22.97% based on the dashboard data.",
+    "1-year price return is +19.84% based on the dashboard data.",
     "Latest available quarterly revenue is +20.8% year-on-year.",
     "Latest available quarterly net income is +63.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.0, below the neutral 50 level.",
-    "3-month price return is -1.38% based on the dashboard data."
+    "RSI(14) is 43.0, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

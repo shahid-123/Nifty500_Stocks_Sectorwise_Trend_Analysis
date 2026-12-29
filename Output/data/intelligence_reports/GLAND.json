@@ -2,34 +2,34 @@
   "symbol": "GLAND",
   "companyName": "Gland Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-28T21:00:00+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:14:33+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "GLAND.NS",
-  "price": 3362.1001,
+  "price": 3325.1001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.4019,
-    "20 EMA": 3348.8252,
-    "50 EMA": 3247.798,
-    "200 EMA": 2708.107,
-    "1M %": 1.9622,
-    "3M %": 16.0385,
-    "6M %": 45.6238,
-    "1Y %": 105.3031,
-    "From 52W High %": -4.1263,
-    "20EMA Slope %": -0.1944,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 40.0564,
+    "20 EMA": 3345.6846,
+    "50 EMA": 3254.2507,
+    "200 EMA": 2720.4573,
+    "1M %": -1.0976,
+    "3M %": 11.2185,
+    "6M %": 41.1808,
+    "1Y %": 103.0314,
+    "From 52W High %": -5.1814,
+    "20EMA Slope %": -0.0848,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 550917701632.0,
-    "Trailing P/E": 44.5444,
-    "Forward P/E": 33.8869,
-    "Price / book": 5.1557,
+    "Market cap": 548690034688.0,
+    "Trailing P/E": 44.3642,
+    "Forward P/E": 33.7499,
+    "Price / book": 5.1348,
     "Return on equity (%)": 12.21,
     "Profit margin (%)": 17.47,
     "Operating margin (%)": 20.69,
     "Debt / equity": 2.351,
-    "Dividend yield (%)": 59.0
+    "Dividend yield (%)": 60.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 34.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.96% based on the dashboard data.",
-    "3-month price return is +16.04% based on the dashboard data.",
-    "6-month price return is +45.62% based on the dashboard data.",
-    "1-year price return is +105.30% based on the dashboard data.",
+    "3-month price return is +11.22% based on the dashboard data.",
+    "6-month price return is +41.18% based on the dashboard data.",
+    "1-year price return is +103.03% based on the dashboard data.",
     "Latest available quarterly revenue is +23.3% year-on-year.",
     "Latest available quarterly net income is +34.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.4, below the neutral 50 level."
+    "RSI(14) is 40.1, below the neutral 50 level.",
+    "1-month price return is -1.10% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "ZENSARTECH",
   "companyName": "Zensar Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-28T21:01:28+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:40+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "ZENSARTECH.NS",
-  "price": 548.85,
+  "price": 559.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.3664,
-    "20 EMA": 557.9333,
-    "50 EMA": 538.3871,
-    "200 EMA": 533.6422,
-    "1M %": 3.6348,
-    "3M %": 29.89,
-    "6M %": 24.0464,
-    "1Y %": -23.7332,
-    "From 52W High %": -24.5189,
-    "20EMA Slope %": -0.3774,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 39.6005,
+    "20 EMA": 556.7613,
+    "50 EMA": 539.3738,
+    "200 EMA": 533.9877,
+    "1M %": 4.035,
+    "3M %": 30.4196,
+    "6M %": 32.2305,
+    "1Y %": -19.3531,
+    "From 52W High %": -23.0542,
+    "20EMA Slope %": -0.6817,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 123253874688.0,
-    "Trailing P/E": 15.8887,
-    "Forward P/E": 14.1839,
-    "Price / book": 2.5442,
+    "Market cap": 127092785152.0,
+    "Trailing P/E": 16.4076,
+    "Forward P/E": 14.6257,
+    "Price / book": 2.6234,
     "Return on equity (%)": 17.150000000000002,
     "Profit margin (%)": 13.13,
     "Operating margin (%)": 14.000000000000002,
     "Debt / equity": 1.325,
-    "Dividend yield (%)": 273.0
+    "Dividend yield (%)": 276.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 4.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.63% based on the dashboard data.",
-    "3-month price return is +29.89% based on the dashboard data.",
-    "6-month price return is +24.05% based on the dashboard data.",
+    "1-month price return is +4.04% based on the dashboard data.",
+    "3-month price return is +30.42% based on the dashboard data.",
+    "6-month price return is +32.23% based on the dashboard data.",
     "Latest available quarterly revenue is +11.5% year-on-year.",
     "Latest available quarterly net income is +4.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.4, below the neutral 50 level.",
-    "1-year price return is -23.73% based on the dashboard data."
+    "RSI(14) is 39.6, below the neutral 50 level.",
+    "1-year price return is -19.35% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

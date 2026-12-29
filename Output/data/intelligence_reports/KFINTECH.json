@@ -2,34 +2,34 @@
   "symbol": "KFINTECH",
   "companyName": "KFin Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-28T21:01:54+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:54+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "KFINTECH.NS",
-  "price": 964.35,
+  "price": 991.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.7254,
-    "20 EMA": 977.8875,
-    "50 EMA": 949.4274,
-    "200 EMA": 934.0483,
-    "1M %": 3.7214,
-    "3M %": 7.3946,
-    "6M %": 10.7607,
-    "1Y %": -10.4364,
-    "From 52W High %": -11.2899,
-    "20EMA Slope %": 0.6989,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 52.7765,
+    "20 EMA": 978.8013,
+    "50 EMA": 951.9835,
+    "200 EMA": 935.0085,
+    "1M %": 0.2022,
+    "3M %": 18.2295,
+    "6M %": 15.5433,
+    "1Y %": -8.3811,
+    "From 52W High %": -8.8384,
+    "20EMA Slope %": 0.0803,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 168434237440.0,
-    "Trailing P/E": 47.5586,
-    "Forward P/E": 34.8223,
-    "Price / book": 10.3743,
+    "Market cap": 171374051328.0,
+    "Trailing P/E": 49.328,
+    "Forward P/E": 35.4994,
+    "Price / book": 10.5554,
     "Return on equity (%)": 22.59,
     "Profit margin (%)": 23.36,
     "Operating margin (%)": 31.7,
     "Debt / equity": 4.632,
-    "Dividend yield (%)": 124.0
+    "Dividend yield (%)": 123.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 29.88,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.72% based on the dashboard data.",
-    "3-month price return is +7.39% based on the dashboard data.",
-    "6-month price return is +10.76% based on the dashboard data.",
+    "RSI(14) is 52.8, above the neutral 50 level.",
+    "1-month price return is +0.20% based on the dashboard data.",
+    "3-month price return is +18.23% based on the dashboard data.",
+    "6-month price return is +15.54% based on the dashboard data.",
     "Latest available quarterly revenue is +29.9% year-on-year.",
     "Latest available quarterly net income is +29.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.7, below the neutral 50 level.",
-    "1-year price return is -10.44% based on the dashboard data."
+    "1-year price return is -8.38% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

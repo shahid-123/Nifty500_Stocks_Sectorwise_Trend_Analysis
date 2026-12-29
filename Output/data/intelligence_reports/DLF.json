@@ -2,23 +2,23 @@
   "symbol": "DLF",
   "companyName": "DLF Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-28T21:01:13+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:26+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "DLF.NS",
-  "price": 779.2,
+  "price": 780.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.0482,
-    "20 EMA": 788.4168,
-    "50 EMA": 758.2451,
-    "200 EMA": 691.0679,
-    "1M %": -1.8763,
-    "3M %": 16.2291,
-    "6M %": 27.6361,
-    "1Y %": 13.539,
-    "From 52W High %": -3.8321,
-    "20EMA Slope %": -0.0829,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 37.5726,
+    "20 EMA": 786.8899,
+    "50 EMA": 759.918,
+    "200 EMA": 692.8289,
+    "1M %": -3.1597,
+    "3M %": 19.4487,
+    "6M %": 28.4738,
+    "1Y %": 14.6705,
+    "From 52W High %": -3.7334,
+    "20EMA Slope %": -0.3436,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
     "Market cap": 1930743119872.0,
@@ -156,14 +156,14 @@
   "netIncomeYoYGrowthPct": 70.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +16.23% based on the dashboard data.",
-    "6-month price return is +27.64% based on the dashboard data.",
-    "1-year price return is +13.54% based on the dashboard data.",
+    "3-month price return is +19.45% based on the dashboard data.",
+    "6-month price return is +28.47% based on the dashboard data.",
+    "1-year price return is +14.67% based on the dashboard data.",
     "Latest available quarterly net income is +70.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.0, below the neutral 50 level.",
-    "1-month price return is -1.88% based on the dashboard data.",
+    "RSI(14) is 37.6, below the neutral 50 level.",
+    "1-month price return is -3.16% based on the dashboard data.",
     "Latest available quarterly revenue is -23.3% year-on-year."
   ],
   "dataNotes": [

@@ -2,34 +2,34 @@
   "symbol": "ICICIBANK",
   "companyName": "ICICI Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-28T21:01:03+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:21+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "ICICIBANK.NS",
-  "price": 1630.0,
+  "price": 1642.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.5714,
-    "20 EMA": 1631.5305,
-    "50 EMA": 1568.5977,
-    "200 EMA": 1437.6486,
-    "1M %": 2.8067,
-    "3M %": 22.1431,
-    "6M %": 19.6667,
-    "1Y %": 20.8811,
-    "From 52W High %": -3.2698,
-    "20EMA Slope %": -0.1206,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 42.8151,
+    "20 EMA": 1633.7839,
+    "50 EMA": 1574.3965,
+    "200 EMA": 1441.7354,
+    "1M %": 3.0564,
+    "3M %": 27.0779,
+    "6M %": 19.3387,
+    "1Y %": 23.2743,
+    "From 52W High %": -2.5518,
+    "20EMA Slope %": 0.0557,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 11830517825536.0,
-    "Trailing P/E": 20.2137,
-    "Forward P/E": 16.7548,
-    "Price / book": 3.0257,
+    "Market cap": 11802487291904.0,
+    "Trailing P/E": 20.1658,
+    "Forward P/E": 16.7151,
+    "Price / book": 3.0186,
     "Return on equity (%)": 16.49,
     "Profit margin (%)": 27.839999999999996,
     "Operating margin (%)": 29.95,
     "Debt / equity": null,
-    "Dividend yield (%)": 74.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [
@@ -151,15 +151,15 @@
   "netIncomeYoYGrowthPct": 22.28,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.81% based on the dashboard data.",
-    "3-month price return is +22.14% based on the dashboard data.",
-    "6-month price return is +19.67% based on the dashboard data.",
-    "1-year price return is +20.88% based on the dashboard data.",
+    "1-month price return is +3.06% based on the dashboard data.",
+    "3-month price return is +27.08% based on the dashboard data.",
+    "6-month price return is +19.34% based on the dashboard data.",
+    "1-year price return is +23.27% based on the dashboard data.",
     "Latest available quarterly revenue is +16.0% year-on-year.",
     "Latest available quarterly net income is +22.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.6, below the neutral 50 level."
+    "RSI(14) is 42.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

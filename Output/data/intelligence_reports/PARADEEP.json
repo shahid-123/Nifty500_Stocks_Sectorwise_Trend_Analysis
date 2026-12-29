@@ -2,34 +2,34 @@
   "symbol": "PARADEEP",
   "companyName": "Paradeep Phosphates Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-28T21:02:08+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:16:10+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "PARADEEP.NS",
-  "price": 144.92,
+  "price": 145.13,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.942,
-    "20 EMA": 145.0699,
-    "50 EMA": 143.8008,
-    "200 EMA": 142.1498,
-    "1M %": 2.7,
-    "3M %": -6.2006,
-    "6M %": 7.5232,
-    "1Y %": -8.5942,
-    "From 52W High %": -11.7737,
-    "20EMA Slope %": 1.4415,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 56.0757,
+    "20 EMA": 145.2548,
+    "50 EMA": 143.9792,
+    "200 EMA": 142.2287,
+    "1M %": 2.5654,
+    "3M %": -5.8087,
+    "6M %": 8.9518,
+    "1Y %": -9.2327,
+    "From 52W High %": -11.6458,
+    "20EMA Slope %": 0.3971,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 152818253824.0,
-    "Trailing P/E": 17.967,
-    "Forward P/E": 13.8494,
-    "Price / book": 2.1485,
+    "Market cap": 150720446464.0,
+    "Trailing P/E": 17.7204,
+    "Forward P/E": 13.6593,
+    "Price / book": 2.119,
     "Return on equity (%)": 12.53,
     "Profit margin (%)": 3.56,
     "Operating margin (%)": 7.19,
     "Debt / equity": 138.269,
-    "Dividend yield (%)": 104.0
+    "Dividend yield (%)": 102.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,14 +156,14 @@
   "netIncomeYoYGrowthPct": -61.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.9, above the neutral 50 level.",
-    "1-month price return is +2.70% based on the dashboard data.",
-    "6-month price return is +7.52% based on the dashboard data.",
+    "RSI(14) is 56.1, above the neutral 50 level.",
+    "1-month price return is +2.57% based on the dashboard data.",
+    "6-month price return is +8.95% based on the dashboard data.",
     "Latest available quarterly revenue is +7.2% year-on-year."
   ],
   "risks": [
-    "3-month price return is -6.20% based on the dashboard data.",
-    "1-year price return is -8.59% based on the dashboard data.",
+    "3-month price return is -5.81% based on the dashboard data.",
+    "1-year price return is -9.23% based on the dashboard data.",
     "Latest available quarterly net income is -61.8% year-on-year."
   ],
   "dataNotes": [

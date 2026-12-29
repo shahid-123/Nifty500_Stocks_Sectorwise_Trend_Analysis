@@ -2,34 +2,34 @@
   "symbol": "NEULANDLAB",
   "companyName": "Neuland Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-28T21:00:24+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:14:52+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "NEULANDLAB.NS",
-  "price": 23675.0,
+  "price": 23290.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 67.104,
-    "20 EMA": 22445.316,
-    "50 EMA": 21688.4289,
-    "200 EMA": 19458.2195,
-    "1M %": 15.2068,
-    "3M %": 8.0803,
-    "6M %": 31.2459,
-    "1Y %": 57.2236,
-    "From 52W High %": -1.3336,
-    "20EMA Slope %": 2.4731,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 65.6442,
+    "20 EMA": 22606.3017,
+    "50 EMA": 21814.9704,
+    "200 EMA": 19534.981,
+    "1M %": 8.6541,
+    "3M %": 8.9591,
+    "6M %": 28.9974,
+    "1Y %": 56.053,
+    "From 52W High %": -2.9381,
+    "20EMA Slope %": 2.3253,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 299962793984.0,
-    "Trailing P/E": 66.2867,
-    "Forward P/E": 49.4662,
-    "Price / book": 14.7779,
+    "Market cap": 298808115200.0,
+    "Trailing P/E": 66.0316,
+    "Forward P/E": 49.2758,
+    "Price / book": 14.721,
     "Return on equity (%)": 24.8,
     "Profit margin (%)": 19.61,
     "Operating margin (%)": 26.26,
     "Debt / equity": 16.865,
-    "Dividend yield (%)": 14.000000000000002
+    "Dividend yield (%)": 15.0
   },
   "quarterly": {
     "Revenue": [
@@ -164,11 +164,11 @@
   "netIncomeYoYGrowthPct": -46.7,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 67.1, above the neutral 50 level.",
-    "1-month price return is +15.21% based on the dashboard data.",
-    "3-month price return is +8.08% based on the dashboard data.",
-    "6-month price return is +31.25% based on the dashboard data.",
-    "1-year price return is +57.22% based on the dashboard data."
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +8.65% based on the dashboard data.",
+    "3-month price return is +8.96% based on the dashboard data.",
+    "6-month price return is +29.00% based on the dashboard data.",
+    "1-year price return is +56.05% based on the dashboard data."
   ],
   "risks": [
     "Latest available quarterly revenue is -12.6% year-on-year.",

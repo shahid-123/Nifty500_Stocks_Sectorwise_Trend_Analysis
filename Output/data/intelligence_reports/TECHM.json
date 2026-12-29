@@ -2,34 +2,34 @@
   "symbol": "TECHM",
   "companyName": "Tech Mahindra Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-23T17:31:49+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-29T18:15:22+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "TECHM.NS",
-  "price": 924.1,
+  "price": 905.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.8105,
-    "20 EMA": 934.5235,
-    "50 EMA": 898.9712,
-    "200 EMA": 808.3027,
-    "1M %": 3.9775,
-    "3M %": 19.6841,
-    "6M %": 35.0599,
-    "1Y %": 17.0795,
-    "From 52W High %": -4.0444,
-    "20EMA Slope %": 0.6158,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 35.4503,
+    "20 EMA": 925.7108,
+    "50 EMA": 899.117,
+    "200 EMA": 811.0162,
+    "1M %": -0.1819,
+    "3M %": 20.8587,
+    "6M %": 30.6328,
+    "1Y %": 16.163,
+    "From 52W High %": -5.9966,
+    "20EMA Slope %": -0.8905,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1725364043776.0,
-    "Trailing P/E": 29.7043,
-    "Forward P/E": 20.1804,
-    "Price / book": 5.5185,
+    "Market cap": 1690263093248.0,
+    "Trailing P/E": 29.241,
+    "Forward P/E": 19.7538,
+    "Price / book": 5.4063,
     "Return on equity (%)": 19.189999999999998,
     "Profit margin (%)": 9.01,
     "Operating margin (%)": 14.09,
     "Debt / equity": 7.249,
-    "Dividend yield (%)": 268.0
+    "Dividend yield (%)": 282.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,16 +156,15 @@
   "netIncomeYoYGrowthPct": 39.01,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.8, above the neutral 50 level.",
-    "1-month price return is +3.98% based on the dashboard data.",
-    "3-month price return is +19.68% based on the dashboard data.",
-    "6-month price return is +35.06% based on the dashboard data.",
-    "1-year price return is +17.08% based on the dashboard data.",
+    "3-month price return is +20.86% based on the dashboard data.",
+    "6-month price return is +30.63% based on the dashboard data.",
+    "1-year price return is +16.16% based on the dashboard data.",
     "Latest available quarterly revenue is +15.6% year-on-year.",
     "Latest available quarterly net income is +39.0% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 35.5, below the neutral 50 level.",
+    "1-month price return is -0.18% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

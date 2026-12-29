@@ -2,34 +2,34 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-28T21:00:44+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:14:55+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "LTTS.NS",
-  "price": 4543.7998,
+  "price": 4492.7002,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.0154,
-    "20 EMA": 4466.6676,
-    "50 EMA": 4218.8858,
-    "200 EMA": 3825.939,
-    "1M %": 7.6067,
-    "3M %": 42.2963,
-    "6M %": 37.4437,
-    "1Y %": 0.2132,
-    "From 52W High %": -3.5246,
-    "20EMA Slope %": 1.9805,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 44.2087,
+    "20 EMA": 4471.8037,
+    "50 EMA": 4240.1212,
+    "200 EMA": 3839.1891,
+    "1M %": 6.2808,
+    "3M %": 46.5173,
+    "6M %": 44.2609,
+    "1Y %": 0.9594,
+    "From 52W High %": -4.6095,
+    "20EMA Slope %": 1.5235,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 477191798784.0,
-    "Trailing P/E": 35.2773,
-    "Forward P/E": 27.2709,
-    "Price / book": 6.7387,
+    "Market cap": 476682551296.0,
+    "Trailing P/E": 35.2396,
+    "Forward P/E": 27.2648,
+    "Price / book": 6.7315,
     "Return on equity (%)": 20.21,
     "Profit margin (%)": 13.239999999999998,
     "Operating margin (%)": 15.5,
     "Debt / equity": 7.863,
-    "Dividend yield (%)": 132.0
+    "Dividend yield (%)": 133.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,16 +156,15 @@
   "netIncomeYoYGrowthPct": 73.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.0, above the neutral 50 level.",
-    "1-month price return is +7.61% based on the dashboard data.",
-    "3-month price return is +42.30% based on the dashboard data.",
-    "6-month price return is +37.44% based on the dashboard data.",
-    "1-year price return is +0.21% based on the dashboard data.",
+    "1-month price return is +6.28% based on the dashboard data.",
+    "3-month price return is +46.52% based on the dashboard data.",
+    "6-month price return is +44.26% based on the dashboard data.",
+    "1-year price return is +0.96% based on the dashboard data.",
     "Latest available quarterly revenue is +12.1% year-on-year.",
     "Latest available quarterly net income is +73.7% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 44.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

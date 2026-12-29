@@ -2,34 +2,34 @@
   "symbol": "KPRMILL",
   "companyName": "K.P.R. Mill Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-28T21:01:20+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-29T18:15:38+00:00",
+  "dataAsOf": "2026-12-29",
   "yahooTicker": "KPRMILL.NS",
-  "price": 1231.8,
+  "price": 1220.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.701,
-    "20 EMA": 1226.7353,
-    "50 EMA": 1188.5856,
-    "200 EMA": 1096.8409,
-    "1M %": 2.0631,
-    "3M %": 10.5944,
-    "6M %": 1.3178,
-    "1Y %": 31.5852,
-    "From 52W High %": -2.1527,
-    "20EMA Slope %": 0.6712,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 45.0402,
+    "20 EMA": 1226.825,
+    "50 EMA": 1191.5742,
+    "200 EMA": 1099.4294,
+    "1M %": 0.2382,
+    "3M %": 12.8248,
+    "6M %": 8.0761,
+    "1Y %": 28.3542,
+    "From 52W High %": -3.0741,
+    "20EMA Slope %": 0.2379,
+    "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 423015350272.0,
-    "Trailing P/E": 40.6116,
-    "Forward P/E": 33.8047,
-    "Price / book": 6.7937,
+    "Market cap": 417946009600.0,
+    "Trailing P/E": 40.125,
+    "Forward P/E": 33.3996,
+    "Price / book": 6.7123,
     "Return on equity (%)": 17.98,
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 18.47,
     "Debt / equity": 5.474,
-    "Dividend yield (%)": 41.0
+    "Dividend yield (%)": 40.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,16 +156,15 @@
   "netIncomeYoYGrowthPct": 62.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.7, above the neutral 50 level.",
-    "1-month price return is +2.06% based on the dashboard data.",
-    "3-month price return is +10.59% based on the dashboard data.",
-    "6-month price return is +1.32% based on the dashboard data.",
-    "1-year price return is +31.59% based on the dashboard data.",
+    "1-month price return is +0.24% based on the dashboard data.",
+    "3-month price return is +12.82% based on the dashboard data.",
+    "6-month price return is +8.08% based on the dashboard data.",
+    "1-year price return is +28.35% based on the dashboard data.",
     "Latest available quarterly revenue is +19.3% year-on-year.",
     "Latest available quarterly net income is +62.2% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 45.0, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
