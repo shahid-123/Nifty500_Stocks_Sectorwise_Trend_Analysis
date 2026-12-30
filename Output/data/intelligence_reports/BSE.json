@@ -2,7 +2,7 @@
   "symbol": "BSE",
   "companyName": "BSE Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:14:48+00:00",
+  "generatedAt": "2026-12-30T22:18:11+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "BSE.NS",
   "price": 4232.7002,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1719022649344.0,
-    "Trailing P/E": 56.5718,
-    "Forward P/E": 41.4459,
-    "Price / book": 18.8816,
+    "Market cap": 1610708025344.0,
+    "Trailing P/E": 53.0072,
+    "Forward P/E": 38.5044,
+    "Price / book": 17.6918,
     "Return on equity (%)": 38.67,
     "Profit margin (%)": 49.75,
     "Operating margin (%)": 78.53,

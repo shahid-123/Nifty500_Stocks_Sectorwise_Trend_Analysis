@@ -2,7 +2,7 @@
   "symbol": "SIEMENS",
   "companyName": "Siemens Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-29T18:15:45+00:00",
+  "generatedAt": "2026-12-30T22:19:18+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "SIEMENS.NS",
   "price": 3791.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1350052872192.0,
-    "Trailing P/E": 92.9394,
-    "Forward P/E": 57.1218,
-    "Price / book": 8.5331,
+    "Market cap": 1333813706752.0,
+    "Trailing P/E": 90.6218,
+    "Forward P/E": 56.4347,
+    "Price / book": 8.4305,
     "Return on equity (%)": null,
     "Profit margin (%)": 18.25,
     "Operating margin (%)": 8.68,
     "Debt / equity": 2.436,
-    "Dividend yield (%)": 48.0
+    "Dividend yield (%)": 47.0
   },
   "quarterly": {
     "Revenue": [

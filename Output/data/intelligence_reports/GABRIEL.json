@@ -2,7 +2,7 @@
   "symbol": "GABRIEL",
   "companyName": "Gabriel India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:18+00:00",
+  "generatedAt": "2026-12-30T22:18:47+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "GABRIEL.NS",
   "price": 1480.7,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 283752792064.0,
-    "Trailing P/E": 69.5818,
-    "Forward P/E": 37.7184,
-    "Price / book": 11.8665,
+    "Market cap": 293468667904.0,
+    "Trailing P/E": 71.9643,
+    "Forward P/E": 39.0099,
+    "Price / book": 12.2728,
     "Return on equity (%)": 15.18,
     "Profit margin (%)": 5.25,
     "Operating margin (%)": 6.99,
     "Debt / equity": 59.067,
-    "Dividend yield (%)": 36.0
+    "Dividend yield (%)": 35.0
   },
   "quarterly": {
     "Revenue": [

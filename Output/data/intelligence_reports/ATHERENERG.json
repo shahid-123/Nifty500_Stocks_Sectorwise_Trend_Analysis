@@ -2,7 +2,7 @@
   "symbol": "ATHERENERG",
   "companyName": "Ather Energy Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:14:15+00:00",
+  "generatedAt": "2026-12-30T22:17:30+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "ATHERENERG.NS",
   "price": 2160.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 858325188608.0,
+    "Market cap": 834579857408.0,
     "Trailing P/E": null,
-    "Forward P/E": 909.4737,
-    "Price / book": 21.1678,
+    "Forward P/E": 884.2105,
+    "Price / book": 20.5798,
     "Return on equity (%)": -6.7,
     "Profit margin (%)": -4.88,
     "Operating margin (%)": -7.04,

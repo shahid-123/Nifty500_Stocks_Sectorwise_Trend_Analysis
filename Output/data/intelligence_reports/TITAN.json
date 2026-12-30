@@ -2,7 +2,7 @@
   "symbol": "TITAN",
   "companyName": "Titan Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:47+00:00",
+  "generatedAt": "2026-12-30T22:19:20+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "TITAN.NS",
   "price": 4772.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 4234254483456.0,
-    "Trailing P/E": 60.2297,
-    "Forward P/E": 53.8616,
-    "Price / book": 23.1927,
+    "Market cap": 4254840127488.0,
+    "Trailing P/E": 60.5225,
+    "Forward P/E": 54.3281,
+    "Price / book": 23.3055,
     "Return on equity (%)": 45.269999999999996,
     "Profit margin (%)": 7.46,
     "Operating margin (%)": 10.15,

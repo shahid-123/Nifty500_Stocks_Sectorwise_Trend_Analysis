@@ -2,7 +2,7 @@
   "symbol": "BAJAJHLDNG",
   "companyName": "Bajaj Holdings & Investment Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:15:53+00:00",
+  "generatedAt": "2026-12-30T22:19:28+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "BAJAJHLDNG.NS",
   "price": 11633.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1294677442560.0,
-    "Trailing P/E": 13.9334,
+    "Market cap": 1285217452032.0,
+    "Trailing P/E": 13.8318,
     "Forward P/E": null,
-    "Price / book": 1.7545,
+    "Price / book": 1.7417,
     "Return on equity (%)": 11.58,
     "Profit margin (%)": 948.61,
     "Operating margin (%)": 80.07,
     "Debt / equity": null,
-    "Dividend yield (%)": 111.00000000000001
+    "Dividend yield (%)": 112.00000000000001
   },
   "quarterly": {
     "Revenue": [

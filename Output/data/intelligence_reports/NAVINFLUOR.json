@@ -2,7 +2,7 @@
   "symbol": "NAVINFLUOR",
   "companyName": "Navin Fluorine International Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-29T18:14:24+00:00",
+  "generatedAt": "2026-12-30T22:17:41+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "NAVINFLUOR.NS",
   "price": 11730.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 602119864320.0,
-    "Trailing P/E": 66.1367,
-    "Forward P/E": 53.2954,
-    "Price / book": 13.4854,
+    "Market cap": 598783295488.0,
+    "Trailing P/E": 65.7702,
+    "Forward P/E": 53.0001,
+    "Price / book": 13.4107,
     "Return on equity (%)": 22.58,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.570000000000004,
     "Debt / equity": 27.964,
-    "Dividend yield (%)": 13.0
+    "Dividend yield (%)": 14.000000000000002
   },
   "quarterly": {
     "Revenue": [

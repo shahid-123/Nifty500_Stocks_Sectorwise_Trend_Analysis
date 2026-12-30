@@ -2,7 +2,7 @@
   "symbol": "RBLBANK",
   "companyName": "RBL Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:15:28+00:00",
+  "generatedAt": "2026-12-30T22:18:59+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "RBLBANK.NS",
   "price": 412.5,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 640833290240.0,
-    "Trailing P/E": 29.7834,
-    "Forward P/E": 20.3984,
-    "Price / book": 1.4692,
+    "Market cap": 633842368512.0,
+    "Trailing P/E": 29.4585,
+    "Forward P/E": 20.1758,
+    "Price / book": 1.4532,
     "Return on equity (%)": 4.04,
     "Profit margin (%)": 14.08,
     "Operating margin (%)": 18.029999999999998,

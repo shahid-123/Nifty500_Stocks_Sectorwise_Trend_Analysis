@@ -2,7 +2,7 @@
   "symbol": "SBIN",
   "companyName": "State Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:15:51+00:00",
+  "generatedAt": "2026-12-30T22:19:26+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "SBIN.NS",
   "price": 1085.1,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 10016142655488.0,
-    "Trailing P/E": 11.0758,
-    "Forward P/E": 10.2129,
-    "Price / book": 1.4914,
+    "Market cap": 9892452630528.0,
+    "Trailing P/E": 10.9391,
+    "Forward P/E": 10.0867,
+    "Price / book": 1.473,
     "Return on equity (%)": 14.67,
     "Profit margin (%)": 23.04,
     "Operating margin (%)": 30.25,
     "Debt / equity": null,
-    "Dividend yield (%)": 157.0
+    "Dividend yield (%)": 160.0
   },
   "quarterly": {
     "Revenue": [

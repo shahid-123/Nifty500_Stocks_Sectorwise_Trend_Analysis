@@ -2,7 +2,7 @@
   "symbol": "SANSERA",
   "companyName": "Sansera Engineering Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:14:16+00:00",
+  "generatedAt": "2026-12-30T22:17:32+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "SANSERA.NS",
   "price": 5266.2998,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 328865841152.0,
-    "Trailing P/E": 85.5613,
-    "Forward P/E": 58.2778,
-    "Price / book": 9.931,
+    "Market cap": 344177934336.0,
+    "Trailing P/E": 86.1576,
+    "Forward P/E": 60.9912,
+    "Price / book": 10.3934,
     "Return on equity (%)": 12.559999999999999,
     "Profit margin (%)": 9.569999999999999,
     "Operating margin (%)": 13.320000000000002,
     "Debt / equity": 24.078,
-    "Dividend yield (%)": 7.000000000000001
+    "Dividend yield (%)": 8.0
   },
   "quarterly": {
     "Revenue": [

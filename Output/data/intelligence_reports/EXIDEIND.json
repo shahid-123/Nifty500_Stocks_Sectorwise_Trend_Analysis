@@ -2,7 +2,7 @@
   "symbol": "EXIDEIND",
   "companyName": "Exide Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:56+00:00",
+  "generatedAt": "2026-12-30T22:19:32+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "EXIDEIND.NS",
   "price": 409.2,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 347819999232.0,
-    "Trailing P/E": 33.2413,
-    "Forward P/E": 21.5018,
-    "Price / book": 2.5086,
+    "Market cap": 336515006464.0,
+    "Trailing P/E": 32.1087,
+    "Forward P/E": 20.7756,
+    "Price / book": 2.427,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 5.29,
     "Operating margin (%)": 7.88,
     "Debt / equity": 11.652,
-    "Dividend yield (%)": 48.0
+    "Dividend yield (%)": 49.0
   },
   "quarterly": {
     "Revenue": [

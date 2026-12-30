@@ -2,7 +2,7 @@
   "symbol": "JSWSTEEL",
   "companyName": "JSW Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-29T18:15:48+00:00",
+  "generatedAt": "2026-12-30T22:19:22+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "JSWSTEEL.NS",
   "price": 1318.9,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 3220597374976.0,
-    "Trailing P/E": 11.3405,
-    "Forward P/E": 17.3076,
-    "Price / book": 2.8409,
+    "Market cap": 3142212911104.0,
+    "Trailing P/E": 11.0124,
+    "Forward P/E": 16.9968,
+    "Price / book": 2.7717,
     "Return on equity (%)": 31.929999999999996,
     "Profit margin (%)": 14.29,
     "Operating margin (%)": 14.530000000000001,

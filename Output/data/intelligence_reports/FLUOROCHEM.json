@@ -2,7 +2,7 @@
   "symbol": "FLUOROCHEM",
   "companyName": "Gujarat Fluorochemicals Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-29T18:14:50+00:00",
+  "generatedAt": "2026-12-30T22:18:13+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "FLUOROCHEM.NS",
   "price": 5254.1001,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 577162903552.0,
-    "Trailing P/E": 85.4464,
-    "Forward P/E": 46.9922,
-    "Price / book": 6.881,
+    "Market cap": 615764197376.0,
+    "Trailing P/E": 91.1612,
+    "Forward P/E": 50.1351,
+    "Price / book": 7.3412,
     "Return on equity (%)": 8.3,
     "Profit margin (%)": 11.88,
     "Operating margin (%)": 17.61,
     "Debt / equity": 26.223,
-    "Dividend yield (%)": 5.0
+    "Dividend yield (%)": 6.0
   },
   "quarterly": {
     "Revenue": [

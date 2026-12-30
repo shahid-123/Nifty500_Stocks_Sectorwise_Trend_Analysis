@@ -2,7 +2,7 @@
   "symbol": "GRANULES",
   "companyName": "Granules India Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-29T18:15:34+00:00",
+  "generatedAt": "2026-12-30T22:19:05+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "GRANULES.NS",
   "price": 856.3,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 233581379584.0,
-    "Trailing P/E": 29.972,
-    "Forward P/E": 22.3244,
-    "Price / book": 3.2842,
+    "Market cap": 218892189696.0,
+    "Trailing P/E": 28.0872,
+    "Forward P/E": 20.9205,
+    "Price / book": 3.0777,
     "Return on equity (%)": 13.530000000000001,
     "Profit margin (%)": 12.1,
     "Operating margin (%)": 17.32,
     "Debt / equity": 16.761,
-    "Dividend yield (%)": 21.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [

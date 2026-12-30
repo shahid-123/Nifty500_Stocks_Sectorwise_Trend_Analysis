@@ -2,7 +2,7 @@
   "symbol": "PHOENIXLTD",
   "companyName": "The Phoenix Mills Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-29T18:15:13+00:00",
+  "generatedAt": "2026-12-30T22:18:41+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "PHOENIXLTD.NS",
   "price": 2362.8999,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 845213728768.0,
-    "Trailing P/E": 64.737,
-    "Forward P/E": 46.4693,
-    "Price / book": 9.2844,
+    "Market cap": 859307245568.0,
+    "Trailing P/E": 65.8164,
+    "Forward P/E": 47.278,
+    "Price / book": 9.4392,
     "Return on equity (%)": 12.94,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 52.61,
     "Debt / equity": 54.31,
-    "Dividend yield (%)": 10.0
+    "Dividend yield (%)": 11.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "ABDL",
   "companyName": "Allied Blenders and Distillers Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-29T18:14:57+00:00",
+  "generatedAt": "2026-12-30T22:18:21+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "ABDL.NS",
   "price": 854.4,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 238984347648.0,
-    "Trailing P/E": 104.7059,
-    "Forward P/E": 55.235,
-    "Price / book": 14.5412,
+    "Market cap": 238424932352.0,
+    "Trailing P/E": 104.4608,
+    "Forward P/E": 55.1057,
+    "Price / book": 14.5072,
     "Return on equity (%)": 13.320000000000002,
     "Profit margin (%)": 5.52,
     "Operating margin (%)": 11.450000000000001,
     "Debt / equity": 84.092,
-    "Dividend yield (%)": 65.0
+    "Dividend yield (%)": 63.0
   },
   "quarterly": {
     "Revenue": [

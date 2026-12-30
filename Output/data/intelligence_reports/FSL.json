@@ -2,7 +2,7 @@
   "symbol": "FSL",
   "companyName": "Firstsource Solutions Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-29T18:15:50+00:00",
+  "generatedAt": "2026-12-30T22:19:25+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "FSL.NS",
   "price": 291.65,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 201788145664.0,
-    "Trailing P/E": 28.3706,
-    "Forward P/E": 17.6427,
-    "Price / book": 4.131,
+    "Market cap": 198155747328.0,
+    "Trailing P/E": 27.8599,
+    "Forward P/E": 17.3251,
+    "Price / book": 4.0567,
     "Return on equity (%)": 15.659999999999998,
     "Profit margin (%)": 6.8500000000000005,
     "Operating margin (%)": 12.24,
     "Debt / equity": 59.879,
-    "Dividend yield (%)": 187.0
+    "Dividend yield (%)": 189.0
   },
   "quarterly": {
     "Revenue": [

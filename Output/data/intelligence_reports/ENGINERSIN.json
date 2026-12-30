@@ -2,7 +2,7 @@
   "symbol": "ENGINERSIN",
   "companyName": "Engineers India Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-29T18:14:38+00:00",
+  "generatedAt": "2026-12-30T22:17:58+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "ENGINERSIN.NS",
   "price": 343.15,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 192864829440.0,
-    "Trailing P/E": 21.5006,
-    "Forward P/E": 23.5034,
-    "Price / book": 5.7715,
+    "Market cap": 189295869952.0,
+    "Trailing P/E": 21.1028,
+    "Forward P/E": 23.0685,
+    "Price / book": 5.6647,
     "Return on equity (%)": 29.68,
     "Profit margin (%)": 23.73,
     "Operating margin (%)": 20.8,
     "Debt / equity": 0.468,
-    "Dividend yield (%)": 161.0
+    "Dividend yield (%)": 160.0
   },
   "quarterly": {
     "Revenue": [
@@ -57,11 +57,7 @@
     "Operating income": [
       {
         "period": "2025-03",
-        "value": 2900733000.0
-      },
-      {
-        "period": "2026-03",
-        "value": 1410125000.0
+        "value": 2987327000.0
       },
       {
         "period": "2026-06",

@@ -2,7 +2,7 @@
   "symbol": "DATAPATTNS",
   "companyName": "Data Patterns (India) Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-29T18:14:37+00:00",
+  "generatedAt": "2026-12-30T22:17:57+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "DATAPATTNS.NS",
   "price": 5074.3999,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 284085026816.0,
-    "Trailing P/E": 114.8574,
-    "Forward P/E": 61.6574,
-    "Price / book": 16.6433,
+    "Market cap": 282349535232.0,
+    "Trailing P/E": 117.4796,
+    "Forward P/E": 61.2807,
+    "Price / book": 16.5416,
     "Return on equity (%)": 14.75,
     "Profit margin (%)": 31.35,
     "Operating margin (%)": 40.58,
     "Debt / equity": 0.435,
-    "Dividend yield (%)": 19.0
+    "Dividend yield (%)": 20.0
   },
   "quarterly": {
     "Revenue": [

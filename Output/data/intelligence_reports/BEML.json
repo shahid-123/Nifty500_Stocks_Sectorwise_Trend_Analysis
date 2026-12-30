@@ -2,7 +2,7 @@
   "symbol": "BEML",
   "companyName": "BEML Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-29T18:14:54+00:00",
+  "generatedAt": "2026-12-30T22:18:17+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "BEML.NS",
   "price": 2422.2,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 201742614528.0,
-    "Trailing P/E": 34.7717,
-    "Forward P/E": 33.6885,
-    "Price / book": 7.0244,
+    "Market cap": 199527137280.0,
+    "Trailing P/E": 34.3899,
+    "Forward P/E": 33.3185,
+    "Price / book": 6.9473,
     "Return on equity (%)": 5.7700000000000005,
     "Profit margin (%)": 3.35,
     "Operating margin (%)": 5.45,

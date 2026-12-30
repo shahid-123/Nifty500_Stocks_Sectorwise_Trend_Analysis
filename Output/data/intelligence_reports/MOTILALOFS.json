@@ -2,7 +2,7 @@
   "symbol": "MOTILALOFS",
   "companyName": "Motilal Oswal Financial Services Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:14:39+00:00",
+  "generatedAt": "2026-12-30T22:18:00+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "MOTILALOFS.NS",
   "price": 1325.0,
@@ -22,14 +22,14 @@
   },
   "valuation": {
     "Market cap": 799690194944.0,
-    "Trailing P/E": 30.0795,
+    "Trailing P/E": 30.1068,
     "Forward P/E": 21.7391,
     "Price / book": 5.1362,
     "Return on equity (%)": 18.93,
     "Profit margin (%)": 27.96,
     "Operating margin (%)": 35.11,
     "Debt / equity": 172.269,
-    "Dividend yield (%)": 46.0
+    "Dividend yield (%)": 45.0
   },
   "quarterly": {
     "Revenue": [

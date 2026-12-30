@@ -2,7 +2,7 @@
   "symbol": "TRENT",
   "companyName": "Trent Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:16:09+00:00",
+  "generatedAt": "2026-12-30T22:19:47+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "TRENT.NS",
   "price": 3264.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1740470222848.0,
-    "Trailing P/E": 92.5432,
-    "Forward P/E": 63.9952,
-    "Price / book": 22.3945,
+    "Market cap": 1764732305408.0,
+    "Trailing P/E": 93.0942,
+    "Forward P/E": 64.8873,
+    "Price / book": 22.7067,
     "Return on equity (%)": 27.060000000000002,
     "Profit margin (%)": 8.62,
     "Operating margin (%)": 12.049999999999999,

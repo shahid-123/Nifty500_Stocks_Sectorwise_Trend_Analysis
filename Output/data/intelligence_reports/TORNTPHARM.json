@@ -2,7 +2,7 @@
   "symbol": "TORNTPHARM",
   "companyName": "Torrent Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-29T18:15:31+00:00",
+  "generatedAt": "2026-12-30T22:19:02+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "TORNTPHARM.NS",
   "price": 5150.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1958894501888.0,
-    "Trailing P/E": 85.5482,
-    "Forward P/E": 56.6784,
-    "Price / book": 10.6535,
+    "Market cap": 1973158281216.0,
+    "Trailing P/E": 86.1711,
+    "Forward P/E": 57.0911,
+    "Price / book": 10.7311,
     "Return on equity (%)": 15.65,
     "Profit margin (%)": 12.21,
     "Operating margin (%)": 22.17,
     "Debt / equity": 76.781,
-    "Dividend yield (%)": 73.0
+    "Dividend yield (%)": 74.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-29T18:14:55+00:00",
+  "generatedAt": "2026-12-30T22:18:18+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "LTTS.NS",
   "price": 4492.7002,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 476682551296.0,
-    "Trailing P/E": 35.2396,
-    "Forward P/E": 27.2648,
-    "Price / book": 6.7315,
+    "Market cap": 472162598912.0,
+    "Trailing P/E": 34.9055,
+    "Forward P/E": 26.9835,
+    "Price / book": 6.6677,
     "Return on equity (%)": 20.21,
     "Profit margin (%)": 13.239999999999998,
     "Operating margin (%)": 15.5,
     "Debt / equity": 7.863,
-    "Dividend yield (%)": 133.0
+    "Dividend yield (%)": 134.0
   },
   "quarterly": {
     "Revenue": [

@@ -2,7 +2,7 @@
   "symbol": "MCX",
   "companyName": "Multi Commodity Exchange of India Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:14:43+00:00",
+  "generatedAt": "2026-12-30T22:18:04+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "MCX.NS",
   "price": 3869.0,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 984715034624.0,
-    "Trailing P/E": 66.7529,
-    "Forward P/E": 44.2126,
-    "Price / book": 19.7906,
+    "Market cap": null,
+    "Trailing P/E": 65.7202,
+    "Forward P/E": 43.5361,
+    "Price / book": 19.4878,
     "Return on equity (%)": 44.39,
     "Profit margin (%)": 55.93,
     "Operating margin (%)": 73.1,

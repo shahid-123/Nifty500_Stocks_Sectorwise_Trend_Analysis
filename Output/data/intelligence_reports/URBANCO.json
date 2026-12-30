@@ -2,7 +2,7 @@
   "symbol": "URBANCO",
   "companyName": "Urban Company Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-29T18:14:35+00:00",
+  "generatedAt": "2026-12-30T22:17:55+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "URBANCO.NS",
   "price": 200.3,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 329102622720.0,
+    "Market cap": 328116797440.0,
     "Trailing P/E": null,
-    "Forward P/E": -80.499,
-    "Price / book": 15.384,
+    "Forward P/E": -80.2579,
+    "Price / book": 15.3379,
     "Return on equity (%)": -21.529999999999998,
     "Profit margin (%)": -24.349999999999998,
     "Operating margin (%)": -25.869999999999997,

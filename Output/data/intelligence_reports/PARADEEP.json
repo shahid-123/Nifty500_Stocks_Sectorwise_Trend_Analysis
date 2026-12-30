@@ -2,7 +2,7 @@
   "symbol": "PARADEEP",
   "companyName": "Paradeep Phosphates Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-29T18:16:10+00:00",
+  "generatedAt": "2026-12-30T22:19:49+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "PARADEEP.NS",
   "price": 145.13,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 150720446464.0,
-    "Trailing P/E": 17.7204,
-    "Forward P/E": 13.6593,
-    "Price / book": 2.119,
+    "Market cap": 146441732096.0,
+    "Trailing P/E": 17.2173,
+    "Forward P/E": 13.2715,
+    "Price / book": 2.0588,
     "Return on equity (%)": 12.53,
     "Profit margin (%)": 3.56,
     "Operating margin (%)": 7.19,
     "Debt / equity": 138.269,
-    "Dividend yield (%)": 102.0
+    "Dividend yield (%)": 103.0
   },
   "quarterly": {
     "Revenue": [

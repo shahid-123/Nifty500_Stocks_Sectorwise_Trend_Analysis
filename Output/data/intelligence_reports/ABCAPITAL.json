@@ -2,7 +2,7 @@
   "symbol": "ABCAPITAL",
   "companyName": "Aditya Birla Capital Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:15:53+00:00",
+  "generatedAt": "2026-12-30T22:19:29+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "ABCAPITAL.NS",
   "price": 403.25,
@@ -21,10 +21,10 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 1104854777856.0,
-    "Trailing P/E": 23.8468,
-    "Forward P/E": 15.3348,
-    "Price / book": 2.5826,
+    "Market cap": 1082524827648.0,
+    "Trailing P/E": 23.3649,
+    "Forward P/E": 15.0248,
+    "Price / book": 2.5304,
     "Return on equity (%)": 11.42,
     "Profit margin (%)": 12.030000000000001,
     "Operating margin (%)": 15.9,

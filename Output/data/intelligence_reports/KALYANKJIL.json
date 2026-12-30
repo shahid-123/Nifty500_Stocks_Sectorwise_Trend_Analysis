@@ -2,7 +2,7 @@
   "symbol": "KALYANKJIL",
   "companyName": "Kalyan Jewellers India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:14:30+00:00",
+  "generatedAt": "2026-12-30T22:17:48+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "KALYANKJIL.NS",
   "price": 726.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 749813956608.0,
-    "Trailing P/E": 46.8689,
-    "Forward P/E": 35.7934,
-    "Price / book": 11.2828,
+    "Market cap": 738453159936.0,
+    "Trailing P/E": 46.1588,
+    "Forward P/E": 35.2511,
+    "Price / book": 11.1118,
     "Return on equity (%)": 26.740000000000002,
     "Profit margin (%)": 3.8600000000000003,
     "Operating margin (%)": 5.6000000000000005,
     "Debt / equity": 92.305,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [

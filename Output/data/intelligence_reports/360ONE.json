@@ -2,7 +2,7 @@
   "symbol": "360ONE",
   "companyName": "360 One Wam Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-29T18:15:24+00:00",
+  "generatedAt": "2026-12-30T22:18:54+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "360ONE.NS",
   "price": 1295.0,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 561948262400.0,
-    "Trailing P/E": 43.75,
-    "Forward P/E": 32.0278,
-    "Price / book": 5.0898,
+    "Market cap": 548496244736.0,
+    "Trailing P/E": 42.7027,
+    "Forward P/E": 31.2611,
+    "Price / book": 4.9679,
     "Return on equity (%)": 12.65,
     "Profit margin (%)": 25.35,
     "Operating margin (%)": 59.38,
     "Debt / equity": 167.375,
-    "Dividend yield (%)": 106.0
+    "Dividend yield (%)": 104.0
   },
   "quarterly": {
     "Revenue": [

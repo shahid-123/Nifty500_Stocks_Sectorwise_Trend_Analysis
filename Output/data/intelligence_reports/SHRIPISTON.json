@@ -2,7 +2,7 @@
   "symbol": "SHRIPISTON",
   "companyName": "SPR Auto Technologies Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:09+00:00",
+  "generatedAt": "2026-12-30T22:18:36+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "SHRIPISTON.NS",
   "price": 4697.6001,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 217904152576.0,
-    "Trailing P/E": 35.7667,
-    "Forward P/E": 26.3024,
-    "Price / book": 5.0722,
+    "Market cap": 219258617856.0,
+    "Trailing P/E": 35.989,
+    "Forward P/E": 26.4658,
+    "Price / book": 5.1037,
     "Return on equity (%)": 16.86,
     "Profit margin (%)": 10.39,
     "Operating margin (%)": 14.530000000000001,
     "Debt / equity": 31.449,
-    "Dividend yield (%)": 22.0
+    "Dividend yield (%)": 21.0
   },
   "quarterly": {
     "Revenue": [

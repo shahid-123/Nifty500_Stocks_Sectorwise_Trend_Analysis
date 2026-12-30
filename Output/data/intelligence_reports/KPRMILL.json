@@ -2,7 +2,7 @@
   "symbol": "KPRMILL",
   "companyName": "K.P.R. Mill Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:38+00:00",
+  "generatedAt": "2026-12-30T22:19:10+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "KPRMILL.NS",
   "price": 1220.2,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 417946009600.0,
-    "Trailing P/E": 40.125,
-    "Forward P/E": 33.3996,
-    "Price / book": 6.7123,
+    "Market cap": 419864182784.0,
+    "Trailing P/E": 40.3091,
+    "Forward P/E": 33.5529,
+    "Price / book": 6.7431,
     "Return on equity (%)": 17.98,
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 18.47,
     "Debt / equity": 5.474,
-    "Dividend yield (%)": 40.0
+    "Dividend yield (%)": 41.0
   },
   "quarterly": {
     "Revenue": [

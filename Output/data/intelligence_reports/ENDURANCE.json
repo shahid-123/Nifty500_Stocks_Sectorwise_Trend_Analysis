@@ -2,7 +2,7 @@
   "symbol": "ENDURANCE",
   "companyName": "Endurance Technologies Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-29T18:15:21+00:00",
+  "generatedAt": "2026-12-30T22:18:51+00:00",
   "dataAsOf": "2026-12-29",
   "yahooTicker": "ENDURANCE.NS",
   "price": 3070.6001,
@@ -21,15 +21,15 @@
     "Latest local close date": "2026-12-29"
   },
   "valuation": {
-    "Market cap": 431919366144.0,
-    "Trailing P/E": 42.4761,
-    "Forward P/E": 31.2737,
-    "Price / book": 5.9789,
+    "Market cap": 434577866752.0,
+    "Trailing P/E": 42.7376,
+    "Forward P/E": 31.4662,
+    "Price / book": 6.0157,
     "Return on equity (%)": 15.09,
     "Profit margin (%)": 6.05,
     "Operating margin (%)": 7.68,
     "Debt / equity": 18.799,
-    "Dividend yield (%)": 38.0
+    "Dividend yield (%)": 37.0
   },
   "quarterly": {
     "Revenue": [
