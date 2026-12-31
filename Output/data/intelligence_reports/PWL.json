@@ -2,29 +2,29 @@
   "symbol": "PWL",
   "companyName": "Physicswallah Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-30T22:19:15+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:53+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "PWL.NS",
-  "price": 141.74,
+  "price": 141.86,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.0369,
-    "20 EMA": 141.5313,
-    "50 EMA": 137.3826,
-    "200 EMA": 129.4631,
-    "1M %": 7.8445,
-    "3M %": 13.2561,
-    "6M %": 14.5929,
-    "1Y %": 8.3722,
-    "From 52W High %": -6.3681,
-    "20EMA Slope %": 0.6495,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 42.4956,
+    "20 EMA": 141.6203,
+    "50 EMA": 137.7397,
+    "200 EMA": 129.7119,
+    "1M %": 2.8344,
+    "3M %": 14.885,
+    "6M %": 14.2834,
+    "1Y %": 6.8142,
+    "From 52W High %": -6.2888,
+    "20EMA Slope %": 0.1118,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 413848862720.0,
-    "Trailing P/E": 490.3448,
-    "Forward P/E": 71.9741,
-    "Price / book": 9.0097,
+    "Market cap": 412859367424.0,
+    "Trailing P/E": 489.1724,
+    "Forward P/E": 71.802,
+    "Price / book": 8.9882,
     "Return on equity (%)": 2.87,
     "Profit margin (%)": 2.18,
     "Operating margin (%)": 1.58,
@@ -152,10 +152,6 @@
     ],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 9966600000.0
-      },
-      {
         "period": "2025-06",
         "value": 10000210000.0
       },
@@ -173,10 +169,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 537100000.0
-      },
       {
         "period": "2025-06",
         "value": 359110000.0
@@ -199,16 +191,15 @@
   "netIncomeYoYGrowthPct": 101.26,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.0, above the neutral 50 level.",
-    "1-month price return is +7.84% based on the dashboard data.",
-    "3-month price return is +13.26% based on the dashboard data.",
-    "6-month price return is +14.59% based on the dashboard data.",
-    "1-year price return is +8.37% based on the dashboard data.",
+    "1-month price return is +2.83% based on the dashboard data.",
+    "3-month price return is +14.88% based on the dashboard data.",
+    "6-month price return is +14.28% based on the dashboard data.",
+    "1-year price return is +6.81% based on the dashboard data.",
     "Latest available quarterly revenue is +18.2% year-on-year.",
     "Latest available quarterly net income is +101.3% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 42.5, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

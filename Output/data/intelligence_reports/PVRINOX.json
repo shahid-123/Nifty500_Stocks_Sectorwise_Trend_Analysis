@@ -2,29 +2,29 @@
   "symbol": "PVRINOX",
   "companyName": "PVR INOX Limited",
   "sector": "Communication Services",
-  "generatedAt": "2026-12-28T21:00:10+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-31T18:01:29+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "PVRINOX.NS",
-  "price": 1617.6,
+  "price": 1607.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.8118,
-    "20 EMA": 1665.2332,
-    "50 EMA": 1582.9886,
-    "200 EMA": 1304.3585,
-    "1M %": -4.8303,
-    "3M %": 28.7181,
-    "6M %": 63.46,
-    "1Y %": 57.9225,
-    "From 52W High %": -7.0398,
-    "20EMA Slope %": -0.206,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 42.0426,
+    "20 EMA": 1643.6469,
+    "50 EMA": 1585.3858,
+    "200 EMA": 1315.9077,
+    "1M %": -2.2856,
+    "3M %": 29.3554,
+    "6M %": 67.1606,
+    "1Y %": 58.3432,
+    "From 52W High %": -7.6203,
+    "20EMA Slope %": -1.5926,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 153398870016.0,
-    "Trailing P/E": 36.457,
-    "Forward P/E": 23.0829,
-    "Price / book": 2.1158,
+    "Market cap": 154707755008.0,
+    "Trailing P/E": 36.7681,
+    "Forward P/E": 22.7205,
+    "Price / book": 2.1339,
     "Return on equity (%)": 6.0,
     "Profit margin (%)": 8.450000000000001,
     "Operating margin (%)": 15.9,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 77746000000.0
-      },
-      {
         "period": "2026-03",
         "value": 67791000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 5225000000.0
-      },
       {
         "period": "2026-03",
         "value": 5883000000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 387.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +28.72% based on the dashboard data.",
-    "6-month price return is +63.46% based on the dashboard data.",
-    "1-year price return is +57.92% based on the dashboard data.",
+    "3-month price return is +29.36% based on the dashboard data.",
+    "6-month price return is +67.16% based on the dashboard data.",
+    "1-year price return is +58.34% based on the dashboard data.",
     "Latest available quarterly revenue is +17.0% year-on-year.",
     "Latest available quarterly net income is +387.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.8, below the neutral 50 level.",
-    "1-month price return is -4.83% based on the dashboard data."
+    "RSI(14) is 42.0, below the neutral 50 level.",
+    "1-month price return is -2.29% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

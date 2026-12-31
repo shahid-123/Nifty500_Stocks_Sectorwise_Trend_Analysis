@@ -2,29 +2,29 @@
   "symbol": "TATACAP",
   "companyName": "Tata Capital Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:48+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:25+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "TATACAP.NS",
-  "price": 343.0,
+  "price": 343.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.5,
-    "20 EMA": 339.2969,
-    "50 EMA": 339.1962,
-    "200 EMA": 339.1236,
-    "1M %": 0.8527,
-    "3M %": 3.5159,
-    "6M %": -6.9161,
-    "1Y %": 1.7692,
-    "From 52W High %": -10.3737,
-    "20EMA Slope %": -0.096,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 58.0034,
+    "20 EMA": 339.9635,
+    "50 EMA": 339.4843,
+    "200 EMA": 339.199,
+    "1M %": 1.4756,
+    "3M %": 4.8483,
+    "6M %": -5.8693,
+    "1Y %": 0.753,
+    "From 52W High %": -10.1516,
+    "20EMA Slope %": 0.3192,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1442108932096.0,
-    "Trailing P/E": 24.307,
-    "Forward P/E": 16.0413,
-    "Price / book": 2.9641,
+    "Market cap": 1449909813248.0,
+    "Trailing P/E": 24.4385,
+    "Forward P/E": 16.1144,
+    "Price / book": 2.9802,
     "Return on equity (%)": 14.06,
     "Profit margin (%)": 40.739999999999995,
     "Operating margin (%)": 56.18,
@@ -140,10 +140,6 @@
     ],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1991981900000.0
-      },
-      {
         "period": "2025-06",
         "value": 2026581100000.0
       },
@@ -162,10 +158,6 @@
     ],
     "Cash and equivalents": [
       {
-        "period": "2025-03",
-        "value": 94748600000.0
-      },
-      {
         "period": "2025-09",
         "value": 33386200000.0
       },
@@ -183,15 +175,15 @@
   "netIncomeYoYGrowthPct": 51.27,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.5, above the neutral 50 level.",
-    "1-month price return is +0.85% based on the dashboard data.",
-    "3-month price return is +3.52% based on the dashboard data.",
-    "1-year price return is +1.77% based on the dashboard data.",
+    "RSI(14) is 58.0, above the neutral 50 level.",
+    "1-month price return is +1.48% based on the dashboard data.",
+    "3-month price return is +4.85% based on the dashboard data.",
+    "1-year price return is +0.75% based on the dashboard data.",
     "Latest available quarterly revenue is +20.7% year-on-year.",
     "Latest available quarterly net income is +51.3% year-on-year."
   ],
   "risks": [
-    "6-month price return is -6.92% based on the dashboard data."
+    "6-month price return is -5.87% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

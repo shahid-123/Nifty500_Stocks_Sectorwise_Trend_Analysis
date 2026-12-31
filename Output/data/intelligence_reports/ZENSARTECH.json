@@ -2,34 +2,34 @@
   "symbol": "ZENSARTECH",
   "companyName": "Zensar Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-30T22:19:12+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:39+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ZENSARTECH.NS",
-  "price": 559.5,
+  "price": 557.45,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 39.6005,
-    "20 EMA": 556.7613,
-    "50 EMA": 539.3738,
-    "200 EMA": 533.9877,
-    "1M %": 4.035,
-    "3M %": 30.4196,
-    "6M %": 32.2305,
-    "1Y %": -19.3531,
-    "From 52W High %": -23.0542,
-    "20EMA Slope %": -0.6817,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 31.8715,
+    "20 EMA": 556.5329,
+    "50 EMA": 540.6093,
+    "200 EMA": 534.4119,
+    "1M %": 6.5768,
+    "3M %": 32.0659,
+    "6M %": 34.2552,
+    "1Y %": -18.5695,
+    "From 52W High %": -22.5538,
+    "20EMA Slope %": -0.4216,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 125695787008.0,
-    "Trailing P/E": 16.2035,
-    "Forward P/E": 14.4649,
-    "Price / book": 2.5946,
+    "Market cap": 126627127296.0,
+    "Trailing P/E": 16.3475,
+    "Forward P/E": 14.5721,
+    "Price / book": 2.6138,
     "Return on equity (%)": 17.150000000000002,
     "Profit margin (%)": 13.13,
     "Operating margin (%)": 14.000000000000002,
     "Debt / equity": 1.325,
-    "Dividend yield (%)": 268.0
+    "Dividend yield (%)": 271.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1252000000.0
-      },
-      {
         "period": "2026-03",
         "value": 793000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 2708000000.0
-      },
       {
         "period": "2026-03",
         "value": 4163000000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 4.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.04% based on the dashboard data.",
-    "3-month price return is +30.42% based on the dashboard data.",
-    "6-month price return is +32.23% based on the dashboard data.",
+    "1-month price return is +6.58% based on the dashboard data.",
+    "3-month price return is +32.07% based on the dashboard data.",
+    "6-month price return is +34.26% based on the dashboard data.",
     "Latest available quarterly revenue is +11.5% year-on-year.",
     "Latest available quarterly net income is +4.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 39.6, below the neutral 50 level.",
-    "1-year price return is -19.35% based on the dashboard data."
+    "RSI(14) is 31.9, below the neutral 50 level.",
+    "1-year price return is -18.57% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

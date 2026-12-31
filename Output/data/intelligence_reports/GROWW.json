@@ -2,29 +2,29 @@
   "symbol": "GROWW",
   "companyName": "Billionbrains Garage Ventures Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:18:09+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:43+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "GROWW.NS",
-  "price": 245.31,
+  "price": 249.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.1741,
-    "20 EMA": 235.6625,
-    "50 EMA": 223.6832,
-    "200 EMA": 198.5334,
-    "1M %": 10.2963,
-    "3M %": 33.6694,
-    "6M %": 20.89,
-    "1Y %": 51.3232,
-    "From 52W High %": -0.3291,
-    "20EMA Slope %": 1.5,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 63.2486,
+    "20 EMA": 238.5025,
+    "50 EMA": 225.8138,
+    "200 EMA": 199.5808,
+    "1M %": 10.9428,
+    "3M %": 35.3923,
+    "6M %": 23.2246,
+    "1Y %": 59.4416,
+    "From 52W High %": -1.9222,
+    "20EMA Slope %": 2.1615,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1571917660160.0,
-    "Trailing P/E": 59.3178,
-    "Forward P/E": 40.8769,
-    "Price / book": 13.6114,
+    "Market cap": 1541702680576.0,
+    "Trailing P/E": 58.1776,
+    "Forward P/E": 40.0911,
+    "Price / book": 13.3498,
     "Return on equity (%)": 28.33,
     "Profit margin (%)": 46.0,
     "Operating margin (%)": 62.470000000000006,
@@ -140,10 +140,6 @@
     ],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 5661400000.0
-      },
-      {
         "period": "2025-09",
         "value": 3667680000.0
       },
@@ -157,10 +153,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3611070000.0
-      },
       {
         "period": "2025-09",
         "value": 2016990000.0
@@ -179,11 +171,11 @@
   "netIncomeYoYGrowthPct": 53.95,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.2, above the neutral 50 level.",
-    "1-month price return is +10.30% based on the dashboard data.",
-    "3-month price return is +33.67% based on the dashboard data.",
-    "6-month price return is +20.89% based on the dashboard data.",
-    "1-year price return is +51.32% based on the dashboard data.",
+    "RSI(14) is 63.2, above the neutral 50 level.",
+    "1-month price return is +10.94% based on the dashboard data.",
+    "3-month price return is +35.39% based on the dashboard data.",
+    "6-month price return is +23.22% based on the dashboard data.",
+    "1-year price return is +59.44% based on the dashboard data.",
     "Latest available quarterly revenue is +47.4% year-on-year.",
     "Latest available quarterly net income is +54.0% year-on-year."
   ],

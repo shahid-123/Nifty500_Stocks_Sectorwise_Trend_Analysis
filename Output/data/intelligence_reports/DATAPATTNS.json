@@ -2,29 +2,29 @@
   "symbol": "DATAPATTNS",
   "companyName": "Data Patterns (India) Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:17:57+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:35+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "DATAPATTNS.NS",
-  "price": 5074.3999,
+  "price": 5075.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.793,
-    "20 EMA": 4866.3674,
-    "50 EMA": 4569.5746,
-    "200 EMA": 4117.5223,
-    "1M %": 17.0052,
-    "3M %": 20.2009,
-    "6M %": 13.7153,
-    "1Y %": 91.8029,
-    "From 52W High %": -3.7116,
-    "20EMA Slope %": 4.4764,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 73.1675,
+    "20 EMA": 4901.4917,
+    "50 EMA": 4607.2479,
+    "200 EMA": 4136.1705,
+    "1M %": 18.1551,
+    "3M %": 18.3839,
+    "6M %": 12.9784,
+    "1Y %": 93.6367,
+    "From 52W High %": -3.7002,
+    "20EMA Slope %": 2.8878,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 282349535232.0,
-    "Trailing P/E": 117.4796,
-    "Forward P/E": 61.2807,
-    "Price / book": 16.5416,
+    "Market cap": 284118646784.0,
+    "Trailing P/E": 114.871,
+    "Forward P/E": 61.6646,
+    "Price / book": 16.6452,
     "Return on equity (%)": 14.75,
     "Profit margin (%)": 31.35,
     "Operating margin (%)": 40.58,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 61700000.0
-      },
-      {
         "period": "2025-09",
         "value": 58100000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 376400000.0
-      },
       {
         "period": "2025-09",
         "value": 239700000.0
@@ -164,13 +156,13 @@
   "netIncomeYoYGrowthPct": -55.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.8, above the neutral 50 level.",
-    "1-month price return is +17.01% based on the dashboard data.",
-    "3-month price return is +20.20% based on the dashboard data.",
-    "6-month price return is +13.72% based on the dashboard data.",
-    "1-year price return is +91.80% based on the dashboard data."
+    "1-month price return is +18.16% based on the dashboard data.",
+    "3-month price return is +18.38% based on the dashboard data.",
+    "6-month price return is +12.98% based on the dashboard data.",
+    "1-year price return is +93.64% based on the dashboard data."
   ],
   "risks": [
+    "RSI(14) is 73.2, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -56.7% year-on-year.",
     "Latest available quarterly net income is -55.6% year-on-year."
   ],

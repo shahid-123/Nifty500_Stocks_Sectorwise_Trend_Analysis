@@ -2,29 +2,29 @@
   "symbol": "MEDANTA",
   "companyName": "Global Health Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:30+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:03+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MEDANTA.NS",
-  "price": 1606.4,
+  "price": 1600.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.9435,
-    "20 EMA": 1532.6027,
-    "50 EMA": 1471.1984,
-    "200 EMA": 1355.7777,
-    "1M %": 9.0046,
-    "3M %": 13.5185,
-    "6M %": 23.1678,
-    "1Y %": 39.3125,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.1321,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 65.7502,
+    "20 EMA": 1544.5396,
+    "50 EMA": 1480.9749,
+    "200 EMA": 1360.5802,
+    "1M %": 11.3787,
+    "3M %": 17.2454,
+    "6M %": 21.8578,
+    "1Y %": 34.9433,
+    "From 52W High %": -0.3735,
+    "20EMA Slope %": 2.0854,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 429177929728.0,
-    "Trailing P/E": 69.4604,
-    "Forward P/E": 45.3945,
-    "Price / book": 9.9235,
+    "Market cap": 430307213312.0,
+    "Trailing P/E": 69.6432,
+    "Forward P/E": 45.5139,
+    "Price / book": 9.9496,
     "Return on equity (%)": 15.229999999999999,
     "Profit margin (%)": 12.24,
     "Operating margin (%)": 16.93,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 7177320000.0
-      },
-      {
         "period": "2025-09",
         "value": 9448930000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 2302000000.0
-      },
       {
         "period": "2025-09",
         "value": 7591840000.0
@@ -164,11 +156,11 @@
   "netIncomeYoYGrowthPct": 39.28,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.9, above the neutral 50 level.",
-    "1-month price return is +9.00% based on the dashboard data.",
-    "3-month price return is +13.52% based on the dashboard data.",
-    "6-month price return is +23.17% based on the dashboard data.",
-    "1-year price return is +39.31% based on the dashboard data.",
+    "RSI(14) is 65.8, above the neutral 50 level.",
+    "1-month price return is +11.38% based on the dashboard data.",
+    "3-month price return is +17.25% based on the dashboard data.",
+    "6-month price return is +21.86% based on the dashboard data.",
+    "1-year price return is +34.94% based on the dashboard data.",
     "Latest available quarterly revenue is +33.6% year-on-year.",
     "Latest available quarterly net income is +39.3% year-on-year."
   ],

@@ -2,29 +2,29 @@
   "symbol": "KIMS",
   "companyName": "Krishna Institute of Medical Sciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-23T17:33:11+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-31T18:02:56+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "KIMS.NS",
-  "price": 766.2,
+  "price": 792.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 42.7577,
-    "20 EMA": 760.666,
-    "50 EMA": 754.298,
-    "200 EMA": 740.6194,
-    "1M %": -3.5195,
-    "3M %": -3.991,
-    "6M %": -5.0969,
-    "1Y %": 19.5693,
-    "From 52W High %": -9.9277,
-    "20EMA Slope %": 0.2255,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 63.8832,
+    "20 EMA": 763.0786,
+    "50 EMA": 756.343,
+    "200 EMA": 741.8074,
+    "1M %": 1.6164,
+    "3M %": 6.1227,
+    "6M %": -2.7621,
+    "1Y %": 30.1512,
+    "From 52W High %": -6.883,
+    "20EMA Slope %": 0.3172,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 321808990208.0,
-    "Trailing P/E": 146.7816,
-    "Forward P/E": 50.4234,
-    "Price / book": 8.165,
+    "Market cap": 332687147008.0,
+    "Trailing P/E": 151.7433,
+    "Forward P/E": 52.1279,
+    "Price / book": 8.4411,
     "Return on equity (%)": 5.7700000000000005,
     "Profit margin (%)": 4.62,
     "Operating margin (%)": 11.01,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 25616000000.0
-      },
-      {
         "period": "2025-09",
         "value": 31870000000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 560000000.0
-      },
       {
         "period": "2025-09",
         "value": 807000000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 12.11,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-year price return is +19.57% based on the dashboard data.",
+    "RSI(14) is 63.9, above the neutral 50 level.",
+    "1-month price return is +1.62% based on the dashboard data.",
+    "3-month price return is +6.12% based on the dashboard data.",
+    "1-year price return is +30.15% based on the dashboard data.",
     "Latest available quarterly revenue is +39.9% year-on-year.",
     "Latest available quarterly net income is +12.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 42.8, below the neutral 50 level.",
-    "1-month price return is -3.52% based on the dashboard data.",
-    "3-month price return is -3.99% based on the dashboard data.",
-    "6-month price return is -5.10% based on the dashboard data."
+    "6-month price return is -2.76% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

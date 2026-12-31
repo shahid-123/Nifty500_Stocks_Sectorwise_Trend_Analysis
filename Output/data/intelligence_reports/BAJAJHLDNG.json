@@ -2,34 +2,34 @@
   "symbol": "BAJAJHLDNG",
   "companyName": "Bajaj Holdings & Investment Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:28+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:10+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BAJAJHLDNG.NS",
-  "price": 11633.0,
+  "price": 11823.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.6992,
-    "20 EMA": 11675.3133,
-    "50 EMA": 11488.0558,
-    "200 EMA": 11083.3606,
-    "1M %": -0.5981,
-    "3M %": 9.7453,
-    "6M %": 11.8372,
-    "1Y %": 5.296,
-    "From 52W High %": -8.0323,
-    "20EMA Slope %": -0.6344,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 49.7729,
+    "20 EMA": 11678.4084,
+    "50 EMA": 11503.4494,
+    "200 EMA": 11095.2974,
+    "1M %": -5.8528,
+    "3M %": 9.594,
+    "6M %": 12.1523,
+    "1Y %": 6.2789,
+    "From 52W High %": -6.5302,
+    "20EMA Slope %": -0.2864,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1285217452032.0,
-    "Trailing P/E": 13.8318,
+    "Market cap": 1315823157248.0,
+    "Trailing P/E": 14.161,
     "Forward P/E": null,
-    "Price / book": 1.7417,
+    "Price / book": 1.7832,
     "Return on equity (%)": 11.58,
     "Profit margin (%)": 948.61,
     "Operating margin (%)": 80.07,
     "Debt / equity": null,
-    "Dividend yield (%)": 112.00000000000001
+    "Dividend yield (%)": 112.99999999999999
   },
   "quarterly": {
     "Revenue": [
@@ -104,10 +104,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 309900000.0
-      },
-      {
         "period": "2025-09",
         "value": 146000000.0
       },
@@ -121,10 +117,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 829300000.0
-      },
       {
         "period": "2025-09",
         "value": 128100000.0
@@ -143,14 +135,14 @@
   "netIncomeYoYGrowthPct": 27.86,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.7, above the neutral 50 level.",
-    "3-month price return is +9.75% based on the dashboard data.",
-    "6-month price return is +11.84% based on the dashboard data.",
-    "1-year price return is +5.30% based on the dashboard data.",
+    "3-month price return is +9.59% based on the dashboard data.",
+    "6-month price return is +12.15% based on the dashboard data.",
+    "1-year price return is +6.28% based on the dashboard data.",
     "Latest available quarterly net income is +27.9% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.60% based on the dashboard data.",
+    "RSI(14) is 49.8, below the neutral 50 level.",
+    "1-month price return is -5.85% based on the dashboard data.",
     "Latest available quarterly revenue is -54.2% year-on-year."
   ],
   "dataNotes": [

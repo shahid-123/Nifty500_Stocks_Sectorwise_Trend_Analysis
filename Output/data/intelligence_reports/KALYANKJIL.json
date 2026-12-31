@@ -2,34 +2,34 @@
   "symbol": "KALYANKJIL",
   "companyName": "Kalyan Jewellers India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:17:48+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:28+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "KALYANKJIL.NS",
-  "price": 726.0,
+  "price": 694.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.2695,
-    "20 EMA": 697.1705,
-    "50 EMA": 656.4775,
-    "200 EMA": 558.5035,
-    "1M %": 10.0834,
-    "3M %": 27.6259,
-    "6M %": 92.9237,
-    "1Y %": 49.8997,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 1.7628,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 45.7586,
+    "20 EMA": 698.4763,
+    "50 EMA": 660.1834,
+    "200 EMA": 561.4009,
+    "1M %": 5.1616,
+    "3M %": 25.5988,
+    "6M %": 80.3943,
+    "1Y %": 43.7282,
+    "From 52W High %": -4.3044,
+    "20EMA Slope %": 1.3168,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 738453159936.0,
-    "Trailing P/E": 46.1588,
-    "Forward P/E": 35.2511,
-    "Price / book": 11.1118,
+    "Market cap": 717538918400.0,
+    "Trailing P/E": 44.8515,
+    "Forward P/E": 34.2527,
+    "Price / book": 10.7971,
     "Return on equity (%)": 26.740000000000002,
     "Profit margin (%)": 3.8600000000000003,
     "Operating margin (%)": 5.6000000000000005,
     "Debt / equity": 92.305,
-    "Dividend yield (%)": 34.0
+    "Dividend yield (%)": 35.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 49593560000.0
-      },
-      {
         "period": "2025-09",
         "value": 53349560000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3703300000.0
-      },
       {
         "period": "2025-09",
         "value": 3678760000.0
@@ -164,16 +156,15 @@
   "netIncomeYoYGrowthPct": 63.95,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.3, above the neutral 50 level.",
-    "1-month price return is +10.08% based on the dashboard data.",
-    "3-month price return is +27.63% based on the dashboard data.",
-    "6-month price return is +92.92% based on the dashboard data.",
-    "1-year price return is +49.90% based on the dashboard data.",
+    "1-month price return is +5.16% based on the dashboard data.",
+    "3-month price return is +25.60% based on the dashboard data.",
+    "6-month price return is +80.39% based on the dashboard data.",
+    "1-year price return is +43.73% based on the dashboard data.",
     "Latest available quarterly revenue is +31.4% year-on-year.",
     "Latest available quarterly net income is +64.0% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 45.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

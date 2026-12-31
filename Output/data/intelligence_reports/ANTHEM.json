@@ -2,29 +2,29 @@
   "symbol": "ANTHEM",
   "companyName": "Anthem Biosciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:02+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:42+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ANTHEM.NS",
-  "price": 1067.8,
+  "price": 1063.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.7066,
-    "20 EMA": 1033.0065,
-    "50 EMA": 980.1654,
-    "200 EMA": 861.9326,
-    "1M %": 8.4997,
-    "3M %": 22.7709,
-    "6M %": 37.7807,
-    "1Y %": 66.8486,
-    "From 52W High %": -3.0683,
-    "20EMA Slope %": 1.9999,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 61.8216,
+    "20 EMA": 1039.5377,
+    "50 EMA": 987.0103,
+    "200 EMA": 866.0382,
+    "1M %": 4.1983,
+    "3M %": 23.8644,
+    "6M %": 38.0183,
+    "1Y %": 63.6643,
+    "From 52W High %": -3.4586,
+    "20EMA Slope %": 1.8388,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 606086496256.0,
-    "Trailing P/E": 99.3623,
-    "Forward P/E": 67.234,
-    "Price / book": 18.4776,
+    "Market cap": 599547052032.0,
+    "Trailing P/E": 98.2902,
+    "Forward P/E": 66.5086,
+    "Price / book": 18.2782,
     "Return on equity (%)": 20.349999999999998,
     "Profit margin (%)": 29.95,
     "Operating margin (%)": 35.08,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1133170000.0
-      },
-      {
         "period": "2025-09",
         "value": 1100170000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1714450000.0
-      },
       {
         "period": "2025-09",
         "value": 5038310000.0
@@ -164,11 +156,11 @@
   "netIncomeYoYGrowthPct": 21.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.7, above the neutral 50 level.",
-    "1-month price return is +8.50% based on the dashboard data.",
-    "3-month price return is +22.77% based on the dashboard data.",
-    "6-month price return is +37.78% based on the dashboard data.",
-    "1-year price return is +66.85% based on the dashboard data.",
+    "RSI(14) is 61.8, above the neutral 50 level.",
+    "1-month price return is +4.20% based on the dashboard data.",
+    "3-month price return is +23.86% based on the dashboard data.",
+    "6-month price return is +38.02% based on the dashboard data.",
+    "1-year price return is +63.66% based on the dashboard data.",
     "Latest available quarterly revenue is +8.0% year-on-year.",
     "Latest available quarterly net income is +21.9% year-on-year."
   ],

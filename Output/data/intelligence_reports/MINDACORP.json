@@ -2,29 +2,29 @@
   "symbol": "MINDACORP",
   "companyName": "Minda Corporation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:17+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:59+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MINDACORP.NS",
-  "price": 816.6,
+  "price": 816.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 84.8005,
-    "20 EMA": 778.811,
-    "50 EMA": 736.9986,
-    "200 EMA": 666.5097,
-    "1M %": 14.7635,
-    "3M %": 21.3824,
-    "6M %": 21.5822,
-    "1Y %": 44.3931,
-    "From 52W High %": -1.5433,
-    "20EMA Slope %": 3.2594,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 83.9365,
+    "20 EMA": 785.5763,
+    "50 EMA": 743.0812,
+    "200 EMA": 669.4718,
+    "1M %": 13.0393,
+    "3M %": 17.8033,
+    "6M %": 17.2672,
+    "1Y %": 42.4747,
+    "From 52W High %": -1.5915,
+    "20EMA Slope %": 2.6578,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 198296911872.0,
-    "Trailing P/E": 34.8867,
-    "Forward P/E": 33.8969,
-    "Price / book": 6.4534,
+    "Market cap": 198345506816.0,
+    "Trailing P/E": 34.8953,
+    "Forward P/E": 33.9052,
+    "Price / book": 6.455,
     "Return on equity (%)": 20.02,
     "Profit margin (%)": 7.66,
     "Operating margin (%)": 8.28,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 16095000000.0
-      },
-      {
         "period": "2026-03",
         "value": 14715000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 759000000.0
-      },
       {
         "period": "2026-03",
         "value": 1027000000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 118.91,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.76% based on the dashboard data.",
-    "3-month price return is +21.38% based on the dashboard data.",
-    "6-month price return is +21.58% based on the dashboard data.",
-    "1-year price return is +44.39% based on the dashboard data.",
+    "1-month price return is +13.04% based on the dashboard data.",
+    "3-month price return is +17.80% based on the dashboard data.",
+    "6-month price return is +17.27% based on the dashboard data.",
+    "1-year price return is +42.47% based on the dashboard data.",
     "Latest available quarterly revenue is +42.6% year-on-year.",
     "Latest available quarterly net income is +118.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 84.8, indicating an extended/overbought momentum reading."
+    "RSI(14) is 83.9, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

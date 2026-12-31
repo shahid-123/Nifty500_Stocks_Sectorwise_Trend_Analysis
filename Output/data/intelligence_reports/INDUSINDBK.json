@@ -2,29 +2,29 @@
   "symbol": "INDUSINDBK",
   "companyName": "IndusInd Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:17+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:50+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "INDUSINDBK.NS",
-  "price": 988.0,
+  "price": 1008.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.7496,
-    "20 EMA": 977.8616,
-    "50 EMA": 952.2923,
-    "200 EMA": 930.6944,
-    "1M %": 3.0885,
-    "3M %": 12.5285,
-    "6M %": 7.931,
-    "1Y %": 17.8657,
-    "From 52W High %": -7.6031,
-    "20EMA Slope %": 1.4663,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 59.1428,
+    "20 EMA": 984.3915,
+    "50 EMA": 957.0398,
+    "200 EMA": 932.3464,
+    "1M %": 6.1368,
+    "3M %": 11.8593,
+    "6M %": 9.0998,
+    "1Y %": 16.8634,
+    "From 52W High %": -5.7047,
+    "20EMA Slope %": 1.6001,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 794727612416.0,
-    "Trailing P/E": 26.3702,
-    "Forward P/E": 12.1894,
-    "Price / book": 1.1699,
+    "Market cap": 785611620352.0,
+    "Trailing P/E": 25.4557,
+    "Forward P/E": 11.8986,
+    "Price / book": 1.1565,
     "Return on equity (%)": 4.51,
     "Profit margin (%)": 15.68,
     "Operating margin (%)": 19.37,
@@ -104,10 +104,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 537035526000.0
-      },
-      {
         "period": "2026-03",
         "value": 427891852000.0
       },
@@ -117,10 +113,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 649801649000.0
-      },
       {
         "period": "2026-03",
         "value": 639091293000.0
@@ -135,11 +127,11 @@
   "netIncomeYoYGrowthPct": 105.57,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.7, above the neutral 50 level.",
-    "1-month price return is +3.09% based on the dashboard data.",
-    "3-month price return is +12.53% based on the dashboard data.",
-    "6-month price return is +7.93% based on the dashboard data.",
-    "1-year price return is +17.87% based on the dashboard data.",
+    "RSI(14) is 59.1, above the neutral 50 level.",
+    "1-month price return is +6.14% based on the dashboard data.",
+    "3-month price return is +11.86% based on the dashboard data.",
+    "6-month price return is +9.10% based on the dashboard data.",
+    "1-year price return is +16.86% based on the dashboard data.",
     "Latest available quarterly revenue is +0.3% year-on-year.",
     "Latest available quarterly net income is +105.6% year-on-year."
   ],

@@ -2,29 +2,29 @@
   "symbol": "COHANCE",
   "companyName": "Cohance Lifesciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:25+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:53+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "COHANCE.NS",
-  "price": 590.4,
+  "price": 597.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.0716,
-    "20 EMA": 556.7321,
-    "50 EMA": 516.3634,
-    "200 EMA": 494.7189,
-    "1M %": 18.6614,
-    "3M %": 28.9365,
-    "6M %": 31.1563,
-    "1Y %": 10.8941,
-    "From 52W High %": -1.7882,
-    "20EMA Slope %": 4.5441,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 58.208,
+    "20 EMA": 562.3505,
+    "50 EMA": 521.8246,
+    "200 EMA": 496.5507,
+    "1M %": 21.3582,
+    "3M %": 34.6284,
+    "6M %": 31.0424,
+    "1Y %": 13.0817,
+    "From 52W High %": -0.5656,
+    "20EMA Slope %": 3.6255,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 220620374016.0,
-    "Trailing P/E": 484.5378,
-    "Forward P/E": 64.9842,
-    "Price / book": 5.608,
+    "Market cap": 228712857600.0,
+    "Trailing P/E": 502.3109,
+    "Forward P/E": 67.3679,
+    "Price / book": 5.8137,
     "Return on equity (%)": -0.13999999999999999,
     "Profit margin (%)": 2.3,
     "Operating margin (%)": 1.66,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4859300000.0
-      },
-      {
         "period": "2025-09",
         "value": 4507700000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 966500000.0
-      },
       {
         "period": "2025-09",
         "value": 825700000.0
@@ -164,11 +156,11 @@
   "netIncomeYoYGrowthPct": -79.45,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 61.1, above the neutral 50 level.",
-    "1-month price return is +18.66% based on the dashboard data.",
-    "3-month price return is +28.94% based on the dashboard data.",
-    "6-month price return is +31.16% based on the dashboard data.",
-    "1-year price return is +10.89% based on the dashboard data."
+    "RSI(14) is 58.2, above the neutral 50 level.",
+    "1-month price return is +21.36% based on the dashboard data.",
+    "3-month price return is +34.63% based on the dashboard data.",
+    "6-month price return is +31.04% based on the dashboard data.",
+    "1-year price return is +13.08% based on the dashboard data."
   ],
   "risks": [
     "Latest available quarterly revenue is -14.2% year-on-year.",

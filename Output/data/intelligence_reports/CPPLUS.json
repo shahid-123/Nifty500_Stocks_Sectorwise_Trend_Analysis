@@ -2,34 +2,34 @@
   "symbol": "CPPLUS",
   "companyName": "Aditya Infotech Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:17:39+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:12+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "CPPLUS.NS",
-  "price": 4401.0,
+  "price": 4579.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.1411,
-    "20 EMA": 4339.2567,
-    "50 EMA": 4192.1387,
-    "200 EMA": 3413.3269,
-    "1M %": 2.1777,
-    "3M %": 15.2818,
-    "6M %": 18.5514,
-    "1Y %": 195.2852,
-    "From 52W High %": -2.8155,
-    "20EMA Slope %": 0.5347,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 55.7323,
+    "20 EMA": 4394.9879,
+    "50 EMA": 4227.2369,
+    "200 EMA": 3437.8079,
+    "1M %": 6.2036,
+    "3M %": 19.0563,
+    "6M %": 25.626,
+    "1Y %": 207.4266,
+    "From 52W High %": -2.987,
+    "20EMA Slope %": 1.8077,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 579087499264.0,
-    "Trailing P/E": 93.8842,
-    "Forward P/E": 61.2711,
-    "Price / book": 15.2348,
+    "Market cap": 561790320640.0,
+    "Trailing P/E": 91.08,
+    "Forward P/E": 59.4409,
+    "Price / book": 14.7798,
     "Return on equity (%)": 22.56,
     "Profit margin (%)": 10.38,
     "Operating margin (%)": 14.790000000000001,
     "Debt / equity": 11.377,
-    "Dividend yield (%)": 4.0
+    "Dividend yield (%)": 3.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4573100000.0
-      },
-      {
         "period": "2025-09",
         "value": 1275660000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1359310000.0
-      },
       {
         "period": "2025-09",
         "value": 963240000.0
@@ -164,15 +156,16 @@
   "netIncomeYoYGrowthPct": 165.1,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.18% based on the dashboard data.",
-    "3-month price return is +15.28% based on the dashboard data.",
-    "6-month price return is +18.55% based on the dashboard data.",
-    "1-year price return is +195.29% based on the dashboard data.",
+    "RSI(14) is 55.7, above the neutral 50 level.",
+    "1-month price return is +6.20% based on the dashboard data.",
+    "3-month price return is +19.06% based on the dashboard data.",
+    "6-month price return is +25.63% based on the dashboard data.",
+    "1-year price return is +207.43% based on the dashboard data.",
     "Latest available quarterly revenue is +89.9% year-on-year.",
     "Latest available quarterly net income is +165.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.1, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

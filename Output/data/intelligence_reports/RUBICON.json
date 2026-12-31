@@ -2,29 +2,29 @@
   "symbol": "RUBICON",
   "companyName": "Rubicon Research Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:34+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:09+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "RUBICON.NS",
-  "price": 2081.3999,
+  "price": 2128.6001,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 61.2976,
-    "20 EMA": 2020.9042,
-    "50 EMA": 1877.2743,
-    "200 EMA": 1489.2177,
-    "1M %": 11.3465,
-    "3M %": 29.3598,
-    "6M %": 46.7623,
-    "1Y %": 212.1723,
-    "From 52W High %": -5.0023,
-    "20EMA Slope %": 2.2696,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 61.3447,
+    "20 EMA": 2041.9229,
+    "50 EMA": 1897.2476,
+    "200 EMA": 1502.0478,
+    "1M %": 14.0301,
+    "3M %": 31.4437,
+    "6M %": 51.8771,
+    "1Y %": 212.9907,
+    "From 52W High %": -2.848,
+    "20EMA Slope %": 1.9726,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 355213803520.0,
-    "Trailing P/E": 112.1108,
-    "Forward P/E": 71.7659,
-    "Price / book": 25.0599,
+    "Market cap": 352366559232.0,
+    "Trailing P/E": 109.159,
+    "Forward P/E": 71.1906,
+    "Price / book": 24.859,
     "Return on equity (%)": 31.25,
     "Profit margin (%)": 15.47,
     "Operating margin (%)": 21.09,
@@ -140,10 +140,6 @@
     ],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4347170000.0
-      },
-      {
         "period": "2025-09",
         "value": 5675290000.0
       },
@@ -157,10 +153,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1049770000.0
-      },
       {
         "period": "2025-09",
         "value": 1372410000.0
@@ -180,10 +172,10 @@
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
     "RSI(14) is 61.3, above the neutral 50 level.",
-    "1-month price return is +11.35% based on the dashboard data.",
-    "3-month price return is +29.36% based on the dashboard data.",
-    "6-month price return is +46.76% based on the dashboard data.",
-    "1-year price return is +212.17% based on the dashboard data.",
+    "1-month price return is +14.03% based on the dashboard data.",
+    "3-month price return is +31.44% based on the dashboard data.",
+    "6-month price return is +51.88% based on the dashboard data.",
+    "1-year price return is +212.99% based on the dashboard data.",
     "Latest available quarterly revenue is +39.9% year-on-year.",
     "Latest available quarterly net income is +68.0% year-on-year."
   ],

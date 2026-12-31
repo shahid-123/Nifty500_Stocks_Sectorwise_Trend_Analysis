@@ -2,34 +2,34 @@
   "symbol": "BHEL",
   "companyName": "Bharat Heavy Electricals Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:18:24+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:23+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BHEL.NS",
-  "price": 454.0,
+  "price": 443.25,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.0753,
-    "20 EMA": 443.5912,
-    "50 EMA": 434.0409,
-    "200 EMA": 391.764,
-    "1M %": 7.5957,
-    "3M %": 9.8343,
-    "6M %": 10.0821,
-    "1Y %": 63.0152,
-    "From 52W High %": -2.1552,
-    "20EMA Slope %": 1.2583,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 57.1356,
+    "20 EMA": 442.0429,
+    "50 EMA": 434.099,
+    "200 EMA": 392.6135,
+    "1M %": 2.0138,
+    "3M %": 6.6787,
+    "6M %": 7.3846,
+    "1Y %": 54.6982,
+    "From 52W High %": -4.472,
+    "20EMA Slope %": 0.403,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1483358994432.0,
-    "Trailing P/E": 51.5115,
-    "Forward P/E": 26.399,
-    "Price / book": 5.5392,
+    "Market cap": 1543424573440.0,
+    "Trailing P/E": 53.7273,
+    "Forward P/E": 27.468,
+    "Price / book": 5.7635,
     "Return on equity (%)": 11.25,
     "Profit margin (%)": 7.6,
     "Operating margin (%)": 8.41,
     "Debt / equity": 22.496,
-    "Dividend yield (%)": 31.0
+    "Dividend yield (%)": 33.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 90146000000.0
-      },
-      {
         "period": "2026-03",
         "value": 81869500000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3903200000.0
-      },
       {
         "period": "2026-03",
         "value": 10832000000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 80.23,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.1, above the neutral 50 level.",
-    "1-month price return is +7.60% based on the dashboard data.",
-    "3-month price return is +9.83% based on the dashboard data.",
-    "6-month price return is +10.08% based on the dashboard data.",
-    "1-year price return is +63.02% based on the dashboard data.",
+    "RSI(14) is 57.1, above the neutral 50 level.",
+    "1-month price return is +2.01% based on the dashboard data.",
+    "3-month price return is +6.68% based on the dashboard data.",
+    "6-month price return is +7.38% based on the dashboard data.",
+    "1-year price return is +54.70% based on the dashboard data.",
     "Latest available quarterly revenue is +23.8% year-on-year.",
     "Latest available quarterly net income is +80.2% year-on-year."
   ],

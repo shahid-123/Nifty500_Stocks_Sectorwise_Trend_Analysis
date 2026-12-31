@@ -2,29 +2,29 @@
   "symbol": "ASTERDM",
   "companyName": "Aster DM Quality Care Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:27+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:06+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ASTERDM.NS",
-  "price": 867.0,
+  "price": 857.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 68.8118,
-    "20 EMA": 830.1967,
-    "50 EMA": 786.1346,
-    "200 EMA": 737.5665,
-    "1M %": 14.5537,
-    "3M %": 18.1279,
-    "6M %": 13.2297,
-    "1Y %": 42.5201,
-    "From 52W High %": -1.4773,
-    "20EMA Slope %": 3.1327,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 68.3149,
+    "20 EMA": 836.0907,
+    "50 EMA": 792.0331,
+    "200 EMA": 740.0488,
+    "1M %": 12.1763,
+    "3M %": 23.0295,
+    "6M %": 9.3378,
+    "1Y %": 39.6542,
+    "From 52W High %": -2.5341,
+    "20EMA Slope %": 2.4349,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 755918766080.0,
-    "Trailing P/E": 110.458,
-    "Forward P/E": 50.6018,
-    "Price / book": 9.1539,
+    "Market cap": 746776690688.0,
+    "Trailing P/E": 109.1221,
+    "Forward P/E": 49.9898,
+    "Price / book": 9.0432,
     "Return on equity (%)": 8.05,
     "Profit margin (%)": 7.23,
     "Operating margin (%)": 15.72,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 20177700000.0
-      },
-      {
         "period": "2026-03",
         "value": 22196600000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1645900000.0
-      },
       {
         "period": "2026-03",
         "value": 2280700000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 206.38,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 68.8, above the neutral 50 level.",
-    "1-month price return is +14.55% based on the dashboard data.",
-    "3-month price return is +18.13% based on the dashboard data.",
-    "6-month price return is +13.23% based on the dashboard data.",
-    "1-year price return is +42.52% based on the dashboard data.",
+    "RSI(14) is 68.3, above the neutral 50 level.",
+    "1-month price return is +12.18% based on the dashboard data.",
+    "3-month price return is +23.03% based on the dashboard data.",
+    "6-month price return is +9.34% based on the dashboard data.",
+    "1-year price return is +39.65% based on the dashboard data.",
     "Latest available quarterly revenue is +136.3% year-on-year.",
     "Latest available quarterly net income is +206.4% year-on-year."
   ],

@@ -2,34 +2,34 @@
   "symbol": "360ONE",
   "companyName": "360 One Wam Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:18:54+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:36+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "360ONE.NS",
-  "price": 1295.0,
+  "price": 1285.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.4064,
-    "20 EMA": 1247.096,
-    "50 EMA": 1196.1473,
-    "200 EMA": 1125.8797,
-    "1M %": 5.2846,
-    "3M %": 26.7337,
-    "6M %": 19.6865,
-    "1Y %": 12.072,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 0.8893,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 53.9092,
+    "20 EMA": 1252.1625,
+    "50 EMA": 1202.1882,
+    "200 EMA": 1128.8236,
+    "1M %": 2.8,
+    "3M %": 25.6574,
+    "6M %": 20.4422,
+    "1Y %": 9.3937,
+    "From 52W High %": -0.7722,
+    "20EMA Slope %": 1.0068,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 548496244736.0,
-    "Trailing P/E": 42.7027,
-    "Forward P/E": 31.2611,
-    "Price / book": 4.9679,
+    "Market cap": 557608927232.0,
+    "Trailing P/E": 43.4122,
+    "Forward P/E": 31.7805,
+    "Price / book": 5.0505,
     "Return on equity (%)": 12.65,
     "Profit margin (%)": 25.35,
     "Operating margin (%)": 59.38,
     "Debt / equity": 167.375,
-    "Dividend yield (%)": 104.0
+    "Dividend yield (%)": 107.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 110255300000.0
-      },
-      {
         "period": "2026-03",
         "value": 157996300000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 7401900000.0
-      },
       {
         "period": "2026-03",
         "value": 5692400000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 5.42,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.4, above the neutral 50 level.",
-    "1-month price return is +5.28% based on the dashboard data.",
-    "3-month price return is +26.73% based on the dashboard data.",
-    "6-month price return is +19.69% based on the dashboard data.",
-    "1-year price return is +12.07% based on the dashboard data.",
+    "RSI(14) is 53.9, above the neutral 50 level.",
+    "1-month price return is +2.80% based on the dashboard data.",
+    "3-month price return is +25.66% based on the dashboard data.",
+    "6-month price return is +20.44% based on the dashboard data.",
+    "1-year price return is +9.39% based on the dashboard data.",
     "Latest available quarterly revenue is +4.2% year-on-year.",
     "Latest available quarterly net income is +5.4% year-on-year."
   ],

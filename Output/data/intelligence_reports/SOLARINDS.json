@@ -2,34 +2,34 @@
   "symbol": "SOLARINDS",
   "companyName": "Solar Industries India Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-30T22:18:37+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:14+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "SOLARINDS.NS",
-  "price": 19880.0,
+  "price": 20250.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.1596,
-    "20 EMA": 19756.2666,
-    "50 EMA": 19608.5903,
-    "200 EMA": 18172.5963,
-    "1M %": 2.2108,
-    "3M %": 6.5952,
-    "6M %": 11.7639,
-    "1Y %": 61.3149,
-    "From 52W High %": -11.4674,
-    "20EMA Slope %": -0.2582,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 53.0146,
+    "20 EMA": 19858.7579,
+    "50 EMA": 19663.5622,
+    "200 EMA": 18215.2097,
+    "1M %": 0.7463,
+    "3M %": 2.7919,
+    "6M %": 8.3759,
+    "1Y %": 65.3768,
+    "From 52W High %": -9.8196,
+    "20EMA Slope %": 0.3854,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1845997207552.0,
-    "Trailing P/E": 81.5576,
-    "Forward P/E": 56.0119,
-    "Price / book": 24.056,
+    "Market cap": 1832423653376.0,
+    "Trailing P/E": 81.1591,
+    "Forward P/E": 55.6,
+    "Price / book": 23.8791,
     "Return on equity (%)": 35.13,
     "Profit margin (%)": 17.7,
     "Operating margin (%)": 25.6,
     "Debt / equity": 22.384,
-    "Dividend yield (%)": 6.0
+    "Dividend yield (%)": 5.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 13695600000.0
-      },
-      {
         "period": "2025-09",
         "value": 11695600000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 5904300000.0
-      },
       {
         "period": "2025-09",
         "value": 1939300000.0
@@ -164,15 +156,16 @@
   "netIncomeYoYGrowthPct": 78.86,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.21% based on the dashboard data.",
-    "3-month price return is +6.60% based on the dashboard data.",
-    "6-month price return is +11.76% based on the dashboard data.",
-    "1-year price return is +61.31% based on the dashboard data.",
+    "RSI(14) is 53.0, above the neutral 50 level.",
+    "1-month price return is +0.75% based on the dashboard data.",
+    "3-month price return is +2.79% based on the dashboard data.",
+    "6-month price return is +8.38% based on the dashboard data.",
+    "1-year price return is +65.38% based on the dashboard data.",
     "Latest available quarterly revenue is +69.0% year-on-year.",
     "Latest available quarterly net income is +78.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.2, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

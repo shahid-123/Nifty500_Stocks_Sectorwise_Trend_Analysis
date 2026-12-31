@@ -2,34 +2,34 @@
   "symbol": "LALPATHLAB",
   "companyName": "Dr. Lal PathLabs Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-21T19:56:09+00:00",
-  "dataAsOf": "2026-12-18",
+  "generatedAt": "2026-12-31T18:02:38+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "LALPATHLAB.NS",
-  "price": 1985.9,
+  "price": 1980.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.3885,
-    "20 EMA": 2003.2384,
-    "50 EMA": 1971.4591,
-    "200 EMA": 1789.9832,
-    "1M %": 1.043,
-    "3M %": 4.9521,
-    "6M %": 20.3295,
-    "1Y %": 43.6104,
-    "From 52W High %": -2.9327,
-    "20EMA Slope %": 0.255,
-    "Latest local close date": "2026-12-18"
+    "RSI 14": 42.0927,
+    "20 EMA": 1975.131,
+    "50 EMA": 1965.817,
+    "200 EMA": 1802.3041,
+    "1M %": -1.296,
+    "3M %": -0.0945,
+    "6M %": 20.9093,
+    "1Y %": 34.9112,
+    "From 52W High %": -3.2113,
+    "20EMA Slope %": -0.6381,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 327047446528.0,
-    "Trailing P/E": 56.8741,
-    "Forward P/E": 42.7485,
-    "Price / book": 11.9004,
+    "Market cap": 331110645760.0,
+    "Trailing P/E": 56.7881,
+    "Forward P/E": 43.2796,
+    "Price / book": 12.0482,
     "Return on equity (%)": 22.61,
     "Profit margin (%)": 19.23,
     "Operating margin (%)": 23.76,
     "Debt / equity": 8.394,
-    "Dividend yield (%)": 99.0
+    "Dividend yield (%)": 102.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1574300000.0
-      },
-      {
         "period": "2026-03",
         "value": 1989940000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 2926260000.0
-      },
       {
         "period": "2026-03",
         "value": 2427980000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 45.17,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.04% based on the dashboard data.",
-    "3-month price return is +4.95% based on the dashboard data.",
-    "6-month price return is +20.33% based on the dashboard data.",
-    "1-year price return is +43.61% based on the dashboard data.",
+    "6-month price return is +20.91% based on the dashboard data.",
+    "1-year price return is +34.91% based on the dashboard data.",
     "Latest available quarterly revenue is +19.6% year-on-year.",
     "Latest available quarterly net income is +45.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.4, below the neutral 50 level."
+    "RSI(14) is 42.1, below the neutral 50 level.",
+    "1-month price return is -1.30% based on the dashboard data.",
+    "3-month price return is -0.09% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

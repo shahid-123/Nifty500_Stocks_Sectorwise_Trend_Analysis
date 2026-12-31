@@ -2,34 +2,34 @@
   "symbol": "IGIL",
   "companyName": "International Gemological Institute Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-30T22:18:06+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:48+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "IGIL.NS",
-  "price": 458.75,
+  "price": 457.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.4359,
-    "20 EMA": 461.5154,
-    "50 EMA": 433.6302,
-    "200 EMA": 377.9399,
-    "1M %": 6.773,
-    "3M %": 41.4585,
-    "6M %": 31.947,
-    "1Y %": 38.4795,
-    "From 52W High %": -8.2775,
-    "20EMA Slope %": 0.5564,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 48.0561,
+    "20 EMA": 459.7173,
+    "50 EMA": 434.9971,
+    "200 EMA": 379.3927,
+    "1M %": -2.7713,
+    "3M %": 44.9351,
+    "6M %": 29.8898,
+    "1Y %": 38.7648,
+    "From 52W High %": -8.4575,
+    "20EMA Slope %": -0.4504,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 192181420032.0,
-    "Trailing P/E": 29.8657,
-    "Forward P/E": 23.7595,
-    "Price / book": 10.9765,
+    "Market cap": 197864308736.0,
+    "Trailing P/E": 30.7488,
+    "Forward P/E": 24.4621,
+    "Price / book": 11.301,
     "Return on equity (%)": null,
     "Profit margin (%)": 45.69,
     "Operating margin (%)": 57.879999999999995,
     "Debt / equity": 8.552,
-    "Dividend yield (%)": 111.00000000000001
+    "Dividend yield (%)": 114.99999999999999
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 43.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.77% based on the dashboard data.",
-    "3-month price return is +41.46% based on the dashboard data.",
-    "6-month price return is +31.95% based on the dashboard data.",
-    "1-year price return is +38.48% based on the dashboard data.",
+    "3-month price return is +44.94% based on the dashboard data.",
+    "6-month price return is +29.89% based on the dashboard data.",
+    "1-year price return is +38.76% based on the dashboard data.",
     "Latest available quarterly revenue is +31.0% year-on-year.",
     "Latest available quarterly net income is +43.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.4, below the neutral 50 level."
+    "RSI(14) is 48.1, below the neutral 50 level.",
+    "1-month price return is -2.77% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

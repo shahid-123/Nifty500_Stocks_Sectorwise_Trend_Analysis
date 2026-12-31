@@ -2,34 +2,34 @@
   "symbol": "GRASIM",
   "companyName": "Grasim Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-30T22:19:42+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:21+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "GRASIM.NS",
-  "price": 3109.3999,
+  "price": 3120.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.5986,
-    "20 EMA": 3113.757,
-    "50 EMA": 3102.5314,
-    "200 EMA": 3038.4685,
-    "1M %": -0.4737,
-    "3M %": 0.3032,
-    "6M %": 1.2625,
-    "1Y %": 9.7343,
-    "From 52W High %": -8.0195,
-    "20EMA Slope %": -0.1388,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 43.8895,
+    "20 EMA": 3119.7339,
+    "50 EMA": 3105.9925,
+    "200 EMA": 3040.6366,
+    "1M %": -3.6678,
+    "3M %": 1.904,
+    "6M %": 0.9652,
+    "1Y %": 10.637,
+    "From 52W High %": -7.7,
+    "20EMA Slope %": 0.2558,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 2154246963200.0,
-    "Trailing P/E": 43.9585,
-    "Forward P/E": 30.7426,
-    "Price / book": 2.0132,
+    "Market cap": 2116398350336.0,
+    "Trailing P/E": 43.1862,
+    "Forward P/E": 30.2024,
+    "Price / book": 1.9778,
     "Return on equity (%)": 6.38,
     "Profit margin (%)": 2.5,
     "Operating margin (%)": 16.8,
     "Debt / equity": 144.344,
-    "Dividend yield (%)": 32.0
+    "Dividend yield (%)": 31.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1863145700000.0
-      },
-      {
         "period": "2026-03",
         "value": 2278420500000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 48827000000.0
-      },
       {
         "period": "2026-03",
         "value": 27841000000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -139.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +0.30% based on the dashboard data.",
-    "6-month price return is +1.26% based on the dashboard data.",
-    "1-year price return is +9.73% based on the dashboard data.",
+    "3-month price return is +1.90% based on the dashboard data.",
+    "6-month price return is +0.97% based on the dashboard data.",
+    "1-year price return is +10.64% based on the dashboard data.",
     "Latest available quarterly revenue is +25.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.6, below the neutral 50 level.",
-    "1-month price return is -0.47% based on the dashboard data.",
+    "RSI(14) is 43.9, below the neutral 50 level.",
+    "1-month price return is -3.67% based on the dashboard data.",
     "Latest available quarterly net income is -139.4% year-on-year."
   ],
   "dataNotes": [

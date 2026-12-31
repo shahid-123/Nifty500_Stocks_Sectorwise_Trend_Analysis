@@ -2,34 +2,34 @@
   "symbol": "KFINTECH",
   "companyName": "KFin Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-30T22:19:30+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:02+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "KFINTECH.NS",
-  "price": 991.0,
+  "price": 995.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.7765,
-    "20 EMA": 978.8013,
-    "50 EMA": 951.9835,
-    "200 EMA": 935.0085,
-    "1M %": 0.2022,
-    "3M %": 18.2295,
-    "6M %": 15.5433,
-    "1Y %": -8.3811,
-    "From 52W High %": -8.8384,
-    "20EMA Slope %": 0.0803,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 53.3974,
+    "20 EMA": 982.1879,
+    "50 EMA": 955.4872,
+    "200 EMA": 936.2477,
+    "1M %": 1.5306,
+    "3M %": 18.4524,
+    "6M %": 14.6252,
+    "1Y %": -6.7955,
+    "From 52W High %": -8.4705,
+    "20EMA Slope %": 0.2936,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 172965019648.0,
-    "Trailing P/E": 48.8379,
-    "Forward P/E": 35.759,
-    "Price / book": 10.6533,
+    "Market cap": 172065783808.0,
+    "Trailing P/E": 49.5271,
+    "Forward P/E": 35.6426,
+    "Price / book": 10.598,
     "Return on equity (%)": 22.59,
     "Profit margin (%)": 23.36,
     "Operating margin (%)": 31.7,
     "Debt / equity": 4.632,
-    "Dividend yield (%)": 121.0
+    "Dividend yield (%)": 120.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 465230000.0
-      },
-      {
         "period": "2026-03",
         "value": 554430000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 309760000.0
-      },
       {
         "period": "2026-03",
         "value": 673540000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 29.88,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.8, above the neutral 50 level.",
-    "1-month price return is +0.20% based on the dashboard data.",
-    "3-month price return is +18.23% based on the dashboard data.",
-    "6-month price return is +15.54% based on the dashboard data.",
+    "RSI(14) is 53.4, above the neutral 50 level.",
+    "1-month price return is +1.53% based on the dashboard data.",
+    "3-month price return is +18.45% based on the dashboard data.",
+    "6-month price return is +14.63% based on the dashboard data.",
     "Latest available quarterly revenue is +29.9% year-on-year.",
     "Latest available quarterly net income is +29.9% year-on-year."
   ],
   "risks": [
-    "1-year price return is -8.38% based on the dashboard data."
+    "1-year price return is -6.80% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

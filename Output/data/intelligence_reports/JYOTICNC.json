@@ -2,29 +2,29 @@
   "symbol": "JYOTICNC",
   "companyName": "Jyoti CNC Automation Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:18:20+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:47+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "JYOTICNC.NS",
-  "price": 1184.0,
+  "price": 1229.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.0924,
-    "20 EMA": 1152.6539,
-    "50 EMA": 1095.0712,
-    "200 EMA": 961.7173,
-    "1M %": 11.8405,
-    "3M %": 11.7719,
-    "6M %": 50.7416,
-    "1Y %": 21.0634,
-    "From 52W High %": -1.0116,
-    "20EMA Slope %": 1.495,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 61.8175,
+    "20 EMA": 1164.4686,
+    "50 EMA": 1104.4778,
+    "200 EMA": 966.7765,
+    "1M %": 12.5572,
+    "3M %": 18.2671,
+    "6M %": 58.6634,
+    "1Y %": 24.3101,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.7866,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 273931124736.0,
-    "Trailing P/E": 88.762,
-    "Forward P/E": 48.4757,
-    "Price / book": 12.8172,
+    "Market cap": 279684939776.0,
+    "Trailing P/E": 90.6264,
+    "Forward P/E": 49.4939,
+    "Price / book": 13.0865,
     "Return on equity (%)": 15.559999999999999,
     "Profit margin (%)": 13.51,
     "Operating margin (%)": 21.16,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4968800000.0
-      },
-      {
         "period": "2025-09",
         "value": 7242500000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 133800000.0
-      },
       {
         "period": "2025-09",
         "value": 834300000.0
@@ -164,11 +156,11 @@
   "netIncomeYoYGrowthPct": -15.11,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.1, above the neutral 50 level.",
-    "1-month price return is +11.84% based on the dashboard data.",
-    "3-month price return is +11.77% based on the dashboard data.",
-    "6-month price return is +50.74% based on the dashboard data.",
-    "1-year price return is +21.06% based on the dashboard data.",
+    "RSI(14) is 61.8, above the neutral 50 level.",
+    "1-month price return is +12.56% based on the dashboard data.",
+    "3-month price return is +18.27% based on the dashboard data.",
+    "6-month price return is +58.66% based on the dashboard data.",
+    "1-year price return is +24.31% based on the dashboard data.",
     "Latest available quarterly revenue is +16.9% year-on-year."
   ],
   "risks": [

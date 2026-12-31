@@ -2,29 +2,29 @@
   "symbol": "CRAFTSMAN",
   "companyName": "Craftsman Automation Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:17:46+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:23+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "CRAFTSMAN.NS",
-  "price": 13641.0,
+  "price": 14001.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.6462,
-    "20 EMA": 12907.7821,
-    "50 EMA": 12115.2251,
-    "200 EMA": 10205.9011,
-    "1M %": 13.6277,
-    "3M %": 29.8525,
-    "6M %": 45.4798,
-    "1Y %": 94.2352,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.3594,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 66.5878,
+    "20 EMA": 13122.6425,
+    "50 EMA": 12267.4631,
+    "200 EMA": 10282.9412,
+    "1M %": 15.2346,
+    "3M %": 34.4053,
+    "6M %": 48.1827,
+    "1Y %": 82.3017,
+    "From 52W High %": -1.3528,
+    "20EMA Slope %": 3.147,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 371209863168.0,
-    "Trailing P/E": 66.2141,
-    "Forward P/E": 41.5645,
-    "Price / book": 6.7358,
+    "Market cap": 366188199936.0,
+    "Trailing P/E": 65.3153,
+    "Forward P/E": 41.0023,
+    "Price / book": 6.6447,
     "Return on equity (%)": 12.35,
     "Profit margin (%)": 5.46,
     "Operating margin (%)": 10.040000000000001,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 23581800000.0
-      },
-      {
         "period": "2025-09",
         "value": 33108200000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 974200000.0
-      },
       {
         "period": "2025-09",
         "value": 1421100000.0
@@ -165,10 +157,10 @@
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
     "RSI(14) is 66.6, above the neutral 50 level.",
-    "1-month price return is +13.63% based on the dashboard data.",
-    "3-month price return is +29.85% based on the dashboard data.",
-    "6-month price return is +45.48% based on the dashboard data.",
-    "1-year price return is +94.24% based on the dashboard data.",
+    "1-month price return is +15.23% based on the dashboard data.",
+    "3-month price return is +34.41% based on the dashboard data.",
+    "6-month price return is +48.18% based on the dashboard data.",
+    "1-year price return is +82.30% based on the dashboard data.",
     "Latest available quarterly revenue is +47.1% year-on-year.",
     "Latest available quarterly net income is +68.6% year-on-year."
   ],

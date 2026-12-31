@@ -2,34 +2,34 @@
   "symbol": "BIOCON",
   "companyName": "Biocon Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:19:11+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:45+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BIOCON.NS",
-  "price": 432.0,
+  "price": 431.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 78.3602,
-    "20 EMA": 410.9068,
-    "50 EMA": 391.779,
-    "200 EMA": 387.469,
-    "1M %": 19.337,
-    "3M %": 14.5889,
-    "6M %": 4.1581,
-    "1Y %": 10.7881,
-    "From 52W High %": -1.9741,
-    "20EMA Slope %": 2.809,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 65.4244,
+    "20 EMA": 416.0607,
+    "50 EMA": 395.4543,
+    "200 EMA": 388.5034,
+    "1M %": 18.0449,
+    "3M %": 16.4191,
+    "6M %": 3.1833,
+    "1Y %": 9.5749,
+    "From 52W High %": -3.8582,
+    "20EMA Slope %": 2.6976,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 734368890880.0,
-    "Trailing P/E": 150.4698,
-    "Forward P/E": 47.0373,
-    "Price / book": 2.126,
+    "Market cap": 706035777536.0,
+    "Trailing P/E": 144.6644,
+    "Forward P/E": 45.2225,
+    "Price / book": 2.044,
     "Return on equity (%)": 0.97,
     "Profit margin (%)": 2.6,
     "Operating margin (%)": 9.120000000000001,
     "Debt / equity": 42.248,
-    "Dividend yield (%)": 12.0
+    "Dividend yield (%)": 11.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 183620000000.0
-      },
-      {
         "period": "2025-09",
         "value": 165355000000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 32267000000.0
-      },
       {
         "period": "2025-09",
         "value": 42747000000.0
@@ -164,14 +156,14 @@
   "netIncomeYoYGrowthPct": -51.12,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +19.34% based on the dashboard data.",
-    "3-month price return is +14.59% based on the dashboard data.",
-    "6-month price return is +4.16% based on the dashboard data.",
-    "1-year price return is +10.79% based on the dashboard data.",
+    "RSI(14) is 65.4, above the neutral 50 level.",
+    "1-month price return is +18.04% based on the dashboard data.",
+    "3-month price return is +16.42% based on the dashboard data.",
+    "6-month price return is +3.18% based on the dashboard data.",
+    "1-year price return is +9.57% based on the dashboard data.",
     "Latest available quarterly revenue is +2.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 78.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -51.1% year-on-year."
   ],
   "dataNotes": [

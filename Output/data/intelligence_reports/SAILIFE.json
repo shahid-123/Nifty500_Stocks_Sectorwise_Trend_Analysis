@@ -2,29 +2,29 @@
   "symbol": "SAILIFE",
   "companyName": "Sai Life Sciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:33+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:10+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "SAILIFE.NS",
-  "price": 2240.0,
+  "price": 2186.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 72.7255,
-    "20 EMA": 2071.0918,
-    "50 EMA": 1882.9932,
-    "200 EMA": 1474.4072,
-    "1M %": 24.0241,
-    "3M %": 43.5989,
-    "6M %": 79.5016,
-    "1Y %": 152.7218,
-    "From 52W High %": -0.471,
-    "20EMA Slope %": 4.6763,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 64.4678,
+    "20 EMA": 2095.7568,
+    "50 EMA": 1907.9621,
+    "200 EMA": 1488.9343,
+    "1M %": 19.6268,
+    "3M %": 43.411,
+    "6M %": 77.1287,
+    "1Y %": 140.6759,
+    "From 52W High %": -2.857,
+    "20EMA Slope %": 4.0912,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 474061701120.0,
-    "Trailing P/E": 126.8487,
-    "Forward P/E": 84.7733,
-    "Price / book": 17.6163,
+    "Market cap": 464771809280.0,
+    "Trailing P/E": 125.2894,
+    "Forward P/E": 82.6017,
+    "Price / book": 17.2711,
     "Return on equity (%)": 15.18,
     "Profit margin (%)": 15.86,
     "Operating margin (%)": 21.77,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 3523810000.0
-      },
-      {
         "period": "2026-03",
         "value": 2884520000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 911190000.0
-      },
       {
         "period": "2026-03",
         "value": 819140000.0
@@ -156,15 +148,16 @@
   "netIncomeYoYGrowthPct": 62.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +24.02% based on the dashboard data.",
-    "3-month price return is +43.60% based on the dashboard data.",
-    "6-month price return is +79.50% based on the dashboard data.",
-    "1-year price return is +152.72% based on the dashboard data.",
+    "RSI(14) is 64.5, above the neutral 50 level.",
+    "1-month price return is +19.63% based on the dashboard data.",
+    "3-month price return is +43.41% based on the dashboard data.",
+    "6-month price return is +77.13% based on the dashboard data.",
+    "1-year price return is +140.68% based on the dashboard data.",
     "Latest available quarterly revenue is +22.5% year-on-year.",
     "Latest available quarterly net income is +62.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 72.7, indicating an extended/overbought momentum reading."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

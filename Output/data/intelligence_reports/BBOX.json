@@ -2,29 +2,29 @@
   "symbol": "BBOX",
   "companyName": "Black Box Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-30T22:18:07+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:37+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BBOX.NS",
-  "price": 981.65,
+  "price": 1023.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 39.2134,
-    "20 EMA": 1019.7672,
-    "50 EMA": 953.0877,
-    "200 EMA": 815.2399,
-    "1M %": 14.0525,
-    "3M %": 20.7739,
-    "6M %": 5.4474,
-    "1Y %": 77.0179,
-    "From 52W High %": -12.8236,
-    "20EMA Slope %": 0.8524,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 38.7802,
+    "20 EMA": 1015.0709,
+    "50 EMA": 956.1526,
+    "200 EMA": 818.7496,
+    "1M %": 16.4543,
+    "3M %": 27.162,
+    "6M %": 8.1912,
+    "1Y %": 86.0374,
+    "From 52W High %": -9.1159,
+    "20EMA Slope %": -1.2035,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 170717233152.0,
-    "Trailing P/E": 69.2543,
-    "Forward P/E": 32.4747,
-    "Price / book": 12.051,
+    "Market cap": 181755019264.0,
+    "Trailing P/E": 73.732,
+    "Forward P/E": 34.5743,
+    "Price / book": 12.8302,
     "Return on equity (%)": 20.94,
     "Profit margin (%)": 3.47,
     "Operating margin (%)": 7.28,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 9420900000.0
-      },
-      {
         "period": "2025-09",
         "value": 10383600000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 2137600000.0
-      },
       {
         "period": "2025-09",
         "value": 2748700000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 30.6,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.05% based on the dashboard data.",
-    "3-month price return is +20.77% based on the dashboard data.",
-    "6-month price return is +5.45% based on the dashboard data.",
-    "1-year price return is +77.02% based on the dashboard data.",
+    "1-month price return is +16.45% based on the dashboard data.",
+    "3-month price return is +27.16% based on the dashboard data.",
+    "6-month price return is +8.19% based on the dashboard data.",
+    "1-year price return is +86.04% based on the dashboard data.",
     "Latest available quarterly revenue is +22.2% year-on-year.",
     "Latest available quarterly net income is +30.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 39.2, below the neutral 50 level."
+    "RSI(14) is 38.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

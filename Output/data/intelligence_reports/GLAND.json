@@ -2,34 +2,34 @@
   "symbol": "GLAND",
   "companyName": "Gland Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:52+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:31+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "GLAND.NS",
-  "price": 3325.1001,
+  "price": 3377.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.0564,
-    "20 EMA": 3345.6846,
-    "50 EMA": 3254.2507,
-    "200 EMA": 2720.4573,
-    "1M %": -1.0976,
-    "3M %": 11.2185,
-    "6M %": 41.1808,
-    "1Y %": 103.0314,
-    "From 52W High %": -5.1814,
-    "20EMA Slope %": -0.0848,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 51.1905,
+    "20 EMA": 3350.8398,
+    "50 EMA": 3263.4595,
+    "200 EMA": 2733.3978,
+    "1M %": -2.6464,
+    "3M %": 16.4724,
+    "6M %": 36.3733,
+    "1Y %": 97.5907,
+    "From 52W High %": -3.7014,
+    "20EMA Slope %": 0.1019,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 556247678976.0,
-    "Trailing P/E": 44.9753,
-    "Forward P/E": 34.2148,
-    "Price / book": 5.2055,
+    "Market cap": 557254246400.0,
+    "Trailing P/E": 45.2378,
+    "Forward P/E": 34.2132,
+    "Price / book": 5.215,
     "Return on equity (%)": 12.21,
     "Profit margin (%)": 17.47,
     "Operating margin (%)": 20.69,
     "Debt / equity": 2.351,
-    "Dividend yield (%)": 60.0
+    "Dividend yield (%)": 59.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 3137330000.0
-      },
-      {
         "period": "2026-03",
         "value": 2835900000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 25561940000.0
-      },
       {
         "period": "2026-03",
         "value": 33590800000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 34.93,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +11.22% based on the dashboard data.",
-    "6-month price return is +41.18% based on the dashboard data.",
-    "1-year price return is +103.03% based on the dashboard data.",
+    "RSI(14) is 51.2, above the neutral 50 level.",
+    "3-month price return is +16.47% based on the dashboard data.",
+    "6-month price return is +36.37% based on the dashboard data.",
+    "1-year price return is +97.59% based on the dashboard data.",
     "Latest available quarterly revenue is +23.3% year-on-year.",
     "Latest available quarterly net income is +34.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.1, below the neutral 50 level.",
-    "1-month price return is -1.10% based on the dashboard data."
+    "1-month price return is -2.65% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

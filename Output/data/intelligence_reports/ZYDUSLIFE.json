@@ -2,29 +2,29 @@
   "symbol": "ZYDUSLIFE",
   "companyName": "Zydus Lifesciences Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:33+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:11+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ZYDUSLIFE.NS",
-  "price": 1307.9,
+  "price": 1296.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 74.3954,
-    "20 EMA": 1275.8807,
-    "50 EMA": 1230.0839,
-    "200 EMA": 1123.3127,
-    "1M %": 13.0521,
-    "3M %": 8.9463,
-    "6M %": 16.7462,
-    "1Y %": 44.7132,
-    "From 52W High %": -2.3445,
-    "20EMA Slope %": 2.0425,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 63.1431,
+    "20 EMA": 1280.4352,
+    "50 EMA": 1235.548,
+    "200 EMA": 1126.8357,
+    "1M %": 10.073,
+    "3M %": 11.5318,
+    "6M %": 16.5886,
+    "1Y %": 41.8674,
+    "From 52W High %": -3.233,
+    "20EMA Slope %": 1.1991,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1303238672384.0,
-    "Trailing P/E": 31.2186,
-    "Forward P/E": 26.4591,
-    "Price / book": 4.6841,
+    "Market cap": 1292764971008.0,
+    "Trailing P/E": 30.9087,
+    "Forward P/E": 26.2447,
+    "Price / book": 4.6464,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 13.819999999999999,
     "Operating margin (%)": 17.2,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 32132000000.0
-      },
-      {
         "period": "2026-03",
         "value": 124960000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 8268000000.0
-      },
       {
         "period": "2026-03",
         "value": 8552000000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -26.6,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +13.05% based on the dashboard data.",
-    "3-month price return is +8.95% based on the dashboard data.",
-    "6-month price return is +16.75% based on the dashboard data.",
-    "1-year price return is +44.71% based on the dashboard data.",
+    "RSI(14) is 63.1, above the neutral 50 level.",
+    "1-month price return is +10.07% based on the dashboard data.",
+    "3-month price return is +11.53% based on the dashboard data.",
+    "6-month price return is +16.59% based on the dashboard data.",
+    "1-year price return is +41.87% based on the dashboard data.",
     "Latest available quarterly revenue is +29.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 74.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -26.6% year-on-year."
   ],
   "dataNotes": [

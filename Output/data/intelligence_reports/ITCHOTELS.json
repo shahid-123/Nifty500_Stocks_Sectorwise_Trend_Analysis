@@ -2,34 +2,34 @@
   "symbol": "ITCHOTELS",
   "companyName": "ITC Hotels Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:19:14+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:52+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ITCHOTELS.NS",
-  "price": 197.48,
+  "price": 201.05,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.6754,
-    "20 EMA": 196.3747,
-    "50 EMA": 186.7947,
-    "200 EMA": 176.0612,
-    "1M %": 6.9425,
-    "3M %": 23.0175,
-    "6M %": 13.033,
-    "1Y %": 1.1628,
-    "From 52W High %": -3.6025,
-    "20EMA Slope %": 0.1527,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.5458,
+    "20 EMA": 197.1177,
+    "50 EMA": 187.8448,
+    "200 EMA": 176.544,
+    "1M %": 2.4563,
+    "3M %": 22.4944,
+    "6M %": 11.7006,
+    "1Y %": 2.5012,
+    "From 52W High %": -1.8598,
+    "20EMA Slope %": 0.4424,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 416311345152.0,
-    "Trailing P/E": 44.6049,
-    "Forward P/E": 33.2353,
-    "Price / book": 3.5278,
+    "Market cap": 418853027840.0,
+    "Trailing P/E": 44.4801,
+    "Forward P/E": 33.4382,
+    "Price / book": 3.5493,
     "Return on equity (%)": 8.21,
     "Profit margin (%)": 20.830000000000002,
     "Operating margin (%)": 25.590000000000003,
     "Debt / equity": 0.711,
-    "Dividend yield (%)": 51.0
+    "Dividend yield (%)": 50.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 733000000.0
-      },
-      {
         "period": "2026-03",
         "value": 741900000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 787100000.0
-      },
       {
         "period": "2026-03",
         "value": 352100000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 51.03,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +6.94% based on the dashboard data.",
-    "3-month price return is +23.02% based on the dashboard data.",
-    "6-month price return is +13.03% based on the dashboard data.",
-    "1-year price return is +1.16% based on the dashboard data.",
+    "1-month price return is +2.46% based on the dashboard data.",
+    "3-month price return is +22.49% based on the dashboard data.",
+    "6-month price return is +11.70% based on the dashboard data.",
+    "1-year price return is +2.50% based on the dashboard data.",
     "Latest available quarterly revenue is +25.6% year-on-year.",
     "Latest available quarterly net income is +51.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.7, below the neutral 50 level."
+    "RSI(14) is 46.5, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

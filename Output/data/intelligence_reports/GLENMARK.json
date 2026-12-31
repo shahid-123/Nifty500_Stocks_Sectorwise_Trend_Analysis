@@ -2,34 +2,34 @@
   "symbol": "GLENMARK",
   "companyName": "Glenmark Pharmaceuticals Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:50+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:22+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "GLENMARK.NS",
-  "price": 3312.8999,
+  "price": 3361.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 70.4132,
-    "20 EMA": 3116.2701,
-    "50 EMA": 2852.065,
-    "200 EMA": 2436.1959,
-    "1M %": 16.8613,
-    "3M %": 35.6912,
-    "6M %": 51.6599,
-    "1Y %": 65.0095,
-    "From 52W High %": -0.5374,
-    "20EMA Slope %": 4.1088,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 72.8324,
+    "20 EMA": 3165.1318,
+    "50 EMA": 2893.151,
+    "200 EMA": 2455.0187,
+    "1M %": 20.9536,
+    "3M %": 43.9714,
+    "6M %": 52.64,
+    "1Y %": 65.3226,
+    "From 52W High %": -1.5004,
+    "20EMA Slope %": 3.6265,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 963091693568.0,
-    "Trailing P/E": 66.3781,
-    "Forward P/E": 35.3911,
-    "Price / book": 8.5895,
+    "Market cap": 948641792000.0,
+    "Trailing P/E": 65.3822,
+    "Forward P/E": 34.8601,
+    "Price / book": 8.4606,
     "Return on equity (%)": 13.96,
     "Profit margin (%)": 9.07,
     "Operating margin (%)": 16.91,
     "Debt / equity": 12.553,
-    "Dividend yield (%)": 8.0
+    "Dividend yield (%)": 7.000000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 24726670000.0
-      },
-      {
         "period": "2025-09",
         "value": 12241770000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 16757070000.0
-      },
       {
         "period": "2025-09",
         "value": 26468430000.0
@@ -164,13 +156,13 @@
   "netIncomeYoYGrowthPct": -56.78,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +16.86% based on the dashboard data.",
-    "3-month price return is +35.69% based on the dashboard data.",
-    "6-month price return is +51.66% based on the dashboard data.",
-    "1-year price return is +65.01% based on the dashboard data."
+    "1-month price return is +20.95% based on the dashboard data.",
+    "3-month price return is +43.97% based on the dashboard data.",
+    "6-month price return is +52.64% based on the dashboard data.",
+    "1-year price return is +65.32% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 70.4, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 72.8, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -29.8% year-on-year.",
     "Latest available quarterly net income is -56.8% year-on-year."
   ],

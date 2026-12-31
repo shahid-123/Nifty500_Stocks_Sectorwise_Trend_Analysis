@@ -2,34 +2,34 @@
   "symbol": "GABRIEL",
   "companyName": "Gabriel India Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:47+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:56+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "GABRIEL.NS",
-  "price": 1480.7,
+  "price": 1545.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 43.8265,
-    "20 EMA": 1470.1696,
-    "50 EMA": 1456.4165,
-    "200 EMA": 1302.3855,
-    "1M %": -4.2733,
-    "3M %": 13.7332,
-    "6M %": 16.5336,
-    "1Y %": 48.041,
-    "From 52W High %": -9.7794,
-    "20EMA Slope %": -0.8667,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 63.952,
+    "20 EMA": 1482.6105,
+    "50 EMA": 1462.7313,
+    "200 EMA": 1307.0596,
+    "1M %": 1.7916,
+    "3M %": 15.35,
+    "6M %": 25.1488,
+    "1Y %": 53.5917,
+    "From 52W High %": -5.8372,
+    "20EMA Slope %": 0.4308,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 293468667904.0,
-    "Trailing P/E": 71.9643,
-    "Forward P/E": 39.0099,
-    "Price / book": 12.2728,
+    "Market cap": 296151547904.0,
+    "Trailing P/E": 72.6222,
+    "Forward P/E": 39.3666,
+    "Price / book": 12.385,
     "Return on equity (%)": 15.18,
     "Profit margin (%)": 5.25,
     "Operating margin (%)": 6.99,
     "Debt / equity": 59.067,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 34.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 690860000.0
-      },
-      {
         "period": "2025-09",
         "value": 1037610000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 378410000.0
-      },
       {
         "period": "2025-09",
         "value": 1088900000.0
@@ -164,15 +156,16 @@
   "netIncomeYoYGrowthPct": 15.37,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +13.73% based on the dashboard data.",
-    "6-month price return is +16.53% based on the dashboard data.",
-    "1-year price return is +48.04% based on the dashboard data.",
+    "RSI(14) is 64.0, above the neutral 50 level.",
+    "1-month price return is +1.79% based on the dashboard data.",
+    "3-month price return is +15.35% based on the dashboard data.",
+    "6-month price return is +25.15% based on the dashboard data.",
+    "1-year price return is +53.59% based on the dashboard data.",
     "Latest available quarterly revenue is +22.9% year-on-year.",
     "Latest available quarterly net income is +15.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 43.8, below the neutral 50 level.",
-    "1-month price return is -4.27% based on the dashboard data."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

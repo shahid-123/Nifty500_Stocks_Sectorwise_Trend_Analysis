@@ -2,34 +2,34 @@
   "symbol": "POLYMED",
   "companyName": "Poly Medicure Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:44+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:31+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "POLYMED.NS",
-  "price": 1982.0,
+  "price": 1935.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 84.5863,
-    "20 EMA": 1787.5636,
-    "50 EMA": 1696.9859,
-    "200 EMA": 1662.3617,
-    "1M %": 22.4364,
-    "3M %": 20.5083,
-    "6M %": 20.1778,
-    "1Y %": 14.1085,
-    "From 52W High %": -0.9644,
-    "20EMA Slope %": 7.3061,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 80.1888,
+    "20 EMA": 1810.2813,
+    "50 EMA": 1713.5251,
+    "200 EMA": 1667.2993,
+    "1M %": 21.7602,
+    "3M %": 15.6351,
+    "6M %": 14.938,
+    "1Y %": 9.3456,
+    "From 52W High %": -3.2879,
+    "20EMA Slope %": 5.2251,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 191340036096.0,
-    "Trailing P/E": 60.1753,
-    "Forward P/E": 39.9695,
-    "Price / book": 5.8629,
+    "Market cap": 196185112576.0,
+    "Trailing P/E": 61.6991,
+    "Forward P/E": 41.8839,
+    "Price / book": 6.0114,
     "Return on equity (%)": 10.14,
     "Profit margin (%)": 14.92,
     "Operating margin (%)": 16.32,
     "Debt / equity": 12.452,
-    "Dividend yield (%)": 18.0
+    "Dividend yield (%)": 19.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1802454000.0
-      },
-      {
         "period": "2025-09",
         "value": 2395549000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 86988000.0
-      },
       {
         "period": "2025-09",
         "value": 264430000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 3.59,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +22.44% based on the dashboard data.",
-    "3-month price return is +20.51% based on the dashboard data.",
-    "6-month price return is +20.18% based on the dashboard data.",
-    "1-year price return is +14.11% based on the dashboard data.",
+    "1-month price return is +21.76% based on the dashboard data.",
+    "3-month price return is +15.64% based on the dashboard data.",
+    "6-month price return is +14.94% based on the dashboard data.",
+    "1-year price return is +9.35% based on the dashboard data.",
     "Latest available quarterly revenue is +44.0% year-on-year.",
     "Latest available quarterly net income is +3.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 84.6, indicating an extended/overbought momentum reading."
+    "RSI(14) is 80.2, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

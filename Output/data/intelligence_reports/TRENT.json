@@ -2,29 +2,29 @@
   "symbol": "TRENT",
   "companyName": "Trent Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:19:47+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:18+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "TRENT.NS",
-  "price": 3264.0,
+  "price": 3378.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.7684,
-    "20 EMA": 3227.2453,
-    "50 EMA": 3153.5923,
-    "200 EMA": 3145.7115,
-    "1M %": -0.275,
-    "3M %": 23.871,
-    "6M %": 0.1749,
-    "1Y %": -22.6497,
-    "From 52W High %": -23.7965,
-    "20EMA Slope %": -0.0496,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 63.0551,
+    "20 EMA": 3248.6906,
+    "50 EMA": 3168.2668,
+    "200 EMA": 3149.6363,
+    "1M %": 2.0852,
+    "3M %": 28.8526,
+    "6M %": 2.9062,
+    "1Y %": -20.9397,
+    "From 52W High %": -21.135,
+    "20EMA Slope %": 0.6996,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1764732305408.0,
-    "Trailing P/E": 93.0942,
-    "Forward P/E": 64.8873,
-    "Price / book": 22.7067,
+    "Market cap": 1801258663936.0,
+    "Trailing P/E": 95.7754,
+    "Forward P/E": 66.2303,
+    "Price / book": 23.1767,
     "Return on equity (%)": 27.060000000000002,
     "Profit margin (%)": 8.62,
     "Operating margin (%)": 12.049999999999999,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 22371900000.0
-      },
-      {
         "period": "2025-09",
         "value": 23485700000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3384700000.0
-      },
       {
         "period": "2025-09",
         "value": 1933400000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 23.06,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +23.87% based on the dashboard data.",
-    "6-month price return is +0.17% based on the dashboard data.",
+    "RSI(14) is 63.1, above the neutral 50 level.",
+    "1-month price return is +2.09% based on the dashboard data.",
+    "3-month price return is +28.85% based on the dashboard data.",
+    "6-month price return is +2.91% based on the dashboard data.",
     "Latest available quarterly revenue is +21.9% year-on-year.",
     "Latest available quarterly net income is +23.1% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.8, below the neutral 50 level.",
-    "1-month price return is -0.28% based on the dashboard data.",
-    "1-year price return is -22.65% based on the dashboard data."
+    "1-year price return is -20.94% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "MOTHERSON",
   "companyName": "Samvardhana Motherson International Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:58+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:49+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MOTHERSON.NS",
-  "price": 166.5,
+  "price": 164.46,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.6671,
-    "20 EMA": 165.9975,
-    "50 EMA": 164.2649,
-    "200 EMA": 149.9431,
-    "1M %": 3.096,
-    "3M %": 5.0076,
-    "6M %": 10.7794,
-    "1Y %": 39.8421,
-    "From 52W High %": -3.7183,
-    "20EMA Slope %": -0.2367,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 48.6868,
+    "20 EMA": 165.7858,
+    "50 EMA": 164.3093,
+    "200 EMA": 150.2382,
+    "1M %": -4.8979,
+    "3M %": 0.735,
+    "6M %": 11.2321,
+    "1Y %": 37.7832,
+    "From 52W High %": -4.8979,
+    "20EMA Slope %": -0.2065,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1756607283200.0,
-    "Trailing P/E": 36.8839,
-    "Forward P/E": 23.244,
-    "Price / book": 3.8556,
+    "Market cap": 1748315406336.0,
+    "Trailing P/E": 36.7098,
+    "Forward P/E": 23.1343,
+    "Price / book": 3.8374,
     "Return on equity (%)": 11.200000000000001,
     "Profit margin (%)": 3.4099999999999997,
     "Operating margin (%)": 5.76,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 172217000000.0
-      },
-      {
         "period": "2025-09",
         "value": 197774700000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 56365000000.0
-      },
       {
         "period": "2025-09",
         "value": 64808900000.0
@@ -164,16 +156,15 @@
   "netIncomeYoYGrowthPct": 42.12,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.7, above the neutral 50 level.",
-    "1-month price return is +3.10% based on the dashboard data.",
-    "3-month price return is +5.01% based on the dashboard data.",
-    "6-month price return is +10.78% based on the dashboard data.",
-    "1-year price return is +39.84% based on the dashboard data.",
+    "3-month price return is +0.73% based on the dashboard data.",
+    "6-month price return is +11.23% based on the dashboard data.",
+    "1-year price return is +37.78% based on the dashboard data.",
     "Latest available quarterly revenue is +26.9% year-on-year.",
     "Latest available quarterly net income is +42.1% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 48.7, below the neutral 50 level.",
+    "1-month price return is -4.90% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

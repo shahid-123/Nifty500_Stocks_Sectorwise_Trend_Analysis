@@ -2,41 +2,37 @@
   "symbol": "HDFCBANK",
   "companyName": "HDFC Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:43+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:20+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "HDFCBANK.NS",
-  "price": 850.75,
+  "price": 847.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 36.0746,
-    "20 EMA": 857.3465,
-    "50 EMA": 821.7918,
-    "200 EMA": 798.058,
-    "1M %": -0.7582,
-    "3M %": 17.7183,
-    "6M %": 6.4902,
-    "1Y %": -12.7941,
-    "From 52W High %": -13.6561,
-    "20EMA Slope %": 0.1136,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.6298,
+    "20 EMA": 854.2456,
+    "50 EMA": 823.1927,
+    "200 EMA": 798.8864,
+    "1M %": -3.0196,
+    "3M %": 19.6416,
+    "6M %": 6.2598,
+    "1Y %": -13.0424,
+    "From 52W High %": -13.9453,
+    "20EMA Slope %": -0.4275,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 12840030175232.0,
-    "Trailing P/E": 18.1814,
-    "Forward P/E": 13.5484,
-    "Price / book": 2.1067,
+    "Market cap": 13088557367296.0,
+    "Trailing P/E": 18.5333,
+    "Forward P/E": 13.8107,
+    "Price / book": 2.1475,
     "Return on equity (%)": 11.0,
     "Profit margin (%)": 26.529999999999998,
     "Operating margin (%)": 36.6,
     "Debt / equity": null,
-    "Dividend yield (%)": 153.0
+    "Dividend yield (%)": 156.0
   },
   "quarterly": {
     "Revenue": [
-      {
-        "period": "2025-03",
-        "value": 953058900000.0
-      },
       {
         "period": "2025-06",
         "value": 853464600000.0
@@ -44,10 +40,6 @@
     ],
     "Operating income": [],
     "Net income": [
-      {
-        "period": "2025-03",
-        "value": 153934600000.0
-      },
       {
         "period": "2025-06",
         "value": 162579100000.0
@@ -58,10 +50,6 @@
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
     "Total debt": [
-      {
-        "period": "2025-03",
-        "value": 7326106100000.0
-      },
       {
         "period": "2025-06",
         "value": 5996128100000.0
@@ -76,10 +64,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3222323100000.0
-      },
       {
         "period": "2025-06",
         "value": 2146127800000.0
@@ -98,13 +82,13 @@
   "netIncomeYoYGrowthPct": null,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +17.72% based on the dashboard data.",
-    "6-month price return is +6.49% based on the dashboard data."
+    "3-month price return is +19.64% based on the dashboard data.",
+    "6-month price return is +6.26% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 36.1, below the neutral 50 level.",
-    "1-month price return is -0.76% based on the dashboard data.",
-    "1-year price return is -12.79% based on the dashboard data."
+    "RSI(14) is 46.6, below the neutral 50 level.",
+    "1-month price return is -3.02% based on the dashboard data.",
+    "1-year price return is -13.04% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

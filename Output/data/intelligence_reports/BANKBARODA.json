@@ -2,34 +2,34 @@
   "symbol": "BANKBARODA",
   "companyName": "Bank of Baroda Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:16+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:55+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BANKBARODA.NS",
-  "price": 290.5,
+  "price": 289.55,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.5349,
-    "20 EMA": 289.2286,
-    "50 EMA": 275.3211,
-    "200 EMA": 260.4986,
-    "1M %": 5.6748,
-    "3M %": 27.5914,
-    "6M %": 6.4883,
-    "1Y %": 4.2754,
-    "From 52W High %": -7.5679,
-    "20EMA Slope %": 0.8533,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.3466,
+    "20 EMA": 289.6574,
+    "50 EMA": 276.5772,
+    "200 EMA": 261.1162,
+    "1M %": 2.3145,
+    "3M %": 25.591,
+    "6M %": 6.2959,
+    "1Y %": 1.019,
+    "From 52W High %": -7.8702,
+    "20EMA Slope %": 0.6318,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1519604858880.0,
-    "Trailing P/E": 7.6864,
-    "Forward P/E": 6.6297,
-    "Price / book": 0.8693,
+    "Market cap": 1497367838720.0,
+    "Trailing P/E": 7.5739,
+    "Forward P/E": 6.5327,
+    "Price / book": 0.8566,
     "Return on equity (%)": 11.88,
     "Profit margin (%)": 28.410000000000004,
     "Operating margin (%)": 43.46,
     "Debt / equity": null,
-    "Dividend yield (%)": 293.0
+    "Dividend yield (%)": 289.0
   },
   "quarterly": {
     "Revenue": [
@@ -151,15 +151,15 @@
   "netIncomeYoYGrowthPct": 94.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +5.67% based on the dashboard data.",
-    "3-month price return is +27.59% based on the dashboard data.",
-    "6-month price return is +6.49% based on the dashboard data.",
-    "1-year price return is +4.28% based on the dashboard data.",
+    "1-month price return is +2.31% based on the dashboard data.",
+    "3-month price return is +25.59% based on the dashboard data.",
+    "6-month price return is +6.30% based on the dashboard data.",
+    "1-year price return is +1.02% based on the dashboard data.",
     "Latest available quarterly revenue is +27.8% year-on-year.",
     "Latest available quarterly net income is +94.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.5, below the neutral 50 level."
+    "RSI(14) is 46.3, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,29 +2,29 @@
   "symbol": "AEGISVOPAK",
   "companyName": "Aegis Vopak Terminals Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-30T22:18:32+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:21+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "AEGISVOPAK.NS",
-  "price": 317.65,
+  "price": 311.75,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.0167,
-    "20 EMA": 308.3649,
-    "50 EMA": 293.7561,
-    "200 EMA": 266.6079,
-    "1M %": 11.6638,
-    "3M %": 7.9524,
-    "6M %": 36.5643,
-    "1Y %": 28.4367,
-    "From 52W High %": -2.0204,
-    "20EMA Slope %": 2.2157,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 47.8513,
+    "20 EMA": 309.1427,
+    "50 EMA": 295.2113,
+    "200 EMA": 267.5205,
+    "1M %": 8.7601,
+    "3M %": 5.0371,
+    "6M %": 32.9313,
+    "1Y %": 25.1159,
+    "From 52W High %": -3.8402,
+    "20EMA Slope %": 1.6183,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 347521548288.0,
-    "Trailing P/E": 122.5195,
-    "Forward P/E": 42.3851,
-    "Price / book": 7.8201,
+    "Market cap": 345416368128.0,
+    "Trailing P/E": 121.7773,
+    "Forward P/E": 42.1284,
+    "Price / book": 7.7728,
     "Return on equity (%)": 7.04,
     "Profit margin (%)": 30.659999999999997,
     "Operating margin (%)": 54.76,
@@ -120,29 +120,10 @@
         "value": 0.78
       }
     ],
-    "Operating cash flow": [
-      {
-        "period": "2025-03",
-        "value": 2457479000.0
-      }
-    ],
-    "Capital expenditure": [
-      {
-        "period": "2025-03",
-        "value": -194377000.0
-      }
-    ],
-    "Free cash flow (calculated)": [
-      {
-        "period": "2025-03",
-        "value": 2263102000.0
-      }
-    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
-      {
-        "period": "2025-03",
-        "value": 40178116000.0
-      },
       {
         "period": "2025-09",
         "value": 20043797000.0
@@ -157,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 7212882000.0
-      },
       {
         "period": "2025-09",
         "value": 556619000.0
@@ -179,14 +156,14 @@
   "netIncomeYoYGrowthPct": -2.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.0, above the neutral 50 level.",
-    "1-month price return is +11.66% based on the dashboard data.",
-    "3-month price return is +7.95% based on the dashboard data.",
-    "6-month price return is +36.56% based on the dashboard data.",
-    "1-year price return is +28.44% based on the dashboard data.",
+    "1-month price return is +8.76% based on the dashboard data.",
+    "3-month price return is +5.04% based on the dashboard data.",
+    "6-month price return is +32.93% based on the dashboard data.",
+    "1-year price return is +25.12% based on the dashboard data.",
     "Latest available quarterly revenue is +16.6% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 47.9, below the neutral 50 level.",
     "Latest available quarterly net income is -2.3% year-on-year."
   ],
   "dataNotes": [
@@ -194,7 +171,8 @@
     "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
     "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
     "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
-    "This is an automated screening report, not a buy/sell recommendation."
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
   ],
   "concallAndDisclosureSources": [
     {

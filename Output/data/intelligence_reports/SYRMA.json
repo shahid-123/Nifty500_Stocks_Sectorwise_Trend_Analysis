@@ -2,29 +2,29 @@
   "symbol": "SYRMA",
   "companyName": "Syrma SGS Technology Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-30T22:17:53+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:36+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "SYRMA.NS",
-  "price": 1622.0,
+  "price": 1651.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.2189,
-    "20 EMA": 1633.9885,
-    "50 EMA": 1596.8435,
-    "200 EMA": 1368.7544,
-    "1M %": 7.9893,
-    "3M %": -4.1711,
-    "6M %": 18.6625,
-    "1Y %": 127.7381,
-    "From 52W High %": -9.0246,
-    "20EMA Slope %": 1.0107,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 51.5007,
+    "20 EMA": 1642.1199,
+    "50 EMA": 1603.2127,
+    "200 EMA": 1374.9196,
+    "1M %": 2.5203,
+    "3M %": -7.37,
+    "6M %": 18.3979,
+    "1Y %": 125.4913,
+    "From 52W High %": -7.37,
+    "20EMA Slope %": 0.6482,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 329196077056.0,
-    "Trailing P/E": 78.2151,
-    "Forward P/E": 51.7352,
-    "Price / book": 10.8402,
+    "Market cap": 318120132608.0,
+    "Trailing P/E": 75.4799,
+    "Forward P/E": 49.9945,
+    "Price / book": 10.4755,
     "Return on equity (%)": 14.87,
     "Profit margin (%)": 6.68,
     "Operating margin (%)": 10.14,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 6646010000.0
-      },
-      {
         "period": "2025-09",
         "value": 3315540000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 808570000.0
-      },
       {
         "period": "2025-09",
         "value": 3113490000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 83.05,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.99% based on the dashboard data.",
-    "6-month price return is +18.66% based on the dashboard data.",
-    "1-year price return is +127.74% based on the dashboard data.",
+    "RSI(14) is 51.5, above the neutral 50 level.",
+    "1-month price return is +2.52% based on the dashboard data.",
+    "6-month price return is +18.40% based on the dashboard data.",
+    "1-year price return is +125.49% based on the dashboard data.",
     "Latest available quarterly revenue is +73.1% year-on-year.",
     "Latest available quarterly net income is +83.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.2, below the neutral 50 level.",
-    "3-month price return is -4.17% based on the dashboard data."
+    "3-month price return is -7.37% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

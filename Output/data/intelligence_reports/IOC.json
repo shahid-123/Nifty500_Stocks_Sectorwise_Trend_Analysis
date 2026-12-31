@@ -2,34 +2,34 @@
   "symbol": "IOC",
   "companyName": "Indian Oil Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-30T22:19:41+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:16+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "IOC.NS",
-  "price": 144.0,
+  "price": 147.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.8288,
-    "20 EMA": 142.245,
-    "50 EMA": 139.7181,
-    "200 EMA": 138.5557,
-    "1M %": 1.9347,
-    "3M %": 11.9318,
-    "6M %": 6.56,
-    "1Y %": -7.2848,
-    "From 52W High %": -19.8912,
-    "20EMA Slope %": 0.5677,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 64.4759,
+    "20 EMA": 143.0991,
+    "50 EMA": 140.2736,
+    "200 EMA": 138.7216,
+    "1M %": 5.2192,
+    "3M %": 11.4421,
+    "6M %": 8.8455,
+    "1Y %": -7.7126,
+    "From 52W High %": -18.0553,
+    "20EMA Slope %": 1.0126,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": null,
-    "Trailing P/E": 4.1949,
-    "Forward P/E": 7.6261,
-    "Price / book": 0.8656,
+    "Market cap": 2080058507264.0,
+    "Trailing P/E": 4.2945,
+    "Forward P/E": 7.8771,
+    "Price / book": 0.8699,
     "Return on equity (%)": 22.62,
     "Profit margin (%)": 5.06,
     "Operating margin (%)": 8.09,
     "Debt / equity": 58.206,
-    "Dividend yield (%)": 221.0
+    "Dividend yield (%)": 290.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1522707000000.0
-      },
-      {
         "period": "2026-03",
         "value": 1318223900000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 6363500000.0
-      },
       {
         "period": "2026-03",
         "value": 18330800000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 214.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.93% based on the dashboard data.",
-    "3-month price return is +11.93% based on the dashboard data.",
-    "6-month price return is +6.56% based on the dashboard data.",
+    "RSI(14) is 64.5, above the neutral 50 level.",
+    "1-month price return is +5.22% based on the dashboard data.",
+    "3-month price return is +11.44% based on the dashboard data.",
+    "6-month price return is +8.85% based on the dashboard data.",
     "Latest available quarterly revenue is +29.8% year-on-year.",
     "Latest available quarterly net income is +214.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.8, below the neutral 50 level.",
-    "1-year price return is -7.28% based on the dashboard data."
+    "1-year price return is -7.71% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

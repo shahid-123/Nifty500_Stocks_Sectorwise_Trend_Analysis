@@ -2,29 +2,29 @@
   "symbol": "PPLPHARMA",
   "companyName": "Piramal Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:52+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:27+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "PPLPHARMA.NS",
-  "price": 269.86,
+  "price": 270.42,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.8906,
-    "20 EMA": 262.3179,
-    "50 EMA": 245.7006,
-    "200 EMA": 209.7668,
-    "1M %": 16.8225,
-    "3M %": 29.0764,
-    "6M %": 61.8642,
-    "1Y %": 56.1238,
-    "From 52W High %": -1.4282,
-    "20EMA Slope %": 2.1905,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 61.1264,
+    "20 EMA": 262.9243,
+    "50 EMA": 247.2238,
+    "200 EMA": 210.8691,
+    "1M %": 12.7079,
+    "3M %": 30.9413,
+    "6M %": 60.8781,
+    "1Y %": 57.0292,
+    "From 52W High %": -1.2236,
+    "20EMA Slope %": 1.3138,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 345312395264.0,
+    "Market cap": 358599786496.0,
     "Trailing P/E": null,
-    "Forward P/E": 63.3681,
-    "Price / book": 4.4614,
+    "Forward P/E": 65.8065,
+    "Price / book": 4.6331,
     "Return on equity (%)": -2.58,
     "Profit margin (%)": -2.1399999999999997,
     "Operating margin (%)": 3.25,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 48564700000.0
-      },
-      {
         "period": "2026-03",
         "value": 56745800000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3689800000.0
-      },
       {
         "period": "2026-03",
         "value": 11998800000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": -93.17,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.9, above the neutral 50 level.",
-    "1-month price return is +16.82% based on the dashboard data.",
-    "3-month price return is +29.08% based on the dashboard data.",
-    "6-month price return is +61.86% based on the dashboard data.",
-    "1-year price return is +56.12% based on the dashboard data.",
+    "RSI(14) is 61.1, above the neutral 50 level.",
+    "1-month price return is +12.71% based on the dashboard data.",
+    "3-month price return is +30.94% based on the dashboard data.",
+    "6-month price return is +60.88% based on the dashboard data.",
+    "1-year price return is +57.03% based on the dashboard data.",
     "Latest available quarterly revenue is +28.1% year-on-year."
   ],
   "risks": [

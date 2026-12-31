@@ -2,34 +2,34 @@
   "symbol": "MARICO",
   "companyName": "Marico Limited",
   "sector": "Consumer Defensive",
-  "generatedAt": "2026-12-30T22:18:55+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:33+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MARICO.NS",
-  "price": 944.35,
+  "price": 937.05,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.411,
-    "20 EMA": 942.6396,
-    "50 EMA": 908.1199,
-    "200 EMA": 837.9856,
-    "1M %": 2.3908,
-    "3M %": 19.9708,
-    "6M %": 12.9434,
-    "1Y %": 25.9685,
-    "From 52W High %": -2.8447,
-    "20EMA Slope %": 0.6643,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 49.5683,
+    "20 EMA": 940.6821,
+    "50 EMA": 909.9319,
+    "200 EMA": 839.8394,
+    "1M %": 2.3315,
+    "3M %": 19.2176,
+    "6M %": 12.5662,
+    "1Y %": 25.411,
+    "From 52W High %": -3.5957,
+    "20EMA Slope %": 0.0927,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1202158960640.0,
-    "Trailing P/E": 59.4416,
-    "Forward P/E": 46.8248,
-    "Price / book": 25.3705,
+    "Market cap": 1216373063680.0,
+    "Trailing P/E": 60.2217,
+    "Forward P/E": 47.3784,
+    "Price / book": 25.6705,
     "Return on equity (%)": 44.85,
     "Profit margin (%)": 13.639999999999999,
     "Operating margin (%)": 16.33,
     "Debt / equity": 24.466,
-    "Dividend yield (%)": 42.0
+    "Dividend yield (%)": 43.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 5540000000.0
-      },
-      {
         "period": "2025-09",
         "value": 5750000000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3200000000.0
-      },
       {
         "period": "2025-09",
         "value": 4190000000.0
@@ -164,16 +156,15 @@
   "netIncomeYoYGrowthPct": 30.95,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.4, above the neutral 50 level.",
-    "1-month price return is +2.39% based on the dashboard data.",
-    "3-month price return is +19.97% based on the dashboard data.",
-    "6-month price return is +12.94% based on the dashboard data.",
-    "1-year price return is +25.97% based on the dashboard data.",
+    "1-month price return is +2.33% based on the dashboard data.",
+    "3-month price return is +19.22% based on the dashboard data.",
+    "6-month price return is +12.57% based on the dashboard data.",
+    "1-year price return is +25.41% based on the dashboard data.",
     "Latest available quarterly revenue is +13.0% year-on-year.",
     "Latest available quarterly net income is +30.9% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 49.6, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "PIDILITIND",
   "companyName": "Pidilite Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-30T22:19:36+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:15+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "PIDILITIND.NS",
-  "price": 1595.7,
+  "price": 1589.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 55.4357,
-    "20 EMA": 1592.9604,
-    "50 EMA": 1574.2263,
-    "200 EMA": 1536.5748,
-    "1M %": 0.0564,
-    "3M %": 9.2197,
-    "6M %": 0.4745,
-    "1Y %": 10.6271,
-    "From 52W High %": -6.218,
-    "20EMA Slope %": -0.0593,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 47.3528,
+    "20 EMA": 1591.2175,
+    "50 EMA": 1574.9141,
+    "200 EMA": 1537.4957,
+    "1M %": 1.0235,
+    "3M %": 8.4636,
+    "6M %": 0.4924,
+    "1Y %": 7.9697,
+    "From 52W High %": -6.6059,
+    "20EMA Slope %": -0.1499,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1606265995264.0,
-    "Trailing P/E": 59.5994,
-    "Forward P/E": 49.8335,
-    "Price / book": 14.3105,
+    "Market cap": 1618590564352.0,
+    "Trailing P/E": 60.3532,
+    "Forward P/E": 50.1204,
+    "Price / book": 14.4203,
     "Return on equity (%)": 25.66,
     "Profit margin (%)": 16.63,
     "Operating margin (%)": 21.21,
     "Debt / equity": 3.069,
-    "Dividend yield (%)": 72.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4541400000.0
-      },
-      {
         "period": "2026-03",
         "value": 4172100000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3239400000.0
-      },
       {
         "period": "2026-03",
         "value": 2324900000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -8.61,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 55.4, above the neutral 50 level.",
-    "1-month price return is +0.06% based on the dashboard data.",
-    "3-month price return is +9.22% based on the dashboard data.",
-    "6-month price return is +0.47% based on the dashboard data.",
-    "1-year price return is +10.63% based on the dashboard data.",
+    "1-month price return is +1.02% based on the dashboard data.",
+    "3-month price return is +8.46% based on the dashboard data.",
+    "6-month price return is +0.49% based on the dashboard data.",
+    "1-year price return is +7.97% based on the dashboard data.",
     "Latest available quarterly revenue is +20.9% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 47.4, below the neutral 50 level.",
     "Latest available quarterly net income is -8.6% year-on-year."
   ],
   "dataNotes": [

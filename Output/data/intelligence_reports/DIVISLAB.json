@@ -2,29 +2,29 @@
   "symbol": "DIVISLAB",
   "companyName": "Divi's Laboratories Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:17:35+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:13+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "DIVISLAB.NS",
-  "price": 13253.0,
+  "price": 13080.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.0798,
-    "20 EMA": 12592.3433,
-    "50 EMA": 11622.7325,
-    "200 EMA": 9123.251,
-    "1M %": 14.6453,
-    "3M %": 40.5259,
-    "6M %": 102.9379,
-    "1Y %": 108.2412,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.1718,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 59.8078,
+    "20 EMA": 12698.9023,
+    "50 EMA": 11742.6993,
+    "200 EMA": 9203.6693,
+    "1M %": 7.5791,
+    "3M %": 40.7738,
+    "6M %": 99.6343,
+    "1Y %": 105.4586,
+    "From 52W High %": -1.5801,
+    "20EMA Slope %": 2.1644,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 3528077344768.0,
-    "Trailing P/E": 102.5067,
-    "Forward P/E": 74.7185,
-    "Price / book": 19.5867,
+    "Market cap": 3472329015296.0,
+    "Trailing P/E": 103.2116,
+    "Forward P/E": 73.5378,
+    "Price / book": 19.2772,
     "Return on equity (%)": 20.13,
     "Profit margin (%)": 27.589999999999996,
     "Operating margin (%)": 33.95,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 40000000.0
-      },
-      {
         "period": "2026-03",
         "value": 70000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 4150000000.0
-      },
       {
         "period": "2026-03",
         "value": 1280000000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 106.79,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.1, above the neutral 50 level.",
-    "1-month price return is +14.65% based on the dashboard data.",
-    "3-month price return is +40.53% based on the dashboard data.",
-    "6-month price return is +102.94% based on the dashboard data.",
-    "1-year price return is +108.24% based on the dashboard data.",
+    "RSI(14) is 59.8, above the neutral 50 level.",
+    "1-month price return is +7.58% based on the dashboard data.",
+    "3-month price return is +40.77% based on the dashboard data.",
+    "6-month price return is +99.63% based on the dashboard data.",
+    "1-year price return is +105.46% based on the dashboard data.",
     "Latest available quarterly revenue is +35.4% year-on-year.",
     "Latest available quarterly net income is +106.8% year-on-year."
   ],

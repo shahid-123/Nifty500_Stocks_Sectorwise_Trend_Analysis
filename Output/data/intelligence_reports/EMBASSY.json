@@ -2,27 +2,27 @@
   "symbol": "EMBASSY",
   "companyName": "Embassy Office Parks REIT",
   "sector": "Realty",
-  "generatedAt": "2026-12-30T22:19:46+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:24+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "EMBASSY.NS",
-  "price": 424.29,
+  "price": 424.61,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.2569,
-    "20 EMA": 424.6874,
-    "50 EMA": 423.6062,
-    "200 EMA": 418.3531,
-    "1M %": -0.04,
-    "3M %": -1.3866,
-    "6M %": 1.2948,
-    "1Y %": 6.3889,
-    "From 52W High %": -4.6329,
-    "20EMA Slope %": 0.0702,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.6162,
+    "20 EMA": 424.6733,
+    "50 EMA": 423.6834,
+    "200 EMA": 418.477,
+    "1M %": 1.0687,
+    "3M %": -0.5648,
+    "6M %": 0.0383,
+    "1Y %": 3.6785,
+    "From 52W High %": -4.561,
+    "20EMA Slope %": 0.0714,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
     "Market cap": 350644862976.0,
-    "Trailing P/E": 36.0898,
+    "Trailing P/E": 35.8797,
     "Forward P/E": 27.2859,
     "Price / book": 1.7028,
     "Return on equity (%)": null,
@@ -120,19 +120,10 @@
         "value": 8.77
       }
     ],
-    "Operating cash flow": [
-      {
-        "period": "2025-03",
-        "value": 8097190000.0
-      }
-    ],
+    "Operating cash flow": [],
     "Capital expenditure": [],
     "Free cash flow (calculated)": [],
     "Total debt": [
-      {
-        "period": "2025-03",
-        "value": 205947500000.0
-      },
       {
         "period": "2025-09",
         "value": 210721990000.0
@@ -147,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 5647310000.0
-      },
       {
         "period": "2025-09",
         "value": 8445670000.0
@@ -169,22 +156,23 @@
   "netIncomeYoYGrowthPct": 257.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.3, above the neutral 50 level.",
-    "6-month price return is +1.29% based on the dashboard data.",
-    "1-year price return is +6.39% based on the dashboard data.",
+    "1-month price return is +1.07% based on the dashboard data.",
+    "6-month price return is +0.04% based on the dashboard data.",
+    "1-year price return is +3.68% based on the dashboard data.",
     "Latest available quarterly revenue is +15.8% year-on-year.",
     "Latest available quarterly net income is +257.9% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.04% based on the dashboard data.",
-    "3-month price return is -1.39% based on the dashboard data."
+    "RSI(14) is 46.6, below the neutral 50 level.",
+    "3-month price return is -0.56% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
     "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
     "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
     "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
-    "This is an automated screening report, not a buy/sell recommendation."
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
   ],
   "concallAndDisclosureSources": [
     {

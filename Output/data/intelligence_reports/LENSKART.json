@@ -2,29 +2,29 @@
   "symbol": "LENSKART",
   "companyName": "Lenskart Solutions Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:14+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:51+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "LENSKART.NS",
-  "price": 715.5,
+  "price": 721.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.0864,
-    "20 EMA": 717.4168,
-    "50 EMA": 704.9789,
-    "200 EMA": 615.1539,
-    "1M %": -0.3967,
-    "3M %": 6.0629,
-    "6M %": 41.4451,
-    "1Y %": 58.174,
-    "From 52W High %": -3.8759,
-    "20EMA Slope %": -0.2309,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 52.6686,
+    "20 EMA": 720.1348,
+    "50 EMA": 707.1151,
+    "200 EMA": 617.4863,
+    "1M %": -1.7912,
+    "3M %": 5.2478,
+    "6M %": 40.0136,
+    "1Y %": 59.9734,
+    "From 52W High %": -3.2215,
+    "20EMA Slope %": 0.2664,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1290764156928.0,
-    "Trailing P/E": 165.1885,
-    "Forward P/E": 98.667,
-    "Price / book": 13.8527,
+    "Market cap": 1249182482432.0,
+    "Trailing P/E": 159.867,
+    "Forward P/E": 95.4885,
+    "Price / book": 13.4065,
     "Return on equity (%)": 10.02,
     "Profit margin (%)": 7.51,
     "Operating margin (%)": 10.54,
@@ -140,10 +140,6 @@
     ],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 25727730000.0
-      },
-      {
         "period": "2025-09",
         "value": 28577930000.0
       },
@@ -157,10 +153,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 6542190000.0
-      },
       {
         "period": "2025-09",
         "value": 8921410000.0
@@ -179,15 +171,15 @@
   "netIncomeYoYGrowthPct": 122.15,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +6.06% based on the dashboard data.",
-    "6-month price return is +41.45% based on the dashboard data.",
-    "1-year price return is +58.17% based on the dashboard data.",
+    "RSI(14) is 52.7, above the neutral 50 level.",
+    "3-month price return is +5.25% based on the dashboard data.",
+    "6-month price return is +40.01% based on the dashboard data.",
+    "1-year price return is +59.97% based on the dashboard data.",
     "Latest available quarterly revenue is +35.7% year-on-year.",
     "Latest available quarterly net income is +122.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.1, below the neutral 50 level.",
-    "1-month price return is -0.40% based on the dashboard data."
+    "1-month price return is -1.79% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

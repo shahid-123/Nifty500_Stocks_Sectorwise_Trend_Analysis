@@ -2,34 +2,34 @@
   "symbol": "SUNPHARMA",
   "companyName": "Sun Pharmaceutical Industries Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:48+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:27+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "SUNPHARMA.NS",
-  "price": 2167.5,
+  "price": 2136.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 81.4966,
-    "20 EMA": 2051.6682,
-    "50 EMA": 1958.1684,
-    "200 EMA": 1859.0516,
-    "1M %": 14.085,
-    "3M %": 16.2198,
-    "6M %": 15.9153,
-    "1Y %": 27.3758,
-    "From 52W High %": -0.152,
-    "20EMA Slope %": 3.2418,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 73.4106,
+    "20 EMA": 2073.0155,
+    "50 EMA": 1974.4875,
+    "200 EMA": 1865.2271,
+    "1M %": 8.4264,
+    "3M %": 17.5823,
+    "6M %": 14.9851,
+    "1Y %": 25.3422,
+    "From 52W High %": -3.1819,
+    "20EMA Slope %": 2.7695,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 5293412450304.0,
-    "Trailing P/E": 48.2757,
-    "Forward P/E": 26.0012,
-    "Price / book": 5.9203,
+    "Market cap": 5124979163136.0,
+    "Trailing P/E": 46.7396,
+    "Forward P/E": 25.1738,
+    "Price / book": 5.7319,
     "Return on equity (%)": 13.100000000000001,
     "Profit margin (%)": 17.79,
     "Operating margin (%)": 23.26,
     "Debt / equity": 3.619,
-    "Dividend yield (%)": 74.0
+    "Dividend yield (%)": 73.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 23621900000.0
-      },
-      {
         "period": "2026-03",
         "value": 46273200000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 102687700000.0
-      },
       {
         "period": "2026-03",
         "value": 97705100000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -12.73,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +14.09% based on the dashboard data.",
-    "3-month price return is +16.22% based on the dashboard data.",
-    "6-month price return is +15.92% based on the dashboard data.",
-    "1-year price return is +27.38% based on the dashboard data.",
+    "1-month price return is +8.43% based on the dashboard data.",
+    "3-month price return is +17.58% based on the dashboard data.",
+    "6-month price return is +14.99% based on the dashboard data.",
+    "1-year price return is +25.34% based on the dashboard data.",
     "Latest available quarterly revenue is +11.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 81.5, indicating an extended/overbought momentum reading.",
+    "RSI(14) is 73.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly net income is -12.7% year-on-year."
   ],
   "dataNotes": [

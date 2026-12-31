@@ -2,34 +2,34 @@
   "symbol": "HAL",
   "companyName": "Hindustan Aeronautics Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:18:42+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:24+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "HAL.NS",
-  "price": 5452.0,
+  "price": 5433.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.9505,
-    "20 EMA": 5480.8687,
-    "50 EMA": 5236.662,
-    "200 EMA": 4794.4322,
-    "1M %": 7.4497,
-    "3M %": 19.8426,
-    "6M %": 25.7955,
-    "1Y %": 25.9273,
-    "From 52W High %": -5.3883,
-    "20EMA Slope %": 1.8794,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 48.1818,
+    "20 EMA": 5456.2009,
+    "50 EMA": 5244.7699,
+    "200 EMA": 4805.2494,
+    "1M %": 3.0109,
+    "3M %": 16.3882,
+    "6M %": 24.2584,
+    "1Y %": 25.0767,
+    "From 52W High %": -5.718,
+    "20EMA Slope %": 0.2106,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 3509396701184.0,
-    "Trailing P/E": 36.6037,
-    "Forward P/E": 30.1857,
-    "Price / book": 7.977,
+    "Market cap": 3633454514176.0,
+    "Trailing P/E": 37.8976,
+    "Forward P/E": 31.2528,
+    "Price / book": 8.259,
     "Return on equity (%)": 23.64,
     "Profit margin (%)": 27.58,
     "Operating margin (%)": 20.669999999999998,
     "Debt / equity": 0.023,
-    "Dividend yield (%)": 83.0
+    "Dividend yield (%)": 86.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 11600000.0
-      },
-      {
         "period": "2025-09",
         "value": 114000000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 45485500000.0
-      },
       {
         "period": "2025-09",
         "value": 31381600000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 15.97,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +7.45% based on the dashboard data.",
-    "3-month price return is +19.84% based on the dashboard data.",
-    "6-month price return is +25.80% based on the dashboard data.",
-    "1-year price return is +25.93% based on the dashboard data.",
+    "1-month price return is +3.01% based on the dashboard data.",
+    "3-month price return is +16.39% based on the dashboard data.",
+    "6-month price return is +24.26% based on the dashboard data.",
+    "1-year price return is +25.08% based on the dashboard data.",
     "Latest available quarterly revenue is +14.8% year-on-year.",
     "Latest available quarterly net income is +16.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.0, below the neutral 50 level."
+    "RSI(14) is 48.2, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

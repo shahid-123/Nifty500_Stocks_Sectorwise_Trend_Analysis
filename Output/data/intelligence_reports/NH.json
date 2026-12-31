@@ -2,34 +2,34 @@
   "symbol": "NH",
   "companyName": "Narayana Hrudayalaya Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-28T21:01:57+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-31T18:03:13+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "NH.NS",
-  "price": 1967.2,
+  "price": 2003.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.9948,
-    "20 EMA": 2010.2585,
-    "50 EMA": 1950.1956,
-    "200 EMA": 1876.1176,
-    "1M %": -0.3546,
-    "3M %": 4.7665,
-    "6M %": 0.6668,
-    "1Y %": 5.0826,
-    "From 52W High %": -7.0277,
-    "20EMA Slope %": -0.3972,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 40.3548,
+    "20 EMA": 1988.5425,
+    "50 EMA": 1949.0879,
+    "200 EMA": 1878.6959,
+    "1M %": 0.2803,
+    "3M %": 11.8455,
+    "6M %": 1.8431,
+    "1Y %": 6.1332,
+    "From 52W High %": -5.3074,
+    "20EMA Slope %": -1.3028,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 391921762304.0,
-    "Trailing P/E": 45.2132,
-    "Forward P/E": 27.3088,
-    "Price / book": 7.8347,
+    "Market cap": 406930849792.0,
+    "Trailing P/E": 46.2298,
+    "Forward P/E": 28.3546,
+    "Price / book": 8.1347,
     "Return on equity (%)": 19.07,
     "Profit margin (%)": 8.36,
     "Operating margin (%)": 12.709999999999999,
     "Debt / equity": 121.375,
-    "Dividend yield (%)": 23.0
+    "Dividend yield (%)": 24.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 24283680000.0
-      },
-      {
         "period": "2025-09",
         "value": 23402180000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 4571850000.0
-      },
       {
         "period": "2025-09",
         "value": 4135690000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 16.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +4.77% based on the dashboard data.",
-    "6-month price return is +0.67% based on the dashboard data.",
-    "1-year price return is +5.08% based on the dashboard data.",
+    "1-month price return is +0.28% based on the dashboard data.",
+    "3-month price return is +11.85% based on the dashboard data.",
+    "6-month price return is +1.84% based on the dashboard data.",
+    "1-year price return is +6.13% based on the dashboard data.",
     "Latest available quarterly revenue is +73.0% year-on-year.",
     "Latest available quarterly net income is +16.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 41.0, below the neutral 50 level.",
-    "1-month price return is -0.35% based on the dashboard data."
+    "RSI(14) is 40.4, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

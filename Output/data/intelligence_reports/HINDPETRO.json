@@ -2,34 +2,34 @@
   "symbol": "HINDPETRO",
   "companyName": "Hindustan Petroleum Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-30T22:19:45+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:23+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "HINDPETRO.NS",
-  "price": 394.4,
+  "price": 396.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 57.9602,
-    "20 EMA": 389.1682,
-    "50 EMA": 379.9016,
-    "200 EMA": 373.8494,
-    "1M %": 2.1762,
-    "3M %": 12.9439,
-    "6M %": 6.4474,
-    "1Y %": -12.5342,
-    "From 52W High %": -16.8983,
-    "20EMA Slope %": 0.6855,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 66.0459,
+    "20 EMA": 390.3171,
+    "50 EMA": 381.0999,
+    "200 EMA": 374.2777,
+    "1M %": 2.5907,
+    "3M %": 13.0298,
+    "6M %": 5.5651,
+    "1Y %": -16.5612,
+    "From 52W High %": -16.5612,
+    "20EMA Slope %": 0.7232,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 840383528960.0,
-    "Trailing P/E": 58.5111,
-    "Forward P/E": 6.6887,
-    "Price / book": 1.5947,
+    "Market cap": 842617716736.0,
+    "Trailing P/E": 58.6667,
+    "Forward P/E": 6.7065,
+    "Price / book": 1.599,
     "Return on equity (%)": 2.62,
     "Profit margin (%)": 0.29,
     "Operating margin (%)": 0.72,
     "Debt / equity": 140.204,
-    "Dividend yield (%)": 488.0
+    "Dividend yield (%)": 487.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 705582200000.0
-      },
-      {
         "period": "2026-03",
         "value": 559644300000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1662200000.0
-      },
       {
         "period": "2026-03",
         "value": 1242900000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -11.82,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.0, above the neutral 50 level.",
-    "1-month price return is +2.18% based on the dashboard data.",
-    "3-month price return is +12.94% based on the dashboard data.",
-    "6-month price return is +6.45% based on the dashboard data.",
+    "RSI(14) is 66.0, above the neutral 50 level.",
+    "1-month price return is +2.59% based on the dashboard data.",
+    "3-month price return is +13.03% based on the dashboard data.",
+    "6-month price return is +5.57% based on the dashboard data.",
     "Latest available quarterly revenue is +26.1% year-on-year."
   ],
   "risks": [
-    "1-year price return is -12.53% based on the dashboard data.",
+    "1-year price return is -16.56% based on the dashboard data.",
     "Latest available quarterly net income is -11.8% year-on-year."
   ],
   "dataNotes": [

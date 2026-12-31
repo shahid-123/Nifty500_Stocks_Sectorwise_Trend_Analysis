@@ -2,34 +2,34 @@
   "symbol": "EIHOTEL",
   "companyName": "EIH Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:19:34+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:06+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "EIHOTEL.NS",
-  "price": 347.7,
+  "price": 352.05,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.4139,
-    "20 EMA": 351.0906,
-    "50 EMA": 335.8252,
-    "200 EMA": 324.4285,
-    "1M %": 2.946,
-    "3M %": 15.1897,
-    "6M %": 8.8432,
-    "1Y %": -4.0841,
-    "From 52W High %": -7.28,
-    "20EMA Slope %": -0.4589,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.6406,
+    "20 EMA": 350.5279,
+    "50 EMA": 336.7506,
+    "200 EMA": 324.8912,
+    "1M %": 0.8306,
+    "3M %": 16.9213,
+    "6M %": 10.4114,
+    "1Y %": -3.9654,
+    "From 52W High %": -6.12,
+    "20EMA Slope %": -0.4853,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 214812590080.0,
-    "Trailing P/E": 29.2589,
-    "Forward P/E": 21.6856,
-    "Price / book": 3.9564,
+    "Market cap": 220159442944.0,
+    "Trailing P/E": 29.9872,
+    "Forward P/E": 22.2254,
+    "Price / book": 4.0549,
     "Return on equity (%)": 14.719999999999999,
     "Profit margin (%)": 23.150000000000002,
     "Operating margin (%)": 31.06,
     "Debt / equity": 5.276,
-    "Dividend yield (%)": 43.0
+    "Dividend yield (%)": 44.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 2650620000.0
-      },
-      {
         "period": "2025-09",
         "value": 2500800000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3778540000.0
-      },
       {
         "period": "2025-09",
         "value": 1764000000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 19.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.4, above the neutral 50 level.",
-    "1-month price return is +2.95% based on the dashboard data.",
-    "3-month price return is +15.19% based on the dashboard data.",
-    "6-month price return is +8.84% based on the dashboard data.",
+    "1-month price return is +0.83% based on the dashboard data.",
+    "3-month price return is +16.92% based on the dashboard data.",
+    "6-month price return is +10.41% based on the dashboard data.",
     "Latest available quarterly revenue is +16.1% year-on-year.",
     "Latest available quarterly net income is +19.9% year-on-year."
   ],
   "risks": [
-    "1-year price return is -4.08% based on the dashboard data."
+    "RSI(14) is 46.6, below the neutral 50 level.",
+    "1-year price return is -3.97% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

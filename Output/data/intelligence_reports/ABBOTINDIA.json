@@ -2,34 +2,34 @@
   "symbol": "ABBOTINDIA",
   "companyName": "Abbott India Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-28T21:02:03+00:00",
-  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-31T18:03:22+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ABBOTINDIA.NS",
-  "price": 26900.0,
+  "price": 27390.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 35.0174,
-    "20 EMA": 27019.5624,
-    "50 EMA": 26801.5353,
-    "200 EMA": 26745.1444,
-    "1M %": 2.9665,
-    "3M %": 0.1489,
-    "6M %": 7.558,
-    "1Y %": -3.4562,
-    "From 52W High %": -5.5146,
-    "20EMA Slope %": -0.4184,
-    "Latest local close date": "2026-12-24"
+    "RSI 14": 48.4321,
+    "20 EMA": 27020.2589,
+    "50 EMA": 26831.49,
+    "200 EMA": 26754.9568,
+    "1M %": -1.2795,
+    "3M %": 0.977,
+    "6M %": 10.1845,
+    "1Y %": -3.4249,
+    "From 52W High %": -3.7935,
+    "20EMA Slope %": -0.044,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 568206360576.0,
-    "Trailing P/E": 34.3786,
-    "Forward P/E": 29.2998,
-    "Price / book": 13.3066,
+    "Market cap": 582018400256.0,
+    "Trailing P/E": 35.2143,
+    "Forward P/E": 30.012,
+    "Price / book": 13.6301,
     "Return on equity (%)": 39.92,
     "Profit margin (%)": 22.96,
     "Operating margin (%)": 27.200000000000003,
     "Debt / equity": 3.614,
-    "Dividend yield (%)": 195.0
+    "Dividend yield (%)": 194.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1966700000.0
-      },
-      {
         "period": "2025-09",
         "value": 1824500000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 5605900000.0
-      },
       {
         "period": "2025-09",
         "value": 5911000000.0
@@ -164,15 +156,15 @@
   "netIncomeYoYGrowthPct": 9.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.97% based on the dashboard data.",
-    "3-month price return is +0.15% based on the dashboard data.",
-    "6-month price return is +7.56% based on the dashboard data.",
+    "3-month price return is +0.98% based on the dashboard data.",
+    "6-month price return is +10.18% based on the dashboard data.",
     "Latest available quarterly revenue is +11.0% year-on-year.",
     "Latest available quarterly net income is +9.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 35.0, below the neutral 50 level.",
-    "1-year price return is -3.46% based on the dashboard data."
+    "RSI(14) is 48.4, below the neutral 50 level.",
+    "1-month price return is -1.28% based on the dashboard data.",
+    "1-year price return is -3.42% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

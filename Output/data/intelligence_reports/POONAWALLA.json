@@ -2,29 +2,29 @@
   "symbol": "POONAWALLA",
   "companyName": "Poonawalla Fincorp Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:07+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:44+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "POONAWALLA.NS",
-  "price": 518.4,
+  "price": 523.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 56.0341,
-    "20 EMA": 518.8904,
-    "50 EMA": 498.934,
-    "200 EMA": 464.9635,
-    "1M %": 4.7484,
-    "3M %": 17.0203,
-    "6M %": 20.9943,
-    "1Y %": 8.8618,
-    "From 52W High %": -4.3895,
-    "20EMA Slope %": 1.1313,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 59.5686,
+    "20 EMA": 519.8556,
+    "50 EMA": 500.8806,
+    "200 EMA": 466.1378,
+    "1M %": 3.7904,
+    "3M %": 17.8326,
+    "6M %": 18.5807,
+    "1Y %": 8.2928,
+    "From 52W High %": -3.5411,
+    "20EMA Slope %": 0.5413,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 495741992960.0,
-    "Trailing P/E": 41.0907,
-    "Forward P/E": 19.0546,
-    "Price / book": 3.3544,
+    "Market cap": 493336657920.0,
+    "Trailing P/E": 40.8913,
+    "Forward P/E": 18.9622,
+    "Price / book": 3.3381,
     "Return on equity (%)": 9.21,
     "Profit margin (%)": 26.740000000000002,
     "Operating margin (%)": 35.58,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 260812400000.0
-      },
-      {
         "period": "2026-03",
         "value": 484358000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 246500000.0
-      },
       {
         "period": "2026-03",
         "value": 2860000000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 498.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 56.0, above the neutral 50 level.",
-    "1-month price return is +4.75% based on the dashboard data.",
-    "3-month price return is +17.02% based on the dashboard data.",
-    "6-month price return is +20.99% based on the dashboard data.",
-    "1-year price return is +8.86% based on the dashboard data.",
+    "RSI(14) is 59.6, above the neutral 50 level.",
+    "1-month price return is +3.79% based on the dashboard data.",
+    "3-month price return is +17.83% based on the dashboard data.",
+    "6-month price return is +18.58% based on the dashboard data.",
+    "1-year price return is +8.29% based on the dashboard data.",
     "Latest available quarterly revenue is +70.2% year-on-year.",
     "Latest available quarterly net income is +498.8% year-on-year."
   ],

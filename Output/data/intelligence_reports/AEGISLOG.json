@@ -2,34 +2,34 @@
   "symbol": "AEGISLOG",
   "companyName": "Aegis Logistics Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-30T22:17:43+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:15+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "AEGISLOG.NS",
-  "price": 1560.6,
+  "price": 1660.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.7468,
-    "20 EMA": 1435.4918,
-    "50 EMA": 1358.5094,
-    "200 EMA": 1161.5301,
-    "1M %": 20.2404,
-    "3M %": 20.0646,
-    "6M %": 33.6271,
-    "1Y %": 120.2914,
-    "From 52W High %": -1.0148,
-    "20EMA Slope %": 5.4421,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 79.4373,
+    "20 EMA": 1472.7087,
+    "50 EMA": 1380.1557,
+    "200 EMA": 1170.9986,
+    "1M %": 29.0789,
+    "3M %": 20.3246,
+    "6M %": 42.2078,
+    "1Y %": 132.6433,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 5.7948,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 614947618816.0,
-    "Trailing P/E": 42.6396,
-    "Forward P/E": 38.4795,
-    "Price / book": 8.5387,
+    "Market cap": 630904520704.0,
+    "Trailing P/E": 43.746,
+    "Forward P/E": 41.0463,
+    "Price / book": 8.7603,
     "Return on equity (%)": 17.27,
     "Profit margin (%)": 14.99,
     "Operating margin (%)": 21.25,
     "Debt / equity": 51.01,
-    "Dividend yield (%)": 86.0
+    "Dividend yield (%)": 83.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 46060387000.0
-      },
-      {
         "period": "2025-09",
         "value": 24387800000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 14107939000.0
-      },
       {
         "period": "2025-09",
         "value": 7832500000.0
@@ -164,14 +156,14 @@
   "netIncomeYoYGrowthPct": 45.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.7, above the neutral 50 level.",
-    "1-month price return is +20.24% based on the dashboard data.",
-    "3-month price return is +20.06% based on the dashboard data.",
-    "6-month price return is +33.63% based on the dashboard data.",
-    "1-year price return is +120.29% based on the dashboard data.",
+    "1-month price return is +29.08% based on the dashboard data.",
+    "3-month price return is +20.32% based on the dashboard data.",
+    "6-month price return is +42.21% based on the dashboard data.",
+    "1-year price return is +132.64% based on the dashboard data.",
     "Latest available quarterly net income is +45.1% year-on-year."
   ],
   "risks": [
+    "RSI(14) is 79.4, indicating an extended/overbought momentum reading.",
     "Latest available quarterly revenue is -3.5% year-on-year."
   ],
   "dataNotes": [

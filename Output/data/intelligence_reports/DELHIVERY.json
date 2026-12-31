@@ -2,29 +2,29 @@
   "symbol": "DELHIVERY",
   "companyName": "Delhivery Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:19:33+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:04+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "DELHIVERY.NS",
-  "price": 459.7,
+  "price": 464.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 44.5116,
-    "20 EMA": 461.2412,
-    "50 EMA": 450.507,
-    "200 EMA": 443.0423,
-    "1M %": 0.2399,
-    "3M %": 10.1342,
-    "6M %": -0.8305,
-    "1Y %": 13.4501,
-    "From 52W High %": -11.6471,
-    "20EMA Slope %": -0.2842,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 49.7457,
+    "20 EMA": 461.5391,
+    "50 EMA": 451.456,
+    "200 EMA": 443.4342,
+    "1M %": -0.1721,
+    "3M %": 13.2536,
+    "6M %": -1.7053,
+    "1Y %": 14.8941,
+    "From 52W High %": -10.8207,
+    "20EMA Slope %": -0.1328,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 346248413184.0,
-    "Trailing P/E": 190.7645,
-    "Forward P/E": 44.4398,
-    "Price / book": 3.5393,
+    "Market cap": 348010971136.0,
+    "Trailing P/E": 191.7355,
+    "Forward P/E": 44.6661,
+    "Price / book": 3.5573,
     "Return on equity (%)": 1.91,
     "Profit margin (%)": 1.58,
     "Operating margin (%)": 0.13999999999999999,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 14216010000.0
-      },
-      {
         "period": "2026-03",
         "value": 14625710000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 3359660000.0
-      },
       {
         "period": "2026-03",
         "value": 2419370000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -55.36,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.24% based on the dashboard data.",
-    "3-month price return is +10.13% based on the dashboard data.",
-    "1-year price return is +13.45% based on the dashboard data.",
+    "3-month price return is +13.25% based on the dashboard data.",
+    "1-year price return is +14.89% based on the dashboard data.",
     "Latest available quarterly revenue is +19.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 44.5, below the neutral 50 level.",
-    "6-month price return is -0.83% based on the dashboard data.",
+    "RSI(14) is 49.7, below the neutral 50 level.",
+    "1-month price return is -0.17% based on the dashboard data.",
+    "6-month price return is -1.71% based on the dashboard data.",
     "Latest available quarterly net income is -55.4% year-on-year."
   ],
   "dataNotes": [

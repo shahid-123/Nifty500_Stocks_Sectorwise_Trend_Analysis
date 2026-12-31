@@ -2,29 +2,29 @@
   "symbol": "MANKIND",
   "companyName": "Mankind Pharma Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:56+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:34+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MANKIND.NS",
-  "price": 2828.0,
+  "price": 2846.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 58.1381,
-    "20 EMA": 2776.2159,
-    "50 EMA": 2670.2329,
-    "200 EMA": 2480.2211,
-    "1M %": 5.1536,
-    "3M %": 11.1198,
-    "6M %": 13.757,
-    "1Y %": 29.6059,
-    "From 52W High %": -0.4506,
-    "20EMA Slope %": 1.1189,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 63.4666,
+    "20 EMA": 2782.8048,
+    "50 EMA": 2681.0927,
+    "200 EMA": 2486.7696,
+    "1M %": 4.2674,
+    "3M %": 13.6872,
+    "6M %": 11.8204,
+    "1Y %": 29.5925,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 0.8816,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1146306822144.0,
-    "Trailing P/E": 51.1615,
-    "Forward P/E": 38.6664,
-    "Price / book": 6.5173,
+    "Market cap": 1175842193408.0,
+    "Trailing P/E": 52.4797,
+    "Forward P/E": 39.6626,
+    "Price / book": 6.6852,
     "Return on equity (%)": 13.56,
     "Profit margin (%)": 14.580000000000002,
     "Operating margin (%)": 21.18,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 85114500000.0
-      },
-      {
         "period": "2026-03",
         "value": 63115400000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 4073600000.0
-      },
       {
         "period": "2026-03",
         "value": 3916900000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 62.32,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 58.1, above the neutral 50 level.",
-    "1-month price return is +5.15% based on the dashboard data.",
-    "3-month price return is +11.12% based on the dashboard data.",
-    "6-month price return is +13.76% based on the dashboard data.",
-    "1-year price return is +29.61% based on the dashboard data.",
+    "RSI(14) is 63.5, above the neutral 50 level.",
+    "1-month price return is +4.27% based on the dashboard data.",
+    "3-month price return is +13.69% based on the dashboard data.",
+    "6-month price return is +11.82% based on the dashboard data.",
+    "1-year price return is +29.59% based on the dashboard data.",
     "Latest available quarterly revenue is +17.3% year-on-year.",
     "Latest available quarterly net income is +62.3% year-on-year."
   ],

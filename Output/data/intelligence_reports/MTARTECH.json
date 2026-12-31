@@ -2,29 +2,29 @@
   "symbol": "MTARTECH",
   "companyName": "MTAR Technologies Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:17:42+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:18+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MTARTECH.NS",
-  "price": 7097.5,
+  "price": 7188.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.9024,
-    "20 EMA": 7014.0077,
-    "50 EMA": 6821.6475,
-    "200 EMA": 6108.9768,
-    "1M %": 22.3601,
-    "3M %": -4.4236,
-    "6M %": -6.3407,
-    "1Y %": 197.3024,
-    "From 52W High %": -15.2487,
-    "20EMA Slope %": 2.4827,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 50.0804,
+    "20 EMA": 7033.5505,
+    "50 EMA": 6844.5616,
+    "200 EMA": 6128.9689,
+    "1M %": 22.3906,
+    "3M %": -7.8107,
+    "6M %": -5.6755,
+    "1Y %": 197.4304,
+    "From 52W High %": -14.168,
+    "20EMA Slope %": 1.3906,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 216808980480.0,
-    "Trailing P/E": 114.6843,
-    "Forward P/E": 44.8606,
-    "Price / book": 23.2485,
+    "Market cap": 221099950080.0,
+    "Trailing P/E": 116.9541,
+    "Forward P/E": 45.7485,
+    "Price / book": 23.7086,
     "Return on equity (%)": 22.55,
     "Profit margin (%)": 13.99,
     "Operating margin (%)": 20.080000000000002,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1772580000.0
-      },
-      {
         "period": "2026-03",
         "value": 3765650000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 19340000.0
-      },
       {
         "period": "2026-03",
         "value": 9960000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 453.33,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.9, above the neutral 50 level.",
-    "1-month price return is +22.36% based on the dashboard data.",
-    "1-year price return is +197.30% based on the dashboard data.",
+    "RSI(14) is 50.1, above the neutral 50 level.",
+    "1-month price return is +22.39% based on the dashboard data.",
+    "1-year price return is +197.43% based on the dashboard data.",
     "Latest available quarterly revenue is +200.0% year-on-year.",
     "Latest available quarterly net income is +453.3% year-on-year."
   ],
   "risks": [
-    "3-month price return is -4.42% based on the dashboard data.",
-    "6-month price return is -6.34% based on the dashboard data."
+    "3-month price return is -7.81% based on the dashboard data.",
+    "6-month price return is -5.68% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

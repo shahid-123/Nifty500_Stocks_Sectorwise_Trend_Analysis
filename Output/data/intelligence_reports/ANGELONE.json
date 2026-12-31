@@ -2,34 +2,34 @@
   "symbol": "ANGELONE",
   "companyName": "Angel One Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:18:03+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:41+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ANGELONE.NS",
-  "price": 388.0,
+  "price": 388.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 49.7945,
-    "20 EMA": 381.8374,
-    "50 EMA": 358.3499,
-    "200 EMA": 314.8807,
-    "1M %": 3.1915,
-    "3M %": 42.5454,
-    "6M %": 18.9558,
-    "1Y %": 64.8773,
-    "From 52W High %": -4.4335,
-    "20EMA Slope %": -0.2068,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 51.0426,
+    "20 EMA": 381.8467,
+    "50 EMA": 360.1431,
+    "200 EMA": 316.2011,
+    "1M %": 0.856,
+    "3M %": 42.5786,
+    "6M %": 18.5161,
+    "1Y %": 69.8834,
+    "From 52W High %": -4.2365,
+    "20EMA Slope %": -0.0166,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 342571614208.0,
-    "Trailing P/E": 30.2791,
-    "Forward P/E": 21.094,
-    "Price / book": 5.1232,
+    "Market cap": 355927326720.0,
+    "Trailing P/E": 31.4563,
+    "Forward P/E": 21.9141,
+    "Price / book": 5.3224,
     "Return on equity (%)": 18.42,
     "Profit margin (%)": 22.400000000000002,
     "Operating margin (%)": 30.869999999999997,
     "Debt / equity": 113.707,
-    "Dividend yield (%)": 166.0
+    "Dividend yield (%)": 172.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 34137370000.0
-      },
-      {
         "period": "2026-03",
         "value": 79514090000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 7592190000.0
-      },
       {
         "period": "2026-03",
         "value": 1623600000.0
@@ -156,15 +148,16 @@
   "netIncomeYoYGrowthPct": 192.63,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.19% based on the dashboard data.",
-    "3-month price return is +42.55% based on the dashboard data.",
-    "6-month price return is +18.96% based on the dashboard data.",
-    "1-year price return is +64.88% based on the dashboard data.",
+    "RSI(14) is 51.0, above the neutral 50 level.",
+    "1-month price return is +0.86% based on the dashboard data.",
+    "3-month price return is +42.58% based on the dashboard data.",
+    "6-month price return is +18.52% based on the dashboard data.",
+    "1-year price return is +69.88% based on the dashboard data.",
     "Latest available quarterly revenue is +18.7% year-on-year.",
     "Latest available quarterly net income is +192.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 49.8, below the neutral 50 level."
+    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

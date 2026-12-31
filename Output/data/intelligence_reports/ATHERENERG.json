@@ -2,29 +2,29 @@
   "symbol": "ATHERENERG",
   "companyName": "Ather Energy Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:17:30+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:08+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "ATHERENERG.NS",
-  "price": 2160.0,
+  "price": 2097.7,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 69.8532,
-    "20 EMA": 2078.0719,
-    "50 EMA": 1917.0102,
-    "200 EMA": 1429.1446,
-    "1M %": 14.3825,
-    "3M %": 53.5181,
-    "6M %": 99.308,
-    "1Y %": 201.1712,
-    "From 52W High %": -2.0408,
-    "20EMA Slope %": 2.6309,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 59.6018,
+    "20 EMA": 2081.8307,
+    "50 EMA": 1930.9907,
+    "200 EMA": 1442.4057,
+    "1M %": 4.7384,
+    "3M %": 47.207,
+    "6M %": 83.92,
+    "1Y %": 177.9331,
+    "From 52W High %": -4.8662,
+    "20EMA Slope %": 1.5865,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 834579857408.0,
+    "Market cap": 833665761280.0,
     "Trailing P/E": null,
-    "Forward P/E": 884.2105,
-    "Price / book": 20.5798,
+    "Forward P/E": 883.2421,
+    "Price / book": 20.5572,
     "Return on equity (%)": -6.7,
     "Profit margin (%)": -4.88,
     "Operating margin (%)": -7.04,
@@ -120,29 +120,10 @@
         "value": 0.03
       }
     ],
-    "Operating cash flow": [
-      {
-        "period": "2025-03",
-        "value": -36000000.0
-      }
-    ],
-    "Capital expenditure": [
-      {
-        "period": "2025-03",
-        "value": -755000000.0
-      }
-    ],
-    "Free cash flow (calculated)": [
-      {
-        "period": "2025-03",
-        "value": -791000000.0
-      }
-    ],
+    "Operating cash flow": [],
+    "Capital expenditure": [],
+    "Free cash flow (calculated)": [],
     "Total debt": [
-      {
-        "period": "2025-03",
-        "value": 6192200000.0
-      },
       {
         "period": "2025-09",
         "value": 4303000000.0
@@ -157,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 698000000.0
-      },
       {
         "period": "2025-09",
         "value": 3082000000.0
@@ -179,11 +156,11 @@
   "netIncomeYoYGrowthPct": -99.18,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 69.9, above the neutral 50 level.",
-    "1-month price return is +14.38% based on the dashboard data.",
-    "3-month price return is +53.52% based on the dashboard data.",
-    "6-month price return is +99.31% based on the dashboard data.",
-    "1-year price return is +201.17% based on the dashboard data.",
+    "RSI(14) is 59.6, above the neutral 50 level.",
+    "1-month price return is +4.74% based on the dashboard data.",
+    "3-month price return is +47.21% based on the dashboard data.",
+    "6-month price return is +83.92% based on the dashboard data.",
+    "1-year price return is +177.93% based on the dashboard data.",
     "Latest available quarterly revenue is +62.9% year-on-year."
   ],
   "risks": [
@@ -194,7 +171,8 @@
     "Company profile, valuation and quarterly statements are retrieved from Yahoo Finance when available.",
     "Free cash flow is calculated as operating cash flow minus the absolute value of capital expenditure.",
     "Management guidance, concall commentary and order-book claims are not generated or attributed without reviewing dated primary-source documents.",
-    "This is an automated screening report, not a buy/sell recommendation."
+    "This is an automated screening report, not a buy/sell recommendation.",
+    "Quarterly operating cash-flow data was not returned by Yahoo Finance."
   ],
   "concallAndDisclosureSources": [
     {

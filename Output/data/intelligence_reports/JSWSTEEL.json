@@ -2,34 +2,34 @@
   "symbol": "JSWSTEEL",
   "companyName": "JSW Steel Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-30T22:19:22+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:03:09+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "JSWSTEEL.NS",
-  "price": 1318.9,
+  "price": 1307.1,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 38.3626,
-    "20 EMA": 1315.2298,
-    "50 EMA": 1305.8342,
-    "200 EMA": 1258.3175,
-    "1M %": -0.1741,
-    "3M %": 3.6545,
-    "6M %": 7.6335,
-    "1Y %": 21.4054,
-    "From 52W High %": -2.9221,
-    "20EMA Slope %": -0.1418,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 47.3893,
+    "20 EMA": 1312.0058,
+    "50 EMA": 1305.1667,
+    "200 EMA": 1259.0835,
+    "1M %": -1.8988,
+    "3M %": 4.2843,
+    "6M %": 7.1924,
+    "1Y %": 12.8612,
+    "From 52W High %": -3.7907,
+    "20EMA Slope %": -0.3029,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 3142212911104.0,
-    "Trailing P/E": 11.0124,
-    "Forward P/E": 16.9968,
-    "Price / book": 2.7717,
+    "Market cap": 3277247479808.0,
+    "Trailing P/E": 11.239,
+    "Forward P/E": 17.1528,
+    "Price / book": 2.8155,
     "Return on equity (%)": 31.929999999999996,
     "Profit margin (%)": 14.29,
     "Operating margin (%)": 14.530000000000001,
     "Debt / equity": 61.529,
-    "Dividend yield (%)": 54.0
+    "Dividend yield (%)": 55.00000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 1192220000000.0
-      },
-      {
         "period": "2026-03",
         "value": 1190790000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 110450000000.0
-      },
       {
         "period": "2026-03",
         "value": 392450000000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 141.71,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +3.65% based on the dashboard data.",
-    "6-month price return is +7.63% based on the dashboard data.",
-    "1-year price return is +21.41% based on the dashboard data.",
+    "3-month price return is +4.28% based on the dashboard data.",
+    "6-month price return is +7.19% based on the dashboard data.",
+    "1-year price return is +12.86% based on the dashboard data.",
     "Latest available quarterly revenue is +20.7% year-on-year.",
     "Latest available quarterly net income is +141.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 38.4, below the neutral 50 level.",
-    "1-month price return is -0.17% based on the dashboard data."
+    "RSI(14) is 47.4, below the neutral 50 level.",
+    "1-month price return is -1.90% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

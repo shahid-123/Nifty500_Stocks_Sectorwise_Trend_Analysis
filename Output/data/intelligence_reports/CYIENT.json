@@ -2,34 +2,34 @@
   "symbol": "CYIENT",
   "companyName": "Cyient Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-30T22:17:59+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:34+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "CYIENT.NS",
-  "price": 1392.4,
+  "price": 1433.9,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.1269,
-    "20 EMA": 1394.9809,
-    "50 EMA": 1281.6739,
-    "200 EMA": 1103.7636,
-    "1M %": 20.3561,
-    "3M %": 33.2964,
-    "6M %": 59.5687,
-    "1Y %": 27.3011,
-    "From 52W High %": -8.5812,
-    "20EMA Slope %": 2.6432,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 52.6925,
+    "20 EMA": 1400.8605,
+    "50 EMA": 1292.8629,
+    "200 EMA": 1110.1659,
+    "1M %": 18.6218,
+    "3M %": 31.6074,
+    "6M %": 66.1337,
+    "1Y %": 29.5941,
+    "From 52W High %": -5.8565,
+    "20EMA Slope %": 1.0446,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 148062732288.0,
-    "Trailing P/E": 41.7952,
-    "Forward P/E": 19.58,
-    "Price / book": 2.9305,
+    "Market cap": 149491023872.0,
+    "Trailing P/E": 42.1984,
+    "Forward P/E": 19.7769,
+    "Price / book": 2.9587,
     "Return on equity (%)": 6.94,
     "Profit margin (%)": 4.6,
     "Operating margin (%)": 9.48,
     "Debt / equity": 49.22,
-    "Dividend yield (%)": 172.0
+    "Dividend yield (%)": 169.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 5134000000.0
-      },
-      {
         "period": "2026-03",
         "value": 4311000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 10673000000.0
-      },
       {
         "period": "2026-03",
         "value": 14521000000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -21.07,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +20.36% based on the dashboard data.",
-    "3-month price return is +33.30% based on the dashboard data.",
-    "6-month price return is +59.57% based on the dashboard data.",
-    "1-year price return is +27.30% based on the dashboard data.",
+    "RSI(14) is 52.7, above the neutral 50 level.",
+    "1-month price return is +18.62% based on the dashboard data.",
+    "3-month price return is +31.61% based on the dashboard data.",
+    "6-month price return is +66.13% based on the dashboard data.",
+    "1-year price return is +29.59% based on the dashboard data.",
     "Latest available quarterly revenue is +25.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.1, below the neutral 50 level.",
     "Latest available quarterly net income is -21.1% year-on-year."
   ],
   "dataNotes": [

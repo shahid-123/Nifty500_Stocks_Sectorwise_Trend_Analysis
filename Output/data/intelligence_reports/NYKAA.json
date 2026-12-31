@@ -2,29 +2,29 @@
   "symbol": "NYKAA",
   "companyName": "FSN E-Commerce Ventures Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:26+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:55+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "NYKAA.NS",
-  "price": 374.0,
+  "price": 385.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.7565,
-    "20 EMA": 372.8202,
-    "50 EMA": 361.4994,
-    "200 EMA": 320.8976,
-    "1M %": 6.6591,
-    "3M %": 14.2508,
-    "6M %": 23.8206,
-    "1Y %": 44.4852,
-    "From 52W High %": -2.8571,
-    "20EMA Slope %": 0.7284,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 64.1941,
+    "20 EMA": 374.9835,
+    "50 EMA": 363.2847,
+    "200 EMA": 322.1611,
+    "1M %": 6.534,
+    "3M %": 20.5,
+    "6M %": 24.047,
+    "1Y %": 45.4271,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 0.8362,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1099819384832.0,
-    "Trailing P/E": 342.6786,
-    "Forward P/E": 128.8339,
-    "Price / book": 66.7943,
+    "Market cap": 1104977592320.0,
+    "Trailing P/E": 344.2857,
+    "Forward P/E": 129.5816,
+    "Price / book": 67.1076,
     "Return on equity (%)": 20.77,
     "Profit margin (%)": 2.85,
     "Operating margin (%)": 5.34,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 13205900000.0
-      },
-      {
         "period": "2025-09",
         "value": 14070200000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1249400000.0
-      },
       {
         "period": "2025-09",
         "value": 1125700000.0
@@ -164,11 +156,11 @@
   "netIncomeYoYGrowthPct": 192.8,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.8, above the neutral 50 level.",
-    "1-month price return is +6.66% based on the dashboard data.",
-    "3-month price return is +14.25% based on the dashboard data.",
-    "6-month price return is +23.82% based on the dashboard data.",
-    "1-year price return is +44.49% based on the dashboard data.",
+    "RSI(14) is 64.2, above the neutral 50 level.",
+    "1-month price return is +6.53% based on the dashboard data.",
+    "3-month price return is +20.50% based on the dashboard data.",
+    "6-month price return is +24.05% based on the dashboard data.",
+    "1-year price return is +45.43% based on the dashboard data.",
     "Latest available quarterly revenue is +28.1% year-on-year.",
     "Latest available quarterly net income is +192.8% year-on-year."
   ],

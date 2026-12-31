@@ -2,29 +2,29 @@
   "symbol": "PRESTIGE",
   "companyName": "Prestige Estates Projects Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-23T17:32:45+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-31T18:03:19+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "PRESTIGE.NS",
-  "price": 1677.4,
+  "price": 1670.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 37.1036,
-    "20 EMA": 1710.4397,
-    "50 EMA": 1660.479,
-    "200 EMA": 1565.238,
-    "1M %": -0.5691,
-    "3M %": 12.5772,
-    "6M %": 11.0274,
-    "1Y %": 4.6555,
-    "From 52W High %": -11.3378,
-    "20EMA Slope %": -1.6513,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 36.6706,
+    "20 EMA": 1689.1852,
+    "50 EMA": 1659.7674,
+    "200 EMA": 1569.6947,
+    "1M %": -11.729,
+    "3M %": 12.6932,
+    "6M %": 6.8709,
+    "1Y %": 4.8471,
+    "From 52W High %": -11.729,
+    "20EMA Slope %": -1.2426,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 722506940416.0,
-    "Trailing P/E": 76.945,
-    "Forward P/E": 31.2698,
-    "Price / book": 4.3425,
+    "Market cap": 719319531520.0,
+    "Trailing P/E": 77.1007,
+    "Forward P/E": 31.1318,
+    "Price / book": 4.3234,
     "Return on equity (%)": 6.36,
     "Profit margin (%)": 7.359999999999999,
     "Operating margin (%)": 21.709999999999997,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 131799000000.0
-      },
-      {
         "period": "2025-09",
         "value": 145104000000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 20094000000.0
-      },
       {
         "period": "2025-09",
         "value": 22291000000.0
@@ -164,13 +156,13 @@
   "netIncomeYoYGrowthPct": -47.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +12.58% based on the dashboard data.",
-    "6-month price return is +11.03% based on the dashboard data.",
-    "1-year price return is +4.66% based on the dashboard data."
+    "3-month price return is +12.69% based on the dashboard data.",
+    "6-month price return is +6.87% based on the dashboard data.",
+    "1-year price return is +4.85% based on the dashboard data."
   ],
   "risks": [
-    "RSI(14) is 37.1, below the neutral 50 level.",
-    "1-month price return is -0.57% based on the dashboard data.",
+    "RSI(14) is 36.7, below the neutral 50 level.",
+    "1-month price return is -11.73% based on the dashboard data.",
     "Latest available quarterly revenue is -15.3% year-on-year.",
     "Latest available quarterly net income is -47.9% year-on-year."
   ],

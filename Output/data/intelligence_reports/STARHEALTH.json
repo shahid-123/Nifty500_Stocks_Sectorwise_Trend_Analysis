@@ -2,29 +2,29 @@
   "symbol": "STARHEALTH",
   "companyName": "Star Health and Allied Insurance Company Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:18:23+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:10+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "STARHEALTH.NS",
-  "price": 649.9,
+  "price": 639.85,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 63.4986,
-    "20 EMA": 617.7988,
-    "50 EMA": 591.3248,
-    "200 EMA": 550.6589,
-    "1M %": 13.9276,
-    "3M %": 20.7768,
-    "6M %": 11.1415,
-    "1Y %": 47.1361,
-    "From 52W High %": 0.0,
-    "20EMA Slope %": 2.718,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 61.0521,
+    "20 EMA": 620.0714,
+    "50 EMA": 594.3006,
+    "200 EMA": 552.2275,
+    "1M %": 11.4333,
+    "3M %": 19.6764,
+    "6M %": 8.6425,
+    "1Y %": 40.6264,
+    "From 52W High %": -1.5464,
+    "20EMA Slope %": 2.0248,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 364692504576.0,
-    "Trailing P/E": 35.0367,
-    "Forward P/E": 19.9167,
-    "Price / book": 4.3178,
+    "Market cap": 376489967616.0,
+    "Trailing P/E": 35.7858,
+    "Forward P/E": 20.6732,
+    "Price / book": 3.6081,
     "Return on equity (%)": 11.48,
     "Profit margin (%)": 5.029999999999999,
     "Operating margin (%)": 7.13,
@@ -92,10 +92,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 4700000000.0
-      },
-      {
         "period": "2025-06",
         "value": 4700000000.0
       },
@@ -114,10 +110,6 @@
     ],
     "Cash and equivalents": [
       {
-        "period": "2025-03",
-        "value": 6684300000.0
-      },
-      {
         "period": "2025-12",
         "value": 6331500000.0
       },
@@ -135,11 +127,11 @@
   "netIncomeYoYGrowthPct": 232.76,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 63.5, above the neutral 50 level.",
-    "1-month price return is +13.93% based on the dashboard data.",
-    "3-month price return is +20.78% based on the dashboard data.",
-    "6-month price return is +11.14% based on the dashboard data.",
-    "1-year price return is +47.14% based on the dashboard data.",
+    "RSI(14) is 61.1, above the neutral 50 level.",
+    "1-month price return is +11.43% based on the dashboard data.",
+    "3-month price return is +19.68% based on the dashboard data.",
+    "6-month price return is +8.64% based on the dashboard data.",
+    "1-year price return is +40.63% based on the dashboard data.",
     "Latest available quarterly net income is +232.8% year-on-year."
   ],
   "risks": [

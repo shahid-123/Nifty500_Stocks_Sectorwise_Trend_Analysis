@@ -2,34 +2,34 @@
   "symbol": "BANKINDIA",
   "companyName": "Bank of India",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:19:06+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:43+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "BANKINDIA.NS",
-  "price": 159.97,
+  "price": 160.2,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 36.0871,
-    "20 EMA": 164.4723,
-    "50 EMA": 157.7087,
-    "200 EMA": 145.6436,
-    "1M %": -1.5569,
-    "3M %": 22.9498,
-    "6M %": 12.2203,
-    "1Y %": 18.0727,
-    "From 52W High %": -11.8962,
-    "20EMA Slope %": -1.1333,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 33.2477,
+    "20 EMA": 163.462,
+    "50 EMA": 157.7974,
+    "200 EMA": 145.905,
+    "1M %": -2.1859,
+    "3M %": 23.0037,
+    "6M %": 14.1026,
+    "1Y %": 15.0039,
+    "From 52W High %": -11.7696,
+    "20EMA Slope %": -1.4711,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 716908593152.0,
-    "Trailing P/E": 5.7303,
-    "Forward P/E": 6.0293,
-    "Price / book": 0.7621,
+    "Market cap": 729337364480.0,
+    "Trailing P/E": 5.8297,
+    "Forward P/E": 6.1338,
+    "Price / book": 0.7753,
     "Return on equity (%)": 14.069999999999999,
     "Profit margin (%)": 35.74,
     "Operating margin (%)": 46.39,
     "Debt / equity": null,
-    "Dividend yield (%)": 291.0
+    "Dividend yield (%)": 295.0
   },
   "quarterly": {
     "Revenue": [
@@ -151,15 +151,15 @@
   "netIncomeYoYGrowthPct": 80.85,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +22.95% based on the dashboard data.",
-    "6-month price return is +12.22% based on the dashboard data.",
-    "1-year price return is +18.07% based on the dashboard data.",
+    "3-month price return is +23.00% based on the dashboard data.",
+    "6-month price return is +14.10% based on the dashboard data.",
+    "1-year price return is +15.00% based on the dashboard data.",
     "Latest available quarterly revenue is +18.2% year-on-year.",
     "Latest available quarterly net income is +80.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 36.1, below the neutral 50 level.",
-    "1-month price return is -1.56% based on the dashboard data."
+    "RSI(14) is 33.2, below the neutral 50 level.",
+    "1-month price return is -2.19% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

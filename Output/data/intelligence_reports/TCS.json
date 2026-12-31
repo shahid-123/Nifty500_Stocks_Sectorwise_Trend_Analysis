@@ -2,34 +2,34 @@
   "symbol": "TCS",
   "companyName": "Tata Consultancy Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-23T17:32:52+00:00",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-31T18:03:03+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "TCS.NS",
-  "price": 2500.0,
+  "price": 2518.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 50.0,
-    "20 EMA": 2550.4571,
-    "50 EMA": 2483.1554,
-    "200 EMA": 2455.1055,
-    "1M %": 1.626,
-    "3M %": 20.2761,
-    "6M %": 22.6971,
-    "1Y %": -21.2116,
-    "From 52W High %": -21.5646,
-    "20EMA Slope %": -0.8625,
-    "Latest local close date": "2026-12-23"
+    "RSI 14": 35.4279,
+    "20 EMA": 2522.1439,
+    "50 EMA": 2482.2396,
+    "200 EMA": 2456.2181,
+    "1M %": -3.1267,
+    "3M %": 23.4902,
+    "6M %": 25.3347,
+    "1Y %": -18.0459,
+    "From 52W High %": -20.8312,
+    "20EMA Slope %": -1.1101,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": null,
-    "Trailing P/E": 17.5242,
-    "Forward P/E": 15.5853,
-    "Price / book": 7.6019,
+    "Market cap": 9113599737856.0,
+    "Trailing P/E": 17.6567,
+    "Forward P/E": 15.7599,
+    "Price / book": 7.6594,
     "Return on equity (%)": 45.57,
     "Profit margin (%)": 18.22,
     "Operating margin (%)": 24.59,
     "Debt / equity": 9.83,
-    "Dividend yield (%)": 190.0
+    "Dividend yield (%)": 197.0
   },
   "quarterly": {
     "Revenue": [
@@ -235,15 +235,15 @@
   "netIncomeYoYGrowthPct": 8.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 50.0, above the neutral 50 level.",
-    "1-month price return is +1.63% based on the dashboard data.",
-    "3-month price return is +20.28% based on the dashboard data.",
-    "6-month price return is +22.70% based on the dashboard data.",
+    "3-month price return is +23.49% based on the dashboard data.",
+    "6-month price return is +25.33% based on the dashboard data.",
     "Latest available quarterly revenue is +11.2% year-on-year.",
     "Latest available quarterly net income is +8.8% year-on-year."
   ],
   "risks": [
-    "1-year price return is -21.21% based on the dashboard data."
+    "RSI(14) is 35.4, below the neutral 50 level.",
+    "1-month price return is -3.13% based on the dashboard data.",
+    "1-year price return is -18.05% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

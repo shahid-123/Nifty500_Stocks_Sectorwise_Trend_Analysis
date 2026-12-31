@@ -2,29 +2,29 @@
   "symbol": "MAXHEALTH",
   "companyName": "Max Healthcare Institute Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:19:39+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:59+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MAXHEALTH.NS",
-  "price": 1108.9,
+  "price": 1115.8,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 59.8603,
-    "20 EMA": 1092.5562,
-    "50 EMA": 1043.7296,
-    "200 EMA": 1027.1903,
-    "1M %": 3.5098,
-    "3M %": 12.9111,
-    "6M %": -3.3941,
-    "1Y %": 4.3953,
-    "From 52W High %": -3.8582,
-    "20EMA Slope %": 1.1779,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 64.0914,
+    "20 EMA": 1095.5922,
+    "50 EMA": 1048.7552,
+    "200 EMA": 1028.8099,
+    "1M %": 5.2145,
+    "3M %": 20.0043,
+    "6M %": -1.0155,
+    "1Y %": 6.9546,
+    "From 52W High %": -3.2599,
+    "20EMA Slope %": 0.7963,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1073129914368.0,
-    "Trailing P/E": 77.9972,
-    "Forward P/E": 48.0436,
-    "Price / book": 9.473,
+    "Market cap": 1086469898240.0,
+    "Trailing P/E": 78.9667,
+    "Forward P/E": 48.6408,
+    "Price / book": 9.5908,
     "Return on equity (%)": 12.790000000000001,
     "Profit margin (%)": 15.1,
     "Operating margin (%)": 21.36,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 30102900000.0
-      },
-      {
         "period": "2025-09",
         "value": 32750200000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 6615800000.0
-      },
       {
         "period": "2025-09",
         "value": 4780600000.0
@@ -164,14 +156,14 @@
   "netIncomeYoYGrowthPct": -15.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 59.9, above the neutral 50 level.",
-    "1-month price return is +3.51% based on the dashboard data.",
-    "3-month price return is +12.91% based on the dashboard data.",
-    "1-year price return is +4.40% based on the dashboard data.",
+    "RSI(14) is 64.1, above the neutral 50 level.",
+    "1-month price return is +5.21% based on the dashboard data.",
+    "3-month price return is +20.00% based on the dashboard data.",
+    "1-year price return is +6.95% based on the dashboard data.",
     "Latest available quarterly revenue is +20.3% year-on-year."
   ],
   "risks": [
-    "6-month price return is -3.39% based on the dashboard data.",
+    "6-month price return is -1.02% based on the dashboard data.",
     "Latest available quarterly net income is -15.5% year-on-year."
   ],
   "dataNotes": [

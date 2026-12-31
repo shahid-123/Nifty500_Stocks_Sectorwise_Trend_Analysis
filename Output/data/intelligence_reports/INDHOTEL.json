@@ -2,29 +2,29 @@
   "symbol": "INDHOTEL",
   "companyName": "The Indian Hotels Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:35+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:02+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "INDHOTEL.NS",
-  "price": 911.0,
+  "price": 925.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 52.2276,
-    "20 EMA": 897.0938,
-    "50 EMA": 865.7049,
-    "200 EMA": 772.6187,
-    "1M %": 2.9611,
-    "3M %": 27.5285,
-    "6M %": 28.8452,
-    "1Y %": 23.2981,
-    "From 52W High %": -1.0858,
-    "20EMA Slope %": -0.2023,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 57.9592,
+    "20 EMA": 900.6337,
+    "50 EMA": 869.5979,
+    "200 EMA": 775.4617,
+    "1M %": 3.4664,
+    "3M %": 26.9883,
+    "6M %": 29.6029,
+    "1Y %": 25.7929,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 0.4345,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1291053039616.0,
-    "Trailing P/E": 58.4031,
-    "Forward P/E": 46.7502,
-    "Price / book": 9.465,
+    "Market cap": 1317101764608.0,
+    "Trailing P/E": 59.5815,
+    "Forward P/E": 47.6935,
+    "Price / book": 9.6559,
     "Return on equity (%)": 16.54,
     "Profit margin (%)": 20.61,
     "Operating margin (%)": 28.58,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 30842700000.0
-      },
-      {
         "period": "2026-03",
         "value": 28365500000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 2569100000.0
-      },
       {
         "period": "2026-03",
         "value": 4063300000.0
@@ -156,11 +148,11 @@
   "netIncomeYoYGrowthPct": 17.92,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 52.2, above the neutral 50 level.",
-    "1-month price return is +2.96% based on the dashboard data.",
-    "3-month price return is +27.53% based on the dashboard data.",
-    "6-month price return is +28.85% based on the dashboard data.",
-    "1-year price return is +23.30% based on the dashboard data.",
+    "RSI(14) is 58.0, above the neutral 50 level.",
+    "1-month price return is +3.47% based on the dashboard data.",
+    "3-month price return is +26.99% based on the dashboard data.",
+    "6-month price return is +29.60% based on the dashboard data.",
+    "1-year price return is +25.79% based on the dashboard data.",
     "Latest available quarterly revenue is +21.7% year-on-year.",
     "Latest available quarterly net income is +17.9% year-on-year."
   ],

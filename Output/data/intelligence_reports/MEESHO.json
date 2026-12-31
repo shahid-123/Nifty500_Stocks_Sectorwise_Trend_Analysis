@@ -2,29 +2,29 @@
   "symbol": "MEESHO",
   "companyName": "Meesho Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:18:19+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:01:46+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "MEESHO.NS",
-  "price": 264.95,
+  "price": 277.95,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 37.5,
-    "20 EMA": 264.0729,
-    "50 EMA": 252.0281,
-    "200 EMA": 214.4423,
-    "1M %": 2.519,
-    "3M %": 18.6999,
-    "6M %": 36.4245,
-    "1Y %": 37.801,
-    "From 52W High %": -3.5669,
-    "20EMA Slope %": 0.7604,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 65.6398,
+    "20 EMA": 266.28,
+    "50 EMA": 253.8857,
+    "200 EMA": 215.6644,
+    "1M %": 6.1648,
+    "3M %": 22.0417,
+    "6M %": 44.4647,
+    "1Y %": 54.2282,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.1698,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 1271154343936.0,
+    "Market cap": 1288215592960.0,
     "Trailing P/E": null,
-    "Forward P/E": 204.1097,
-    "Price / book": 30.8536,
+    "Forward P/E": 206.788,
+    "Price / book": 31.2584,
     "Return on equity (%)": -36.480000000000004,
     "Profit margin (%)": -6.1899999999999995,
     "Operating margin (%)": -8.83,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 582660000.0
-      },
-      {
         "period": "2025-09",
         "value": 733830000.0
       },
@@ -142,10 +138,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1470580000.0
-      },
       {
         "period": "2025-09",
         "value": 2555470000.0
@@ -164,14 +156,14 @@
   "netIncomeYoYGrowthPct": -132.2,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.52% based on the dashboard data.",
-    "3-month price return is +18.70% based on the dashboard data.",
-    "6-month price return is +36.42% based on the dashboard data.",
-    "1-year price return is +37.80% based on the dashboard data.",
+    "RSI(14) is 65.6, above the neutral 50 level.",
+    "1-month price return is +6.16% based on the dashboard data.",
+    "3-month price return is +22.04% based on the dashboard data.",
+    "6-month price return is +44.46% based on the dashboard data.",
+    "1-year price return is +54.23% based on the dashboard data.",
     "Latest available quarterly revenue is +34.4% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 37.5, below the neutral 50 level.",
     "Latest available quarterly net income is -132.2% year-on-year."
   ],
   "dataNotes": [

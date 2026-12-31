@@ -2,29 +2,29 @@
   "symbol": "WOCKPHARMA",
   "companyName": "Wockhardt Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-30T22:18:49+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:19+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "WOCKPHARMA.NS",
-  "price": 2237.0,
+  "price": 2244.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 34.4881,
-    "20 EMA": 2281.3935,
-    "50 EMA": 2198.0761,
-    "200 EMA": 1925.5196,
-    "1M %": -0.3297,
-    "3M %": 1.9506,
-    "6M %": 14.7356,
-    "1Y %": 56.6088,
-    "From 52W High %": -10.5951,
-    "20EMA Slope %": -0.2941,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 38.9335,
+    "20 EMA": 2280.5643,
+    "50 EMA": 2204.2109,
+    "200 EMA": 1932.5067,
+    "1M %": -2.6084,
+    "3M %": 6.0341,
+    "6M %": 15.5867,
+    "1Y %": 55.1653,
+    "From 52W High %": -10.3153,
+    "20EMA Slope %": -0.3128,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 375906926592.0,
-    "Trailing P/E": 86.9587,
+    "Market cap": 364677332992.0,
+    "Trailing P/E": 92.8424,
     "Forward P/E": null,
-    "Price / book": 7.3046,
+    "Price / book": 7.0864,
     "Return on equity (%)": 7.8100000000000005,
     "Profit margin (%)": 10.68,
     "Operating margin (%)": 15.160000000000002,
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 20210000000.0
-      },
-      {
         "period": "2026-03",
         "value": 22330000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 1120000000.0
-      },
       {
         "period": "2026-03",
         "value": 2170000000.0
@@ -156,14 +148,14 @@
   "netIncomeYoYGrowthPct": -12.22,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +1.95% based on the dashboard data.",
-    "6-month price return is +14.74% based on the dashboard data.",
-    "1-year price return is +56.61% based on the dashboard data.",
+    "3-month price return is +6.03% based on the dashboard data.",
+    "6-month price return is +15.59% based on the dashboard data.",
+    "1-year price return is +55.17% based on the dashboard data.",
     "Latest available quarterly revenue is +23.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 34.5, below the neutral 50 level.",
-    "1-month price return is -0.33% based on the dashboard data.",
+    "RSI(14) is 38.9, below the neutral 50 level.",
+    "1-month price return is -2.61% based on the dashboard data.",
     "Latest available quarterly net income is -12.2% year-on-year."
   ],
   "dataNotes": [

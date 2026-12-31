@@ -2,34 +2,34 @@
   "symbol": "RBLBANK",
   "companyName": "RBL Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-30T22:18:59+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2026-12-31T18:02:48+00:00",
+  "dataAsOf": "2026-12-31",
   "yahooTicker": "RBLBANK.NS",
-  "price": 412.5,
+  "price": 408.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 51.1228,
-    "20 EMA": 407.6622,
-    "50 EMA": 398.63,
-    "200 EMA": 367.8151,
-    "1M %": 5.7692,
-    "3M %": 2.6119,
-    "6M %": 13.68,
-    "1Y %": 35.9527,
-    "From 52W High %": -3.6215,
-    "20EMA Slope %": 0.5531,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 46.7933,
+    "20 EMA": 407.7615,
+    "50 EMA": 399.3662,
+    "200 EMA": 368.6148,
+    "1M %": 3.6285,
+    "3M %": 1.252,
+    "6M %": 10.949,
+    "1Y %": 29.6572,
+    "From 52W High %": -4.5794,
+    "20EMA Slope %": 0.4926,
+    "Latest local close date": "2026-12-31"
   },
   "valuation": {
-    "Market cap": 633842368512.0,
-    "Trailing P/E": 29.4585,
-    "Forward P/E": 20.1758,
-    "Price / book": 1.4532,
+    "Market cap": 634463780864.0,
+    "Trailing P/E": 29.4874,
+    "Forward P/E": 20.1956,
+    "Price / book": 1.4546,
     "Return on equity (%)": 4.04,
     "Profit margin (%)": 14.08,
     "Operating margin (%)": 18.029999999999998,
     "Debt / equity": null,
-    "Dividend yield (%)": 24.0
+    "Dividend yield (%)": 25.0
   },
   "quarterly": {
     "Revenue": [
@@ -104,10 +104,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 145151870000.0
-      },
-      {
         "period": "2026-03",
         "value": 177509316000.0
       },
@@ -117,10 +113,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 125663830000.0
-      },
       {
         "period": "2026-03",
         "value": 230658590000.0
@@ -135,16 +127,15 @@
   "netIncomeYoYGrowthPct": 132.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 51.1, above the neutral 50 level.",
-    "1-month price return is +5.77% based on the dashboard data.",
-    "3-month price return is +2.61% based on the dashboard data.",
-    "6-month price return is +13.68% based on the dashboard data.",
-    "1-year price return is +35.95% based on the dashboard data.",
+    "1-month price return is +3.63% based on the dashboard data.",
+    "3-month price return is +1.25% based on the dashboard data.",
+    "6-month price return is +10.95% based on the dashboard data.",
+    "1-year price return is +29.66% based on the dashboard data.",
     "Latest available quarterly revenue is +25.8% year-on-year.",
     "Latest available quarterly net income is +132.6% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 46.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
