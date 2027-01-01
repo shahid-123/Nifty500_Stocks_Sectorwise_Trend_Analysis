@@ -2,34 +2,34 @@
   "symbol": "LAURUSLABS",
   "companyName": "Laurus Labs Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-31T18:01:11+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:25:45+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "LAURUSLABS.NS",
-  "price": 2687.0,
+  "price": 2701.8999,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.4752,
-    "20 EMA": 2714.5817,
-    "50 EMA": 2517.5875,
-    "200 EMA": 1900.9452,
-    "1M %": 4.4022,
-    "3M %": 35.7649,
-    "6M %": 77.1547,
-    "1Y %": 142.854,
-    "From 52W High %": -7.8532,
-    "20EMA Slope %": 1.489,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 48.9461,
+    "20 EMA": 2713.3739,
+    "50 EMA": 2524.8154,
+    "200 EMA": 1908.9149,
+    "1M %": 7.248,
+    "3M %": 36.2425,
+    "6M %": 81.012,
+    "1Y %": 143.6728,
+    "From 52W High %": -7.3423,
+    "20EMA Slope %": 0.5799,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 1451818876928.0,
-    "Trailing P/E": 108.4342,
-    "Forward P/E": 73.7459,
-    "Price / book": 23.9575,
+    "Market cap": 1459869450240.0,
+    "Trailing P/E": 109.0355,
+    "Forward P/E": 74.1548,
+    "Price / book": 24.0903,
     "Return on equity (%)": 23.97,
     "Profit margin (%)": 17.130000000000003,
     "Operating margin (%)": 24.14,
     "Debt / equity": 42.471,
-    "Dividend yield (%)": 8.0
+    "Dividend yield (%)": 7.000000000000001
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 170.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +4.40% based on the dashboard data.",
-    "3-month price return is +35.76% based on the dashboard data.",
-    "6-month price return is +77.15% based on the dashboard data.",
-    "1-year price return is +142.85% based on the dashboard data.",
+    "1-month price return is +7.25% based on the dashboard data.",
+    "3-month price return is +36.24% based on the dashboard data.",
+    "6-month price return is +81.01% based on the dashboard data.",
+    "1-year price return is +143.67% based on the dashboard data.",
     "Latest available quarterly revenue is +33.4% year-on-year.",
     "Latest available quarterly net income is +170.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.5, below the neutral 50 level."
+    "RSI(14) is 48.9, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

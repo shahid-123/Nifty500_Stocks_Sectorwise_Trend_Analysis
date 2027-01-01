@@ -2,34 +2,34 @@
   "symbol": "TCS",
   "companyName": "Tata Consultancy Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-31T18:03:03+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:37+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "TCS.NS",
-  "price": 2518.8999,
+  "price": 2506.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 35.4279,
-    "20 EMA": 2522.1439,
-    "50 EMA": 2482.2396,
-    "200 EMA": 2456.2181,
-    "1M %": -3.1267,
-    "3M %": 23.4902,
-    "6M %": 25.3347,
-    "1Y %": -18.0459,
-    "From 52W High %": -20.8312,
-    "20EMA Slope %": -1.1101,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 36.1669,
+    "20 EMA": 2520.6063,
+    "50 EMA": 2483.1714,
+    "200 EMA": 2456.7134,
+    "1M %": -4.537,
+    "3M %": 21.4131,
+    "6M %": 27.7684,
+    "1Y %": -19.0012,
+    "From 52W High %": -21.2366,
+    "20EMA Slope %": -0.8908,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 9113599737856.0,
-    "Trailing P/E": 17.6567,
-    "Forward P/E": 15.7599,
-    "Price / book": 7.6594,
+    "Market cap": null,
+    "Trailing P/E": 17.5662,
+    "Forward P/E": 15.6826,
+    "Price / book": 7.6202,
     "Return on equity (%)": 45.57,
     "Profit margin (%)": 18.22,
     "Operating margin (%)": 24.59,
     "Debt / equity": 9.83,
-    "Dividend yield (%)": 197.0
+    "Dividend yield (%)": 191.0
   },
   "quarterly": {
     "Revenue": [
@@ -235,15 +235,15 @@
   "netIncomeYoYGrowthPct": 8.81,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +23.49% based on the dashboard data.",
-    "6-month price return is +25.33% based on the dashboard data.",
+    "3-month price return is +21.41% based on the dashboard data.",
+    "6-month price return is +27.77% based on the dashboard data.",
     "Latest available quarterly revenue is +11.2% year-on-year.",
     "Latest available quarterly net income is +8.8% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 35.4, below the neutral 50 level.",
-    "1-month price return is -3.13% based on the dashboard data.",
-    "1-year price return is -18.05% based on the dashboard data."
+    "RSI(14) is 36.2, below the neutral 50 level.",
+    "1-month price return is -4.54% based on the dashboard data.",
+    "1-year price return is -19.00% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

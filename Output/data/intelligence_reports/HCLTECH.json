@@ -2,34 +2,34 @@
   "symbol": "HCLTECH",
   "companyName": "HCL Technologies Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-31T18:02:46+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:23+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "HCLTECH.NS",
-  "price": 1434.5,
+  "price": 1418.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 28.2918,
-    "20 EMA": 1438.4145,
-    "50 EMA": 1412.7089,
-    "200 EMA": 1348.72,
-    "1M %": -0.0209,
-    "3M %": 17.6642,
-    "6M %": 36.4103,
-    "1Y %": -7.5445,
-    "From 52W High %": -13.8508,
-    "20EMA Slope %": -1.3331,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 28.69,
+    "20 EMA": 1436.4703,
+    "50 EMA": 1412.9164,
+    "200 EMA": 1349.4093,
+    "1M %": -1.0882,
+    "3M %": 15.0851,
+    "6M %": 39.7437,
+    "1Y %": -9.2342,
+    "From 52W High %": -14.8417,
+    "20EMA Slope %": -1.0537,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 3882654367744.0,
-    "Trailing P/E": 21.2236,
-    "Forward P/E": 17.9086,
-    "Price / book": 5.1841,
+    "Market cap": 3837994991616.0,
+    "Trailing P/E": 20.9794,
+    "Forward P/E": 17.7026,
+    "Price / book": 5.1244,
     "Return on equity (%)": 24.65,
     "Profit margin (%)": 13.25,
     "Operating margin (%)": 17.54,
     "Debt / equity": 7.905,
-    "Dividend yield (%)": 344.0
+    "Dividend yield (%)": 335.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 33.54,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +17.66% based on the dashboard data.",
-    "6-month price return is +36.41% based on the dashboard data.",
+    "3-month price return is +15.09% based on the dashboard data.",
+    "6-month price return is +39.74% based on the dashboard data.",
     "Latest available quarterly revenue is +11.5% year-on-year.",
     "Latest available quarterly net income is +33.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 28.3, below the neutral 50 level.",
-    "1-month price return is -0.02% based on the dashboard data.",
-    "1-year price return is -7.54% based on the dashboard data."
+    "RSI(14) is 28.7, below the neutral 50 level.",
+    "1-month price return is -1.09% based on the dashboard data.",
+    "1-year price return is -9.23% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

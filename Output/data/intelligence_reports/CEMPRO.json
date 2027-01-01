@@ -2,34 +2,34 @@
   "symbol": "CEMPRO",
   "companyName": "Cemindia Projects Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-31T18:01:57+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:26:47+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "CEMPRO.NS",
-  "price": 1355.6,
+  "price": 1324.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.2947,
-    "20 EMA": 1338.4714,
-    "50 EMA": 1312.2354,
-    "200 EMA": 1162.6582,
-    "1M %": 2.5959,
-    "3M %": 13.7058,
-    "6M %": 4.3813,
-    "1Y %": 72.3941,
-    "From 52W High %": -17.3213,
-    "20EMA Slope %": 0.5781,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 59.3434,
+    "20 EMA": 1337.1408,
+    "50 EMA": 1312.7164,
+    "200 EMA": 1164.2686,
+    "1M %": 0.5618,
+    "3M %": 12.3505,
+    "6M %": -2.846,
+    "1Y %": 72.3301,
+    "From 52W High %": -19.2181,
+    "20EMA Slope %": 0.084,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 250003767296.0,
-    "Trailing P/E": 37.293,
-    "Forward P/E": 24.4428,
-    "Price / book": 8.8926,
+    "Market cap": 244268204032.0,
+    "Trailing P/E": 36.4374,
+    "Forward P/E": 23.8821,
+    "Price / book": 8.6885,
     "Return on equity (%)": 26.729999999999997,
     "Profit margin (%)": 5.800000000000001,
     "Operating margin (%)": 8.92,
     "Debt / equity": 35.173,
-    "Dividend yield (%)": 23.0
+    "Dividend yield (%)": 22.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,14 +148,14 @@
   "netIncomeYoYGrowthPct": -4.84,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.3, above the neutral 50 level.",
-    "1-month price return is +2.60% based on the dashboard data.",
-    "3-month price return is +13.71% based on the dashboard data.",
-    "6-month price return is +4.38% based on the dashboard data.",
-    "1-year price return is +72.39% based on the dashboard data.",
+    "RSI(14) is 59.3, above the neutral 50 level.",
+    "1-month price return is +0.56% based on the dashboard data.",
+    "3-month price return is +12.35% based on the dashboard data.",
+    "1-year price return is +72.33% based on the dashboard data.",
     "Latest available quarterly revenue is +25.2% year-on-year."
   ],
   "risks": [
+    "6-month price return is -2.85% based on the dashboard data.",
     "Latest available quarterly net income is -4.8% year-on-year."
   ],
   "dataNotes": [

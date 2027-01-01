@@ -2,34 +2,34 @@
   "symbol": "TITAN",
   "companyName": "Titan Company Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-30T22:19:20+00:00",
-  "dataAsOf": "2026-12-29",
+  "generatedAt": "2027-01-01T18:27:30+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "TITAN.NS",
-  "price": 4772.0,
+  "price": 4750.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 45.1095,
-    "20 EMA": 4750.0512,
-    "50 EMA": 4720.7181,
-    "200 EMA": 4534.5487,
-    "1M %": 2.0683,
-    "3M %": 2.0749,
-    "6M %": 11.9344,
-    "1Y %": 20.1812,
-    "From 52W High %": -7.684,
-    "20EMA Slope %": 0.6151,
-    "Latest local close date": "2026-12-29"
+    "RSI 14": 44.7927,
+    "20 EMA": 4751.0629,
+    "50 EMA": 4724.5733,
+    "200 EMA": 4541.0714,
+    "1M %": 0.8493,
+    "3M %": 5.1886,
+    "6M %": 8.3432,
+    "1Y %": 17.6891,
+    "From 52W High %": -8.1096,
+    "20EMA Slope %": 0.168,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 4254840127488.0,
-    "Trailing P/E": 60.5225,
-    "Forward P/E": 54.3281,
-    "Price / book": 23.3055,
+    "Market cap": 4214733406208.0,
+    "Trailing P/E": 59.952,
+    "Forward P/E": 53.816,
+    "Price / book": 23.0858,
     "Return on equity (%)": 45.269999999999996,
     "Profit margin (%)": 7.46,
     "Operating margin (%)": 10.15,
     "Debt / equity": 218.562,
-    "Dividend yield (%)": 31.0
+    "Dividend yield (%)": 32.0
   },
   "quarterly": {
     "Revenue": [
@@ -125,10 +125,6 @@
     "Free cash flow (calculated)": [],
     "Total debt": [
       {
-        "period": "2025-03",
-        "value": 207770000000.0
-      },
-      {
         "period": "2026-03",
         "value": 306210000000.0
       },
@@ -138,10 +134,6 @@
       }
     ],
     "Cash and equivalents": [
-      {
-        "period": "2025-03",
-        "value": 4070000000.0
-      },
       {
         "period": "2026-03",
         "value": 10870000000.0
@@ -156,15 +148,15 @@
   "netIncomeYoYGrowthPct": 119.34,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +2.07% based on the dashboard data.",
-    "3-month price return is +2.07% based on the dashboard data.",
-    "6-month price return is +11.93% based on the dashboard data.",
-    "1-year price return is +20.18% based on the dashboard data.",
+    "1-month price return is +0.85% based on the dashboard data.",
+    "3-month price return is +5.19% based on the dashboard data.",
+    "6-month price return is +8.34% based on the dashboard data.",
+    "1-year price return is +17.69% based on the dashboard data.",
     "Latest available quarterly revenue is +23.6% year-on-year.",
     "Latest available quarterly net income is +119.3% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 45.1, below the neutral 50 level."
+    "RSI(14) is 44.8, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

@@ -2,34 +2,34 @@
   "symbol": "LTTS",
   "companyName": "L&T Technology Services Limited",
   "sector": "Technology",
-  "generatedAt": "2026-12-31T18:02:16+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:26:41+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "LTTS.NS",
-  "price": 4390.5,
+  "price": 4415.7998,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 41.3898,
-    "20 EMA": 4462.1903,
-    "50 EMA": 4253.93,
-    "200 EMA": 3850.693,
-    "1M %": -0.6404,
-    "3M %": 36.665,
-    "6M %": 40.5302,
-    "1Y %": -0.0018,
-    "From 52W High %": -6.7795,
-    "20EMA Slope %": 0.0817,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 47.9552,
+    "20 EMA": 4457.7722,
+    "50 EMA": 4260.2778,
+    "200 EMA": 3856.316,
+    "1M %": 0.2793,
+    "3M %": 35.8037,
+    "6M %": 45.6112,
+    "1Y %": 2.462,
+    "From 52W High %": -6.2423,
+    "20EMA Slope %": -0.1992,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 465838931968.0,
-    "Trailing P/E": 34.438,
-    "Forward P/E": 26.6445,
-    "Price / book": 6.5784,
+    "Market cap": 468523286528.0,
+    "Trailing P/E": 34.6364,
+    "Forward P/E": 26.7755,
+    "Price / book": 6.6163,
     "Return on equity (%)": 20.21,
     "Profit margin (%)": 13.239999999999998,
     "Operating margin (%)": 15.5,
     "Debt / equity": 7.863,
-    "Dividend yield (%)": 135.0
+    "Dividend yield (%)": 137.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 73.65,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +36.66% based on the dashboard data.",
-    "6-month price return is +40.53% based on the dashboard data.",
+    "1-month price return is +0.28% based on the dashboard data.",
+    "3-month price return is +35.80% based on the dashboard data.",
+    "6-month price return is +45.61% based on the dashboard data.",
+    "1-year price return is +2.46% based on the dashboard data.",
     "Latest available quarterly revenue is +12.1% year-on-year.",
     "Latest available quarterly net income is +73.7% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 41.4, below the neutral 50 level.",
-    "1-month price return is -0.64% based on the dashboard data.",
-    "1-year price return is -0.00% based on the dashboard data."
+    "RSI(14) is 48.0, below the neutral 50 level."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

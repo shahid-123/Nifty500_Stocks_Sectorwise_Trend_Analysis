@@ -2,34 +2,34 @@
   "symbol": "NH",
   "companyName": "Narayana Hrudayalaya Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-31T18:03:13+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:47+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "NH.NS",
-  "price": 2003.6,
+  "price": 1967.3,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 40.3548,
-    "20 EMA": 1988.5425,
-    "50 EMA": 1949.0879,
-    "200 EMA": 1878.6959,
-    "1M %": 0.2803,
-    "3M %": 11.8455,
-    "6M %": 1.8431,
-    "1Y %": 6.1332,
-    "From 52W High %": -5.3074,
-    "20EMA Slope %": -1.3028,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 35.4501,
+    "20 EMA": 1986.5194,
+    "50 EMA": 1949.8021,
+    "200 EMA": 1879.5776,
+    "1M %": -0.8117,
+    "3M %": 12.9723,
+    "6M %": 0.6155,
+    "1Y %": 1.9262,
+    "From 52W High %": -7.023,
+    "20EMA Slope %": -1.1809,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 406930849792.0,
-    "Trailing P/E": 46.2298,
-    "Forward P/E": 28.3546,
-    "Price / book": 8.1347,
+    "Market cap": 399558311936.0,
+    "Trailing P/E": 46.0942,
+    "Forward P/E": 27.8409,
+    "Price / book": 7.9873,
     "Return on equity (%)": 19.07,
     "Profit margin (%)": 8.36,
     "Operating margin (%)": 12.709999999999999,
     "Debt / equity": 121.375,
-    "Dividend yield (%)": 24.0
+    "Dividend yield (%)": 22.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 16.51,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.28% based on the dashboard data.",
-    "3-month price return is +11.85% based on the dashboard data.",
-    "6-month price return is +1.84% based on the dashboard data.",
-    "1-year price return is +6.13% based on the dashboard data.",
+    "3-month price return is +12.97% based on the dashboard data.",
+    "6-month price return is +0.62% based on the dashboard data.",
+    "1-year price return is +1.93% based on the dashboard data.",
     "Latest available quarterly revenue is +73.0% year-on-year.",
     "Latest available quarterly net income is +16.5% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 40.4, below the neutral 50 level."
+    "RSI(14) is 35.5, below the neutral 50 level.",
+    "1-month price return is -0.81% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

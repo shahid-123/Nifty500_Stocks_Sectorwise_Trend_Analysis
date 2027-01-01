@@ -2,34 +2,34 @@
   "symbol": "BEML",
   "companyName": "BEML Limited",
   "sector": "Industrials",
-  "generatedAt": "2026-12-31T18:02:05+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:26:23+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "BEML.NS",
-  "price": 2382.0,
+  "price": 2528.5,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.5441,
-    "20 EMA": 2360.3823,
-    "50 EMA": 2239.4784,
-    "200 EMA": 1997.8185,
-    "1M %": 0.4724,
-    "3M %": 19.5543,
-    "6M %": 36.1069,
-    "1Y %": 29.1818,
-    "From 52W High %": -3.465,
-    "20EMA Slope %": 1.0599,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 63.0555,
+    "20 EMA": 2376.3936,
+    "50 EMA": 2250.8126,
+    "200 EMA": 2003.0989,
+    "1M %": 5.8659,
+    "3M %": 28.8539,
+    "6M %": 39.3103,
+    "1Y %": 38.0547,
+    "From 52W High %": 0.0,
+    "20EMA Slope %": 1.5472,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 198394396672.0,
-    "Trailing P/E": 34.1947,
-    "Forward P/E": 33.1293,
-    "Price / book": 6.9078,
+    "Market cap": 210596233216.0,
+    "Trailing P/E": 36.2977,
+    "Forward P/E": 35.1669,
+    "Price / book": 7.3327,
     "Return on equity (%)": 5.7700000000000005,
     "Profit margin (%)": 3.35,
     "Operating margin (%)": 5.45,
     "Debt / equity": 21.949,
-    "Dividend yield (%)": 71.0
+    "Dividend yield (%)": 72.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,14 +148,14 @@
   "netIncomeYoYGrowthPct": -30.94,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +0.47% based on the dashboard data.",
-    "3-month price return is +19.55% based on the dashboard data.",
-    "6-month price return is +36.11% based on the dashboard data.",
-    "1-year price return is +29.18% based on the dashboard data.",
+    "RSI(14) is 63.1, above the neutral 50 level.",
+    "1-month price return is +5.87% based on the dashboard data.",
+    "3-month price return is +28.85% based on the dashboard data.",
+    "6-month price return is +39.31% based on the dashboard data.",
+    "1-year price return is +38.05% based on the dashboard data.",
     "Latest available quarterly revenue is +42.0% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.5, below the neutral 50 level.",
     "Latest available quarterly net income is -30.9% year-on-year."
   ],
   "dataNotes": [

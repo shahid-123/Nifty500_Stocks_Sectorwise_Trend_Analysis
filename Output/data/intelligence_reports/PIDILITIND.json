@@ -2,34 +2,34 @@
   "symbol": "PIDILITIND",
   "companyName": "Pidilite Industries Limited",
   "sector": "Basic Materials",
-  "generatedAt": "2026-12-31T18:03:15+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:45+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "PIDILITIND.NS",
-  "price": 1589.1,
+  "price": 1585.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 47.3528,
-    "20 EMA": 1591.2175,
-    "50 EMA": 1574.9141,
-    "200 EMA": 1537.4957,
-    "1M %": 1.0235,
-    "3M %": 8.4636,
-    "6M %": 0.4924,
-    "1Y %": 7.9697,
-    "From 52W High %": -6.6059,
-    "20EMA Slope %": -0.1499,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 34.3489,
+    "20 EMA": 1590.6825,
+    "50 EMA": 1575.3331,
+    "200 EMA": 1537.9743,
+    "1M %": -0.9062,
+    "3M %": 8.306,
+    "6M %": 0.9556,
+    "1Y %": 8.6924,
+    "From 52W High %": -6.8116,
+    "20EMA Slope %": -0.1082,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 1618590564352.0,
-    "Trailing P/E": 60.3532,
-    "Forward P/E": 50.1204,
-    "Price / book": 14.4203,
+    "Market cap": 1615025537024.0,
+    "Trailing P/E": 59.9244,
+    "Forward P/E": 50.1053,
+    "Price / book": 14.3885,
     "Return on equity (%)": 25.66,
     "Profit margin (%)": 16.63,
     "Operating margin (%)": 21.21,
     "Debt / equity": 3.069,
-    "Dividend yield (%)": 73.0
+    "Dividend yield (%)": 72.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,14 +148,14 @@
   "netIncomeYoYGrowthPct": -8.61,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +1.02% based on the dashboard data.",
-    "3-month price return is +8.46% based on the dashboard data.",
-    "6-month price return is +0.49% based on the dashboard data.",
-    "1-year price return is +7.97% based on the dashboard data.",
+    "3-month price return is +8.31% based on the dashboard data.",
+    "6-month price return is +0.96% based on the dashboard data.",
+    "1-year price return is +8.69% based on the dashboard data.",
     "Latest available quarterly revenue is +20.9% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 47.4, below the neutral 50 level.",
+    "RSI(14) is 34.3, below the neutral 50 level.",
+    "1-month price return is -0.91% based on the dashboard data.",
     "Latest available quarterly net income is -8.6% year-on-year."
   ],
   "dataNotes": [

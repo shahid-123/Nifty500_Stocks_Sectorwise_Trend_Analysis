@@ -2,34 +2,34 @@
   "symbol": "ABBOTINDIA",
   "companyName": "Abbott India Limited",
   "sector": "Healthcare",
-  "generatedAt": "2026-12-31T18:03:22+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:51+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "ABBOTINDIA.NS",
-  "price": 27390.0,
+  "price": 27360.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 48.4321,
-    "20 EMA": 27020.2589,
-    "50 EMA": 26831.49,
-    "200 EMA": 26754.9568,
-    "1M %": -1.2795,
-    "3M %": 0.977,
-    "6M %": 10.1845,
-    "1Y %": -3.4249,
-    "From 52W High %": -3.7935,
-    "20EMA Slope %": -0.044,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 50.2712,
+    "20 EMA": 27052.6152,
+    "50 EMA": 26852.2159,
+    "200 EMA": 26760.9771,
+    "1M %": -1.6358,
+    "3M %": 1.9374,
+    "6M %": 9.5899,
+    "1Y %": -1.7018,
+    "From 52W High %": -3.8988,
+    "20EMA Slope %": 0.1223,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 582018400256.0,
-    "Trailing P/E": 35.2143,
-    "Forward P/E": 30.012,
-    "Price / book": 13.6301,
+    "Market cap": 581380931584.0,
+    "Trailing P/E": 35.1757,
+    "Forward P/E": 29.9792,
+    "Price / book": 13.6152,
     "Return on equity (%)": 39.92,
     "Profit margin (%)": 22.96,
     "Operating margin (%)": 27.200000000000003,
     "Debt / equity": 3.614,
-    "Dividend yield (%)": 194.0
+    "Dividend yield (%)": 192.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 9.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "3-month price return is +0.98% based on the dashboard data.",
-    "6-month price return is +10.18% based on the dashboard data.",
+    "RSI(14) is 50.3, above the neutral 50 level.",
+    "3-month price return is +1.94% based on the dashboard data.",
+    "6-month price return is +9.59% based on the dashboard data.",
     "Latest available quarterly revenue is +11.0% year-on-year.",
     "Latest available quarterly net income is +9.2% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 48.4, below the neutral 50 level.",
-    "1-month price return is -1.28% based on the dashboard data.",
-    "1-year price return is -3.42% based on the dashboard data."
+    "1-month price return is -1.64% based on the dashboard data.",
+    "1-year price return is -1.70% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

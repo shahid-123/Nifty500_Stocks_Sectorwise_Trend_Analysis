@@ -2,34 +2,34 @@
   "symbol": "RBLBANK",
   "companyName": "RBL Bank Limited",
   "sector": "Financial Services",
-  "generatedAt": "2026-12-31T18:02:48+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:21+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "RBLBANK.NS",
-  "price": 408.4,
+  "price": 410.4,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 46.7933,
-    "20 EMA": 407.7615,
-    "50 EMA": 399.3662,
-    "200 EMA": 368.6148,
-    "1M %": 3.6285,
-    "3M %": 1.252,
-    "6M %": 10.949,
-    "1Y %": 29.6572,
-    "From 52W High %": -4.5794,
-    "20EMA Slope %": 0.4926,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 45.4545,
+    "20 EMA": 408.0128,
+    "50 EMA": 399.7989,
+    "200 EMA": 369.0306,
+    "1M %": 4.1624,
+    "3M %": -0.2431,
+    "6M %": 13.7265,
+    "1Y %": 30.4987,
+    "From 52W High %": -4.1122,
+    "20EMA Slope %": 0.3252,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 634463780864.0,
-    "Trailing P/E": 29.4874,
-    "Forward P/E": 20.1956,
-    "Price / book": 1.4546,
+    "Market cap": 637570842624.0,
+    "Trailing P/E": 29.6318,
+    "Forward P/E": 20.2945,
+    "Price / book": 1.4617,
     "Return on equity (%)": 4.04,
     "Profit margin (%)": 14.08,
     "Operating margin (%)": 18.029999999999998,
     "Debt / equity": null,
-    "Dividend yield (%)": 25.0
+    "Dividend yield (%)": 24.0
   },
   "quarterly": {
     "Revenue": [
@@ -127,15 +127,15 @@
   "netIncomeYoYGrowthPct": 132.64,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "1-month price return is +3.63% based on the dashboard data.",
-    "3-month price return is +1.25% based on the dashboard data.",
-    "6-month price return is +10.95% based on the dashboard data.",
-    "1-year price return is +29.66% based on the dashboard data.",
+    "1-month price return is +4.16% based on the dashboard data.",
+    "6-month price return is +13.73% based on the dashboard data.",
+    "1-year price return is +30.50% based on the dashboard data.",
     "Latest available quarterly revenue is +25.8% year-on-year.",
     "Latest available quarterly net income is +132.6% year-on-year."
   ],
   "risks": [
-    "RSI(14) is 46.8, below the neutral 50 level."
+    "RSI(14) is 45.5, below the neutral 50 level.",
+    "3-month price return is -0.24% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

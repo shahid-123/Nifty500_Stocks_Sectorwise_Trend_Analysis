@@ -2,34 +2,34 @@
   "symbol": "LODHA",
   "companyName": "Lodha Developers Limited",
   "sector": "Real Estate",
-  "generatedAt": "2026-12-31T18:02:25+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:14+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "LODHA.NS",
-  "price": 1280.0,
+  "price": 1245.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 66.1787,
-    "20 EMA": 1225.8012,
-    "50 EMA": 1196.866,
-    "200 EMA": 1125.0599,
-    "1M %": -0.9135,
-    "3M %": 12.7753,
-    "6M %": 34.4671,
-    "1Y %": 21.0305,
-    "From 52W High %": -2.4198,
-    "20EMA Slope %": -0.182,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 55.9348,
+    "20 EMA": 1227.6297,
+    "50 EMA": 1198.7536,
+    "200 EMA": 1126.2533,
+    "1M %": -2.0379,
+    "3M %": 12.6085,
+    "6M %": 25.9069,
+    "1Y %": 16.4592,
+    "From 52W High %": -5.088,
+    "20EMA Slope %": 0.2861,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 1279041077248.0,
-    "Trailing P/E": 29.5135,
-    "Forward P/E": 25.1518,
-    "Price / book": 5.0569,
+    "Market cap": 1244067397632.0,
+    "Trailing P/E": 28.7728,
+    "Forward P/E": 24.4641,
+    "Price / book": 4.9186,
     "Return on equity (%)": 18.64,
     "Profit margin (%)": 23.080000000000002,
     "Operating margin (%)": 31.869999999999997,
     "Debt / equity": 41.126,
-    "Dividend yield (%)": 35.0
+    "Dividend yield (%)": 33.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 50.14,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 66.2, above the neutral 50 level.",
-    "3-month price return is +12.78% based on the dashboard data.",
-    "6-month price return is +34.47% based on the dashboard data.",
-    "1-year price return is +21.03% based on the dashboard data.",
+    "RSI(14) is 55.9, above the neutral 50 level.",
+    "3-month price return is +12.61% based on the dashboard data.",
+    "6-month price return is +25.91% based on the dashboard data.",
+    "1-year price return is +16.46% based on the dashboard data.",
     "Latest available quarterly revenue is +17.6% year-on-year.",
     "Latest available quarterly net income is +50.1% year-on-year."
   ],
   "risks": [
-    "1-month price return is -0.91% based on the dashboard data."
+    "1-month price return is -2.04% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

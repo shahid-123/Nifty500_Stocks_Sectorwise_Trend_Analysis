@@ -2,34 +2,34 @@
   "symbol": "IOC",
   "companyName": "Indian Oil Corporation Limited",
   "sector": "Energy",
-  "generatedAt": "2026-12-31T18:03:16+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:49+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "IOC.NS",
-  "price": 147.3,
+  "price": 144.71,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.4759,
-    "20 EMA": 143.0991,
-    "50 EMA": 140.2736,
-    "200 EMA": 138.7216,
-    "1M %": 5.2192,
-    "3M %": 11.4421,
-    "6M %": 8.8455,
-    "1Y %": -7.7126,
-    "From 52W High %": -18.0553,
-    "20EMA Slope %": 1.0126,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 52.4874,
+    "20 EMA": 143.2525,
+    "50 EMA": 140.4476,
+    "200 EMA": 138.7812,
+    "1M %": 2.8796,
+    "3M %": 12.4751,
+    "6M %": 6.5876,
+    "1Y %": -9.0183,
+    "From 52W High %": -19.4962,
+    "20EMA Slope %": 0.983,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 2080058507264.0,
-    "Trailing P/E": 4.2945,
-    "Forward P/E": 7.8771,
-    "Price / book": 0.8699,
+    "Market cap": null,
+    "Trailing P/E": 4.1417,
+    "Forward P/E": 7.5293,
+    "Price / book": 0.8546,
     "Return on equity (%)": 22.62,
     "Profit margin (%)": 5.06,
     "Operating margin (%)": 8.09,
     "Debt / equity": 58.206,
-    "Dividend yield (%)": 290.0
+    "Dividend yield (%)": 289.0
   },
   "quarterly": {
     "Revenue": [
@@ -148,15 +148,15 @@
   "netIncomeYoYGrowthPct": 214.19,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.5, above the neutral 50 level.",
-    "1-month price return is +5.22% based on the dashboard data.",
-    "3-month price return is +11.44% based on the dashboard data.",
-    "6-month price return is +8.85% based on the dashboard data.",
+    "RSI(14) is 52.5, above the neutral 50 level.",
+    "1-month price return is +2.88% based on the dashboard data.",
+    "3-month price return is +12.48% based on the dashboard data.",
+    "6-month price return is +6.59% based on the dashboard data.",
     "Latest available quarterly revenue is +29.8% year-on-year.",
     "Latest available quarterly net income is +214.2% year-on-year."
   ],
   "risks": [
-    "1-year price return is -7.71% based on the dashboard data."
+    "1-year price return is -9.02% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

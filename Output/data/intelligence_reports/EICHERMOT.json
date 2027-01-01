@@ -2,34 +2,34 @@
   "symbol": "EICHERMOT",
   "companyName": "Eicher Motors Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-31T18:02:30+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:26:40+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "EICHERMOT.NS",
-  "price": 8485.5,
+  "price": 8846.0,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 64.0578,
-    "20 EMA": 8301.6421,
-    "50 EMA": 8031.7551,
-    "200 EMA": 7526.4516,
-    "1M %": 5.1487,
-    "3M %": 18.6783,
-    "6M %": 21.2181,
-    "1Y %": 17.2562,
+    "RSI 14": 73.8616,
+    "20 EMA": 8353.4857,
+    "50 EMA": 8063.6863,
+    "200 EMA": 7539.5815,
+    "1M %": 9.6159,
+    "3M %": 27.8324,
+    "6M %": 25.2085,
+    "1Y %": 21.6472,
     "From 52W High %": 0.0,
-    "20EMA Slope %": 0.8471,
-    "Latest local close date": "2026-12-31"
+    "20EMA Slope %": 1.356,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 2329673728000.0,
-    "Trailing P/E": 39.0228,
-    "Forward P/E": 30.7531,
-    "Price / book": 8.9803,
+    "Market cap": 2428648292352.0,
+    "Trailing P/E": 40.6806,
+    "Forward P/E": 32.0467,
+    "Price / book": 9.3618,
     "Return on equity (%)": 24.89,
     "Profit margin (%)": 22.88,
     "Operating margin (%)": 20.419999999999998,
     "Debt / equity": 1.984,
-    "Dividend yield (%)": 98.0
+    "Dividend yield (%)": 97.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,16 +156,15 @@
   "netIncomeYoYGrowthPct": 14.89,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 64.1, above the neutral 50 level.",
-    "1-month price return is +5.15% based on the dashboard data.",
-    "3-month price return is +18.68% based on the dashboard data.",
-    "6-month price return is +21.22% based on the dashboard data.",
-    "1-year price return is +17.26% based on the dashboard data.",
+    "1-month price return is +9.62% based on the dashboard data.",
+    "3-month price return is +27.83% based on the dashboard data.",
+    "6-month price return is +25.21% based on the dashboard data.",
+    "1-year price return is +21.65% based on the dashboard data.",
     "Latest available quarterly revenue is +20.3% year-on-year.",
     "Latest available quarterly net income is +14.9% year-on-year."
   ],
   "risks": [
-    "No additional automated risk flag was triggered; this does not mean the stock is risk-free."
+    "RSI(14) is 73.9, indicating an extended/overbought momentum reading."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",

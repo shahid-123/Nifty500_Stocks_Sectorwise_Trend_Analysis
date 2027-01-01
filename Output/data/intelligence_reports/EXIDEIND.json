@@ -2,34 +2,34 @@
   "symbol": "EXIDEIND",
   "companyName": "Exide Industries Limited",
   "sector": "Consumer Cyclical",
-  "generatedAt": "2026-12-31T18:03:11+00:00",
-  "dataAsOf": "2026-12-31",
+  "generatedAt": "2027-01-01T18:27:40+00:00",
+  "dataAsOf": "2027-01-01",
   "yahooTicker": "EXIDEIND.NS",
-  "price": 408.55,
+  "price": 407.6,
   "technical": {
     "Trend": "Uptrend",
-    "RSI 14": 60.0373,
-    "20 EMA": 397.7773,
-    "50 EMA": 392.792,
-    "200 EMA": 390.732,
-    "1M %": 3.8774,
-    "3M %": -0.9816,
-    "6M %": 5.9102,
-    "1Y %": 13.3373,
-    "From 52W High %": -16.7329,
-    "20EMA Slope %": 1.5529,
-    "Latest local close date": "2026-12-31"
+    "RSI 14": 62.4434,
+    "20 EMA": 398.7128,
+    "50 EMA": 393.3727,
+    "200 EMA": 390.8999,
+    "1M %": 4.647,
+    "3M %": -0.4518,
+    "6M %": 4.9195,
+    "1Y %": 12.7469,
+    "From 52W High %": -16.9265,
+    "20EMA Slope %": 1.3468,
+    "Latest local close date": "2027-01-01"
   },
   "valuation": {
-    "Market cap": 347267497984.0,
-    "Trailing P/E": 33.1885,
-    "Forward P/E": 21.4676,
-    "Price / book": 2.5046,
+    "Market cap": 346459996160.0,
+    "Trailing P/E": 33.0576,
+    "Forward P/E": 21.3896,
+    "Price / book": 2.4988,
     "Return on equity (%)": 7.340000000000001,
     "Profit margin (%)": 5.29,
     "Operating margin (%)": 7.88,
     "Debt / equity": 11.652,
-    "Dividend yield (%)": 51.0
+    "Dividend yield (%)": 49.0
   },
   "quarterly": {
     "Revenue": [
@@ -156,15 +156,15 @@
   "netIncomeYoYGrowthPct": 66.41,
   "findings": [
     "The dashboard's rules-based trend model currently classifies this stock as Uptrend.",
-    "RSI(14) is 60.0, above the neutral 50 level.",
-    "1-month price return is +3.88% based on the dashboard data.",
-    "6-month price return is +5.91% based on the dashboard data.",
-    "1-year price return is +13.34% based on the dashboard data.",
+    "RSI(14) is 62.4, above the neutral 50 level.",
+    "1-month price return is +4.65% based on the dashboard data.",
+    "6-month price return is +4.92% based on the dashboard data.",
+    "1-year price return is +12.75% based on the dashboard data.",
     "Latest available quarterly revenue is +21.2% year-on-year.",
     "Latest available quarterly net income is +66.4% year-on-year."
   ],
   "risks": [
-    "3-month price return is -0.98% based on the dashboard data."
+    "3-month price return is -0.45% based on the dashboard data."
   ],
   "dataNotes": [
     "Price, EMA, RSI and return fields are taken from this repository's daily dashboard dataset.",
